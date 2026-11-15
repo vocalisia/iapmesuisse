@@ -1,6 +1,7 @@
 ---
 title: "Agence IA pour PME : boostez votre croissance en 2026"
 description: "Découvrez comment une agence ia pour pme peut transformer vos processus, automatiser vos tâches et multiplier votre ROI. Trouvez la bonne agence dès aujourd'hui."
+excerpt: "Découvrez comment une agence ia pour pme peut transformer vos processus, automatiser vos tâches et multiplier votre ROI. Trouvez la bonne agence dès aujourd'hui."
 date: "2026-04-14"
 tags: ["agence", "intelligence artificielle", "PME", "automatisation"]
 slug: "agence-ia-pour-pme-2026-04-14"

@@ -80,6 +80,7 @@ export function normalizeMojibake(value: string) {
 
 export function sanitizePublicText(value: string, locale?: Locale) {
   const scoped = scope(locale);
+  const startingAmount = new RegExp('\\b(?:à partir de|a partir de|from|starts at|ab|da)\\s+(?=(?:' + scoped + '|\\d))[^.,;\\n)]+', 'gi');
 
   return normalizeMojibake(value)
     .replace(/\bROI\s+(?:CHF|EUR|USD|GBP)\b/gi, 'ROI')
@@ -90,7 +91,7 @@ export function sanitizePublicText(value: string, locale?: Locale) {
     .replace(/\b[\d'’.,]+(?:\s*(?:k|K|M|mio|Mia|million|millions|milliard|milliards|bn))?\s*[€$£]/g, scoped)
     .replace(/\b(?:CHF|EUR|USD|GBP)\b/gi, scoped)
     .replace(/[€$£]/g, '')
-    .replace(/\b(?:à partir de|a partir de|from|starts at|ab|da)\s+[^.,;\n)]+/gi, scoped)
+    .replace(startingAmount, scoped)
     .replace(/\b(?:tarifs?|prix|pricing|prices?|preise|kosten|costi|tariffe)\b/gi, scoped)
     .replace(/\bfreemium\b/gi, mixedAccess(locale))
     .replace(/\b(?:combien coûte|combien coute|how much does|what does .* cost|was kostet|quanto costa)\b/gi, 'comment cadrer')

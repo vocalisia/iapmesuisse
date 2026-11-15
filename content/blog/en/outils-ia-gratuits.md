@@ -1,7 +1,7 @@
 ---
-title: "5 Free AI Tools for Small Businesses"
+title: "Free AI Tools for Small Businesses: 5 Options Compared"
 date: "2025-02-01"
-excerpt: "You don't need a large budget to benefit from artificial intelligence. Here are five free tools that any Swiss SME can start using today."
+excerpt: "Compare five AI tools for writing, design, research and meetings. Review free-plan limits and data-handling terms before using them in your business."
 slug: "outils-ia-gratuits"
 image: "/images/blog/iapme-autocontrol-20260620/en-outils-ia-gratuits.webp"
 ---

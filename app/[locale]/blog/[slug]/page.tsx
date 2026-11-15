@@ -192,6 +192,12 @@ export default async function BlogPostPage({
   const coconLinks = getArticleCocoonLinks(post, locale);
   const articleKeywords = getArticleKeywords(post);
 
+  const refreshedEditorialArticle = locale === 'fr' && [
+    'ia-fiduciaire-comptable-suisse-guide-2026',
+    'ia-subventions-aides-digitalisation-pme-suisse-2026',
+    'agence-seo-suisse-romande-ia',
+  ].includes(slug);
+
   const blogPostingSchema = {
     '@context': 'https://schema.org',
     '@type': ['BlogPosting', 'Article'],
@@ -200,7 +206,7 @@ export default async function BlogPostPage({
     description: post.excerpt,
     image: imageUrl,
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: refreshedEditorialArticle ? '2026-11-15' : post.date,
     author: {
       '@type': 'Person',
       '@id': `${baseUrl}/#founder`,
@@ -257,7 +263,7 @@ export default async function BlogPostPage({
     isAccessibleForFree: true,
     wordCount: articleText ? articleText.split(/\s+/).length : undefined,
   };
-  const howToSchema = buildHowToFromHtml({
+  const howToSchema = refreshedEditorialArticle ? null : buildHowToFromHtml({
     title: post.title,
     description: post.excerpt,
     html: contentHtml,

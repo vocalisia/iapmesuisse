@@ -1,7 +1,7 @@
 ---
-title: "Best AI Consulting Agencies in Switzerland for SMEs"
+title: "AI Consulting in Switzerland: An SME Agency Checklist"
 date: "2026-04-22"
-excerpt: "How to compare Swiss AI consulting agencies for SMEs: FADP, data hosting, sector proof, training quality and deployment support."
+excerpt: "Compare AI consulting agencies in Switzerland using a practical checklist for your SME. Review scope, data handling, training and handover before choosing a partner."
 slug: "agence-ia-pme-suisse-comparatif"
 category: "IA PME Suisses"
 pillar: "intelligence-artificielle-pme-suisses-guide-complet-2026"
