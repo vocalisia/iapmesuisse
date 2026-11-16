@@ -1,6 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { getAlternates } from '@/lib/metadata';
 import { getBlogPost, getBlogPosts } from '@/lib/markdown';
+import { getEditorialRefreshDate } from '@/lib/editorial-refreshes';
 import { normalizeHtmlBlogAnchors } from '@/lib/normalize-blog-href';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ContactForm from '@/components/ContactForm';
@@ -192,6 +193,9 @@ export default async function BlogPostPage({
   const coconLinks = getArticleCocoonLinks(post, locale);
   const articleKeywords = getArticleKeywords(post);
 
+  const editorialRefreshDate = getEditorialRefreshDate(locale, slug);
+  const refreshedEditorialArticle = editorialRefreshDate !== undefined;
+
   const blogPostingSchema = {
     '@context': 'https://schema.org',
     '@type': ['BlogPosting', 'Article'],
@@ -200,7 +204,7 @@ export default async function BlogPostPage({
     description: post.excerpt,
     image: imageUrl,
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: editorialRefreshDate ?? post.date,
     author: {
       '@type': 'Person',
       '@id': `${baseUrl}/#founder`,
@@ -257,7 +261,7 @@ export default async function BlogPostPage({
     isAccessibleForFree: true,
     wordCount: articleText ? articleText.split(/\s+/).length : undefined,
   };
-  const howToSchema = buildHowToFromHtml({
+  const howToSchema = refreshedEditorialArticle ? null : buildHowToFromHtml({
     title: post.title,
     description: post.excerpt,
     html: contentHtml,

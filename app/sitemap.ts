@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { getBlogPosts } from '@/lib/markdown';
+import { getEditorialRefreshDate } from '@/lib/editorial-refreshes';
 import { CANTONS } from '@/lib/cantons';
 import { VILLES } from '@/lib/villes';
 import { isPublicPricingSlug } from '@/lib/structured-data';
@@ -199,7 +200,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       if (!localeSlugs[locale].has(slug)) continue;
       // Only declare hreflang alternates for locales where the article actually exists.
       const availableLanguages = locales.filter((l) => localeSlugs[l].has(slug));
-      const articleLastModified = post.date ? new Date(post.date) : siteStructureLastModified;
+      const modifiedDate = getEditorialRefreshDate(locale, slug) ?? post.date;
+      const articleLastModified = modifiedDate ? new Date(modifiedDate) : siteStructureLastModified;
       entries.push({
         url: `${baseUrl}/${locale}/blog/${slug}`,
         lastModified: Number.isNaN(articleLastModified.getTime())

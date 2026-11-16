@@ -148,7 +148,7 @@ An diesem Punkt ist KI kein Projekt mehr — es ist eine organisatorische Fähig
 - [Pillar-Guide: KI-Automatisierung für Schweizer KMU](/fr/automatisation-ia-pme-suisse)
 - [KI-Consulting für KMU](/fr/consulting)
 - [KI-Training für Teams](/fr/formation-ia-pme)
-- [Kostenloses KI-Audit (30 Min.)](/fr/contact)
+- [Kostenloses KI-Audit (30 Min.)](/de/contact)
 
 
 ## Verwandte Artikel
