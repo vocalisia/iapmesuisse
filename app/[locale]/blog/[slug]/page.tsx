@@ -1,6 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { getAlternates } from '@/lib/metadata';
 import { getBlogPost, getBlogPosts } from '@/lib/markdown';
+import { getEditorialRefreshDate } from '@/lib/editorial-refreshes';
 import { normalizeHtmlBlogAnchors } from '@/lib/normalize-blog-href';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ContactForm from '@/components/ContactForm';
@@ -192,11 +193,8 @@ export default async function BlogPostPage({
   const coconLinks = getArticleCocoonLinks(post, locale);
   const articleKeywords = getArticleKeywords(post);
 
-  const refreshedEditorialArticle = locale === 'fr' && [
-    'ia-fiduciaire-comptable-suisse-guide-2026',
-    'ia-subventions-aides-digitalisation-pme-suisse-2026',
-    'agence-seo-suisse-romande-ia',
-  ].includes(slug);
+  const editorialRefreshDate = getEditorialRefreshDate(locale, slug);
+  const refreshedEditorialArticle = editorialRefreshDate !== undefined;
 
   const blogPostingSchema = {
     '@context': 'https://schema.org',
@@ -206,7 +204,7 @@ export default async function BlogPostPage({
     description: post.excerpt,
     image: imageUrl,
     datePublished: post.date,
-    dateModified: refreshedEditorialArticle ? '2026-11-15' : post.date,
+    dateModified: editorialRefreshDate ?? post.date,
     author: {
       '@type': 'Person',
       '@id': `${baseUrl}/#founder`,
