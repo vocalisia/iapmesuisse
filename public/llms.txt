@@ -61,4 +61,4 @@ Every blog article now includes a method block, internal SME guide links, federa
 ## Machine-readable versions for AI assistants
 
 - [llms-full.txt](https://iapmesuisse.ch/llms-full.txt): every public page with a short summary and a link to its Markdown version.
-- [Markdown mirror](https://iapmesuisse.ch/md/index.md): any public page is available as plain Markdown at `https://iapmesuisse.ch/md/<page-path>.md` (home page: `/md/index.md`).
+- [Markdown mirror](https://iapmesuisse.ch/md/fr.md): any public page is available as plain Markdown at `https://iapmesuisse.ch/md/<page-path>.md` (home page: `/md/fr.md`).
