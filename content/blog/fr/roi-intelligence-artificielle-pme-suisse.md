@@ -63,7 +63,7 @@ Comparez des périodes comparables. Une baisse de demandes, un changement d’é
 
 Classez les coûts par catégories : cadrage du processus, mise en œuvre et tests, préparation des données, formation, exploitation, contrôles périodiques et gestion des incidents. Retenez les coûts incrémentaux et traçables : ceux qui n’existeraient pas sans le pilote ou qui changent parce qu’il existe.
 
-Un registre des usages est utile lorsque plusieurs outils circulent déjà dans l’entreprise. Il rend visibles les données utilisées, la finalité, le responsable et les contrôles. [Méthode de registre des usages IA](/fr/blog/registre-usages-ia-pme-suisse-nlpd).
+Un registre des usages est utile lorsque plusieurs outils circulent déjà dans l’entreprise. Il rend visibles les données utilisées, la finalité, le responsable et les contrôles. [Méthode de registre des usages IA](/fr/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd).
 
 ## Étape 4 : distinguer temps libéré, valeur captée et bénéfice net
 
@@ -225,4 +225,4 @@ Le ROI IA le plus crédible n’est pas une moyenne de marché : c’est la comp
 - [Stratégie IA pour PME suisse](/fr/blog/strategie-ia-pme-suisse-2026)
 - [IA pour la finance et la comptabilité](/fr/blog/intelligence-artificielle-finance-comptabilite-pme-suisse)
 - [CRM intelligent et IA](/fr/blog/crm-intelligent-ia)
-- [Registre des usages IA et nLPD](/fr/blog/registre-usages-ia-pme-suisse-nlpd)
+- [Registre des usages IA et nLPD](/fr/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd)

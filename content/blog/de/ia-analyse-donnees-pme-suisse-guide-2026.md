@@ -33,6 +33,7 @@ KI verknüpft Umsätze und Servicekosten pro Kunde, identifiziert zeitaufwendige
 Prädiktive Modelle antizipieren die Cashflows über 30/60/90 Tage unter Einbeziehung fälliger Rechnungen, historischer Zahlungsgewohnheiten und Saisonalität.
 
 ### KI-Kundensegmentierung
+
 KI gruppiert Ihre Kunden automatisch nach Kaufverhalten, Frequenz, durchschnittlichem Warenkorb und Entwicklungspotenzial. Ermöglicht hypergezieltes Marketing mit 3x weniger Budgetverschwendung.
 
 ### Erkennung buchhalterischer Anomalien

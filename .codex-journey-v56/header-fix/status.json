@@ -1,0 +1,14 @@
+{
+  "id": "dpl_5jtx9sdh2UYABCQ3RmDVxyeRH76X",
+  "state": "READY",
+  "resourceConfig": {
+    "buildMachine": {
+      "cores": 4,
+      "memory": 8192,
+      "defaultPurchaseType": "standard",
+      "purchaseType": "standard",
+      "machineSelectionType": "fixed",
+      "selectionSource": "project-setting"
+    }
+  }
+}

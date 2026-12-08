@@ -1,0 +1,13 @@
+{
+  "status": "APPROVED",
+  "reviewer": "/root/v32_review",
+  "hashes": {
+    "app/[locale]/page.tsx": "0051a171e9ce9846815e3403b3a39bcb14016bc7f127c6c86a4f021f5be25082",
+    "components/ContactForm.tsx": "47d1923d684e18674a1931635c34d3654de15c953861767f8ea0a0bf783e2943",
+    "components/ServiceCard.tsx": "8645ccf266d99b6e8014137a46c1890774ec2d37c097b86877e44d328819e243",
+    "components/ClientJourney.tsx": "af908edda779a3fab84e6bf8344eb76008f5050638d4c061eff5ed07601be232",
+    "public/portfolio-design-v3.js": "4facbad5885f34309814008b227adc50ac037d2e4dfbf4ed5c77cb8cb26b4124",
+    "public/portfolio-design-v11.js": "2facf35ae0adf73e30846e8464551502deaeb9362823f4dfca5f052d90651a4d"
+  },
+  "scope": "JS/TS, baseline comparison, contact transport, validation, GA4, isolated form lifecycle"
+}

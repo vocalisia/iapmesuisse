@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" role="img" aria-label="Plan de réversibilité d’un outil IA">
+  <defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#11243d"/><stop offset="1" stop-color="#2f6077"/></linearGradient></defs>
+  <rect width="1536" height="1024" rx="48" fill="url(#bg)"/><circle cx="1320" cy="180" r="190" fill="#d62828" opacity=".16"/>
+  <path d="M320 510h880" stroke="#b8d3df" stroke-width="22" stroke-linecap="round"/><path d="m480 430 84 80-84 80" fill="none" stroke="#b8d3df" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="m1056 430-84 80 84 80" fill="none" stroke="#b8d3df" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="768" cy="510" r="170" fill="#0a172c" stroke="#c6dce5" stroke-width="12"/><path d="M698 510h140M768 440v140" stroke="#d62828" stroke-width="22" stroke-linecap="round"/>
+  <rect x="180" y="330" width="180" height="360" rx="34" fill="#f2f7fa"/><rect x="1176" y="330" width="180" height="360" rx="34" fill="#f2f7fa"/><path d="M230 450h80M230 520h80M230 590h55" stroke="#a8c3d2" stroke-width="20" stroke-linecap="round"/><path d="M1226 450h80M1226 520h80M1226 590h55" stroke="#a8c3d2" stroke-width="20" stroke-linecap="round"/>
+  <path d="M500 780h536" stroke="#80a9bd" stroke-width="22" stroke-linecap="round"/><circle cx="768" cy="780" r="30" fill="#d62828"/>
+</svg>

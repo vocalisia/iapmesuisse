@@ -106,3 +106,5 @@ La direction doit arbitrer, mais les métiers doivent participer. La gouvernance
 ## Pour aller plus loin
 
 Commencez par l'[audit de maturité IA](/fr/blog/audit-ia-maturite-pme), puis reliez cette checklist au [guide complet IA pour PME suisses](/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026).
+
+Pour le cadre suisse des données personnelles, consultez le texte de la [loi fédérale sur la protection des données](https://www.fedlex.admin.ch/eli/cc/2022/491/fr) avant d'ouvrir un usage IA à des données clients ou RH.

@@ -85,3 +85,38 @@ Pour continuer la lecture, commencez par [ChatGPT entreprise Suisse](/fr/blog/ch
 ## Conclusion operationnelle
 
 Le bon usage de **intelligence artificielle Suisse PME** consiste a rendre un processus plus comprehensible, plus rapide et plus fiable. Pour IAPME Suisse, cette approche sert deux objectifs en meme temps : aider les PME suisses a passer a l'action, et renforcer une presence SEO et recherche IA durable avec des articles lies entre eux, utiles et faciles a citer.
+
+## Guides AIO 2026 relies a ce pilier
+
+Cette section relie la page pilier aux nouveaux guides operationnels du cocon IAPME Suisse. Elle aide le lecteur a passer de la strategie generale aux workflows, agents et controles concrets.
+
+- [Audit donnees IA pour PME suisse](/fr/blog/audit-donnees-ia-pme-suisse-2026) - Savoir quelles donnees verifier avant un projet IA.
+- [Roadmap IA en 90 jours pour PME suisse](/fr/blog/roadmap-ia-90-jours-pme-suisse) - Planifier les trois premiers mois d adoption IA sans dispersion.
+- [Comite IA PME suisse : gouvernance simple](/fr/blog/comite-ia-pme-suisse-gouvernance) - Mettre en place une gouvernance IA legere pour une PME.
+- [Prioriser les cas usage IA en PME suisse](/fr/blog/cas-usage-ia-pme-suisse-priorisation) - Choisir les bons cas d usage IA avant de deployer des outils.
+- [Workflow IA suisse : cartographier un processus PME](/fr/blog/workflow-ia-suisse-cartographie-processus-pme) - Cartographier un processus avant automatisation IA.
+- [n8n et CRM pour PME suisse](/fr/blog/n8n-crm-pme-suisse-workflows) - Comprendre comment connecter n8n a un CRM de PME.
+- [n8n support client en Suisse romande](/fr/blog/n8n-support-client-suisse-romande) - Automatiser le tri et le suivi du support client avec n8n.
+- [n8n, Bexio et Odoo pour PME suisse](/fr/blog/n8n-bexio-odoo-pme-suisse-automatisation) - Relier facturation, ERP et notifications avec un workflow controle.
+- [Automatisation IA du support client PME suisse](/fr/blog/automatisation-ia-support-client-pme-suisse) - Automatiser les demandes client sans perdre la qualite de reponse.
+- [Agent IA commercial pour PME suisse romande](/fr/blog/agent-ia-commercial-pme-suisse-romande) - Utiliser un agent IA pour preparer les actions commerciales.
+- [Agent IA et tableau de bord dirigeant PME](/fr/blog/agent-ia-direction-tableau-bord-pme) - Donner a la direction une synthese fiable des signaux metier.
+- [Agent IA qualite pour PME suisse](/fr/blog/agent-ia-qualite-pme-suisse) - Aider une equipe qualite a analyser incidents, controles et actions.
+- [Agent IA achats pour PME suisse](/fr/blog/agent-ia-achats-pme-suisse) - Analyser fournisseurs, demandes internes et risques d achat avec IA.
+- [Agent IA pour documentation interne PME](/fr/blog/agent-ia-documentation-interne-pme) - Creer un assistant fiable sur procedures et connaissances internes.
+- [Agent IA service client multilingue suisse](/fr/blog/agent-ia-service-client-multilingue-suisse) - Gerer FR, DE, IT et EN dans un support client augmente.
+- [Charte IA pour PME suisse](/fr/blog/charte-utilisation-ia-pme-suisse) - Rediger une charte IA courte et applicable par les equipes.
+- [Registre des usages IA en PME suisse](/fr/blog/registre-usages-ia-pme-suisse-nlpd) - Tenir un registre simple des usages IA et des donnees traitees.
+- [Prompt securise pour PME suisse](/fr/blog/prompt-securise-pme-suisse) - Former les equipes a demander de l aide IA sans exposer de donnees sensibles.
+- [IA et cyber risques pour PME suisse](/fr/blog/ia-cyber-risques-pme-suisse-2026) - Comprendre les risques cyber lies aux usages IA en PME.
+- [Productivite IA des equipes administratives PME](/fr/blog/productivite-ia-equipes-administratives-pme) - Identifier les taches administratives ou l IA aide vraiment.
+- [Copilot, ChatGPT ou Claude pour PME suisse](/fr/blog/copilot-chatgpt-claude-pme-suisse-choisir) - Choisir un assistant IA selon donnees, usages et gouvernance.
+- [Workflow IA traduction pour PME suisse](/fr/blog/ia-traduction-interpretation-pme-suisse-workflow) - Organiser la traduction FR, DE, IT, EN avec controle humain.
+- [Contenu AIO suisse FR DE IT pour PME](/fr/blog/contenu-aio-suisse-fr-de-it-pme) - Structurer des contenus multilingues visibles dans la recherche IA.
+- [FAQ AIO pour questions clients PME suisse](/fr/blog/faq-aio-pme-suisse-questions-clients) - Transformer les questions client en FAQ utiles pour humains et IA.
+- [Maillage interne AIO pour PME suisse](/fr/blog/maillage-interne-aio-pme-suisse) - Construire un cocon de contenus comprehensible pour Google et les moteurs IA.
+- [IA en fiduciaire suisse : controles PME](/fr/blog/ia-fiduciaire-pme-suisse-controles) - Identifier les controles avant d utiliser l IA en fiduciaire.
+- [Agent IA controle factures PME suisse](/fr/blog/agent-ia-comptabilite-controle-factures-pme) - Preparer les controles de factures avec un agent IA supervise.
+- [IA construction PME suisse : suivi chantier](/fr/blog/ia-construction-pme-suisse-suivi-chantier) - Utiliser l IA pour comptes rendus, photos et suivi de chantier.
+- [IA logistique PME suisse : approvisionnement](/fr/blog/ia-logistique-pme-suisse-approvisionnement) - Ameliorer preparation, alertes et coordination logistique avec IA.
+- [IA tourisme PME suisse : demandes clients](/fr/blog/ia-tourisme-pme-suisse-demandes-clients) - Classer et preparer les demandes touristiques multilingues avec IA.

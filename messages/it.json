@@ -126,6 +126,8 @@
     "secondary_cta": "Scoprire i nostri servizi"
   },
   "home": {
+    "reviews_title": "Recensioni su IAPME Suisse",
+    "reviews_description": "Leggi le recensioni pubblicate su TrustRewiews.",
     "why_title": "Perché l'IA per le PMI svizzere?",
     "why_description": "L'intelligenza artificiale non è più riservata alle grandi imprese. Le PMI svizzere possono già oggi sfruttare l'IA per aumentare l'efficienza, semplificare i processi e promuovere l'innovazione.",
     "why_items": [
@@ -351,7 +353,7 @@
     "faq": [
       {
         "question": "L'IA è adatta alle piccole imprese?",
-        "answer": "Assolutamente sì. Molti strumenti IA sono accessibili e convenienti, anche per le microimprese. L'importante è identificare i casi d'uso più adatti."
+        "answer": "Assolutamente sÃ¬. Molti strumenti IA sono accessibili e convenienti, anche per le microimprese. L'importante è identificare i casi d'uso più adatti."
       },
       {
         "question": "Quanto costa l'integrazione dell'IA?",
@@ -363,7 +365,7 @@
       },
       {
         "question": "Quanto tempo richiede un'integrazione?",
-        "answer": "Un progetto semplice può essere operativo in poche settimane. I progetti più complessi si estendono su 2-3 mesi."
+        "answer": "Un progetto semplice puÃ² essere operativo in poche settimane. I progetti più complessi si estendono su 2-3 mesi."
       },
       {
         "question": "I miei dati restano in Svizzera?",
@@ -448,7 +450,7 @@
     "subtitle": "Sviluppate le competenze IA del vostro team con le nostre formazioni personalizzate",
     "free": {
       "name": "Scoperta",
-      "price": "Accesso introduttivo",
+      "price": "Gratuito",
       "description": "Primi passi nell'IA",
       "features": [
         "Mini-corso email di 5 giorni",
@@ -784,7 +786,9 @@
         "description": "Webinar mensile: scoprite come l'IA può trasformare la vostra PMI."
       }
     ],
-    "submit_button": "Inviare"
+    "submit_button": "Inviare",
+    "free": "Gratuito",
+    "paid": "A pagamento"
   },
   "tools": {
     "title": "Strumenti IA consigliati",
@@ -867,7 +871,10 @@
         "description": "Creazione grafica semplificata con funzioni IA integrate.",
         "url": "https://www.canva.com"
       }
-    ]
+    ],
+    "free": "Gratuito",
+    "freemium": "Freemium",
+    "paid": "A pagamento"
   },
   "testimonials": {
     "title": "Testimonianze",
@@ -906,12 +913,12 @@
       "general": "Generale",
       "technical": "Tecnico",
       "legal": "Legale & Conformità",
-      "pricing": "Tariffe"
+      "pricing": "Perimetro"
     },
     "items": [
       {
         "question": "L'IA è adatta alle piccole imprese?",
-        "answer": "Assolutamente. Strumenti come ChatGPT, DeepL o Zapier sono accessibili a partire da pochi franchi al mese e possono automatizzare attività ripetitive, migliorare il servizio clienti o accelerare la creazione di contenuti.",
+        "answer": "Assolutamente. Strumenti come ChatGPT, DeepL o Zapier sono accessibili alle PMI e possono automatizzare attività ripetitive, migliorare il servizio clienti o accelerare la creazione di contenuti.",
         "category": "general"
       },
       {
@@ -940,9 +947,9 @@
         "category": "legal"
       },
       {
-        "question": "Quanto costa un progetto IA per PMI?",
-        "answer": "I costi variano: da gratuito (strumenti base) a qualche migliaio di franchi (integrazione su misura). Il nostro audit express a 297 CHF vi fornisce una stima precisa del ROI.",
-        "category": "pricing"
+        "question": "Come definire un progetto IA per PMI?",
+        "answer": "Il perimetro giusto dipende dai vostri processi, dai dati, dai rischi nLPD e dagli obiettivi aziendali. Il nostro audit express identifica i casi d'uso prioritari, il livello di impegno e i risultati attesi.",
+        "category": "perimetro"
       },
       {
         "question": "Quanto dura un progetto di integrazione?",
@@ -957,7 +964,7 @@
       {
         "question": "Come finanziare il mio progetto IA?",
         "answer": "Diversi cantoni offrono sovvenzioni per la digitalizzazione delle PMI (VD, GE, VS, ZH, ecc.). Vi aiutiamo a identificare gli aiuti disponibili nella vostra regione.",
-        "category": "pricing"
+        "category": "perimetro"
       }
     ]
   },

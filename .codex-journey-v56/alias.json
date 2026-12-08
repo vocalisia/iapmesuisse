@@ -1,0 +1,21 @@
+{
+  "alias": "iapmesuisse.ch",
+  "created": "2026-03-25T13:39:41.361Z",
+  "createdAt": 1774445981361,
+  "creator": {
+    "uid": "8dN2dT7ubJanaJAzK9mDH7zf",
+    "email": "cohenrichard76@gmail.com",
+    "username": "cohenrichard76-7634"
+  },
+  "deletedAt": null,
+  "deployment": {
+    "id": "dpl_DN1ZzmDrKffwAyvUnb5T5hfTBLmn",
+    "url": "iapmesuisse-ai923odfr-cohenrichard76-7634s-projects.vercel.app"
+  },
+  "deploymentId": "dpl_DN1ZzmDrKffwAyvUnb5T5hfTBLmn",
+  "projectId": "prj_z20DEIbnB2ttRGYS96tlbYcVLx4B",
+  "redirect": null,
+  "redirectStatusCode": null,
+  "uid": "f1d397cf1b613146061ce254ad53762af55789edfe44aa5d05d05336a80f38d98149c6cb4eb01a8bd4e400fbfca80d35cccdd84ec6e8660972376fcacfa00931",
+  "updatedAt": 1792596001550
+}

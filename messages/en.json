@@ -126,6 +126,8 @@
     "secondary_cta": "Discover our services"
   },
   "home": {
+    "reviews_title": "Reviews of IAPME Suisse",
+    "reviews_description": "Read the reviews published on TrustRewiews.",
     "why_title": "Why AI for Swiss SMEs?",
     "why_description": "Artificial intelligence is no longer reserved for large corporations. Swiss SMEs can leverage AI today to boost efficiency, reduce costs and drive innovation.",
     "why_items": [
@@ -784,7 +786,9 @@
         "description": "Monthly webinar: discover how AI can transform your SME."
       }
     ],
-    "submit_button": "Submit"
+    "submit_button": "Submit",
+    "free": "Free",
+    "paid": "Paid"
   },
   "tools": {
     "title": "Recommended AI Tools",
@@ -867,7 +871,10 @@
         "description": "Simplified graphic design with built-in AI features.",
         "url": "https://www.canva.com"
       }
-    ]
+    ],
+    "free": "Free",
+    "freemium": "Freemium",
+    "paid": "Paid"
   },
   "testimonials": {
     "title": "Testimonials",
@@ -906,12 +913,12 @@
       "general": "General",
       "technical": "Technical",
       "legal": "Legal & Compliance",
-      "pricing": "Pricing"
+      "pricing": "custom project scope"
     },
     "items": [
       {
         "question": "Is AI suitable for small businesses?",
-        "answer": "Absolutely. Tools such as ChatGPT, DeepL and Zapier are available from just a few francs per month and can automate repetitive tasks, improve customer service or accelerate content creation.",
+        "answer": "Absolutely. Tools such as ChatGPT, DeepL and Zapier are accessible to SMEs and can automate repetitive tasks, improve customer service or accelerate content creation.",
         "category": "general"
       },
       {
@@ -940,9 +947,9 @@
         "category": "legal"
       },
       {
-        "question": "How much does an AI project for an SME cost?",
-        "answer": "Costs range from free (basic tools) to several thousand francs (bespoke integration). Our express audit at 297 CHF provides a precise ROI estimate.",
-        "category": "pricing"
+        "question": "How should an SME scope an AI project?",
+        "answer": "The right scope depends on your workflows, data, compliance risks and business goals. Our express audit identifies priority use cases, effort level and expected outcomes.",
+        "category": "scope"
       },
       {
         "question": "How long does an integration project take?",
@@ -957,7 +964,7 @@
       {
         "question": "How can I fund my AI project?",
         "answer": "Several cantons offer digitalisation grants for SMEs (ZH, VD, GE, BE, etc.). We help you identify available funding in your region.",
-        "category": "pricing"
+        "category": "scope"
       }
     ]
   },

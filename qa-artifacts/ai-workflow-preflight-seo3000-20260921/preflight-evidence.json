@@ -1,0 +1,55 @@
+{
+  "captured_at": "2026-09-21T00:00:00+02:00",
+  "purpose": "Read-only SEO3000 preflight for a possible existing service-page workflow addition. No public source, image, sitemap, GSC or deployment mutation was made.",
+  "site": "https://iapmesuisse.ch",
+  "gsc_snapshot_contract": {
+    "property": "sc-domain:iapmesuisse.ch",
+    "owner_access": "siteOwner",
+    "timezone": "Europe/Paris",
+    "search_type": "web",
+    "data_state": "final",
+    "comparison": {
+      "current": "2026-08-22..2026-09-18",
+      "previous": "2026-07-25..2026-08-21"
+    },
+    "total_query": {
+      "dimensions": [],
+      "aggregation_type": "auto",
+      "current": { "clicks": 47, "impressions": 7129, "ctr": 0.0066, "position": 17.9 },
+      "previous": { "clicks": 34, "impressions": 6958, "ctr": 0.0049, "position": 15.9 }
+    },
+    "row_coverage": {
+      "page_rows_current": 294,
+      "page_rows_previous": 314,
+      "query_page_rows_current": 424,
+      "query_page_rows_previous": 405,
+      "pagination_complete": true,
+      "limitation": "The current baseline is descriptive only and does not prove an indexation ratio or a causal traffic change."
+    }
+  },
+  "candidate_url_observation": {
+    "url": "https://iapmesuisse.ch/fr/services/generation-leads",
+    "live_http": 200,
+    "canonical": "https://iapmesuisse.ch/fr/services/generation-leads",
+    "noindex": false,
+    "in_live_sitemap": true,
+    "gsc_url_inspection": "NEUTRAL: Crawled - currently not indexed; last recorded crawl 2026-05-12",
+    "consequence": "An existing-page refresh can be assessed, but no new indexable URL or automatic article batch is permitted."
+  },
+  "technical_observation": {
+    "robots": "Live robots response permits the candidate and declares a sitemap.",
+    "sitemap": "Owner GSC showed the sitemap with zero errors and zero warnings in the current status.",
+    "publication_mode": "FREEZE_NEW_URLS"
+  },
+  "current_result_set": {
+    "market": "Switzerland, French",
+    "observed_queries": ["agence automatisation IA PME Suisse romande"],
+    "commercial_results": [
+      "https://nexa-lab.ch/",
+      "https://i-fixit.ch/",
+      "https://www.fluxel.ch/"
+    ],
+    "finding": "The observed result set is dominated by broad automation agencies. A concrete existing lead-qualification and quote-follow-up workflow is a possible differentiator, but an exact primary query and overlap analysis are not yet approved."
+  },
+  "blocker": "Public copy and bespoke imagery requested by the user remain blocked by the repository visual-change control until the user supplies the requested birth year."
+}

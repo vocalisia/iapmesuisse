@@ -333,7 +333,7 @@ Mesurez les tâches que le pilote cherche à améliorer : temps de préparation,
 
 ## Pour aller plus loin
 
-Le [guide d’automatisation IA pour PME suisses](/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) explique comment cadrer un workflow avant de le relier aux outils commerciaux. Pour qualifier les flux de demandes, consultez l’[automatisation IA du support client](/fr/blog/automatisation-ia-support-client-pme-suisse). Le [registre des usages IA](/fr/blog/registre-usages-ia-pme-suisse-nlpd) donne un cadre pratique pour documenter finalité, fournisseurs, validations et données concernées.
+Le [guide d’automatisation IA pour PME suisses](/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) explique comment cadrer un workflow avant de le relier aux outils commerciaux. Pour qualifier les flux de demandes, consultez l’[automatisation IA du support client](/fr/blog/automatisation-ia-support-client-pme-suisse). Le [registre des usages IA](/fr/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd) donne un cadre pratique pour documenter finalité, fournisseurs, validations et données concernées.
 
 ## Conclusion
 
@@ -343,7 +343,7 @@ L'investissement, typiquement de 10'000 à 30'000 CHF la première année pour u
 
 ---
 
-**Prêt à transformer votre approche commerciale ?** [Demandez votre audit gratuit](/fr/contact) et identifiez le CRM intelligent adapté à votre PME.
+**Prêt à transformer votre approche commerciale ?** [Demandez votre audit gratuit](https://iapmesuisse.ch/audit) et identifiez le CRM intelligent adapté à votre PME.
 
 ---
 

@@ -1,0 +1,41 @@
+{
+  "origin": "C:\\Users\\cohen.000\\iapmesuisse",
+  "files": [
+    {
+      "file": "app/[locale]/page.tsx",
+      "beforeSha256": "f66cde840c2e8da07feddf5fe6994b87546aaf5bd9afba65bf135b5b6d492bcf",
+      "afterSha256": "0051a171e9ce9846815e3403b3a39bcb14016bc7f127c6c86a4f021f5be25082",
+      "afterSha1": "4f4ca1b703bb746f55a4e8869e925f158c80ab6d"
+    },
+    {
+      "file": "components/ContactForm.tsx",
+      "beforeSha256": "5c8ce8cd9dd3e7621f2b79786d4ea5fa3a58d7df4cfa24f9737cb9ea0fef829b",
+      "afterSha256": "47d1923d684e18674a1931635c34d3654de15c953861767f8ea0a0bf783e2943",
+      "afterSha1": "6af05898f60e1617b6a51190457c83068d59da5f"
+    },
+    {
+      "file": "components/ServiceCard.tsx",
+      "beforeSha256": "3b1b7cd4ee6471173bd0cb3e3152ed8466f969ec38e73dcd87710447331a74b0",
+      "afterSha256": "8645ccf266d99b6e8014137a46c1890774ec2d37c097b86877e44d328819e243",
+      "afterSha1": "8d0c6c6f997d3ed25c0744c3aba7c3434cc61126"
+    },
+    {
+      "file": "components/ClientJourney.tsx",
+      "beforeSha256": null,
+      "afterSha256": "af908edda779a3fab84e6bf8344eb76008f5050638d4c061eff5ed07601be232",
+      "afterSha1": "a743ea363967ad29fa9bc9f7a251890595d6ab48"
+    },
+    {
+      "file": "public/portfolio-design-v3.js",
+      "beforeSha256": "78bfcaccf81d38784635b76327d99bed4cdf4b34601b1a6abae869ddefeae96a",
+      "afterSha256": "e134298ee90c3e4b0e17191f56d1ada8e21b24c5164b2797f96fe179db59ed9c",
+      "afterSha1": "dd84a964c6f2e0e616cca34ed4d56963c36fe62f"
+    },
+    {
+      "file": "public/portfolio-design-v11.js",
+      "beforeSha256": "9f3f3565b820975c192d6e15f0b92a8aa541c0f405cb3bf9ea33df3cb5a2e05a",
+      "afterSha256": "2facf35ae0adf73e30846e8464551502deaeb9362823f4dfca5f052d90651a4d",
+      "afterSha1": "4c29d521cc184538711a5f8c3814026dc333bf08"
+    }
+  ]
+}

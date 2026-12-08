@@ -1,15 +1,12 @@
 import type { MetadataRoute } from 'next';
 import { getBlogPosts } from '@/lib/markdown';
+import { LEGACY_BLOG_REDIRECTS } from '@/lib/blog-page-utils';
 import { CANTONS } from '@/lib/cantons';
 import { VILLES } from '@/lib/villes';
 import { isPublicPricingSlug } from '@/lib/structured-data';
 
 const locales = ['fr', 'de', 'en', 'it'];
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://iapmesuisse.ch';
-// `lastModified` must describe a content change, not the time the sitemap is rendered.
-// A moving timestamp makes every URL look newly updated on each deployment and obscures
-// the crawl signal for genuinely changed pages.
-const siteStructureLastModified = new Date('2026-09-13T00:00:00.000Z');
 type ChangeFrequency = NonNullable<MetadataRoute.Sitemap[number]['changeFrequency']>;
 
 const excludedBlogSlugsByLocale: Record<string, Set<string>> = {
@@ -65,6 +62,8 @@ const gscOpportunityBlogSlugs = new Set([
   'ki-marketing-beratung-kmu-schweiz-2026',
   'ki-workshop-schulung-unternehmen-schweiz-2026',
   'consulente-ia-lugano-ticino-guida-2026',
+  'ki-berater-lugano-checkliste-kmu-2026',
+  'consulente-ia-lugano-checklist-pmi-2026',
   'consulenza-ia-pmi-svizzera-guida-2026',
 ]);
 
@@ -135,7 +134,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const locale of locales) {
       entries.push({
         url: `${baseUrl}/${locale}${page}`,
-        lastModified: siteStructureLastModified,
         changeFrequency: getPageChangeFrequency(page),
         priority: getPagePriority(page),
         alternates: {
@@ -149,13 +147,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Build per-locale slug sets to avoid declaring phantom URLs in sitemap.
   const localeSlugs: Record<string, Set<string>> = {};
+  const localePostDates: Record<string, Map<string, string>> = {};
   for (const locale of locales) {
+    const posts = getBlogPosts(locale)
+      .filter((post) => !excludedBlogSlugsByLocale[locale]?.has(post.slug))
+      .filter((post) => !LEGACY_BLOG_REDIRECTS[locale]?.[post.slug])
+      .filter((post) => !isPublicPricingSlug(post.slug));
+
     localeSlugs[locale] = new Set(
-      getBlogPosts(locale)
-        .map((p) => p.slug)
-        .filter((slug) => !excludedBlogSlugsByLocale[locale]?.has(slug))
-        .filter((slug) => !isPublicPricingSlug(slug))
+      posts.map((post) => post.slug)
     );
+    localePostDates[locale] = new Map(posts.map((post) => [post.slug, post.date]));
   }
 
   // Canton pages (9 cantons × 4 locales)
@@ -164,7 +166,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const isGscCantonOpportunity = canton.slug === 'zurich' && locale === 'de';
       entries.push({
         url: `${baseUrl}/${locale}/cantons/${canton.slug}`,
-        lastModified: siteStructureLastModified,
         changeFrequency: isGscCantonOpportunity ? 'weekly' : 'monthly',
         priority: isGscCantonOpportunity ? 0.82 : 0.7,
         alternates: {
@@ -181,7 +182,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const locale of locales) {
       entries.push({
         url: `${baseUrl}/${locale}/villes/${ville.slug}`,
-        lastModified: siteStructureLastModified,
         changeFrequency: 'monthly',
         priority: 0.75,
         alternates: {
@@ -194,17 +194,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
 
   for (const locale of locales) {
-    for (const post of getBlogPosts(locale)) {
-      const slug = post.slug;
-      if (!localeSlugs[locale].has(slug)) continue;
+    for (const slug of localeSlugs[locale]) {
       // Only declare hreflang alternates for locales where the article actually exists.
       const availableLanguages = locales.filter((l) => localeSlugs[l].has(slug));
-      const articleLastModified = post.date ? new Date(post.date) : siteStructureLastModified;
       entries.push({
         url: `${baseUrl}/${locale}/blog/${slug}`,
-        lastModified: Number.isNaN(articleLastModified.getTime())
-          ? siteStructureLastModified
-          : articleLastModified,
+        lastModified: localePostDates[locale].get(slug) || undefined,
         changeFrequency: getBlogChangeFrequency(slug),
         priority: getBlogPriority(slug),
         alternates: {

@@ -162,7 +162,7 @@ Un bon agent réduit une difficulté identifiable tout en rendant le travail plu
 
 ## Pour aller plus loin
 
-Le [registre des usages IA](/fr/blog/registre-usages-ia-pme-suisse-nlpd) aide à consigner les finalités, données, fournisseurs et validations. Pour choisir un projet avant tout paramétrage, utilisez le guide sur les [cas d’usage IA à prioriser](/fr/blog/cas-usage-ia-pme-suisse-priorisation). L’article sur le [CRM intelligent](/fr/blog/crm-intelligent-ia) traite la préparation commerciale, tandis que l’[automatisation du support client](/fr/blog/automatisation-ia-support-client-pme-suisse) détaille un flux de demandes interne.
+Le [registre des usages IA](/fr/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd) aide à consigner les finalités, données, fournisseurs et validations. Pour choisir un projet avant tout paramétrage, utilisez le guide sur les [cas d’usage IA à prioriser](/fr/blog/cas-usage-ia-pme-suisse-priorisation). L’article sur le [CRM intelligent](/fr/blog/crm-intelligent-ia) traite la préparation commerciale, tandis que l’[automatisation du support client](/fr/blog/automatisation-ia-support-client-pme-suisse) détaille un flux de demandes interne.
 
 ## Questions fréquentes
 

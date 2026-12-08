@@ -1,6 +1,7 @@
 'use client';
 
 import { Link } from '@/i18n/routing';
+import { usePathname } from 'next/navigation';
 import { useLocale } from 'next-intl';
 
 interface BreadcrumbItem {
@@ -16,21 +17,22 @@ const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://iapmesuisse.ch';
 
 export default function Breadcrumbs({ items }: BreadcrumbsProps) {
   const locale = useLocale();
+  const pathname = usePathname() || `/${locale}`;
+  const currentUrl = `${BASE_URL}${pathname}`;
+  const schemaItems = items.filter((item, idx) => item.href || idx === items.length - 1);
 
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
-    itemListElement: items.map((item, idx) => ({
+    itemListElement: schemaItems.map((item, idx) => ({
       '@type': 'ListItem',
       position: idx + 1,
       name: item.label,
-      ...(item.href
-        ? {
-            item: item.href === '/'
-              ? `${BASE_URL}/${locale}`
-              : `${BASE_URL}/${locale}${item.href}`,
-          }
-        : {}),
+      item: item.href
+        ? item.href === '/'
+          ? `${BASE_URL}/${locale}`
+          : `${BASE_URL}/${locale}${item.href}`
+        : currentUrl,
     })),
   };
 
