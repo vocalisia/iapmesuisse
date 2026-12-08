@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "noLeadSubmitted": true,
+  "scope": "Static JS/CSS-only polish; native Next build and form lifecycle unchanged from parent PASS",
+  "header1280": {
+    "height": 143,
+    "logoBottom": 88,
+    "menuTop": 98
+  },
+  "mobile320": true,
+  "contactWhatsAppPosition": "static"
+}

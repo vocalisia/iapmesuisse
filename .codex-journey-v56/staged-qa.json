@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "deploymentId": "dpl_JhJ2HDavWLG5cyccrXyezZ5qBvia",
+  "routeChecks": [
+    {
+      "path": "/fr",
+      "status": 200,
+      "heading": "Audit IA gratuit pour PME suisses · Formation &amp; Accompagnement",
+      "ga4": true
+    },
+    {
+      "path": "/fr/services",
+      "status": 200,
+      "heading": "Nos services",
+      "ga4": true
+    },
+    {
+      "path": "/fr/contact",
+      "status": 200,
+      "heading": "Contactez-nous",
+      "ga4": true
+    },
+    {
+      "path": "/fr/rendez-vous",
+      "status": 200,
+      "heading": "Prendre rendez-vous",
+      "ga4": true
+    },
+    {
+      "path": "/fr/formation-ia-pme",
+      "status": 200,
+      "heading": "Formation IA pour PME",
+      "ga4": true
+    },
+    {
+      "path": "/fr/consulting",
+      "status": 200,
+      "heading": "Consulting IA",
+      "ga4": true
+    },
+    {
+      "path": "/de",
+      "status": 200,
+      "heading": "Kostenloses KI-Audit für Schweizer KMU · Schulung &amp; Begleitung",
+      "ga4": true
+    },
+    {
+      "path": "/en",
+      "status": 200,
+      "heading": "Free AI Audit for Swiss SMEs · Training &amp; Support",
+      "ga4": true
+    },
+    {
+      "path": "/it",
+      "status": 200,
+      "heading": "Audit IA gratuito per PMI svizzere · Formazione &amp; Accompagnamento",
+      "ga4": true
+    },
+    {
+      "path": "/fr/contact?besoin=formation",
+      "status": 200,
+      "heading": "Contactez-nous",
+      "ga4": true
+    }
+  ],
+  "noLeadSubmitted": true,
+  "goals": 4,
+  "selectedGoal": "integration",
+  "recap": true,
+  "backPreservesValues": true,
+  "oldDecorativeSelectorCount": 0
+}

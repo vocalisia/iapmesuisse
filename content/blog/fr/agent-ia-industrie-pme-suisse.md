@@ -116,7 +116,7 @@ Cette approche rend le projet défendable. Elle aide aussi à décider quels usa
 
 ## Comment relier ce guide aux autres ressources IAPME Suisse
 
-Ce guide traite l’usage industriel : documents, qualité, maintenance et support interne. Pour comprendre l’architecture générale, consultez le [guide des agents IA pour PME suisse](/fr/blog/agent-ia-pme-suisse-guide-2026). Pour cartographier les usages et les données avant de connecter un outil, utilisez le [registre des usages IA](/fr/blog/registre-usages-ia-pme-suisse-nlpd). Pour choisir les priorités entre plusieurs projets, lisez le guide sur la [priorisation des cas d’usage IA](/fr/blog/cas-usage-ia-pme-suisse-priorisation). Ces pages répondent à des questions différentes et peuvent être lues dans cet ordre.
+Ce guide traite l’usage industriel : documents, qualité, maintenance et support interne. Pour comprendre l’architecture générale, consultez le [guide des agents IA pour PME suisse](/fr/blog/agent-ia-pme-suisse-guide-2026). Pour cartographier les usages et les données avant de connecter un outil, utilisez le [registre des usages IA](/fr/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd). Pour choisir les priorités entre plusieurs projets, lisez le guide sur la [priorisation des cas d’usage IA](/fr/blog/cas-usage-ia-pme-suisse-priorisation). Ces pages répondent à des questions différentes et peuvent être lues dans cet ordre.
 
 ## Préparer les données industrielles avant de les interroger
 

@@ -126,6 +126,8 @@
     "secondary_cta": "Unsere Dienstleistungen entdecken"
   },
   "home": {
+    "reviews_title": "Bewertungen zu IAPME Suisse",
+    "reviews_description": "Lesen Sie die auf TrustRewiews veröffentlichten Bewertungen.",
     "why_title": "Warum KI für Schweizer KMU?",
     "why_description": "Künstliche Intelligenz ist längst nicht mehr nur Grossunternehmen vorbehalten. Schweizer KMU können bereits heute KI nutzen, um effizienter zu arbeiten, Prozesse zu vereinfachen und Innovationen voranzutreiben.",
     "why_items": [
@@ -448,7 +450,7 @@
     "subtitle": "Entwickeln Sie die KI-Kompetenzen Ihres Teams mit unseren massgeschneiderten Schulungen",
     "free": {
       "name": "Entdecken",
-      "price": "Einstieg",
+      "price": "Kostenlos",
       "description": "Erste Schritte in die KI",
       "features": [
         "5-Tage-E-Mail-Minikurs",
@@ -784,7 +786,9 @@
         "description": "Monatliches Webinar: Erfahren Sie, wie KI Ihr KMU transformieren kann."
       }
     ],
-    "submit_button": "Einreichen"
+    "submit_button": "Einreichen",
+    "free": "Kostenlos",
+    "paid": "Kostenpflichtig"
   },
   "tools": {
     "title": "Empfohlene KI-Tools",
@@ -867,7 +871,10 @@
         "description": "Vereinfachte Grafikgestaltung mit integrierten KI-Funktionen.",
         "url": "https://www.canva.com"
       }
-    ]
+    ],
+    "free": "Kostenlos",
+    "freemium": "Freemium",
+    "paid": "Kostenpflichtig"
   },
   "testimonials": {
     "title": "Referenzen",
@@ -906,12 +913,12 @@
       "general": "Allgemein",
       "technical": "Technisch",
       "legal": "Recht & Compliance",
-      "pricing": "Preise"
+      "pricing": "Projektumfang"
     },
     "items": [
       {
         "question": "Ist KI auch für kleine Unternehmen geeignet?",
-        "answer": "Absolut. Tools wie ChatGPT, DeepL oder Zapier sind bereits ab wenigen Franken pro Monat verfügbar und können repetitive Aufgaben automatisieren, den Kundenservice verbessern oder die Content-Erstellung beschleunigen.",
+        "answer": "Absolut. Tools wie ChatGPT, DeepL oder Zapier lassen sich in KMU einsetzen und können repetitive Aufgaben automatisieren, den Kundenservice verbessern oder die Content-Erstellung beschleunigen.",
         "category": "general"
       },
       {
@@ -940,9 +947,9 @@
         "category": "legal"
       },
       {
-        "question": "Was kostet ein KI-Projekt für KMU?",
-        "answer": "Die Kosten variieren: von kostenlos (Basistools) bis zu einigen tausend Franken (massgeschneiderte Integration). Unser Express-Audit für 297 CHF liefert Ihnen eine präzise ROI-Schätzung.",
-        "category": "pricing"
+        "question": "Wie wird ein KI-Projekt für ein KMU sinnvoll definiert?",
+        "answer": "Der passende Umfang hängt von Ihren Prozessen, Daten, nDSG-Risiken und Geschäftszielen ab. Unser Express-Audit identifiziert prioritäre Anwendungsfälle, den Aufwand und die erwarteten Ergebnisse.",
+        "category": "umfang"
       },
       {
         "question": "Wie lange dauert ein Integrationsprojekt?",
@@ -957,7 +964,7 @@
       {
         "question": "Wie kann ich mein KI-Projekt finanzieren?",
         "answer": "Mehrere Kantone bieten Subventionen für die Digitalisierung von KMU an (ZH, BE, VD, GE usw.). Wir helfen Ihnen, verfügbare Fördermittel in Ihrer Region zu identifizieren.",
-        "category": "pricing"
+        "category": "umfang"
       }
     ]
   },

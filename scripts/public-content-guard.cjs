@@ -59,7 +59,6 @@ if (packageManifest.dependencies?.['remark-gfm'] === undefined || !/\.use\(gfm\)
 
 for (const file of schemaScanTargets.flatMap(listFiles)) {
   const rel = path.relative(root, file);
-  const normalizedRel = rel.split(path.sep).join('/');
   const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/);
   lines.forEach((line, index) => {
     for (const rule of schemaForbidden) {

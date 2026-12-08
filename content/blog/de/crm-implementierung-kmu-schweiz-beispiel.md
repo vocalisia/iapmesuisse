@@ -14,6 +14,7 @@ image: "/images/blog/iapme-autocontrol-20260620/de-crm-implementierung-kmu-schwe
 
 Sie führen ein Schweizer KMU mit 5-50 Mitarbeitenden und prüfen die **CRM-Einführung**? Dieser Praxis-Leitfaden zeigt anhand eines konkreten Beispiels (KMU 20 MA in Sion/Zürich), wie eine CRM-Implementierung in 8 Wochen ablaufen kann, welche Kosten in CHF realistisch sind und wie Sie nDSG- und AI-Act-konform bleiben.
 
+
 ## Warum CRM-Implementierung 2026 anders ist
 
 Die CRM-Welt hat sich 2025-2026 fundamental verändert:
@@ -109,12 +110,12 @@ IAPME Suisse bietet:
 - **nDSG + AI-Act-Konformitätsprüfung**
 - Präsenz in **Zürich, Bern, Basel, Sion, Genf, Lausanne, Lugano**
 
-Buchen Sie Ihr [kostenloses CRM-Audit](/de/contact) — wir analysieren Ihre aktuelle Situation und schlagen den schnellsten Weg zum messbaren ROI vor.
+Buchen Sie Ihr [kostenloses CRM-Audit](/contact) — wir analysieren Ihre aktuelle Situation und schlagen den schnellsten Weg zum messbaren ROI vor.
 
 ## Verwandte Ressourcen
 
 - [Tech-Stack KMU Schweiz 2026](/de/blog/outils-ia-ecosysteme-pme-suisse-2026)
-- [KI für KMU im Wallis und Sion](/de/villes/sion)
+- [KI für KMU im Wallis und Sion](/de/blog/ia-pme-valais-sion)
 - [Integration von KI in CRM](/de/blog/integration-ia-crm-opportunites-pme-suisses)
 - [HubSpot vs Salesforce für KMU](/de/blog/ia-crm-hubspot-salesforce-pme-suisse-2026)
 - [Bexio mit KI integrieren](/de/blog/integration-bexio-ia-pme-suisse-guide-2026)

@@ -1,20 +1,35 @@
+import type { ResolvingMetadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import { getAlternates } from '@/lib/metadata';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTA from '@/components/CTA';
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}) {
+export async function generateMetadata(
+  { params }: { params: Promise<{ locale: string }> },
+  parent: ResolvingMetadata
+) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'metadata.consulting' });
+  const inherited = await parent;
+  const title = t('title');
+  const description = t('description');
+  const alternates = getAlternates(locale, '/consulting');
   return {
-    title: t('title'),
-    description: t('description'),
-    alternates: getAlternates(locale, '/consulting'),
+    title,
+    description,
+    alternates,
+    openGraph: {
+      ...inherited.openGraph,
+      title,
+      description,
+      url: alternates.canonical,
+    },
+    twitter: {
+      ...inherited.twitter,
+      title,
+      description,
+    },
   };
 }
 

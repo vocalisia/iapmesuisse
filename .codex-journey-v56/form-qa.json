@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "mode": "isolated React/JSDOM; fetch mocked; no real leads",
+  "checks": [
+    "query preselects whitelisted goal",
+    "empty brief blocked",
+    "step one sends nothing",
+    "selected goal in recap",
+    "invalid phone blocks submission",
+    "back preserves brief and coordinates",
+    "payload retains original keys and goal",
+    "double-submit blocked",
+    "success requires response success"
+  ],
+  "requests": 1,
+  "noRealLeadSubmitted": true
+}

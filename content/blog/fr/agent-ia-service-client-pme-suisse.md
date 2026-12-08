@@ -39,7 +39,7 @@ Commencez avec un corpus court : les réponses validées aux dix ou vingt demand
 
 L’agent doit pouvoir afficher la source utilisée. Si une réponse ne peut pas être rattachée à un document ou à une règle validée, elle doit être marquée comme brouillon incomplet ou transférée. Cette exigence protège à la fois le client et l’équipe. Elle permet aussi de détecter les pages qui doivent être mises à jour lorsque les mêmes questions reviennent.
 
-Le lien avec le [registre des usages IA en PME suisse](/fr/blog/registre-usages-ia-pme-suisse-nlpd) est direct. Le registre indique quel outil intervient, quelles données sont lues, qui valide et comment le journal est conservé. La base de connaissances explique, elle, ce que l’agent est autorisé à citer. Les deux documents doivent évoluer ensemble.
+Le lien avec le [registre des usages IA en PME suisse](/fr/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd) est direct. Le registre indique quel outil intervient, quelles données sont lues, qui valide et comment le journal est conservé. La base de connaissances explique, elle, ce que l’agent est autorisé à citer. Les deux documents doivent évoluer ensemble.
 
 ## Gérer le support multilingue sans déformer le message
 
@@ -77,11 +77,7 @@ Un agent de support peut recevoir une demande par formulaire ou e-mail, créer u
 
 Le workflow doit indiquer clairement ce qui est lu et ce qui peut être modifié. Au début, l’agent peut être limité à la lecture et à la préparation de brouillons. Une modification de statut, une création de tâche ou un envoi peut être ajouté plus tard, après vérification. Cette progression réduit le risque de dupliquer une demande, de fermer un ticket trop tôt ou d’écrire dans le mauvais dossier.
 
-<<<<<<< origin/master
-Pour les flux entre e-mail, CRM et base documentaire, l’équipe peut examiner un orchestrateur adapté à ses contraintes. La page sur le [workflow IA pour PME suisse](/fr/blog/workflow-ia-pme-suisse) aide à cartographier les entrées, les décisions et les sorties avant de connecter des outils. L’important n’est pas le nombre d’intégrations. C’est la capacité à expliquer le parcours d’une demande de bout en bout.
-=======
 Pour les flux entre e-mail, CRM et base documentaire, l’équipe peut examiner un orchestrateur adapté à ses contraintes. La page sur le [workflow IA pour PME suisse](/fr/blog/workflow-ia-suisse-cartographie-processus-pme) aide à cartographier les entrées, les décisions et les sorties avant de connecter des outils. L’important n’est pas le nombre d’intégrations. C’est la capacité à expliquer le parcours d’une demande de bout en bout.
->>>>>>> master
 
 ## Préparer des réponses qui restent humaines et exactes
 
@@ -119,7 +115,7 @@ Le [NCSC suisse](https://www.ncsc.admin.ch/ncsc/fr/home.html) publie des ressour
 
 ## Pour aller plus loin
 
-Ce guide concerne le support client : classification, base de connaissances, réponse, escalade et suivi. Pour une vision générale, consultez le [guide des agents IA pour PME suisse](/fr/blog/agent-ia-pme-suisse-guide-2026). Pour l’automatisation d’un centre de support plus large, lisez le guide sur l’[automatisation IA du support client](/fr/blog/automatisation-ia-support-client-pme-suisse). Pour préparer les usages, données et responsabilités avant un projet, utilisez le [registre des usages IA](/fr/blog/registre-usages-ia-pme-suisse-nlpd).
+Ce guide concerne le support client : classification, base de connaissances, réponse, escalade et suivi. Pour une vision générale, consultez le [guide des agents IA pour PME suisse](/fr/blog/agent-ia-pme-suisse-guide-2026). Pour l’automatisation d’un centre de support plus large, lisez le guide sur l’[automatisation IA du support client](/fr/blog/automatisation-ia-support-client-pme-suisse). Pour préparer les usages, données et responsabilités avant un projet, utilisez le [registre des usages IA](/fr/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd).
 
 ## Checklist de contrôle avant d’étendre le pilote
 

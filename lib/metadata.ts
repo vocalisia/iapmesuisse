@@ -12,13 +12,18 @@ export function getAlternates(
   path: string = '',
   availableLocales: readonly string[] = locales
 ) {
+  // Every translation in a cluster shares one default, regardless of which
+  // page is being rendered or the order supplied by its caller.
+  const defaultLocale = locales.find((candidate) => availableLocales.includes(candidate))
+    ?? availableLocales[0]
+    ?? 'fr';
   return {
     canonical: `${baseUrl}/${locale}${path}`,
     languages: {
       ...Object.fromEntries(
         availableLocales.map((l) => [l, `${baseUrl}/${l}${path}`])
       ),
-      'x-default': `${baseUrl}/fr${path}`,
+      'x-default': `${baseUrl}/${defaultLocale}${path}`,
     },
   };
 }

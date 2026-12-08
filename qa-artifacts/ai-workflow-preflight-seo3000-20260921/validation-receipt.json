@@ -1,0 +1,15 @@
+{
+  "validator": "C:/Users/cohen.000/.codex/skills/seo3000/scripts/validate_execution_record.py",
+  "validated_at": "2026-09-21T00:00:00+02:00",
+  "record": "execution-record.json",
+  "record_valid": true,
+  "claim_allowed": false,
+  "state": "RECORD_VALID",
+  "schema_version": 5,
+  "phase": "AUDIT",
+  "claim": "BLOCKED",
+  "required_gates": ["first_party_memory", "gsc_snapshot_ledger", "indexation_health", "owner_gsc", "retrieval_evaluation"],
+  "input_sha256": "3f9c395ebd98af47255a50ffc088b6d4808ea3bf1cfa8dcdb591f556d7d15fe9",
+  "errors": [],
+  "limitation": "Consistency validation only; independently inspected evidence and the unresolved gates still block any completion claim."
+}

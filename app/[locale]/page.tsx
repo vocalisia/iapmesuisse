@@ -2,7 +2,9 @@ import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import { getAlternates } from '@/lib/metadata';
 import ServiceCard from '@/components/ServiceCard';
+import ClientJourney from '@/components/ClientJourney';
 import CTA from '@/components/CTA';
+import TrustRewiews from '@/components/TrustRewiews';
 import Image from 'next/image';
 import { buildHomeFaqSchema } from '@/lib/structured-data';
 
@@ -77,7 +79,6 @@ export default async function HomePage({
           src="/images/iapmesuisse-home-consultation-20260908.png"
           alt=""
           fill
-          sizes="100vw"
           className="object-cover opacity-20"
           priority
         />
@@ -118,6 +119,8 @@ export default async function HomePage({
           </div>
         </div>
       </section>
+
+      {locale === 'fr' && <ClientJourney />}
 
       {/* Why AI Section */}
       <section className="bg-gray-light px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
@@ -236,6 +239,17 @@ export default async function HomePage({
           </div>
         </section>
       )}
+
+      {/* Avis clients vérifiés (trustrewiews.ch) */}
+      <section className="bg-gray-light px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+        <div className="mx-auto max-w-4xl">
+          <h2 className="text-2xl font-extrabold text-primary sm:text-3xl">{tHome('reviews_title')}</h2>
+          <p className="mt-3 text-gray-700">{tHome('reviews_description')}</p>
+          <div className="mt-8">
+            <TrustRewiews siteKey="iapmesuisse-ch" />
+          </div>
+        </div>
+      </section>
 
       {/* Final CTA */}
       <CTA

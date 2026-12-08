@@ -17,10 +17,10 @@ export default function NewsletterForm() {
     setLoading(true);
 
     try {
-      const res = await fetch('/api/newsletter', {
+      const res = await fetch('/api/forms', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email, type: 'newsletter' }),
       });
 
       if (!res.ok) {
@@ -53,7 +53,7 @@ export default function NewsletterForm() {
           />
         </svg>
         <p className="mt-4 text-lg font-semibold text-green-800">
-          {t('success')}
+          {t('form.success')}
         </p>
       </div>
     );
@@ -67,7 +67,7 @@ export default function NewsletterForm() {
           htmlFor="newsletter-email"
           className="mb-1 block text-sm font-medium text-[#1B2A4A]"
         >
-          {t('email_label')}
+          {t('form.email')}
         </label>
         <input
           type="email"
@@ -76,7 +76,7 @@ export default function NewsletterForm() {
           required
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          placeholder={t('email_placeholder')}
+          placeholder={t('form.email_placeholder')}
           className="w-full rounded-lg border border-gray-300 px-4 py-3 text-sm text-gray-900 transition-colors focus:border-[#FF0000] focus:outline-none focus:ring-2 focus:ring-[#FF0000]/20"
         />
       </div>
@@ -94,12 +94,12 @@ export default function NewsletterForm() {
         disabled={loading}
         className="w-full rounded-lg bg-[#FF0000] px-8 py-3.5 text-base font-semibold text-white shadow-sm transition-all duration-200 hover:bg-red-700 hover:shadow-md disabled:opacity-50 disabled:cursor-not-allowed"
       >
-        {loading ? '...' : t('subscribe')}
+        {loading ? '...' : t('form.submit')}
       </button>
 
       {/* Consent text */}
       <p className="text-xs leading-relaxed text-gray-500">
-        {t('consent')}
+        {t('form.consent')}
       </p>
     </form>
   );

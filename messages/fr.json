@@ -85,7 +85,7 @@
     },
     "generationLeads": {
       "title": "Generation de leads IA pour PME suisses - IAPME",
-      "description": "Automatisez votre prospection B2B avec l'IA. Generez plus de leads qualifies et boostez votre pipeline commercial. Audit gratuit."
+      "description": "Automatisez la qualification et le suivi de vos prospects B2B en Suisse : demande, priorité, prochaine action et devis dans votre CRM."
     },
     "marketingIa": {
       "title": "Marketing automatise IA pour PME - IAPME Suisse",
@@ -126,6 +126,8 @@
     "secondary_cta": "Découvrir nos services"
   },
   "home": {
+    "reviews_title": "Avis sur IAPME Suisse",
+    "reviews_description": "Consultez les avis publiés sur TrustRewiews.",
     "why_title": "Pourquoi l'IA pour les PME suisses?",
     "why_description": "L'intelligence artificielle n'est plus réservée aux grandes entreprises. Les PME suisses peuvent dès aujourd'hui tirer parti de l'IA pour gagner en efficacité, réduire leurs coûts et innover.",
     "why_items": [
@@ -350,7 +352,7 @@
     "faq_title": "Questions fréquentes",
     "faq": [
       {
-        "question": "L'IA est-elle adaptée aux petites entreprises?",
+        "question": "L'IA est-elle adaptée aux petites entreprises ?",
         "answer": "Absolument. De nombreux outils IA sont accessibles et abordables, même pour les micro-entreprises. L'important est d'identifier les bons cas d'usage."
       },
       {
@@ -358,15 +360,15 @@
         "answer": "Les coûts varient selon la complexité du projet. Un audit initial permet d'évaluer les investissements nécessaires et le ROI attendu."
       },
       {
-        "question": "Faut-il des compétences techniques?",
+        "question": "Faut-il des compétences techniques ?",
         "answer": "Non. Nos formations sont adaptées à tous les niveaux. Nous accompagnons vos équipes pas à pas."
       },
       {
-        "question": "Combien de temps dure une intégration?",
+        "question": "Combien de temps dure une intégration ?",
         "answer": "Un projet simple peut être opérationnel en quelques semaines. Les projets plus complexes s'étalent sur 2-3 mois."
       },
       {
-        "question": "Mes données restent-elles en Suisse?",
+        "question": "Mes données restent-elles en Suisse ?",
         "answer": "Nous privilégions les solutions respectueuses de la protection des données. Nous vous conseillons sur les meilleures pratiques en matière de confidentialité."
       }
     ]
@@ -448,7 +450,7 @@
     "subtitle": "Développez les compétences IA de votre équipe avec nos formations adaptées",
     "free": {
       "name": "Découverte",
-      "price": "Acces decouverte",
+      "price": "Gratuit",
       "description": "Premiers pas dans l'IA",
       "features": [
         "Mini-cours email 5 jours",
@@ -761,7 +763,9 @@
         "description": "Webinaire mensuel: découvrez comment l'IA peut transformer votre PME."
       }
     ],
-    "submit_button": "Soumettre"
+    "submit_button": "Soumettre",
+    "free": "Gratuit",
+    "paid": "Payant"
   },
   "tools": {
     "title": "Outils IA recommandés",
@@ -852,7 +856,10 @@
         "description": "Outil SEO automatisé par IA: audit de contenu, optimisation de mots-clés et génération de recommandations SEO adaptées aux PME suisses.",
         "url": "https://seo-true.com"
       }
-    ]
+    ],
+    "free": "Gratuit",
+    "freemium": "Freemium",
+    "paid": "Payant"
   },
   "testimonials": {
     "title": "Témoignages",
@@ -891,12 +898,12 @@
       "general": "Général",
       "technical": "Technique",
       "legal": "Légal & Conformité",
-      "pricing": "Tarifs"
+      "pricing": "cadrage personnalisé"
     },
     "items": [
       {
         "question": "L'IA est-elle adaptée aux petites entreprises?",
-        "answer": "Absolument. Des outils comme ChatGPT, DeepL ou Zapier sont accessibles dès quelques francs par mois et peuvent automatiser des tâches répétitives, améliorer le service client ou accélérer la création de contenu.",
+        "answer": "Absolument. Des outils comme ChatGPT, DeepL ou Zapier sont accessibles aux PME et peuvent automatiser des tâches répétitives, améliorer le service client ou accélérer la création de contenu.",
         "category": "general"
       },
       {
@@ -925,9 +932,9 @@
         "category": "legal"
       },
       {
-        "question": "Combien coûte un projet IA pour PME ?",
-        "answer": "Les coûts varient : de gratuit (outils de base) à quelques milliers de francs (intégration sur mesure). Notre audit express à 297 CHF vous donne une estimation précise du ROI.",
-        "category": "pricing"
+        "question": "Comment cadrer un projet IA pour PME?",
+        "answer": "Le bon périmètre dépend de vos processus, de vos données, des risques nLPD et de vos objectifs métier. Notre audit express identifie les cas d'usage prioritaires, le niveau d'effort et les résultats attendus.",
+        "category": "cadrage"
       },
       {
         "question": "Quelle est la durée d'un projet d'intégration?",
@@ -942,7 +949,7 @@
       {
         "question": "Comment financer mon projet IA?",
         "answer": "Plusieurs cantons proposent des subventions pour la digitalisation des PME (VD, GE, VS, ZH, etc.). Nous vous aidons à identifier les aides disponibles dans votre région.",
-        "category": "pricing"
+        "category": "cadrage"
       }
     ]
   },
@@ -1116,15 +1123,15 @@
     "breadcrumb": "Generation de leads",
     "badge": "Prospection B2B automatisee",
     "title": "Generez des leads qualifies grace a l'IA",
-    "subtitle": "Automatisez votre prospection commerciale et remplissez votre pipeline avec des prospects reellement interesses par vos offres.",
+    "subtitle": "Transformez les demandes entrantes en conversations commerciales suivies : qualification du besoin, priorisation et relance des devis dans votre CRM.",
     "schema": {
       "name": "Generation de leads IA pour PME suisses",
-      "description": "Solution IA de generation de leads B2B: scoring automatique, nurturing personnalise, integration CRM et reporting."
+      "description": "Solution B2B de qualification des demandes, de suivi commercial, d'intégration CRM et de reporting pour les PME suisses."
     },
     "hero": {
-      "point1": "Identification automatique des prospects a fort potentiel",
-      "point2": "Scoring IA pour prioriser vos efforts commerciaux",
-      "point3": "Integration directe dans votre CRM existant",
+      "point1": "Qualification du besoin, du contexte et du bon interlocuteur",
+      "point2": "Priorisation des demandes qui appellent une réponse humaine",
+      "point3": "Suivi du devis et de la prochaine action dans votre CRM",
       "cta": "Obtenir un audit gratuit",
       "ctaSecondary": "Voir tous nos services"
     },
@@ -1148,22 +1155,22 @@
     },
     "process": {
       "title": "Comment ca fonctionne",
-      "subtitle": "Un processus structure en 4 etapes pour une prospection IA efficace des le premier mois",
+      "subtitle": "Un parcours structuré en quatre étapes, de la première demande au suivi du devis.",
       "analyse": {
         "title": "Analyse de votre ICP",
-        "desc": "Identification precise de votre client ideal: secteur, taille entreprise, poste decisionnel, signaux achat."
+        "desc": "Définition des critères utiles : secteur, taille d'entreprise, rôle décisionnel, besoin exprimé et étape commerciale."
       },
       "ciblage": {
         "title": "Ciblage IA",
-        "desc": "L'IA identifie et qualifie les prospects correspondant a votre ICP dans votre marche cible suisse et international."
+        "desc": "Les critères de qualification organisent les demandes selon votre marché cible, pour préparer la prise de contact de votre équipe."
       },
       "automatisation": {
         "title": "Automatisation",
-        "desc": "Sequences outreach personnalisees par email, LinkedIn et telephone. Relances automatiques intelligentes."
+        "desc": "Les relances sont préparées selon le statut du dossier, le canal autorisé et la prochaine action validée par votre équipe."
       },
       "suivi": {
         "title": "Suivi et optimisation",
-        "desc": "Dashboard en temps reel, A/B testing automatique et optimisation continue des performances."
+        "desc": "Un tableau de bord réunit les demandes, réponses et devis à traiter ; votre équipe garde la main sur la décision commerciale."
       }
     },
     "features": {
@@ -1174,15 +1181,15 @@
       },
       "scoring": {
         "title": "Lead scoring IA",
-        "desc": "Chaque prospect score selon 40+ criteres comportementaux et firmographiques."
+        "desc": "Des critères documentés aident l'équipe à classer les demandes ; la priorité reste validée par un humain."
       },
       "nurturing": {
         "title": "Nurturing automatise",
-        "desc": "Sequences email personnalisees qui eduquent et convertissent a votre place."
+        "desc": "Des séquences de suivi aident à garder une prochaine action claire, sans remplacer la relation commerciale."
       },
       "reporting": {
         "title": "Reporting temps reel",
-        "desc": "Tableau de bord complet: cout par lead, taux de conversion, pipeline revenue."
+        "desc": "Vue des demandes, réponses, devis et prochaines actions pour piloter le suivi commercial."
       },
       "multichannel": {
         "title": "Multi-canal",

@@ -17,6 +17,10 @@ export default function ServiceCard({
   ctaText = 'En savoir plus',
   href = '/contact',
 }: ServiceCardProps) {
+  const need = /audit/i.test(title) ? 'audit' : /formation/i.test(title) ? 'formation' : /intégration/i.test(title) ? 'integration' : /accompagnement/i.test(title) ? 'strategie' : null;
+  const guided = href === '/contact' && need !== null;
+  const destination = guided ? `/contact?besoin=${need}#votre-projet` : href;
+  const action = guided && ctaText === 'En savoir plus' ? 'Préparer ma demande' : ctaText;
   return (
     <div className="group flex flex-col rounded-2xl border border-gray-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg sm:p-6">
       {/* Icon */}
@@ -52,11 +56,11 @@ export default function ServiceCard({
 
       {/* CTA button */}
       <Link
-        href={href}
+        href={destination}
         className="mt-auto inline-flex items-center justify-center rounded-lg bg-[#1B2A4A] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#FF0000]"
-        aria-label={`${ctaText}: ${title}`}
+        aria-label={`${action}: ${title}`}
       >
-        {ctaText}
+        {action}
         <svg
           className="ml-2 h-4 w-4"
           fill="none"

@@ -69,7 +69,7 @@ export default function SchemaMarkup({ locale }: { locale: string }) {
     },
     "image": {
       "@type": "ImageObject",
-      "url": `${baseUrl}/images/iapmesuisse-home-consultation-20260908.png`,
+      "url": `${baseUrl}/images/hero-bg.jpg`,
       "width": 1200,
       "height": 630,
     },
@@ -137,10 +137,6 @@ export default function SchemaMarkup({ locale }: { locale: string }) {
       "opens": "09:00",
       "closes": "18:00",
     },
-    "publishingPrinciples": `${baseUrl}/${locale}/charte-editoriale`,
-    "ethicsPolicy": `${baseUrl}/${locale}/ethique`,
-    "correctionsPolicy": `${baseUrl}/${locale}/corrections`,
-    "diversityPolicy": `${baseUrl}/${locale}/diversite`,
     "sameAs": [
       "https://www.linkedin.com/company/iapme-suisse",
       "https://www.linkedin.com/in/vocalisia",

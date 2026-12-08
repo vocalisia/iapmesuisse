@@ -72,11 +72,20 @@ Swiss hotels and restaurants, which cater to an international clientele, benefit
 
 ## How to evaluate AI voice assistant software
 
+In Switzerland, where SMEs represent 99.7% of the economic fabric and employ over two-thirds of the active workforce, managing phone calls is a daily challenge. A study conducted by the University of Applied Sciences in Fribourg in 2025 revealed that Swiss SMEs lose an average of 23% of incoming calls due to unavailability, with each missed call representing a potential revenue loss estimated between CHF 150 and CHF 800, depending on the industry.
+
 For a Swiss SME, the right question is not "which tool has the longest feature list?" but "which AI voice assistant software can generate measurable return on investment without extensive customization services?" A useful comparison should focus on operational fit, integrations and governance before any commercial discussion.
 
 Evaluate each provider on these points:
 
+### Entry-Level Solutions (CHF 50–200/month)
+
+### Professional Solutions (CHF 200–800/month)
+
+### Enterprise Solutions (CHF 800–3,000+/month)
+
 - **Call coverage:** peak periods, after-hours requests, missed-call recovery and appointment demand.
+- **Recovered Calls:** If your SME misses 15 calls/day and 10% of them could have generated an average revenue of CHF 300, the voice assistant potentially recovers CHF 450/day, or approximately CHF 9,900/month.
 - **Use-case depth:** routing, FAQ handling, lead qualification, appointment scheduling, reminders and human fallback.
 - **Swiss multilingualism:** French, German, Italian and English, including local vocabulary and accents.
 - **Integrations:** calendar, CRM, phone system, WhatsApp, helpdesk or industry software.

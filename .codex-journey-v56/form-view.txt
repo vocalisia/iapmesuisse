@@ -1,0 +1,34 @@
+  if (locale === 'fr') {
+    const inputClass = 'mt-2 block min-h-12 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base text-slate-900 outline-offset-4 focus:border-[#1B2A4A] focus:outline-2 focus:outline-[#1B2A4A]';
+    const need = NEEDS.find(item => item.id === selectedNeed);
+    return (
+      <form id="votre-projet" onSubmit={handleSubmit} className="scroll-mt-32 space-y-6" aria-labelledby="contact-step-title">
+        <ol aria-label="Étapes de votre demande" className="flex gap-5 border-b border-slate-200 pb-5 text-sm">
+          <li aria-current={step === 0 ? 'step' : undefined} className={step === 0 ? 'font-semibold text-[#1B2A4A]' : 'text-slate-500'}>1. Votre projet</li>
+          <li aria-current={step === 1 ? 'step' : undefined} className={step === 1 ? 'font-semibold text-[#1B2A4A]' : 'text-slate-500'}>2. Vos coordonnées</li>
+        </ol>
+        <div>
+          <h2 id="contact-step-title" ref={stepHeading} tabIndex={-1} className="scroll-mt-32 text-2xl font-semibold tracking-tight text-[#1B2A4A] outline-none">{step === 0 ? 'Parlez-nous de votre projet' : 'Comment pouvons-nous vous joindre ?'}</h2>
+          <p className="mt-3 text-base leading-relaxed text-slate-600">{step === 0 ? 'Quelques phrases suffisent. Inutile de connaître les outils ou le vocabulaire de l’IA.' : 'Vérifiez votre projet, puis indiquez vos coordonnées pour poursuivre l’échange.'}</p>
+        </div>
+        {step === 0 ? <>
+          <div><label htmlFor="contact-need" className="font-medium text-[#1B2A4A]">Votre besoin <span className="text-slate-500">(requis)</span></label><select id="contact-need" ref={needField} required value={selectedNeed} onChange={e => setSelectedNeed(e.target.value)} className={inputClass}><option value="">Choisir un besoin</option>{NEEDS.map(item => <option key={item.id} value={item.id}>{item.label}</option>)}</select></div>
+          <div><label htmlFor="message" className="font-medium text-[#1B2A4A]">Que souhaitez-vous améliorer ? <span className="text-slate-500">(requis)</span></label><textarea ref={messageField} id="message" name="message" required rows={5} value={formData.message} onChange={handleChange} placeholder="Ex. Nous passons beaucoup de temps à répondre aux mêmes demandes clients. Nous utilisons Outlook et un CRM." className={inputClass} /><p className="mt-2 text-sm leading-relaxed text-slate-500">Votre activité, une tâche à améliorer et vos outils actuels, si vous les connaissez. Évitez les données confidentielles.</p></div>
+          <button type="button" onClick={advance} className="min-h-12 w-full rounded-xl bg-[#1B2A4A] px-5 py-3 font-semibold text-white hover:bg-[#2a3f6e] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1B2A4A]">Continuer vers mes coordonnées →</button>
+          <p className="text-sm text-slate-500">Cette étape n’envoie aucune demande.</p>
+        </> : <>
+          <section aria-label="Récapitulatif de votre projet" className="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+            <h3 className="font-semibold text-[#1B2A4A]">Votre projet</h3><p className="mt-2 font-medium text-slate-800">{need?.label}</p><p className="mt-2 whitespace-pre-wrap break-words text-sm leading-relaxed text-slate-600">{formData.message}</p><button type="button" onClick={() => setStep(0)} className="mt-3 min-h-11 text-sm font-semibold text-[#1B2A4A] underline underline-offset-4">Modifier mon projet</button>
+          </section>
+          <div><label htmlFor="name" className="font-medium">Nom et prénom <span className="text-slate-500">(requis)</span></label><input id="name" name="name" autoComplete="name" required value={formData.name} onChange={handleChange} className={inputClass} /></div>
+          <div><label htmlFor="email" className="font-medium">Adresse e-mail <span className="text-slate-500">(requis)</span></label><input id="email" type="email" name="email" autoComplete="email" required value={formData.email} onChange={handleChange} className={inputClass} /></div>
+          <div><label htmlFor="phone" className="font-medium">Téléphone <span className="text-slate-500">(requis)</span></label><input id="phone" type="tel" name="phone" autoComplete="tel" required value={formData.phone} onChange={handleChange} placeholder="+41 79 123 45 67" aria-invalid={Boolean(phoneError)} aria-describedby={phoneError ? 'contact-phone-error' : undefined} className={inputClass} />{phoneError && <p id="contact-phone-error" role="alert" className="mt-2 text-sm text-red-700">{phoneError}</p>}</div>
+          <details className="rounded-xl border border-slate-200 p-4"><summary className="min-h-11 cursor-pointer font-medium text-[#1B2A4A]">Ajouter mon entreprise et mon site <span className="font-normal text-slate-500">(facultatif)</span></summary><div className="mt-4 space-y-5"><div><label htmlFor="company">Entreprise</label><input id="company" name="company" autoComplete="organization" value={formData.company} onChange={handleChange} className={inputClass} /></div><div><label htmlFor="website">Site web</label><input id="website" type="url" name="website" autoComplete="url" value={formData.website} onChange={handleChange} placeholder="https://votre-entreprise.ch" className={inputClass} /></div></div></details>
+          {error && <p role="alert" className="rounded-xl border border-red-200 bg-red-50 p-4 text-sm leading-relaxed text-red-800">{error}</p>}
+          <button type="submit" disabled={loading} className="min-h-12 w-full rounded-xl bg-[#CC0000] px-5 py-3 font-semibold text-white hover:bg-[#a80000] disabled:cursor-wait disabled:opacity-60 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#CC0000]">{loading ? 'Envoi de votre demande…' : 'Envoyer ma demande'}</button>
+          <p className="text-sm leading-relaxed text-slate-500">Vos coordonnées servent à vous répondre au sujet de ce projet.</p>
+        </>}
+      </form>
+    );
+  }
+
