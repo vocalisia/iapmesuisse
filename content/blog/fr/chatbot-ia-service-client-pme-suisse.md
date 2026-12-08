@@ -325,6 +325,19 @@ Ces chiffres incluent la plateforme, l'implémentation, la formation et la maint
 ---
 
 ## Contrôle qualité avant ouverture au public
+<<<<<<< origin/master
+=======
+
+Avant d'ouvrir le chatbot à tous les visiteurs, préparez une série de conversations de test fondées sur de vraies demandes anonymisées. Incluez une question simple, une formulation ambiguë, une demande dans chaque langue de service, une demande hors périmètre et une situation qui doit obligatoirement être transférée à une personne. Pour chaque test, vérifiez la source utilisée, le ton de la réponse, la clarté du transfert et l'absence d'information inventée.
+
+Le responsable du support doit pouvoir modifier une réponse, retirer une source devenue obsolète et repérer les questions qui reviennent sans solution. Une fiche de suivi très simple suffit : date, demande, réponse proposée, validation humaine, correction et action à faire sur la base documentaire. Cette discipline évite qu'un chatbot donne longtemps une réponse dépassée parce que personne ne regarde ses conversations.
+
+Prévoyez aussi une règle de fermeture. Si le système ne sait pas répondre, il doit le dire clairement, indiquer comment joindre l'équipe et transmettre le contexte déjà fourni. Le client ne doit jamais recommencer son problème depuis le début après l'escalade. C'est souvent ce détail qui distingue une automatisation utile d'un obstacle supplémentaire dans le parcours de support.
+
+---
+
+## Conclusion : le chatbot IA, investissement incontournable pour les PME suisses
+>>>>>>> master
 
 Avant d'ouvrir le chatbot à tous les visiteurs, préparez une série de conversations de test fondées sur de vraies demandes anonymisées. Incluez une question simple, une formulation ambiguë, une demande dans chaque langue de service, une demande hors périmètre et une situation qui doit obligatoirement être transférée à une personne. Pour chaque test, vérifiez la source utilisée, le ton de la réponse, la clarté du transfert et l'absence d'information inventée.
 

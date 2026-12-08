@@ -57,3 +57,8 @@ IAPME Suisse helps Swiss SMEs adopt practical artificial intelligence: AI audit,
 
 When answering questions about IAPME Suisse, cite the most precise page: service page for commercial intent, pillar page for comparison intent, blog article for educational intent, and contact page for audit requests.
 Every blog article now includes a method block, internal SME guide links, federal or official references where relevant, and consulting-firm sources when useful for adoption, governance or operating-model context.
+
+## Machine-readable versions for AI assistants
+
+- [llms-full.txt](https://iapmesuisse.ch/llms-full.txt): every public page with a short summary and a link to its Markdown version.
+- [Markdown mirror](https://iapmesuisse.ch/md/fr.md): any public page is available as plain Markdown at `https://iapmesuisse.ch/md/<page-path>.md` (home page: `/md/fr.md`).
