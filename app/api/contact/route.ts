@@ -1,7 +1,11 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { Resend } from 'resend';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+// Created per request so a build without RESEND_API_KEY (e.g. preview) does not fail at import time.
+function getResend(): Resend | null {
+  const key = process.env.RESEND_API_KEY;
+  return key ? new Resend(key) : null;
+}
 
 function escapeHtml(value: string): string {
   return value.replace(/[&<>"']/g, (character) => ({
@@ -26,6 +30,9 @@ export async function POST(request: NextRequest) {
     }
     const safeName = escapeHtml(name);
     const safeEmail = escapeHtml(email);
+
+    const resend = getResend();
+    if (!resend) return NextResponse.json({ error: "L’envoi n’a pas abouti." }, { status: 503 });
 
     const result = await resend.emails.send({
       from: 'IAPME Suisse <noreply@iapmesuisse.ch>',
