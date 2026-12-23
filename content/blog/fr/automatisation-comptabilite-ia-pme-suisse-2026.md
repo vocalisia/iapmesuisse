@@ -102,6 +102,8 @@ La TVA suisse comporte trois taux distincts depuis la révision de 2024 :
 - **3,8%** — taux spécial hébergement (hôtels, bed & breakfast, para-hôtellerie)
 - **2,6%** — taux réduit (denrées alimentaires, médicaments, journaux, livres)
 
+Pour vérifier un montant hors taxe ou TTC à l'un de ces taux, le [calculateur de TVA suisse de Suisy](https://suisy.ch/calcul-tva-suisse.html) fait le calcul dans les deux sens.
+
 L'IA détermine automatiquement le taux applicable selon la nature de la prestation, le fournisseur et les mots-clés du libellé. Pour les cas ambigus (ex : un repas d'affaires, une prestation mixte), le système signale l'exception et propose une suggestion motivée.
 
 En fin de trimestre, le système génère automatiquement le **décompte TVA à remettre à l'AFC** (Administration fédérale des contributions), pré-rempli et prêt à valider. Le dirigeant ou la fiduciaire n'a plus qu'à vérifier les chiffres agrégés — la charge de travail de préparation diminue de 80%.

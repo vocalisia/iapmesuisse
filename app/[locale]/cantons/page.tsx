@@ -1,6 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
-import { getAlternates } from '@/lib/metadata';
+import { getAlternates, getPageTitle } from '@/lib/metadata';
 import { CANTONS } from '@/lib/cantons';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTA from '@/components/CTA';
@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props) {
   };
 
   return {
-    title: titles[locale] ?? titles.fr,
+    title: getPageTitle(titles[locale] ?? titles.fr),
     description: descs[locale] ?? descs.fr,
     alternates: getAlternates(locale, '/cantons'),
   };

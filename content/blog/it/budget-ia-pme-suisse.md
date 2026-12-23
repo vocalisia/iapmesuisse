@@ -1,5 +1,5 @@
 ---
-title: "Budget IA per PMI svizzere: da 500 a 50'000 CHF"
+title: "Budget IA per PMI svizzere: come pianificarlo per fasi"
 date: "2026-03-26"
 excerpt: "Quanto investire nell'IA per la tua PMI svizzera? Guida completa al budget con fasce di prezzo in CHF, ROI previsto e piani di investimento per dimensione aziendale."
 slug: "budget-ia-pme-suisse"

@@ -77,3 +77,7 @@ Die Aufsichtsbehörde für den Datenschutz ist der **EDÖB** (Eidgenössischer D
 
 - [für und automatisiertes Recruiting der Schweiz Leitfaden](https://iapmesuisse.ch/de/blog/ia-rh-recrutement-automatise-suisse-2026)
 {/* cocon-links:end */}
+
+## Weiterführender Leitfaden
+
+Lernziele, Formate und Erfolgsmessung für Führungskräfte und Teams beschreibt der [Leitfaden zur KI-Weiterbildung für KMU](/de/blog/ki-weiterbildung-kmu-fuehrungskraefte-leitfaden-2026).

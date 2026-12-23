@@ -5,11 +5,12 @@ excerpt: "Intelligence artificielle dans l'horlogerie et le luxe suisses : authe
 author: "Laurent Duplat"
 slug: "ia-horlogerie-luxe-suisse-guide-2026"
 image: "/images/blog/iapme-autocontrol-20260620/fr-ia-horlogerie-luxe-suisse-guide-2026.webp"
+keepPriceWords: true
 ---
 
 # IA pour l'horlogerie et les industries du luxe suisses : guide 2026
 
-L'horlogerie suisse représente **CHF 26 milliards d'exportations annuelles** (FH, 2025). C'est le secteur de luxe le plus emblématique de la Confédération, mais aussi l'un des plus défis par la contrefaçon, la digitalisation du service client et l'exigence de traçabilité. L'IA apporte des solutions concrètes à chacun de ces enjeux.
+L'horlogerie, l'un des grands secteurs exportateurs du pays (FH, 2025), est le secteur de luxe le plus emblématique de la Confédération, mais aussi l'un des plus défis par la contrefaçon, la digitalisation du service client et l'exigence de traçabilité. L'IA apporte des solutions concrètes à chacun de ces enjeux.
 
 > Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](/fr/automatisation-ia-pme-suisse).
 
@@ -45,7 +46,7 @@ Les clients luxe accordent une importance extrême à leur vie privée. Règles 
 
 - Aucune donnée client ne doit être transmise à des tiers sans consentement explicite.
 - Les données biométriques (si collectées pour authentification) sont des données sensibles nLPD.
-- Les transactions luxe en espèces >CHF 100 000 sont soumises aux règles LBA (lutte anti-blanchiment).
+- Les transactions luxe en espèces au-delà du seuil légal sont soumises aux règles LBA (lutte anti-blanchiment).
 - Hébergement Suisse recommandé pour les données clients VIP.
 
 ## 3. Outils IA adaptés au secteur horloger
@@ -60,9 +61,9 @@ Les clients luxe accordent une importance extrême à leur vie privée. Règles 
 
 ## 4. ROI pour une marque horlogère indépendante (200 pièces/an)
 
-- Service client IA (-50 % requêtes simples) : -3h/semaine × CHF 60/h × 50 semaines = **CHF 9 000/an**.
-- Contrôle qualité IA (-40 % rebuts) : selon le CA, potentiel de **CHF 20 000 à CHF 100 000/an**.
-- Personnalisation CRM (+15 % réachat) sur CHF 500 000 CA : **+CHF 75 000/an**.
+- Service client IA (-50 % requêtes simples) : -3h/semaine, soit **environ 150 heures par an**.
+- Contrôle qualité IA (-40 % rebuts) : un gain proportionnel au volume produit.
+- Personnalisation CRM (+15 % réachat) : **jusqu'à 15 % de chiffre d'affaires de réachat en plus**.
 - **ROI : très significatif dès l'an 1 pour les marques actives**.
 
 ---

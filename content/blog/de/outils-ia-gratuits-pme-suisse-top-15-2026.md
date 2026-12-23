@@ -5,6 +5,7 @@ excerpt: "Die 15 besten kostenlosen oder Freemium-KI-Tools für Deutschschweizer
 author: "Laurent Duplat"
 slug: "outils-ia-gratuits-pme-suisse-top-15-2026"
 image: "/images/blog/iapme-autocontrol-20260620/de-outils-ia-gratuits-pme-suisse-top-15-2026.webp"
+keepPriceWords: true
 ---
 
 # Kostenlose KI-Tools für Schweizer KMU: Top 15 (2026)
@@ -100,15 +101,15 @@ Den Einstieg in die KI in einem KMU sollte nie mit einer grossen Investition beg
 
 ### Kombination «sanfter Einstieg»
 - Mistral Le Chat + Make Free + Microsoft Designer.
-- **Kosten: CHF 0.** Ermöglicht das Testen von KI in 80 % der häufigen KMU-Anwendungsfälle.
+- **Kosten: kostenlos.** Ermöglicht das Testen von KI in 80 % der häufigen KMU-Anwendungsfälle.
 
 ### Kombination «maximale Souveränität»
 - n8n self-hosted (Infomaniak) + Mistral via API + Whisper lokal.
-- **Kosten: ca. CHF 30–50/Monat** für den Server.
+- **Kosten: nur das Server-Hosting.**
 
 ### Kombination «kommerzielle Produktivität»
 - Claude Free + Make Free + HubSpot CRM Free.
-- **Kosten: CHF 0.**
+- **Kosten: kostenlos.**
 
 ---
 

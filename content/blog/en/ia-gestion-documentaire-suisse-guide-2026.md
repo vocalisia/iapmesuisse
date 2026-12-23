@@ -5,6 +5,7 @@ excerpt: "Automating document management with AI in a Swiss SME: intelligent OCR
 author: "Laurent Duplat"
 slug: "ia-gestion-documentaire-suisse-guide-2026"
 image: "/images/blog/iapme-autocontrol-20260620/en-ia-gestion-documentaire-suisse-guide-2026.webp"
+keepPriceWords: true
 ---
 
 # AI and Document Management for Swiss SMEs: Going Paperless in 2026
@@ -25,7 +26,7 @@ Every incoming document (by email, scan, upload) is automatically filed in the r
 
 ### Semantic Search
 
-Unlike classic keyword search, AI semantic search understands meaning: "Find all contracts with a penalty clause above CHF 50,000" — AI finds the relevant documents even if the exact search terms are not in the text.
+Unlike classic keyword search, AI semantic search understands meaning: "Find all contracts with a penalty clause above a set threshold" — AI finds the relevant documents even if the exact search terms are not in the text.
 
 ### Electronic Signature and Approval Workflows
 
@@ -63,7 +64,7 @@ See [FDPIC and Swiss FADP facing AI](/fr/blog/dpo-nlpd-ia-obligations-pratiques-
 ## 5. ROI for an SME with 20 Employees
 
 - Document retrieval: -30 min/person/day × 20 × 250 days = **-2,500 h/year**.
-- At CHF 65/h average: **CHF 162,500/year** in recovered time.
+- That time goes back to billable and client work.
 - Automatic classification: -1 h/person/week × 20 × 50 = **-1,000 h/year** additional.
 - **Exceptional ROI**, among the highest of all AI projects for SMEs.
 

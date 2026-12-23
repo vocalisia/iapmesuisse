@@ -289,6 +289,11 @@
     "title": "Contattateci",
     "subtitle": "Pronti a fare il passo decisivo? Parliamo del vostro progetto.",
     "form": {
+      "phone": "Telefono",
+      "phone_invalid": "Formato non valido — es.: +41 79 123 45 67",
+      "phone_required": "Numero di telefono obbligatorio — es.: +41 79 123 45 67",
+      "website": "Sito web della vostra impresa",
+      "website_placeholder": "https://vostra-impresa.ch",
       "name": "Nome completo",
       "email": "E-mail",
       "company": "Impresa",
@@ -723,7 +728,7 @@
       "email_placeholder": "mario@impresa.ch",
       "submit": "Iscriversi",
       "consent": "Iscrivendovi, accettate la nostra politica sulla privacy. Cancellazione possibile in qualsiasi momento.",
-      "success": "Benvenuti! Controllate la vostra casella email per confermare l'iscrizione."
+      "success": "Grazie! La vostra iscrizione è stata ricevuta."
     },
     "count": "Unitevi alla nostra community di PMI innovative",
     "banner_text": "Ricevete i nostri consigli IA ogni settimana",

@@ -206,6 +206,8 @@ La rentabilité ne dispense pas de gouvernance. En Suisse, les autorités metten
 
 Le Contrôle fédéral des finances rappelle qu’une IA doit être évaluée sur plusieurs dimensions, pas uniquement sur une performance apparente. [Gouvernance de l’IA](https://www.efk.admin.ch/fr/fachtexte/quand-le-pilote-automatique-prend-le-relais-la-bonne-gouvernance-a-lere-de-lia/). Dans les processus sensibles, ce garde-fou est une condition de valeur.
 
+Le calcul de rentabilité éclaire une décision plus large : quel usage lancer, dans quel ordre et sous quelle responsabilité ? Notre [feuille de route IA pour une PME suisse](/fr/blog/strategie-ia-pme-suisse-2026) relie ces choix aux résultats du pilote et aux conditions de déploiement.
+
 ## Checklist avant généralisation
 
 - Le processus et le résultat attendu sont formulés en langage métier.

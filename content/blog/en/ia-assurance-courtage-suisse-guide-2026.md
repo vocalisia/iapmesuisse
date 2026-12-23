@@ -92,7 +92,7 @@ Useful official sources:
 
 - [FINMA guidance on AI governance and risk management](https://www.finma.ch/en/news/2024/12/20241218-mm-finma-am-08-24/).
 - [Federal Act on Data Protection on Fedlex](https://www.fedlex.admin.ch/eli/cc/2022/491/en).
-- [New Federal Act on Data Protection for SMEs on KMU.admin.ch](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization/data-protection/new-federal-act-on-data-protection-nfadp.html).
+- [New Federal Act on Data Protection for SMEs on KMU.admin.ch](https://www.kmu.admin.ch/en/new-federal-act-on-data-protection-nfadp).
 
 ## Tools used by Swiss brokers
 

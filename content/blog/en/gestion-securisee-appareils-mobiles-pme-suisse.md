@@ -1,78 +1,341 @@
 ---
-title: "Secure Mobile Device Management for Swiss SMEs"
+title: "Mobile Device Management for Swiss SMEs: A Practical Guide"
 date: "2026-04-28"
-excerpt: "Optimise mobile security in Swiss SMEs with effective cloud solutions."
+excerpt: "MDM, BYOD and the FADP for Swiss SMEs: baseline policies, lost-device and offboarding steps, employee privacy limits and a rollout checklist."
 slug: "gestion-securisee-appareils-mobiles-pme-suisse"
 author: "Laurent Duplat"
-source: "https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11264609.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
 image: "/images/blog/iapme-autocontrol-20260620/en-gestion-securisee-appareils-mobiles-pme-suisse.webp"
-auto_generated: true
 ---
 
-## Mobile Device Management: A Challenge for Swiss SMEs
+# Mobile Device Management for Swiss SMEs: A Practical Guide
 
-With increasing digitalisation, SMEs in Switzerland face unique challenges in managing and securing mobile devices. The proliferation of smartphones and tablets in the professional environment demands robust solutions to ensure data protection and compliance with local standards, such as the Federal Act on Data Protection (nFADP). In 2026, the average Swiss SME employee uses 2.3 devices for work — smartphone, laptop, and increasingly a tablet — often mixing personal and professional use in ways that create significant security exposure if left unmanaged.
+Smartphones, tablets and laptops have become the main workplace for many employees of Swiss SMEs. Email, calendars, customer files, accounting apps and messaging all sit on devices that leave the office every evening, travel on trains and are occasionally left in a restaurant. Mobile device management is the discipline of keeping those devices, and the company data on them, under control without turning the employer into a supervisor of private lives.
 
-The consequences of a poorly managed mobile fleet are tangible: data breaches, ransomware introduced through a compromised personal device, regulatory fines under the nFADP, and reputational damage that is especially costly for SMEs operating on trust-based client relationships. A structured Mobile Device Management (MDM) programme is no longer optional — it is a baseline security hygiene requirement.
+This guide is written for owners and managers of small and medium-sized businesses in Switzerland. It explains the terms you will meet (MDM, MAM, UEM), the main ownership models, the policies that form a sensible baseline, and the legal frame set by the revised Federal Act on Data Protection, the Code of Obligations and employment law. It does not rank products and makes no promises about results. It describes what has to be decided, who should decide it and in which order.
 
-## Understanding the Importance of Mobile Security
+> For the wider context of digitalisation and automation in small businesses, see our [practical guide to AI automation for Swiss SMEs](/en/automatisation-ia-pme-suisse).
 
-Mobile security extends beyond protecting the devices themselves; it also encompasses the management of applications and data. SMEs must ensure that their security policies cover all aspects of mobile usage, including secure access to corporate networks and application management. In Switzerland, where privacy and data protection are paramount, it is crucial to adopt solutions that ensure compliance with local regulations.
+## Short answer
 
-The most common attack vectors targeting mobile devices in Swiss SME environments include phishing via SMS and messaging apps, rogue Wi-Fi interception (particularly relevant for field staff in public spaces), malicious applications sideloaded outside official stores, and outdated operating systems that remain unpatched. An MDM solution addresses all of these by enforcing device-level security baselines before granting access to corporate resources.
+- **What it is:** Mobile device management (MDM) lets a company enrol devices, apply security settings, distribute apps and lock or wipe a device remotely. Mobile application management (MAM) protects company data inside specific apps without managing the whole device. Unified endpoint management (UEM) covers phones, tablets and computers from one console.
+- **Why it matters:** A lost phone with an open mailbox is a data protection incident. The FADP requires data security appropriate to the risk, and mobile devices are part of that risk.
+- **Baseline policies:** screen lock, encryption, current operating system, controlled apps, separation of work and private data, remote lock and wipe, multi-factor authentication and conditional access.
+- **BYOD is possible, with limits:** On private devices the employer manages only the work part. No access to private photos, messages or browsing, selective wipe only, a written usage policy and full transparency towards employees.
+- **What it does not replace:** backups, training, a clear incident procedure and someone in the company who is responsible for the topic.
 
-The **Zero Trust** security model — "never trust, always verify" — is increasingly the standard for mobile access policies in Swiss SMEs advised by IT consultants. Rather than assuming a device on the corporate network is safe, Zero Trust requires every access request to be authenticated, authorised, and continuously validated. MDM platforms are the enforcement layer that makes this model operational.
+## MDM, MAM and UEM: what the terms mean
 
-## Cloud Solutions: An Effective Response
+The vocabulary in this market is used loosely. The distinctions below are the ones that matter for decisions.
 
-Cloud-based solutions, such as Microsoft Intune (part of Microsoft 365 Business Premium), offer powerful tools for managing and securing mobile devices. These platforms enable SMEs to define security policies, deploy applications, and control access to sensitive data remotely. For a Swiss SME, this means being able to effectively manage geographically dispersed devices — a necessity in a country where remote working is increasingly popular and field teams span cantons and language regions.
+### Mobile device management (MDM)
 
-Microsoft Intune allows administrators to enforce PIN policies, enable full-disk encryption, remotely wipe lost or stolen devices, push application updates, and block access from non-compliant devices to corporate email and files. Critically for Swiss compliance, Intune data can be stored in EU data centres, satisfying the nFADP's expectations around cross-border data transfers.
+MDM manages the device as a whole. Once a device is enrolled, an administrator can enforce settings such as a passcode, require encryption, configure Wi-Fi and VPN profiles, install or remove company apps, check the operating system version and, if necessary, lock or erase the device remotely. Full MDM is the natural choice for devices the company owns.
 
-Alternative MDM platforms worth evaluating for Swiss SMEs include **Jamf** (strong on Apple device fleets), **VMware Workspace ONE**, and **Kandji** for macOS/iOS-centric environments. For SMEs seeking a lighter-touch solution without per-seat licensing complexity, **Google Workspace with Android Enterprise** provides solid baseline MDM at lower cost for Android-dominant device fleets.
+### Mobile application management (MAM)
 
-## Local Integration and Adaptation
+MAM works at the level of individual apps. The company does not take control of the device but applies rules to the apps that handle company data: for example, requiring a PIN to open the work email app, preventing copying from a business app into a private app, or blocking the saving of attachments to personal storage. If the employee leaves, the company data within those apps can be removed while the rest of the phone is untouched. MAM is often the better fit for private devices or for external staff.
 
-The integration of a cloud solution must be thoughtful and tailored to the specific needs of each business. In Switzerland, this involves considering linguistic diversity and ensuring that solutions are available in French, German, and Italian. Policy templates for end-user communication — acceptable use policies, BYOD agreements, incident reporting procedures — should be prepared in all languages relevant to your workforce.
+### Unified endpoint management (UEM)
 
-Bring Your Own Device (BYOD) policies deserve particular attention. In Switzerland, where employees have strong legal protections, an MDM solution applied to personal devices must clearly distinguish between the corporate container (managed, remotable) and personal data (untouchable). Intune's "managed app" approach and similar container technologies enable this separation cleanly, which is essential for employee trust and legal clarity under Swiss employment law.
+UEM is the umbrella term for products that manage mobile devices and computers together, frequently combined with identity management and app protection. For an SME, the practical advantage is a single place to see which devices access company data and whether they meet the rules. Microsoft Intune is one example of such a product; other UEM and MDM products are available from various vendors, some focused on Apple devices, others on mixed fleets. Which one suits you depends mainly on the email and identity platform you already use, the operating systems in your fleet and who will administer it.
 
-The rollout sequence matters. Best practice for Swiss SMEs is to pilot MDM with a group of volunteers in a single department, gather feedback, refine the policy, and then roll out cantonwise or department-by-department. This phased approach reduces resistance, surfaces technical issues early, and allows IT support to scale with adoption.
+| Approach | What is managed | Typical use | Privacy impact on the user |
+| --- | --- | --- | --- |
+| MDM (full device) | Entire device: settings, apps, wipe | Company-owned phones, tablets, laptops | High, acceptable on company property with transparency |
+| MDM with work profile or user enrolment | Separate work area on the device | Private devices used for work | Limited to the work area |
+| MAM (app protection) | Company data within selected apps | Private devices, freelancers, occasional access | Low |
+| UEM | Phones, tablets and computers from one console | Mixed fleets, growing companies | Depends on the mode used per device |
 
-## Practical Tips for Successful Implementation
+## Ownership models: company-owned, BYOD and COPE
 
-1. **Assess Needs**: Start with an audit of your company's specific mobile management needs. Map every device type, operating system version, and usage pattern before selecting a platform.
+Before choosing any tool, decide who owns the devices and what private use is allowed. Technical settings and legal obligations follow from this decision.
 
-2. **Choose the Right Solution**: Opt for a cloud platform that offers centralised device management and application protection. For Microsoft 365 users, Intune is the natural default. For Apple-first environments, Jamf offers deeper macOS and iOS integration.
+### Company-owned, business only
 
-3. **Define a Clear BYOD Policy**: Establish written rules before deploying MDM to personal devices. Address what data can be wiped, what the company can and cannot see, and what employees must accept to access corporate resources.
+The company buys the device, enrols it before handing it over and allows only business use. Control is at its highest and the rules are simplest to explain. In practice, a strict "business only" rule is hard to enforce on a smartphone that the employee carries around all day, and many companies tolerate some private use anyway. If you do, say so in writing, because tolerated private use creates private data on company property.
 
-4. **Train Staff**: Provide regular training and workshops to raise employee awareness about the importance of mobile security. A 30-minute annual security awareness session specific to mobile threats reduces incident rates significantly.
+### BYOD (bring your own device)
 
-5. **Monitor and Improve**: Use analytical tools to monitor the effectiveness of security policies and adapt them to new threats. MDM dashboards show compliance rates, outdated OS versions, and non-compliant devices in real time — use these reports in monthly IT reviews.
+Employees use their own phones for work email, calendars and business apps. The company saves on hardware and employees carry a single phone. In return, the company has far fewer rights over the device. It may protect its own data but must leave everything else alone. BYOD should be based on app protection or a separated work area, never on full device control.
 
-## Three Swiss SME Examples
+### COPE (corporately owned, personally enabled)
 
-### 1. A Lausanne-Based Fiduciary Firm (18 staff)
-This accounting firm deployed Microsoft Intune after a staff member's personal iPhone — used for work email — was lost in a café in Montreux. Client tax files were potentially exposed. After implementing Intune with mandatory PIN and remote-wipe capability, a similar incident occurred eight months later. The device was wiped remotely within 20 minutes of the loss being reported, with zero data breach. The firm estimated that avoiding a single nFADP notification incident saved them approximately CHF 40,000 in legal consultation and reputational management costs.
+The company owns and manages the device but explicitly allows private use, usually within a separated personal area. COPE combines the control of company ownership with a clear space for private life. It requires the most careful policy, because the device belongs to the employer while part of its content belongs to the employee.
 
-### 2. A Zürich Construction SME (45 staff, 30 field workers)
-Field supervisors used a mix of personal Android phones and company iPads to access project management software and share site photos. After an Android device infected with malware propagated a credential-stealing trojan to the project management platform, the SME deployed VMware Workspace ONE. The platform enforced OS update compliance across all 75 devices, blocked non-approved apps on company tablets, and created a clear BYOD policy. IT support tickets related to mobile security dropped by 60% in the following quarter.
+| Criterion | Company-owned, business only | BYOD | COPE |
+| --- | --- | --- | --- |
+| Who owns the device | Company | Employee | Company |
+| Management scope | Full device | Work area or apps only | Full device, with separated private area |
+| Remote wipe | Full wipe possible | Selective wipe of company data only | Full wipe possible, with prior notice and a chance to save private data where feasible |
+| Private data on the device | Should not exist, but often does | Majority of the content | Expected and permitted |
+| Policy effort | Low to medium | High | High |
+| Suitable for | Field staff, shared devices, sensitive roles | Office staff with occasional mobile access | Managers and staff who need one phone for everything |
 
-### 3. A Valais Tourism Agency (12 staff, seasonal peaks to 25)
-With a largely seasonal workforce rotating every 3 to 6 months, device provisioning and de-provisioning was a manual nightmare. After implementing Jamf for their Apple device fleet, the agency automated onboarding: new seasonal staff receive a pre-configured iPhone within 30 minutes of their first login, and devices are automatically wiped and re-enrolled when contracts end. The time saved by the office manager on device administration alone exceeded 60 hours per season — the equivalent of CHF 4,800 in staff time at standard rates.
+## Baseline policies every SME should apply
 
-## Frequently Asked Questions
+The following settings form a reasonable minimum. They correspond to the basic protective measures that the Federal Office for Cybersecurity recommends to businesses, applied to mobile devices.
 
-**Q1: Does the nFADP require Swiss SMEs to use MDM solutions?**
-The nFADP does not mandate a specific technical solution, but it does require that personal data processed through corporate systems be protected by appropriate technical and organisational measures. For any SME where employees access client data, accounting records, or HR information on mobile devices, failing to implement minimum security controls — PIN enforcement, encryption, remote-wipe capability — would likely be considered inadequate protection under the nFADP's risk-based standard. MDM is the most practical way to satisfy this obligation at scale.
+### Screen lock
 
-**Q2: Can an employer monitor employee activity on a personal device enrolled in MDM?**
-This is one of the most common concerns and a frequent source of employee resistance. A well-configured MDM solution using a containerised approach (as offered by Intune, Jamf, or Workspace ONE) strictly separates the corporate container from personal data. The employer can see device compliance status (is it encrypted? is the OS up to date?) but cannot access personal apps, messages, photos, or browsing history outside the corporate container. Swiss employment law requires that any monitoring be proportionate and disclosed — a clear written policy must accompany any MDM deployment.
+Require a passcode, PIN or biometric unlock, with an automatic lock after a short period of inactivity. Set a minimum length and block trivial codes. A screen lock is the single most effective protection when a device is lost, because modern operating systems tie encryption to the unlock code.
 
-**Q3: What happens to corporate data when an employee leaves?**
-This is precisely the scenario MDM is designed for. When an employee departs, the MDM administrator triggers a selective wipe that removes only corporate data and applications from the device — whether company-owned or personal. The employee's personal data remains intact. For company-owned devices, a full wipe and re-enrolment prepares the device for the next user. This process, which once required physical collection and manual wiping, takes under five minutes from the MDM console.
+### Encryption
 
-[See also: DPO and Swiss FADP in the face of AI — practical obligations for Swiss SMEs](/en/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse)
+Current iOS, iPadOS and Android devices encrypt storage by default once a screen lock is set. For laptops, enable full-disk encryption and make sure that recovery keys are stored centrally and not only on a note in the drawer. Your management console should report devices that are not encrypted.
 
-Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](/en/contact).
+### Operating system updates
+
+Define a minimum operating system version and a period within which updates must be installed. Devices that no longer receive security updates from their manufacturer should be removed from service. This is a common weak spot in small companies, where old phones are passed on to new employees.
+
+### App control
+
+On company devices, distribute business apps from the management console and decide whether employees may install other apps. On all devices, allow installation only from the official app stores and block sideloading where the platform allows it. Keep a short list of approved apps for business data, including messaging and file sharing.
+
+### Separation of work and private data
+
+Business data should stay in business apps and business storage. Use the platform's separation mechanisms (described below) and app protection rules that prevent copying company data into private apps or personal cloud storage. Separation protects the company and, just as importantly, protects the employee's private sphere.
+
+### Remote lock and wipe
+
+Every managed device must be lockable and erasable remotely. On company devices, a full wipe should be possible. On private devices, only the work area or the company data within managed apps may be removed. Test both before you rely on them.
+
+### Multi-factor authentication
+
+Protect email, file storage and every business application accessible from mobile devices with multi-factor authentication. An authenticator app or a hardware key is preferable to codes sent by text message. Multi-factor authentication protects accounts even when a password has been phished.
+
+### Conditional access
+
+Conditional access links the security state of the device to access rights. A device that is not enrolled, not encrypted or running an outdated operating system is denied access to company email and files until the problem is fixed. This turns policies from recommendations into rules and is one of the main reasons to combine device management with your identity platform.
+
+## Platform mechanisms in brief
+
+The two dominant mobile platforms offer built-in mechanisms for business use. Product consoles build on them. Always check the vendor's current documentation, because names and details change between operating system versions.
+
+### Android Enterprise and the work profile
+
+Android Enterprise is Google's framework for business use of Android devices. On personally owned devices, it creates a work profile: a separate container for work apps and data, usually marked with a briefcase icon. According to Google's documentation, the organisation manages the work profile while the personal side remains outside its control. Removing the work profile deletes the work apps and data and leaves personal content in place. For company-owned devices, Android Enterprise also supports fully managed modes, including dedicated devices for a single purpose such as a warehouse scanner.
+
+### Apple Business Manager and User Enrolment
+
+Apple Business Manager is Apple's web portal for organisations. It connects company-owned devices to your management service so that they are enrolled automatically when first switched on, and it is also used to distribute apps and to manage business accounts. For personally owned devices, Apple offers User Enrolment. Apple describes it as intended for BYOD: managed data is kept separate from personal data and the organisation's view and control of the device are limited compared with full management. Apple publishes the details in its platform deployment documentation.
+
+### What this means in practice
+
+For company devices, use automated enrolment (Apple Business Manager, or Android zero-touch or comparable enrolment) so that devices are managed from the first start and cannot simply be reset and removed from management. For private devices, use the work profile on Android and User Enrolment or app protection on Apple devices. Avoid full device management of private phones.
+
+## Lost or stolen device: the procedure
+
+When a device disappears, speed matters more than perfection. Write the procedure down, make sure every employee knows whom to call and test it at least once.
+
+1. **Report immediately.** The employee informs the designated contact, by phone if possible, also outside office hours. Keep the number on a card or in the employee's private phone, not only on the lost device.
+2. **Lock and locate.** The administrator locks the device remotely and displays a contact message on the lock screen. Location features may be used to recover the device, within the limits of the usage policy.
+3. **Revoke access.** Sign the user out of all sessions, reset the password and revoke tokens for email and business applications. This step protects accounts even if the device is offline and cannot receive a wipe command.
+4. **Wipe.** If the device is not recovered quickly, erase it remotely: a full wipe for company devices, a selective wipe for private devices.
+5. **Assess the data.** Determine which personal data was accessible: customer lists, health data, salary information, files stored offline. Encryption and a strong screen lock considerably reduce the risk.
+6. **Decide on notification.** If the breach is likely to result in a high risk to the personality or fundamental rights of the people concerned, notify the Federal Data Protection and Information Commissioner (FDPIC) as soon as possible (Art. 24 FADP). Record the decision and its reasons in either case.
+7. **Report theft to the police** where appropriate, and document the incident: time, device, data concerned, measures taken.
+8. **Replace and re-enrol.** Provide a replacement device and restore data from backups or cloud services.
+
+## Offboarding: when an employee leaves
+
+Offboarding is where many companies lose track of their data. Former employees keep email on their private phones for months simply because nobody removed it.
+
+- **Plan the date.** HR informs IT of the last working day in advance so that access can end at the right moment.
+- **Company devices:** collect the device, check its condition, remove it from the user's account, wipe it and re-enrol it for the next person. Agree beforehand how the employee can save private data if private use was allowed.
+- **Private devices:** remove the work profile or apply a selective wipe of company data. Confirm with the employee that business apps and data have been removed. Never wipe the whole device.
+- **Accounts:** deactivate the user account, revoke sessions and tokens, transfer mailbox and files according to your retention rules and change shared passwords the person knew.
+- **Second-factor devices:** remove the employee's authenticator registrations and recover any hardware keys.
+- **Document:** record what was done and when. The record is useful if questions arise later.
+
+## The Swiss legal frame
+
+No Swiss law prescribes a particular MDM product. Several laws, however, determine what you must protect and what you may not do.
+
+### Data security under the FADP (Art. 8)
+
+The revised Federal Act on Data Protection (FADP) has been in force since 1 September 2023. Article 8 requires controllers and processors to ensure, by appropriate technical and organisational measures, a level of data security appropriate to the risk. The Data Protection Ordinance specifies the requirements in more detail. For a company whose employees read customer emails or open personnel files on smartphones, measures such as screen locks, encryption, remote wipe and controlled access are the obvious way to meet this obligation. The law does not say "use MDM", but it requires you to be able to explain why your measures fit your risk.
+
+### Processors (Art. 9)
+
+A cloud-based device management service processes data on your behalf: device identifiers, user names, app inventories, sometimes location data. Under Article 9 FADP, the processing may be assigned to a processor by contract if the processor only processes the data as the controller itself would be permitted to do, and the controller must ensure that the processor is able to guarantee data security. In practice, this means a data processing agreement with the provider and a look at its security measures and sub-processors.
+
+### Cross-border disclosure (Art. 16)
+
+Many management services are operated from data centres outside Switzerland. Article 16 FADP permits disclosure abroad if the Federal Council has determined that the country provides adequate protection, or if other appropriate safeguards exist, typically standard contractual clauses. Check where the provider processes and stores data and which safeguards it offers in its contract documentation.
+
+### Data security breaches (Art. 24)
+
+A lost or compromised device can be a breach of data security. Under Article 24 FADP, the controller must report to the FDPIC as soon as possible any breach that is likely to result in a high risk to the personality or fundamental rights of the data subjects. A remotely wiped, encrypted device with a strong passcode will often not reach that threshold. An unprotected phone with an open mailbox full of customer data may well do so. The assessment must be made case by case and documented.
+
+### Employee privacy: Code of Obligations Art. 328b
+
+Article 328b of the Code of Obligations allows the employer to process data about employees only in so far as it concerns their suitability for the job or is necessary for the performance of the employment contract. The FDPIC points out that this rule cannot be waived to the employee's detriment. For device management, this means that the employer may collect what it needs to secure company data (device model, operating system version, compliance status, installed business apps) but has no business with private photos, private messages, private browsing or the contents of private apps.
+
+### No behavioural monitoring: Ordinance 3 to the Employment Act Art. 26
+
+Article 26 of Ordinance 3 to the Employment Act prohibits monitoring and control systems intended to monitor the behaviour of employees at the workplace. Where such systems are needed for other reasons, for example security, they must be designed so that they do not impair the health and freedom of movement of employees. The FDPIC states that employment law allows checks on work performance but prohibits the monitoring of behaviour. Device management configured for security is permitted. Using it to track where an employee goes during the day, or to log which private apps they use, is not.
+
+### Consequences for BYOD
+
+Taken together, these rules lead to clear principles for private devices:
+
+- **No access to private data.** Use a work profile, user enrolment or app protection so that the company cannot see personal content.
+- **Selective wipe only.** The company removes its own data and nothing else, also when the employee leaves.
+- **A written usage policy.** It explains what the company can see and do, what it cannot, what happens if the device is lost and what happens at the end of employment.
+- **Transparency.** Employees must know before enrolment which data is collected and for what purpose. Information obligations under the FADP apply.
+- **Proportionate settings.** Location tracking, for instance, should be disabled on private devices or used only on request after loss.
+
+### Reporting duty for critical infrastructure
+
+Since 1 April 2025, operators of critical infrastructure must report cyberattacks to the Federal Office for Cybersecurity within 24 hours of discovery. The legal basis is the Information Security Act. The duty concerns sectors such as energy, drinking water, transport and public administration. Most SMEs are not directly covered. Suppliers to such organisations are, however, increasingly asked by contract to demonstrate security measures and to report incidents quickly, and a managed device fleet makes such evidence easier to provide.
+
+## What the Federal Office for Cybersecurity recommends
+
+The Federal Office for Cybersecurity (BACS, the former National Cyber Security Centre, which became a federal office on 1 January 2024 and still uses the name NCSC in English) publishes basic protection recommendations for businesses. Applied to mobile devices, the core points are:
+
+- **Install updates promptly,** for operating systems and apps.
+- **Back up data** and keep backups separate, so that a lost or encrypted device does not mean lost data.
+- **Use multi-factor authentication,** starting with email and remote access.
+- **Limit permissions.** Nobody works with administrator rights in daily use.
+- **Train employees** to recognise phishing by email, text message and messaging apps.
+- **Prepare for incidents,** with contacts and steps that are available even when systems are down.
+- **Report incidents.** For companies outside critical infrastructure, reporting to the federal office is voluntary but helps warn others.
+
+The KMU portal of the Swiss Confederation also provides guidance on cybersecurity for small businesses and is a good starting point for managers without an IT background.
+
+## Rollout in seven steps
+
+Introduce device management as a controlled project, not as a weekend switch.
+
+### Step 1: Inventory
+
+List every device that accesses company data: phones, tablets, laptops, shared devices. Note the owner, operating system, version, user and the data accessed. Include private devices that already receive work email. Many companies are surprised by the length of this list.
+
+### Step 2: Decide the ownership model
+
+Choose per group of employees: company-owned for field staff and sensitive roles, BYOD with app protection for occasional users, COPE where one device must serve both purposes. Write down the reasons.
+
+### Step 3: Write the policy
+
+Draft the usage policy before configuring anything. It covers permitted use, what the company can see, lost-device procedure, offboarding, and contacts. Have it reviewed for compliance with the FADP, Art. 328b CO and Art. 26 of Ordinance 3. Involve employees or their representatives early and explain clearly what the company can and cannot see.
+
+### Step 4: Choose and contract the service
+
+Select a product that fits your identity platform and device mix. Conclude a data processing agreement, check where data is stored and which safeguards apply to disclosure abroad. Decide who administers the service: an internal person or an external IT provider, with a deputy in both cases.
+
+### Step 5: Pilot
+
+Enrol a small group of volunteers across different device types. Test enrolment, policies, conditional access, a remote lock, a selective wipe and a full wipe on a test device. Collect feedback on usability, because overly strict rules lead to workarounds.
+
+### Step 6: Roll out in waves
+
+Extend enrolment department by department. Provide short written instructions in the languages your employees use, and a contact for questions. Activate conditional access only once most devices are enrolled, with a deadline announced in advance.
+
+### Step 7: Operate and review
+
+Check the compliance reports regularly, follow up on non-compliant devices, update the minimum operating system version, rehearse the lost-device procedure and review the policy once a year or when the law or your organisation changes.
+
+## Typical mistakes
+
+- **Full device management on private phones.** It exceeds what the employer needs and conflicts with employee privacy. Use separation mechanisms instead.
+- **No written policy.** Without one, employees cannot know what the company sees, and disputes after a wipe become difficult.
+- **Wiping a private device completely.** Erasing an employee's photos and private data is a serious intrusion and can lead to claims.
+- **Location tracking as a default.** Constant location data on employees is behaviour monitoring in all but name.
+- **Old devices kept in service.** Phones without security updates undermine every other measure.
+- **Forgetting offboarding.** Former employees keep access to mailboxes and files on private devices.
+- **No deputy administrator.** If the only person with console access is on holiday when a phone is stolen, the wipe waits.
+- **Policies without enforcement.** Rules that are not linked to conditional access remain recommendations.
+- **Ignoring laptops.** Mobile security is not only about phones. Laptops hold more data and are lost too.
+
+## What to measure
+
+Avoid general promises and measure your own situation. Useful indicators include:
+
+| Indicator | What it shows |
+| --- | --- |
+| Share of devices with company data that are enrolled or protected | Coverage of your fleet |
+| Share of devices meeting the compliance rules | Effectiveness of your policies |
+| Devices below the minimum operating system version | Patch discipline and hardware renewal needs |
+| Time from loss report to lock and wipe | Whether the incident procedure works |
+| Open accounts and devices of former employees | Quality of offboarding |
+| Accounts protected by multi-factor authentication | Protection against stolen passwords |
+
+Compare the values with your starting point from the inventory. Even a simple, documented improvement is useful evidence for customers, auditors and insurers.
+
+## Checklist before go-live
+
+- [ ] An inventory lists every device that accesses company data, with owner and user.
+- [ ] An ownership model is defined for each group of employees.
+- [ ] A written usage policy exists and has been communicated before enrolment.
+- [ ] The policy explains what the company can and cannot see on each type of device.
+- [ ] Private devices use a work profile, user enrolment or app protection, never full management.
+- [ ] Screen lock, encryption and a minimum operating system version are enforced.
+- [ ] Apps for business data are approved and installed from official stores.
+- [ ] Multi-factor authentication protects email and business applications.
+- [ ] Conditional access blocks non-compliant devices.
+- [ ] Remote lock, selective wipe and full wipe have been tested.
+- [ ] A lost-device procedure with an out-of-hours contact is known to all employees.
+- [ ] An offboarding procedure covers devices, accounts and second factors.
+- [ ] A data processing agreement with the provider is signed and cross-border safeguards are checked.
+- [ ] A person and a deputy are responsible for administration.
+- [ ] A date for the first review is set.
+
+## FAQ: mobile device management for Swiss SMEs
+
+### Does the FADP require us to use MDM?
+
+No. The FADP requires data security appropriate to the risk (Art. 8 FADP) but does not prescribe any tool. If employees access personal data on mobile devices, however, you need measures that protect that data when a device is lost or compromised. Device management is a practical way to apply and demonstrate such measures.
+
+### Can we see what employees do on their private phones?
+
+No, and you should not try. Article 328b of the Code of Obligations limits the processing of employee data to what concerns the job or the employment contract, and Article 26 of Ordinance 3 to the Employment Act prohibits systems intended to monitor behaviour. Configure private devices so that the company sees only what it needs to secure its own data.
+
+### May we wipe an employee's private phone?
+
+Only the company data. Use a selective wipe or remove the work profile. A full wipe of a private device would destroy personal data the company has no right to touch.
+
+### What is the difference between MDM and MAM?
+
+MDM manages the whole device, MAM protects company data inside selected apps. MDM suits company-owned devices; MAM suits private devices and external staff who need limited access.
+
+### Is BYOD a good idea for a small business?
+
+It can be, if access is limited to business apps with app protection and the rules are written down. For roles that handle sensitive data or need specialised apps, company-owned devices are usually easier to secure and to explain.
+
+### Do we have to report a lost phone to the FDPIC?
+
+Only if the breach is likely to result in a high risk to the personality or fundamental rights of the people concerned (Art. 24 FADP). An encrypted, locked and remotely wiped device often does not meet that threshold. Assess each case, document your reasoning and notify as soon as possible when the threshold is met.
+
+### Can the management service be hosted outside Switzerland?
+
+Yes, provided the requirements for disclosure abroad are met (Art. 16 FADP): a country with adequate protection according to the Federal Council, or appropriate safeguards such as standard contractual clauses. Check the provider's contract and data location documentation.
+
+### Are we subject to the 24-hour reporting duty for cyberattacks?
+
+Probably not. Since 1 April 2025, the duty under the Information Security Act applies to operators of critical infrastructure. Most SMEs are not directly covered, but customers in those sectors may impose similar obligations by contract.
+
+### Who should run device management in a company of twenty people?
+
+A designated person, internal or at your IT provider, with a deputy. Management decides the policy and the ownership model; the administrator applies it. The responsibility for data security remains with the company.
+
+## Sources
+
+- Federal Act on Data Protection (FADP), [Fedlex](https://www.fedlex.admin.ch/eli/cc/2022/491/en), in particular Art. 8, 9, 16 and 24
+- Swiss Code of Obligations, Art. 328b (Fedlex)
+- Ordinance 3 to the Employment Act (Health Protection), Art. 26 (Fedlex), and the related commentary of the State Secretariat for Economic Affairs (SECO)
+- Federal Office for Cybersecurity / National Cyber Security Centre: [basic protection recommendations and reporting obligation](https://www.ncsc.admin.ch/ncsc/en/home.html)
+- Federal Data Protection and Information Commissioner (FDPIC): [edoeb.admin.ch](https://www.edoeb.admin.ch/), guidance on data processing by employers and monitoring in the workplace
+- KMU portal of the Swiss Confederation: [kmu.admin.ch](https://www.kmu.admin.ch/), information on cybersecurity and the reporting obligation for critical infrastructure
+- Google: Android Enterprise documentation (work profile and company-owned device modes)
+- Apple: Platform Deployment documentation (Apple Business Manager and User Enrolment)
+- Documentation of the respective UEM or MDM provider (check the current version before deployment)
+
+## Conclusion
+
+Mobile device management is less a question of software than of decisions: who owns the devices, which data may be on them, what the company may see and what it must leave alone. Once these questions are answered in a written policy, the technical part follows from them: screen locks, encryption, current operating systems, controlled apps, separated work data, multi-factor authentication and conditional access, backed by tested procedures for lost devices and departing employees. A Swiss SME that works through these steps meets a large part of what the FADP means by appropriate data security, while respecting the limits that the Code of Obligations and employment law place on the employer.
+
+Further reading:
+
+- [AI agency in Switzerland](/en/agence-ia-suisse)
+- [AI tools for Swiss SMEs](/en/blog/outils-ia-pme-suisses)
+- [Request a free audit](/en/contact)

@@ -73,8 +73,8 @@ export default function NewsletterBanner() {
             required
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            placeholder={t('email_placeholder')}
-            aria-label={t('email_label')}
+            placeholder={t('form.email_placeholder')}
+            aria-label={t('form.email')}
             className="w-full rounded-lg border border-white/20 bg-white/10 px-4 py-2.5 text-sm text-white placeholder-white/60 transition-colors focus:border-white focus:outline-none sm:w-64"
           />
           <button

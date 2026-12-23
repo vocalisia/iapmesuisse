@@ -100,7 +100,7 @@ const SOURCE_LIBRARY: SourceDefinition[] = [
   {
     key: 'kmu-ai',
     kind: 'federal',
-    url: 'https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html',
+    url: 'https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence',
     always: true,
     title: {
       fr: 'Portail PME de la Confédération - intelligence artificielle',
@@ -119,7 +119,7 @@ const SOURCE_LIBRARY: SourceDefinition[] = [
   {
     key: 'kmu-digitalization',
     kind: 'federal',
-    url: 'https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html',
+    url: 'https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes',
     title: {
       fr: 'Portail PME de la Confédération - digitalisation des PME',
       de: 'KMU-Portal des Bundes - Digitalisierung der KMU',

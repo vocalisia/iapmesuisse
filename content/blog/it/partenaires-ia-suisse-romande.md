@@ -6,6 +6,7 @@ slug: "partenaires-ia-suisse-romande"
 category: "Transformation Digitale"
 pillar: "transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026"
 image: "/images/blog/iapme-autocontrol-20260620/it-partenaires-ia-suisse-romande.webp"
+keepPriceWords: true
 ---
 
 # Partner IA di fiducia nella Svizzera italiana
@@ -194,16 +195,16 @@ Il contratto con un partner IA deve coprire:
 
 ## Budget tipo per un accompagnamento IA
 
-| Tipo di accompagnamento | Durata | Budget (CHF) |
+| Tipo di accompagnamento | Durata | Livello di investimento |
 |---|---|---|
-| Consulenza strategica IA | 2-5 giorni | 3'000 – 10'000 |
-| Audit e roadmap | 5-10 giorni | 8'000 – 20'000 |
-| POC / Prototipo | 4-8 settimane | 15'000 – 40'000 |
-| Integrazione soluzione SaaS | 2-6 settimane | 5'000 – 25'000 |
-| Sviluppo IA su misura | 3-6 mesi | 50'000 – 200'000 |
-| Supporto al cambiamento | 3-12 mesi | 10'000 – 40'000 |
+| Consulenza strategica IA | 2-5 giorni | Limitato |
+| Audit e roadmap | 5-10 giorni | Medio |
+| POC / Prototipo | 4-8 settimane | Elevato |
+| Integrazione soluzione SaaS | 2-6 settimane | Medio |
+| Sviluppo IA su misura | 3-6 mesi | Molto elevato |
+| Supporto al cambiamento | 3-12 mesi | Da medio a elevato |
 
-**Tariffa giornaliera media nella Svizzera italiana**: 1'200 – 2'500 CHF a seconda del livello di competenza e seniority del consulente.
+**Tariffa giornaliera nella Svizzera italiana**: varia secondo il livello di competenza e la seniority del consulente.
 
 ## Segnali d'allarme
 
@@ -233,7 +234,7 @@ Prendete il tempo necessario per selezionare con rigore, richiedete referenze ve
 
 - [Trasformazione digitale IA delle PMI svizzere](/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Articolo pilastro
 - [Casi studio: PMI svizzere trasformate dall'IA](/fr/blog/etudes-cas-pme-romandes-ia)
-- [Budget IA per PMI svizzere: da 500 a 50'000 CHF](/fr/contact)
+- [Budget IA per PMI svizzere: come dimensionarlo](/fr/contact)
 
 ### Risorsa esterna
 

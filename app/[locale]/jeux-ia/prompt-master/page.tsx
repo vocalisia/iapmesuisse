@@ -77,21 +77,21 @@ const allContent: Record<string, LocaleContent> = {
     scoreTitle: 'Évaluation de votre prompt',
     criteriaLabels: {
       length: 'Longueur suffisante',
-      context: 'Contexte / Role defini',
-      details: 'Details specifiques',
+      context: 'Contexte / Rôle défini',
+      details: 'Détails spécifiques',
       format: 'Format de sortie',
-      constraints: 'Contraintes definies',
+      constraints: 'Contraintes définies',
     },
     criteriaDescriptions: {
-      length: 'Votre prompt fait plus de 50 caracteres',
-      context: 'Vous avez defini un role ou un contexte (ex: "tu es", "agis comme", "expert")',
-      details: 'Votre prompt est assez detaille (plus de 100 caracteres)',
-      format: 'Vous avez precise le format de sortie (liste, tableau, etapes...)',
-      constraints: 'Vous avez defini des contraintes (limites, choses a eviter...)',
+      length: 'Votre prompt fait plus de 50 caractères',
+      context: 'Vous avez défini un rôle ou un contexte (ex: "tu es", "agis comme", "expert")',
+      details: 'Votre prompt est assez détaillé (plus de 100 caractères)',
+      format: 'Vous avez précisé le format de sortie (liste, tableau, étapes...)',
+      constraints: 'Vous avez défini des contraintes (limites, choses à éviter...)',
     },
-    tipTitle: 'Conseil pour ameliorer',
-    nextChallenge: 'Defi suivant',
-    seeResults: 'Voir mes resultats',
+    tipTitle: 'Conseil pour améliorer',
+    nextChallenge: 'Défi suivant',
+    seeResults: 'Voir mes résultats',
     resultTitle: 'Votre score final',
     totalScore: '{score} / {total} points',
     levelLabel: 'Votre niveau :',
@@ -106,28 +106,28 @@ const allContent: Record<string, LocaleContent> = {
       { min: 23, label: 'Prompt Master', emoji: '\u{1F451}' },
       { min: 18, label: 'Prompt Expert', emoji: '\u{1F3C6}' },
       { min: 11, label: 'Prompt Writer', emoji: '\u{270D}\uFE0F' },
-      { min: 0, label: 'Prompt Debutant', emoji: '\u{1F331}' },
+      { min: 0, label: 'Prompt Débutant', emoji: '\u{1F331}' },
     ],
     challenges: [
       {
-        task: 'Redigez un prompt pour que l\'IA ecrive un email professionnel a un client mecontent',
-        hint: 'Pensez a definir le ton, le contexte du mecontentement et la solution proposee.',
+        task: 'Rédigez un prompt pour que l\'IA écrive un email professionnel à un client mécontent',
+        hint: 'Pensez à définir le ton, le contexte du mécontentement et la solution proposée.',
       },
       {
-        task: 'Redigez un prompt pour obtenir un plan marketing pour une PME de 10 employes',
-        hint: 'Precisez le secteur, le budget, les objectifs et le format souhaite.',
+        task: 'Rédigez un prompt pour obtenir un plan marketing pour une PME de 10 employés',
+        hint: 'Précisez le secteur, le budget, les objectifs et le format souhaité.',
       },
       {
-        task: 'Redigez un prompt pour que l\'IA resume un document de 50 pages',
-        hint: 'Definissez la longueur du resume, les points cles a extraire et le format.',
+        task: 'Rédigez un prompt pour que l\'IA résume un document de 50 pages',
+        hint: 'Définissez la longueur du résumé, les points clés à extraire et le format.',
       },
       {
-        task: 'Redigez un prompt pour creer un chatbot de service client',
-        hint: 'Precisez le domaine, le ton, les types de questions et les limites du chatbot.',
+        task: 'Rédigez un prompt pour créer un chatbot de service client',
+        hint: 'Précisez le domaine, le ton, les types de questions et les limites du chatbot.',
       },
       {
-        task: 'Redigez un prompt pour analyser les ventes trimestrielles',
-        hint: 'Mentionnez les KPIs, le format d\'analyse souhaite et les comparaisons attendues.',
+        task: 'Rédigez un prompt pour analyser les ventes trimestrielles',
+        hint: 'Mentionnez les KPIs, le format d\'analyse souhaité et les comparaisons attendues.',
       },
     ],
     contextKeywords: ['tu es', 'agis comme', 'role', 'expert', 'en tant que', 'imagine que', 'suppose que', 'specialiste', 'professionnel', 'consultant'],
@@ -446,7 +446,7 @@ export default function PromptMasterPage() {
               </svg>
               <span>~5 min</span>
               <span className="mx-1">{'\u2022'}</span>
-              <span>5 {locale === 'fr' ? 'defis' : locale === 'de' ? 'Herausforderungen' : locale === 'it' ? 'sfide' : 'challenges'}</span>
+              <span>5 {locale === 'fr' ? 'défis' : locale === 'de' ? 'Herausforderungen' : locale === 'it' ? 'sfide' : 'challenges'}</span>
             </div>
 
             {/* Scoring preview */}
@@ -527,7 +527,7 @@ export default function PromptMasterPage() {
 
               {/* Char counter */}
               <div className="mt-2 flex justify-between text-xs text-gray-400">
-                <span>{promptText.length} {locale === 'fr' ? 'caracteres' : locale === 'de' ? 'Zeichen' : locale === 'it' ? 'caratteri' : 'characters'}</span>
+                <span>{promptText.length} {locale === 'fr' ? 'caractères' : locale === 'de' ? 'Zeichen' : locale === 'it' ? 'caratteri' : 'characters'}</span>
                 <span
                   className={
                     promptText.length > 100

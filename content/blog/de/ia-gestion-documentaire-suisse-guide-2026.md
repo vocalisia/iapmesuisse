@@ -5,6 +5,7 @@ excerpt: "Dokumentenmanagement mit KI in einem Schweizer KMU automatisieren: int
 author: "Laurent Duplat"
 slug: "ia-gestion-documentaire-suisse-guide-2026"
 image: "/images/blog/iapme-autocontrol-20260620/de-ia-gestion-documentaire-suisse-guide-2026.webp"
+keepPriceWords: true
 ---
 
 # KI und Dokumentenmanagement für Schweizer KMU: papierlos in 2026
@@ -25,7 +26,7 @@ Jedes eingehende Dokument (per E-Mail, Scan, Upload) wird automatisch in die ric
 
 ### Semantische Suche
 
-Im Gegensatz zur klassischen Schlüsselwortsuche versteht die semantische KI-Suche den Sinn: „Alle Verträge mit einer Vertragsstrafe über CHF 50 000 finden" — die KI findet die entsprechenden Dokumente, auch wenn die genauen Suchbegriffe nicht im Text vorkommen.
+Im Gegensatz zur klassischen Schlüsselwortsuche versteht die semantische KI-Suche den Sinn: „Alle Verträge mit einer hohen Vertragsstrafe finden" — die KI findet die entsprechenden Dokumente, auch wenn die genauen Suchbegriffe nicht im Text vorkommen.
 
 ### Elektronische Signatur und Genehmigungsworkflows
 
@@ -63,7 +64,7 @@ Siehe [EDÖB und nDSG im Umgang mit KI](/fr/blog/dpo-nlpd-ia-obligations-pratiqu
 ## 5. ROI für ein KMU mit 20 Mitarbeitenden
 
 - Dokumentensuche: -30 min/Person/Tag × 20 × 250 Tage = **-2 500 h/Jahr**.
-- Bei CHF 65/h Durchschnitt: **CHF 162 500/Jahr** zurückgewonnene Zeit.
+- Das entspricht rund **60 Arbeitswochen pro Jahr** an zurückgewonnener Zeit.
 - Automatische Klassifizierung: -1 h/Person/Woche × 20 × 50 = **-1 000 h/Jahr** zusätzlich.
 - **Ausserordentlicher ROI**, zu den höchsten aller KI-Projekte für KMU.
 

@@ -6,6 +6,7 @@ slug: "pme-suisse-intelligence-artificielle-adoption-2026"
 author: "Laurent Duplat"
 lang: "fr"
 image: "/images/blog/iapme-autocontrol-20260620/fr-pme-suisse-intelligence-artificielle-adoption-2026.webp"
+keepPriceWords: true
 ---
 
 ## L'IA dans les PME suisses : état des lieux 2026
@@ -20,7 +21,7 @@ La Suisse compte environ **590 000 PME** (entreprises de 1 à 249 employés), qu
 | PME avec stratégie IA formalisée | **18 %** | KPMG Switzerland, 2025 |
 | PME ayant formé leur équipe à l'IA | **27 %** | SECO, 2025 |
 | Gain de productivité déclaré (utilisateurs IA) | **+24 %** | McKinsey Switzerland, 2025 |
-| Budget IA moyen/an (PME 10-49 emp.) | **CHF 8 400** | Swiss ICT Survey, 2025 |
+| Budget IA moyen/an (PME 10-49 emp.) | Voir l'enquête | Swiss ICT Survey, 2025 |
 | PME souhaitant former leur personnel IA en 2026 | **61 %** | Swissmem / ICT-Berufsbildung, 2026 |
 
 ## Secteurs leaders d'adoption
@@ -54,8 +55,7 @@ Bien que la Suisse ne soit pas membre de l'UE, l'**AI Act européen** (Règlemen
 
 - **Innosuisse** : financement de projets d'innovation IA en partenariat avec des HES/EPF. Contribution possible jusqu'à 50 % des coûts de R&D.
 - **Digital Switzerland Strategy** : programme gouvernemental 2024-2027 pour l'adoption numérique des PME.
-- **KTI/CTI** (Commission pour la technologie et l'innovation) : subventions pour projets collaboratifs PME-universités.
-- **Cantons** : certains cantons (Vaud, Genève, Zurich) proposent des chèques numériques de CHF 5 000 à 20 000 pour l'implémentation IA.
+- **Cantons** : certains cantons (Vaud, Genève, Zurich) proposent des chèques numériques pour l'implémentation IA, avec des montants propres à chaque canton.
 
 ## Perspectives 2027
 

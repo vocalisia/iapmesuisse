@@ -6,6 +6,7 @@ slug: "automatiser-comptabilite-ia"
 category: "Automatisation"
 pillar: "automatisation-processus-ia-guide-pratique-pme-suisses"
 image: "/images/blog/iapme-autocontrol-20260620/en-automatiser-comptabilite-ia.webp"
+keepPriceWords: true
 ---
 
 # Automating Accounting with AI in Switzerland
@@ -18,7 +19,7 @@ Artificial intelligence now offers concrete solutions to automate a large part o
 
 ### A Concerning Observation
 
-According to a study by Fiduciaire Suisse (2025), Swiss SMEs spend an average of 15 to 25 hours per month on manual accounting tasks. For a company with 20 employees, this represents an annual cost of CHF 18,000 to CHF 30,000 in unproductive work time.
+According to a study by Fiduciaire Suisse (2025), Swiss SMEs spend an average of 15 to 25 hours per month on manual accounting tasks. For a company with 20 employees, this adds up to hundreds of hours of unproductive work each year.
 
 Data entry errors, missed reminders, and late VAT declarations add to this direct cost in the form of penalties, poorly managed cash flow, and decisions made based on incomplete data.
 
@@ -45,7 +46,7 @@ Bexio is the most widely used accounting solution by Swiss SMEs, and for good re
 - Semi-automated bank reconciliation
 - Direct integration with major Swiss banks
 
-**Price**: From CHF 45/month (Pro plan), CHF 65/month with advanced modules
+**Price**: monthly subscription (Pro plan), with advanced modules as an option
 
 **Our Opinion**: An essential base for Swiss SMEs with 1 to 50 employees. The OCR works well on standardized Swiss invoices (QR invoices) but still requires manual corrections for atypical documents.
 
@@ -59,7 +60,7 @@ Abacus is the go-to enterprise management software for medium to large Swiss SME
 - Interfaces with Swiss banking systems
 - Controlling module with analytics
 
-**Price**: On request, typically CHF 200 – 800/month depending on modules
+**Price**: varies with the modules selected
 
 **Our Opinion**: A robust solution for SMEs with 30 to 250 employees and complex accounting needs.
 
@@ -73,7 +74,7 @@ Zurich-based startup specializing in the automated management of professional ex
 - Detection of duplicates and anomalies
 - Automated Swiss VAT compliance
 
-**Price**: From CHF 9/month per user
+**Price**: monthly subscription per user
 
 **Our Opinion**: Immediate ROI for SMEs whose employees regularly incur professional expenses. The tool learns from corrections and improves over time.
 
@@ -87,7 +88,7 @@ Accounto offers an innovative approach by combining software with AI-assisted fi
 - Automated closings
 - Real-time reporting
 
-**Price**: From CHF 190/month (including fiduciary service)
+**Price**: monthly subscription (including fiduciary service)
 
 **Our Opinion**: Excellent for micro-SMEs (1-10 people) looking to outsource their accounting while maintaining real-time visibility.
 
@@ -106,12 +107,12 @@ An [AI maturity audit](/fr/blog/audit-ia-maturite-pme) can help identify potenti
 
 ### Step 2: Choose the Right Solution
 
-| SME Profile | Recommended Solution | Monthly Budget (CHF) |
+| SME Profile | Recommended Solution | Budget Level |
 |---|---|---|
-| Independent / Micro-SME (1-5) | Accounto or Bexio Starter | 50 – 200 |
-| Small SME (5-20) | Bexio Pro + Yokoy | 100 – 300 |
-| Medium SME (20-80) | Bexio/Abacus + Yokoy + Make | 300 – 900 |
-| Structured SME (80-250) | Abacus + specialized modules | 500 – 1,500 |
+| Independent / Micro-SME (1-5) | Accounto or Bexio Starter | Low |
+| Small SME (5-20) | Bexio Pro + Yokoy | Low to moderate |
+| Medium SME (20-80) | Bexio/Abacus + Yokoy + Make | Moderate |
+| Structured SME (80-250) | Abacus + specialized modules | Higher |
 
 ### Step 3: Prepare Data Migration
 
@@ -122,7 +123,7 @@ Migrating to an automated system requires clean data:
 - Verifying VAT codes
 
 **Estimated Duration**: 2 to 5 days depending on complexity  
-**Cost**: CHF 1,500 – 5,000 (with fiduciary assistance)
+**Cost**: a one-off amount, with fiduciary assistance
 
 ### Step 4: Configure Automations
 
@@ -140,7 +141,7 @@ Even with an automated system, users need to understand:
 - How to interpret generated dashboards
 - When to intervene manually
 
-**Training Budget**: CHF 500 – 2,000 depending on team size
+**Training Budget**: depends on team size
 
 ### Step 6: Measure and Optimize
 
@@ -164,9 +165,9 @@ After 3 months of operation, measure the results:
 **Deployed Solution**: Bexio Pro + Yokoy + Make automation
 
 **Investment:**
-- Initial setup: CHF 8,000
-- Monthly subscriptions: CHF 450
-- Training: CHF 2,500
+- Initial setup: one-off project
+- Monthly subscriptions: software licences
+- Training: team sessions
 
 **Results After 6 Months:**
 - Processing time reduced by 65%
@@ -231,7 +232,7 @@ The key to success lies in a gradual approach: start with the most repetitive ta
 ### Related Articles
 
 - [Process Automation with AI: A Practical Guide for Swiss SMEs](/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Pillar article
-- [AI Budget for Swiss SMEs: From CHF 500 to 50,000](/fr/contact)
+- [AI Budget for Swiss SMEs: how to size it](/fr/contact)
 - [Intelligent CRM: Boost Your Sales with AI](/fr/blog/crm-intelligent-ia)
 
 ### External Resource

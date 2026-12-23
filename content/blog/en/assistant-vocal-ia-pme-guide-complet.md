@@ -1,4 +1,6 @@
 ---
+seoTitle: "AI Voice Assistant Software for SMEs: How to Choose"
+seoDescription: "How Swiss SMEs evaluate AI voice assistant software: use cases, implementation steps, measurable ROI signals and mistakes to avoid."
 title: "AI Voice Assistant for SMEs: The Complete Guide 2026"
 date: "2026-03-26"
 excerpt: "Comprehensive guide on AI voice assistants for Swiss SMEs: use cases, implementation, measurable ROI signals and recommended solutions to automate call handling and customer service."

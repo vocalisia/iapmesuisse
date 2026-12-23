@@ -1,7 +1,7 @@
 ---
 title: "InnoSuisse pour PME suisses : guide complet 2026 — aides, instruments, démarches"
 date: "2026-05-01"
-excerpt: "InnoSuisse : Innovationscheck (CHF 15 000), Coaching Innovation (CHF 75 000), Projets R&D (CHF 1M). Guide complet des aides InnoSuisse pour PME suisses avec EPFL, HES-SO et ETH. Démarches, délais, cas pratiques."
+excerpt: "InnoSuisse : Innovationscheck, Coaching Innovation, Projets R&D. Guide complet des aides InnoSuisse pour PME suisses avec EPFL, HES-SO et ETH. Démarches, délais, cas pratiques."
 slug: "ecosysteme-innosuisse-epfl-heg-aides-pme"
 category: "IA PME Suisses"
 author: "Laurent Duplat"
@@ -173,3 +173,7 @@ Votre projet IA pourrait-il être éligible à InnoSuisse ou à une aide cantona
 ## Pour aller plus loin
 
 Pour approfondir ce sujet, consultez [Subventions PME Suisse 2026 : guide complet des aides fédérales, cantonales et européennes](/fr/blog/subventions-pme-suisse-guide-2026).
+
+## Guide pilier associé
+
+Pour articuler aides fédérales, aides cantonales et partenaire de recherche, consultez le [guide pour financer un projet d'IA en Suisse](/fr/blog/financer-projet-ia-pme-suisse-aides-guide-pilier-2026).

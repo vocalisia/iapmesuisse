@@ -100,3 +100,7 @@ Specialisation in Swiss SMEs of 5-50 employees, multilingual FR/DE/IT/EN, local 
 ---
 
 Want to size up your SME's AI potential in 30 minutes? [Book your free AI audit](/en/contact). You can also test your level via the [AI maturity quiz](/en/quiz/maturite-ia) before the call.
+
+## Related pillar guide
+
+To scope, buy and verify an AI consulting engagement step by step, read the [AI consulting guide for Swiss SMEs](/en/blog/ai-consulting-sme-switzerland-guide-2026).

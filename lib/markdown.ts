@@ -4,8 +4,8 @@ import matter from 'gray-matter';
 import { remark } from 'remark';
 import gfm from 'remark-gfm';
 import html from 'remark-html';
-import { isPublicPricingSlug, sanitizePublicPricingText } from './structured-data';
-import { sanitizePublicHtml } from './public-text';
+import { isPublicPricingSlug } from './structured-data';
+import { sanitizePublicHtml, sanitizePublicMetaText } from './public-text';
 
 const contentDirectory = path.join(process.cwd(), 'content', 'blog');
 const defaultBlogImage = '/images/iapmesuisse-blog-default-20260620.jpg';
@@ -15,9 +15,13 @@ export interface BlogPost {
   title: string;
   date: string;
   excerpt: string;
+  seoTitle?: string;
+  seoDescription?: string;
   author: string;
   image: string;
   content: string;
+  /** Set on articles checked to hold no amount: words like "prix", "Kosten" or a lone "CHF" are then kept. */
+  keepPriceWords?: boolean;
 }
 
 export function getBlogPosts(locale: string): BlogPost[] {
@@ -38,9 +42,9 @@ export function getBlogPosts(locale: string): BlogPost[] {
 
     return {
       slug,
-      title: sanitizePublicPricingText(data.title || '', locale),
+      title: sanitizePublicMetaText(data.title || '', locale),
       date: data.date || '',
-      excerpt: sanitizePublicPricingText(data.excerpt || '', locale),
+      excerpt: sanitizePublicMetaText(data.excerpt || '', locale),
       author: data.author || 'IAPME Suisse',
       image: data.image || defaultBlogImage,
       content,
@@ -76,12 +80,15 @@ export async function getBlogPost(
 
       return {
         slug: postSlug,
-        title: sanitizePublicPricingText(data.title || '', locale),
+        title: sanitizePublicMetaText(data.title || '', locale),
         date: data.date || '',
-        excerpt: sanitizePublicPricingText(data.excerpt || '', locale),
+        excerpt: sanitizePublicMetaText(data.excerpt || '', locale),
+        seoTitle: data.seoTitle ? sanitizePublicMetaText(data.seoTitle, locale) : undefined,
+        seoDescription: data.seoDescription ? sanitizePublicMetaText(data.seoDescription, locale) : undefined,
         author: data.author || 'IAPME Suisse',
         image: data.image || defaultBlogImage,
-        content: sanitizePublicHtml(processedContent.toString(), locale),
+        keepPriceWords: data.keepPriceWords === true,
+        content: sanitizePublicHtml(processedContent.toString(), locale, { keepBareTerms: data.keepPriceWords === true }),
       };
     }
   }

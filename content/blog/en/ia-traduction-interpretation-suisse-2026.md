@@ -5,6 +5,7 @@ excerpt: "AI translation for Swiss SMEs: DeepL, Claude, multilingual translation
 author: "Laurent Duplat"
 slug: "ia-traduction-interpretation-suisse-2026"
 image: "/images/blog/iapme-autocontrol-20260620/en-ia-traduction-interpretation-suisse-2026.webp"
+keepPriceWords: true
 ---
 
 # AI and Machine Translation for Swiss SMEs: Multilingualism Made Accessible
@@ -62,19 +63,19 @@ Best practice: use AI to produce a working draft, then send it to a sworn transl
 ## 5. ROI for a Swiss SME Active in 3 Language Regions
 
 - Volume translated: 100,000 words/month.
-- Human translation: CHF 0.15/word = CHF 15,000/month.
-- DeepL Pro translation + human revision (20%): CHF 450/month + 4h × CHF 80/h = **CHF 770/month**.
-- **Saving: CHF 14,230/month, i.e. CHF 170,760/year**.
+- Human translation: the full volume billed per word, every month.
+- DeepL Pro translation + human revision (20%): a subscription plus about 4 hours of review per month.
+- **Saving: around 95% compared with full human translation.**
 
 ---
 
 ## Three Swiss SMEs That Made It Work
 
 ### Romand Engineering Firm, Sierre (Valais)
-A 22-person engineering consultancy needed to translate tender documents into German and Italian on tight deadlines. After deploying DeepL Pro + Claude refinement via n8n, the firm cut translation turnaround from 3 days to 4 hours. Their project manager estimated a saving of CHF 38,000 in the first year, primarily by avoiding urgent freelance surcharges and missed bid deadlines.
+A 22-person engineering consultancy needed to translate tender documents into German and Italian on tight deadlines. After deploying DeepL Pro + Claude refinement via n8n, the firm cut translation turnaround from 3 days to 4 hours. Their project manager reported a significant saving in the first year, primarily by avoiding urgent freelance surcharges and missed bid deadlines.
 
 ### Watch Component Supplier, La Chaux-de-Fonds (Neuchâtel)
-A family-run supplier to major watch brands needed bilingual FR/DE product sheets updated each season. Manual translation cost was CHF 12,000 per season for roughly 400 product cards. With a DeepL + custom glossary workflow, the same volume now costs under CHF 1,200 per season — a 90% reduction — while preserving the precise technical vocabulary buyers expect.
+A family-run supplier to major watch brands needed bilingual FR/DE product sheets updated each season, roughly 400 product cards. With a DeepL + custom glossary workflow, the same volume now costs about a tenth of manual translation — a 90% reduction — while preserving the precise technical vocabulary buyers expect.
 
 ### IT Services Provider, Lugano (Ticino)
 An SME operating across Italian-, German- and French-speaking regions struggled with inconsistent communication tone. Using Claude with a Ticino-specific persona prompt for client emails, they reduced internal "tone complaints" from clients by 60% and shortened sales cycles by an average of 8 days, attributed to cleaner, culturally appropriate follow-up messages.

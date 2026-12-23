@@ -5,6 +5,7 @@ excerpt: "All available grants to fund your AI project in Switzerland in 2026: I
 author: "Laurent Duplat"
 slug: "ia-subventions-aides-digitalisation-pme-suisse-2026"
 image: "/images/blog/iapme-autocontrol-20260620/en-ia-subventions-aides-digitalisation-pme-suisse-2026.webp"
+keepPriceWords: true
 ---
 
 # Grants and AI Digitalisation Support for Swiss SMEs: 2026 Guide
@@ -19,20 +20,20 @@ In Switzerland, SMEs that invest in artificial intelligence and digitalisation c
 
 Innosuisse co-finances research and development projects between SMEs and academic institutions (universities of applied sciences, EPFL, ETH, universities). For AI projects:
 
-- **Innovation projects**: up to CHF 250,000 coverage of research costs.
-- **Innovation cheques**: CHF 7,500 for a feasibility study.
+- **Innovation projects**: co-funding of research costs.
+- **Innovation cheques**: a grant for a feasibility study.
 - **Startup Booster**: for young AI companies.
 - Condition: partnership with a university of applied sciences, EPFL, ETH or a Swiss university.
 
 ### R&D Tax Credit (Art. 25a FDTA)
 
-Since 2020, SMEs carrying out R&D activities in Switzerland can deduct **150% of their R&D personnel costs** from their taxable income. For an internal AI project with CHF 100,000 in salary costs, the tax saving can reach **CHF 15,000 to CHF 25,000** depending on the canton.
+Since 2020, SMEs carrying out R&D activities in Switzerland may deduct **up to 150% of their R&D personnel costs** from their taxable income, depending on the canton. For an internal AI project, this can noticeably reduce the tax bill.
 
 ### Digital Transformation Fund (Cantons)
 
 Several cantons have created specific funds for SME digitalisation:
 
-- **Vaud**: «PME numériques» programme (support up to CHF 30,000).
+- **Vaud**: «PME numériques» programme (financial support).
 - **Geneva**: «Genève Numérique» (SME one-stop shop + targeted support).
 - **Zurich**: «Digitalisierungsbonus» (cantonal project 2024–2026).
 - **Fribourg**: «FRIBOURG DIGITAL» with guidance and financial support.
@@ -48,11 +49,11 @@ Since the framework agreement under negotiation, certain Swiss consortia can par
 
 ### EIC Accelerator (via EU partner)
 
-Swiss startups collaborating with EU partners can access this fund for breakthrough innovations. Funding up to €2.5M + equity.
+Swiss startups collaborating with EU partners can access this fund for breakthrough innovations. Funding combines grants and equity.
 
 ### EUREKA Eurostars
 
-Programme open to Swiss SMEs: co-financing of R&D projects with European partners. Average budget: €0.5 to €1.5M. Timeline: 12 to 18 months to obtain approval.
+Programme open to Swiss SMEs: co-financing of R&D projects with European partners. Timeline: 12 to 18 months to obtain approval.
 
 ## 3. Support from Chambers of Commerce and Professional Associations
 

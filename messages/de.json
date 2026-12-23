@@ -32,8 +32,8 @@
       "description": "KI-Schulungen für Schweizer KMU in Zürich, Bern, Basel & Genf. ChatGPT, Copilot, Claude und praxisnahe Begleitung. Konform Art. 4 AI Act."
     },
     "consulting": {
-      "title": "AI Beratung KMU Schweiz · KI-Strategie Zürich",
-      "description": "AI/KI-Beratung für KMU in Zürich und der Schweiz: Prozesse, CRM, Automatisierung, nDSG/AI-Act und klarer Fahrplan im kostenlosen Audit."
+      "title": "AI- & KI-Beratung für KMU in der Schweiz",
+      "description": "AI-Beratung für KMU in Zürich und der Schweiz: Abläufe prüfen, passende KI-Anwendung wählen, Datenschutz klären, umsetzen. 30 Minuten Erstgespräch kostenlos."
     },
     "faq": {
       "title": "FAQ – Häufig gestellte Fragen zu KI für KMU",
@@ -289,6 +289,11 @@
     "title": "Kontaktieren Sie uns",
     "subtitle": "Bereit für den nächsten Schritt? Sprechen wir über Ihr Projekt.",
     "form": {
+      "phone": "Telefon",
+      "phone_invalid": "Ungültiges Format — z. B.: +41 79 123 45 67",
+      "phone_required": "Telefonnummer erforderlich — z. B.: +41 79 123 45 67",
+      "website": "Website Ihres Unternehmens",
+      "website_placeholder": "https://ihr-unternehmen.ch",
       "name": "Vollständiger Name",
       "email": "E-Mail",
       "company": "Unternehmen",
@@ -619,8 +624,14 @@
     "case_study_quote": "ROI in weniger als 6 Wochen erreicht. Unsere Berater sind jetzt KI-Experten."
   },
   "consulting": {
-    "title": "KI-Beratung",
-    "subtitle": "Persönliche Begleitung für Ihre digitale Transformation",
+    "title": "KI-Beratung für KMU in der Schweiz",
+    "subtitle": "Von der ersten Analyse bis zur Umsetzung: persönliche Begleitung für KMU, die KI mit einem klaren Nutzen einsetzen möchten",
+    "seo_heading": "KI-Beratung für KMU in Zürich und der Schweiz",
+    "seo_intro": "Eine KI-Beratung (auch AI-Beratung) hilft Ihrem KMU, eine konkrete Aufgabe auszuwählen, bei der künstliche Intelligenz Zeit spart oder Fehler verringert, und diese Lösung sicher einzuführen. Welche Anwendung passt, hängt von Ihren Abläufen, den verfügbaren Daten und den Zielen Ihres Teams ab. Typische Beispiele sind das Beantworten wiederkehrender Kundenanfragen, das Vorbereiten von Offerten, das Zusammenfassen von Dokumenten, die Terminvereinbarung oder die Pflege des CRM. Sinnvoll ist ein Start mit einem einzigen Ablauf, der häufig vorkommt, klar beschrieben ist und sich vor und nach der Einführung messen lässt. Ebenso wichtig ist die Frage, was nicht automatisiert werden soll: Entscheide mit Folgen für Kunden oder Mitarbeitende gehören weiterhin in menschliche Hände. Die Beratung richtet sich an KMU in Zürich, in der übrigen Deutschschweiz sowie in der Romandie und im Tessin.",
+    "seo_process_heading": "Wie läuft die Beratung ab?",
+    "seo_process": "Im KI-Audit Express besprechen Sie Ihre Ausgangslage in einem Diagnosegespräch von einer Stunde. Danach erhalten Sie einen PDF-Bericht mit Empfehlungen und drei identifizierten Quick Wins. Die Begleitung geht weiter: Sie umfasst ein vollständiges Audit von zwei Stunden, einen persönlichen Aktionsplan, drei Umsetzungssitzungen von je einer Stunde, drei Monate E-Mail-Support und das Monitoring der Ergebnisse. Für komplexe Projekte und Teamschulungen vor Ort wird der Umfang individuell festgelegt. In jedem Fall gehört der Datenschutz von Anfang an dazu: Das Schweizer Datenschutzgesetz gilt auch für KI-Anwendungen. Klären Sie deshalb vor dem ersten Test, welche Personendaten verarbeitet werden, wo der Anbieter sie speichert, ob sie zum Training verwendet werden und wer die Ergebnisse kontrolliert.",
+    "seo_start_heading": "Wie können Sie starten?",
+    "seo_start": "Im kostenlosen Kennenlerngespräch von 30 Minuten besprechen Sie Ihr Projekt und klären, welche Form der Begleitung passt. Hilfreich ist, wenn Sie drei Dinge mitbringen: einen Ablauf, der Ihr Team viel Zeit kostet, die heute eingesetzten Programme und eine Schätzung, wie oft die Aufgabe pro Woche anfällt. Fertige Unterlagen oder technische Vorkenntnisse sind nicht nötig. Senden Sie vor dem Gespräch keine vertraulichen Kundendaten.",
     "audit": {
       "name": "KI-Audit Express",
       "price": "297 CHF",
@@ -723,7 +734,7 @@
       "email_placeholder": "hans@unternehmen.ch",
       "submit": "Abonnieren",
       "consent": "Mit Ihrer Anmeldung akzeptieren Sie unsere Datenschutzrichtlinie. Abmeldung jederzeit möglich.",
-      "success": "Willkommen! Überprüfen Sie Ihren Posteingang, um Ihre Anmeldung zu bestätigen."
+      "success": "Vielen Dank! Ihre Anmeldung ist bei uns eingegangen."
     },
     "count": "Werden Sie Teil unserer Community innovativer KMU",
     "banner_text": "Erhalten Sie unsere wöchentlichen KI-Tipps",

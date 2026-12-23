@@ -1,6 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
-import { getAlternates } from '@/lib/metadata';
+import { getAlternates, getPageTitle } from '@/lib/metadata';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTA from '@/components/CTA';
 
@@ -11,19 +11,19 @@ export async function generateMetadata({ params }: Props) {
 
   const titles: Record<string, string> = {
     fr: 'Conseil IA pour PME suisses : guide complet 2026 | IAPME Suisse',
-    de: 'KI-Beratung für KMU Schweiz: vollständiger Leitfaden 2026 | IAPME Suisse',
+    de: 'KI-Berater auswählen und beauftragen: Checkliste für KMU in Zürich und der Schweiz | IAPME Suisse',
     en: 'AI consulting for Swiss SMEs: complete guide 2026 | IAPME Suisse',
     it: 'Consulenza IA per PMI svizzere: guida completa 2026 | IAPME Suisse',
   };
   const descs: Record<string, string> = {
     fr: 'Trouvez le bon conseiller IA pour votre PME suisse : critères de sélection, différence agence vs consultant, spécificités Zurich/Bâle, conformité nLPD. Guide expert 2026.',
-    de: 'Den richtigen KI-Berater für Ihr KMU finden: Auswahlkriterien, Unterschied Agentur vs. Berater, Zürich/Basel-spezifische Infos, nDSG-Konformität. Expertenratgeber 2026.',
+    de: 'So wählen und beauftragen KMU in Zürich und der Deutschschweiz einen KI-Berater: acht Prüfpunkte, Ablauf eines Mandats, Vertragspunkte, Datenschutz (DSG) und Warnzeichen. Mit Quellen, Stand Dezember 2026.',
     en: 'Find the right AI consultant for your Swiss SME: selection criteria, agency vs. consultant differences, Zurich/Basel specifics, nFADP compliance. Expert guide 2026.',
     it: 'Trovare il giusto consulente IA per la vostra PMI svizzera: criteri di selezione, differenze agenzia vs consulente, specificità Zurigo/Basilea, conformità nLPD. Guida esperta 2026.',
   };
 
   return {
-    title: titles[locale] ?? titles.fr,
+    title: getPageTitle(titles[locale] ?? titles.fr),
     description: descs[locale] ?? descs.fr,
     alternates: getAlternates(locale, '/ki-beratung-kmu-schweiz'),
     openGraph: {
@@ -31,6 +31,14 @@ export async function generateMetadata({ params }: Props) {
       description: descs[locale] ?? descs.fr,
       type: 'article',
       locale,
+      images: [
+        {
+          url: 'https://iapmesuisse.ch/images/iapmesuisse-home-consultation-20260908.png',
+          width: 1200,
+          height: 630,
+          alt: 'IAPME Suisse – IA pour PME suisses',
+        },
+      ],
     },
   };
 }
@@ -139,103 +147,179 @@ const T = {
   },
   de: {
     breadcrumbLabel: 'KI-Beratung KMU Schweiz',
-    hero_title: 'KI-Beratung für KMU Schweiz',
-    hero_subtitle: 'Vollständiger Leitfaden 2026',
-    hero_desc: 'Wie findet man den richtigen KI-Berater für sein KMU in der Schweiz? Dieser Leitfaden deckt Auswahlkriterien, kantonale Besonderheiten, nDSG-Konformität und die Berechnung des echten ROI ab.',
+    hero_title: 'KI-Berater auswählen und beauftragen',
+    hero_subtitle: 'Checkliste für KMU in Zürich und der Schweiz',
+    hero_desc: 'Eine gute KI-Beratung für ein Schweizer KMU beginnt nicht mit einem Tool, sondern mit einem konkreten Prozess, einem verantwortlichen Menschen und einer messbaren Zielgrösse. Diese Seite konzentriert sich auf die Auswahl und Beauftragung: wie Sie in Zürich und der Deutschschweiz eine Beratung auswählen, wie ein seriöses Mandat abläuft, welche Pflichten das Datenschutzgesetz (DSG) schon heute stellt und welche öffentlichen Anlaufstellen Sie zusätzlich nutzen können. Quellenstand: 9. Dezember 2026.',
     cta_audit: 'Kostenloses 30-min-Audit anfragen',
     cta_consulting: 'Unsere Beratungsangebote ansehen',
-    s1_title: 'Was ist KI-Beratung für KMU?',
-    s1_p1: 'KI-Beratung für KMU bezeichnet die strategische und operative Begleitung eines Unternehmens bei der Einführung von künstlicher Intelligenz. Im Gegensatz zum Kauf einer SaaS-Software beginnt die KI-Beratung mit einer Diagnose: Welche Prozesse zuerst automatisieren, welche Tools passen zu Ihrer Branche, welche nDSG-Risiken sind zu identifizieren.',
-    s1_p2: 'In der Schweiz hat sich der Markt für KI-Beratung für KMU zwischen 2023 und 2026 verdoppelt (Digitalswitzerland, 2025). KMU, die einen spezialisierten Berater hinzugezogen haben, erzielen im Durchschnitt 3x häufiger einen positiven ROI innerhalb von 12 Monaten als Unternehmen, die Tools ohne Begleitung eingeführt haben.',
-    s2_title: 'Wie wählt man einen KI-Berater für sein Schweizer KMU?',
+    s1_title: 'Was leistet KI-Beratung für ein KMU – und was nicht?',
+    s1_p1: 'Kurz gesagt: KI-Beratung hilft einem KMU zu entscheiden, wo künstliche Intelligenz einen messbaren Nutzen bringt, wie sie sicher eingeführt wird und wann man besser darauf verzichtet. Sie umfasst typischerweise vier Leistungen: eine Bestandesaufnahme der Abläufe (wo gehen Zeit, Qualität oder Umsatz verloren?), die Auswahl geeigneter Werkzeuge oder Dienstleister, die Begleitung eines begrenzten Pilotprojekts und die Befähigung des Teams, damit die Lösung nach dem Mandat weiter funktioniert. Eine Beratung ist kein Softwarekauf: Ihr Ergebnis ist eine Entscheidung mit Begründung, nicht zwingend eine neue Lizenz. Ebenso wenig ersetzt sie die Verantwortung der Geschäftsleitung. Wenn eine KI-Antwort einen Kunden, einen Vertrag oder Personendaten betrifft, muss im Unternehmen klar sein, wer prüft, freigibt und im Zweifel eingreift.',
+    s1_p2: 'Der Bedarf ist real, aber unterschiedlich verteilt. In der KMU-Arbeitsmarktstudie der AXA gaben 2025 rund 34 Prozent von 300 befragten KMU aus der Deutsch- und Westschweiz an, KI bewusst in Arbeitsprozesse zu integrieren, 37 Prozent testeten sie, 29 Prozent nutzten sie nicht; 2026 lagen die Werte bei 35, 39 und 26 Prozent. Für den Kanton Zürich zeigt der KMU ZH Monitor 2026 der Zürcher Kantonalbank (Befragung der ZHAW, 1287 Unternehmen), dass fehlendes Know-how mit 40 Prozent als wichtigste Hürde genannt wird und kleinere Firmen KI deutlich zurückhaltender beurteilen als grössere. Genau hier setzt eine Beratung an: nicht beim Überzeugen, sondern beim Übersetzen eines allgemeinen Interesses in ein überprüfbares erstes Vorhaben. Es handelt sich um Selbstangaben aus Umfragen; sie zeigen Tendenzen, keine exakte Marktgrösse.',
+    s2_title: 'Wie wählt man einen KI-Berater für sein Schweizer KMU? Acht Prüfpunkte',
     s2_criteria: [
       {
-        title: '1. Nachweisbare Branchenerfahrung',
-        desc: 'Ein guter KI-Berater kennt Ihre Branche (Handel, Dienstleistungen, Handwerk, Gesundheit, Hotellerie). Fragen Sie nach Referenzen von Schweizer KMU in Ihrem Bereich und nach messbaren Ergebnissen: eingesparte Stunden, generierter Umsatz, reduzierte Fehlerquoten.',
+        title: '1. Der Berater fragt zuerst nach Ihren Abläufen, nicht nach Ihrem Budget für Tools',
+        desc: 'Ein seriöses Erstgespräch dreht sich um konkrete Situationen: Wie kommen Anfragen herein, wer beantwortet sie, wo entstehen Wartezeiten oder Fehler, welche Daten liegen wo? Wer im ersten Termin bereits ein fertiges Produkt präsentiert, verkauft eine Lösung auf der Suche nach einem Problem. Bitten Sie darum, dass der Berater Ihren Prozess in eigenen Worten zusammenfasst, bevor er etwas empfiehlt.',
       },
       {
-        title: '2. Beherrschung der nDSG-Konformität',
-        desc: 'Das Bundesgesetz über den Datenschutz (nDSG) stellt spezifische Anforderungen, sobald Ihr KMU personenbezogene Daten automatisiert. Ein seriöser Berater integriert die Konformität von Anfang an, nicht als kostenpflichtige Option.',
+        title: '2. Nachvollziehbare Referenzen aus vergleichbaren Betrieben',
+        desc: 'Fragen Sie nach zwei oder drei Projekten bei Unternehmen ähnlicher Grösse und Branche, idealerweise in der Schweiz. Wichtig sind nicht Logos, sondern Antworten auf drei Fragen: Was war die Ausgangslage, was wurde gemessen und was hat nicht funktioniert? Ein Berater, der kein gescheitertes oder abgebrochenes Vorhaben nennen kann, hat entweder wenig Erfahrung oder erzählt nur die halbe Geschichte. Wenn möglich, sprechen Sie direkt mit einer Referenzperson.',
       },
       {
-        title: '3. Mehrsprachigkeitsansatz Schweiz',
-        desc: 'Betrieb auf FR/DE/IT/EN ist keine Nebenbedingung — es ist ein zentrales technisches Kriterium. Ihr Berater sollte operative Lösungen in allen drei Sprachregionen der Schweiz eingeführt haben.',
+        title: '3. Datenschutz wird von Beginn an mitgedacht',
+        desc: 'Der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB) hält fest, dass das seit 1. September 2023 geltende Datenschutzgesetz direkt auf KI-gestützte Datenbearbeitungen anwendbar ist. Eine gute Beratung klärt deshalb früh: Welche Personendaten fliessen in welches System, wo werden sie bearbeitet, wer ist Auftragsbearbeiter, wie werden Betroffene informiert? Diese Fragen gehören in die Projektplanung und nicht in einen nachträglichen Anhang.',
       },
       {
-        title: '4. Transparenz bei den eingesetzten Tools',
-        desc: 'Misstrauen Sie Beratern, die systematisch dieselben Tools ohne Analyse empfehlen. Eine gute KI-Beratung evaluiert Make, n8n, ChatGPT, Vocalis, Bexio und andere gemäß Ihrem genauen Kontext.',
+        title: '4. Unabhängigkeit bei der Werkzeugwahl ist offengelegt',
+        desc: 'Viele Beratungen sind gleichzeitig Partner von Softwareanbietern. Das ist nicht verboten, muss aber transparent sein. Fragen Sie direkt, ob der Berater Provisionen, Partnerstatus oder eigene Produkte hat, und lassen Sie sich mindestens zwei Alternativen mit ihren Vor- und Nachteilen erklären, zum Beispiel eine Standardsoftware mit KI-Funktion, eine Automatisierungsplattform und eine individuelle Lösung.',
       },
       {
-        title: '5. Verpflichtung zu messbaren Ergebnissen',
-        desc: 'Seriöse KI-Beratung wird in KPI gemessen: eingesparte Zeit, reduzierte Fehler, zusätzlich qualifizierte Leads. Bestehen Sie auf einem Plan mit definierten Meilensteinen und Metriken vor der Unterzeichnung.',
+        title: '5. Messbare Ziele und ein klarer Abbruchpunkt',
+        desc: 'Vor dem Start sollten Ausgangswert, Zielwert und Messmethode schriftlich festgehalten sein: etwa die Bearbeitungszeit pro Offerte, die Antwortzeit auf Kundenanfragen oder die Fehlerquote bei der Belegerfassung. Ebenso wichtig ist ein vereinbarter Punkt, an dem man das Vorhaben stoppt, wenn das Ziel nicht erreicht wird. Ein Pilot ohne Abbruchkriterium wird erfahrungsgemäss selten beendet, auch wenn er keinen Nutzen bringt.',
+      },
+      {
+        title: '6. Mehrsprachigkeit und Schweizer Kontext',
+        desc: 'Wer Kundschaft in mehreren Landesteilen hat, braucht Lösungen, die mit Schweizerdeutsch in E-Mails, französischen Offerten oder italienischen Anfragen umgehen können. Lassen Sie sich zeigen, wie die vorgeschlagene Lösung mit Ihren echten Texten funktioniert, und achten Sie auf Schweizer Besonderheiten wie QR-Rechnung, Mehrwertsteuer, Sozialversicherungen oder kantonale Unterschiede.',
+      },
+      {
+        title: '7. Befähigung statt Abhängigkeit',
+        desc: 'Fragen Sie, was nach dem Mandat in Ihrem Unternehmen bleibt: dokumentierte Abläufe, geschulte Mitarbeitende, Zugriff auf alle Konten und Konfigurationen, eine Person, die einfache Anpassungen selbst vornehmen kann. Eine Lösung, die nur der Berater versteht, wird bei jeder Änderung teuer und bei einem Wechsel riskant. Bestehen Sie darauf, dass alle Konten auf Ihr Unternehmen laufen.',
+      },
+      {
+        title: '8. Klare Rollen, schriftlicher Auftrag',
+        desc: 'Ein guter Auftrag beschreibt Umfang, Lieferobjekte, Verantwortlichkeiten, Umgang mit Daten und vertraulichen Informationen, Eigentum an Konfigurationen und Texten sowie die Bedingungen für eine Verlängerung. Bei Personendaten gehört eine Vereinbarung zur Auftragsbearbeitung dazu. Je klarer diese Punkte vorab geregelt sind, desto weniger Diskussionen entstehen, wenn das Projekt eine unerwartete Wendung nimmt.',
       },
     ],
-    s3_title: 'KI-Beratung vs. KI-Agentur: Unterschied für Ihr KMU',
-    s3_p1: 'Auf dem Schweizer Markt koexistieren zwei Modelle: der unabhängige KI-Berater und die KI-Agentur. Sie decken unterschiedliche Bedürfnisse ab.',
+    s3_title: 'KI-Berater, KI-Agentur oder Softwareanbieter: Was passt zu Ihrem KMU?',
+    s3_p1: 'Auf dem Schweizer Markt treffen KMU auf drei Arten von Ansprechpartnern. Die Grenzen sind fliessend, aber die Unterscheidung hilft, Angebote richtig zu lesen. Die folgende Tabelle ist eine redaktionelle Einordnung, keine Rangliste; massgebend ist das konkrete Angebot. Viele Anbieter decken mehrere Rollen ab; entscheidend ist, dass im Angebot steht, welche Rolle sie in Ihrem Projekt übernehmen, wer welche Entscheidung trifft und was am Ende in Ihrem Besitz bleibt.',
     s3_comparison: [
-      { aspect: 'Typische KMU-Größe', consultant: 'KMU 5–50 Mitarbeitende', agence: 'KMU 20–200+ Mitarbeitende' },
-      { aspect: 'Interventionstiefe', consultant: 'Strategie + Deployment-Steuerung', agence: 'Strategie + Individualentwicklung' },
-      { aspect: 'Reaktionsfähigkeit', consultant: 'Hoch (ein Ansprechpartner)', agence: 'Variabel (mehrere Beteiligte)' },
-      { aspect: 'Relativer Aufwandfaktor', consultant: 'Zugänglicher', agence: 'Höher, schwerere Projekte' },
-      { aspect: 'nDSG-Konformität integriert', consultant: 'Je nach Profil', agence: 'In der Regel ja (dediziertes Team)' },
-      { aspect: 'Mehrsprachigkeit FR/DE/IT', consultant: 'Je nach Profil', agence: 'Oft nativ' },
+      { aspect: 'Typischer Schwerpunkt', consultant: 'Analyse, Auswahl, Steuerung eines Piloten, Schulung', agence: 'Umsetzung mehrerer Projekte, Entwicklung, Integration' },
+      { aspect: 'Geeignet, wenn …', consultant: 'Sie noch nicht wissen, wo KI sinnvoll ist', agence: 'Das Vorhaben klar ist und Umsetzungskapazität fehlt' },
+      { aspect: 'Ansprechpartner', consultant: 'Meist eine feste Person', agence: 'Projektteam mit mehreren Rollen' },
+      { aspect: 'Risiko', consultant: 'Empfehlungen bleiben ohne Umsetzung liegen', agence: 'Umfang wächst, Lösung wird komplex' },
+      { aspect: 'Unabhängigkeit bei Tools', consultant: 'Hoch, wenn keine Partnerschaften bestehen', agence: 'Oft auf bevorzugte Plattformen ausgerichtet' },
+      { aspect: 'Was Sie verlangen sollten', consultant: 'Schriftliche Entscheidungsgrundlage mit Varianten', agence: 'Abnahmekriterien, Dokumentation, Übergabe' },
     ],
-    s3_p2: 'Für ein KMU mit 10–40 Mitarbeitenden, das 3–5 Prozesse automatisieren und seine Teams schulen möchte, ist ein spezialisierter KI-Berater oft die optimale Wahl. Für ein vollständiges Kundenerfahrungs-Projekt mit IA, CRM und Datenanalyse bietet eine Agentur mehr Tiefe.',
-    s4_title: 'KI-Beratung in Zürich, Basel und der Deutschschweiz',
-    s4_zurich: 'Zürich konzentriert den Großteil des Schweizer Marktes für KI-Beratung für KMU. Die hohe Dichte an Fintech-, Healthtech- und Medtech-Startups erzeugt intensiven Wettbewerb — Zürcher KMU, die keine KI einführen, riskieren, an Wettbewerbsfähigkeit zu verlieren. Die nachfragestärksten Branchen in Zürich: Finanzdienstleistungen, Immobilien, Rechtsberatung, Zahnmedizin.',
-    s4_basel: 'Basel hat ein anderes Profil: Dominanz der Pharmaindustrie (Novartis, Roche), die einen Sogeffekt auf KMU-Zulieferer und -Dienstleister erzeugt. KI-Beratung in Basel konzentriert sich oft auf regulatorische Konformität (GxP, ISO, FDA) und die Automatisierung von Dokumentationsprozessen.',
-    s4_alemania: 'In der Deutschschweiz außerhalb von Zürich und Basel (St. Gallen, Luzern, Bern, Winterthur) bilden Handwerks- und Industrie-KMU den Großteil des Marktes. Die gefragtesten KI-Lösungen: Offertautomatisierung, Einsatzplanung vor Ort, mehrsprachige Kundenkommunikation.',
-    s5_title: 'nDSG-Konformität und KI-Beratung: praktische Pflichten',
-    s5_ndsg: 'Das nDSG ist seit September 2023 in Kraft und verpflichtet Schweizer KMU, die KI für die Verarbeitung personenbezogener Daten nutzen, vier Kernanforderungen zu erfüllen:',
+    s3_p2: 'Die dritte Gruppe sind Softwareanbieter, die KI-Funktionen in ihr Produkt einbauen, etwa in Buchhaltung, CRM oder Kundendienst. Für viele KMU ist das der einfachste Einstieg, weil Daten und Abläufe bereits im System liegen. Eine Beratung lohnt sich dann vor allem, um zu prüfen, ob die eingebauten Funktionen genügen, und um Datenschutz, Zugriffsrechte und Schulung zu klären. Als Faustregel gilt: Wer noch keine Prioritätenliste hat, beginnt mit einer Analyse; wer bereits weiss, welcher Prozess automatisiert werden soll, braucht vor allem saubere Umsetzung und Übergabe. Unabhängig vom Anbieter läuft ein seriöses Mandat meist in fünf Schritten ab. Erstens die Aufnahme: zwei bis vier Gespräche mit den Personen, die den Ablauf täglich ausführen, plus Beispiele echter Dokumente. Zweitens die Priorisierung: Jede Idee wird nach Nutzen, Aufwand, Datenrisiko und Abhängigkeit von anderen Systemen bewertet, und nur ein oder zwei Vorhaben kommen in den Pilot. Drittens der Pilot: eine begrenzte Gruppe, ein klarer Zeitraum, eine Messung vor und nach der Einführung und eine Person, die jedes Ergebnis prüft. Viertens die Entscheidung: Die Zahlen werden gemeinsam gelesen, inklusive der Fälle, in denen die KI falsch lag. Fünftens die Übergabe: Dokumentation, Schulung, Zugriffsrechte und ein Plan, wer die Lösung künftig betreut. Fehlt einer dieser Schritte im Angebot, lohnt sich eine Nachfrage.',
+    s4_title: 'KI-Beratung in Zürich, Basel und der übrigen Deutschschweiz',
+    s4_zurich: 'Im Kanton Zürich ist das Interesse an KI hoch, die Unsicherheit aber ebenso. Der KMU ZH Monitor 2026 nennt Kundenkontakt und Produktion als Bereiche, in denen Zürcher KMU den grössten Nutzen sehen, und Qualitätsverbesserung als Ziel von knapp der Hälfte der befragten Firmen. Neben privaten Beratungen gibt es öffentliche und halböffentliche Anlaufstellen: Die Zürcher Kantonalbank bietet Praxisseminare zu KI für KMU an, und mit der Innovation Sandbox für KI stellt der Kanton einen Rahmen bereit, in dem Unternehmen und Verwaltung rechtliche und technische Fragen an konkreten Vorhaben klären können. Für ein KMU in Zürich, Winterthur oder im Limmattal lohnt es sich, diese Angebote vor einem grösseren Beratungsmandat zu kennen. Typische Einstiegsprojekte sind die Vorqualifikation von Anfragen, die Erstellung von Offertentwürfen, die Auswertung von Kundenrückmeldungen und die Dokumentation interner Abläufe.',
+    s4_basel: 'In der Region Basel prägen Life Sciences und Logistik die Wirtschaft. Für Zulieferer und Dienstleister bedeutet das häufig hohe Anforderungen an Dokumentation, Nachvollziehbarkeit und Qualitätssicherung. KI-Projekte drehen sich hier oft um das Durchsuchen und Zusammenfassen von Dokumenten, das Prüfen von Formularen auf Vollständigkeit oder die Vorbereitung von Berichten, wobei die fachliche Freigabe beim Menschen bleibt. Eine Beratung sollte in diesem Umfeld genau klären, welche Kundenvorgaben gelten, welche Daten das Unternehmen verlassen dürfen und wie Ergebnisse nachvollziehbar abgelegt werden.',
+    s4_alemania: 'In Bern, Luzern, St. Gallen, Aargau oder der Ostschweiz dominieren Gewerbe-, Handwerks- und Industriebetriebe. Hier zählen pragmatische Anwendungen: Offerten und Rapporte schneller erstellen, Termine und Einsätze planen, Bestellungen und Lieferscheine abgleichen, wiederkehrende E-Mails vorbereiten. Viele dieser Betriebe haben keine IT-Abteilung; umso wichtiger sind einfache Bedienung, klare Zuständigkeiten und eine Lösung, die mit bestehender Branchensoftware zusammenarbeitet. Für Vorhaben mit Forschungscharakter, etwa die Entwicklung eines eigenen Prüfverfahrens mit einer Hochschule, kann der Innovationsscheck von Innosuisse eine Vorstudie mit bis zu 15 000 Franken unterstützen; er richtet sich an Unternehmen mit weniger als 250 Vollzeitstellen und setzt einen Schweizer Forschungspartner voraus.',
+    s5_title: 'Datenschutz und KI: Was Schweizer KMU heute schon beachten müssen',
+    s5_ndsg: 'Eine eigene KI-Verordnung gibt es in der Schweiz derzeit nicht. Der Bundesrat hat 2025 entschieden, die KI-Konvention des Europarats zu übernehmen und Anpassungen möglichst sektorbezogen vorzunehmen; die Vernehmlassung ist nach dem Zwischenstand vom Oktober 2026 für 2027 vorgesehen. Bis dahin gilt vor allem das Datenschutzgesetz, das laut EDÖB direkt auf KI-gestützte Bearbeitungen anwendbar ist. Für ein KMU ergeben sich daraus folgende praktische Punkte:',
     s5_tips: [
-      'Transparenz: Betroffene Personen informieren, wenn KI ihre Daten verarbeitet (E-Mails, Anrufe, Formulare)',
-      'Datensparsamkeit: Nur die für den erklärten Zweck zwingend erforderlichen Daten erheben und verarbeiten',
-      'Souveränes Hosting: Infomaniak, Exoscale oder Schweizer/EU-Rechenzentrum für alle Automatisierungs-Tools bevorzugen',
-      'Dokumentation: Aktuelles Verarbeitungsverzeichnis für KI-Aktivitäten führen (Pflicht bei >250 MA oder sensiblen Daten)',
+      'Transparenz: Zweck, Funktionsweise und Datenquellen einer KI-gestützten Bearbeitung offenlegen, zum Beispiel in der Datenschutzerklärung',
+      'Chatbots kennzeichnen: Personen haben laut EDÖB das Recht zu wissen, ob sie mit einer Maschine kommunizieren und ob ihre Eingaben zur Weiterentwicklung des Modells verwendet werden',
+      'Datensparsamkeit: nur die Daten in ein KI-System geben, die für den konkreten Zweck nötig sind, und keine sensiblen Daten in öffentliche Chat-Werkzeuge kopieren',
+      'Auftragsbearbeitung: mit Anbietern, die Personendaten für Sie bearbeiten, einen Vertrag abschliessen und prüfen, in welchem Land die Daten bearbeitet werden',
+      'Bekanntgabe ins Ausland: bei Anbietern ausserhalb der Schweiz klären, ob das Zielland einen angemessenen Schutz bietet oder geeignete Garantien bestehen',
+      'Menschliche Prüfung: automatisierte Entscheide mit rechtlicher Wirkung für Betroffene vermeiden oder eine Überprüfung durch einen Menschen ermöglichen',
+      'Interne Regeln: festhalten, welche KI-Werkzeuge erlaubt sind, wofür sie genutzt werden dürfen und wer bei Fragen zuständig ist',
     ],
-    s5_penalite: 'nDSG-Bußen für Verantwortliche sind möglich. Häufigste Verstöße in KMU: keine Information über KI-Chatbots, Hosting in den USA ohne angemessene Garantien, fehlendes Verarbeitungsverzeichnis.',
-    s6_title: 'ROI der KI-Beratung für Schweizer KMU: echte Benchmarks',
-    s6_desc: 'Ergebnisse aus KI-Beratungsmandaten bei Schweizer KMU zwischen 2024 und 2026:',
+    s5_penalite: 'Für Unternehmen mit Kundschaft in der EU kann zusätzlich die europäische KI-Verordnung relevant werden, etwa wenn ein KI-System in der EU angeboten wird oder dessen Ergebnisse dort verwendet werden. Ob und welche Pflichten gelten, hängt vom Einzelfall ab. Dieser Abschnitt ersetzt keine Rechtsberatung; bei sensiblen Daten oder grenzüberschreitenden Vorhaben sollte eine Fachperson beigezogen werden.',
+    s6_title: 'Zahlen, die bei der Entscheidung helfen',
+    s6_desc: 'Statt Erfolgsversprechen hier einige belegte Eckwerte aus öffentlichen Quellen. Sie zeigen den Rahmen, in dem ein Schweizer KMU heute entscheidet; den Nutzen für Ihr Unternehmen misst nur ein eigener, sauber definierter Pilot. Lesen Sie Umfragewerte mit der nötigen Vorsicht: Die AXA-Studie beruht auf 300 KMU aus der Deutsch- und Westschweiz, der KMU ZH Monitor auf Unternehmen aus dem Kanton Zürich, und beide erfassen Selbstauskünfte. Was ein Unternehmen als «KI-Einsatz» bezeichnet, reicht vom gelegentlichen Textentwurf bis zur automatisierten Bearbeitung von Kundenanfragen. Für Ihre Entscheidung sind deshalb drei eigene Werte wichtiger als jede Branchenzahl: wie oft der betroffene Ablauf vorkommt, wie lange er heute dauert und wie hoch der Schaden eines Fehlers wäre. Wer diese drei Werte kennt, kann mit jeder Beratung auf Augenhöhe sprechen und Angebote vergleichen.',
     s6_stats: [
-      { label: 'KMU mit positivem ROI in 12 Monaten', value: '73 %', detail: 'Mit Expertenbegleitung (vs. 24 % bei Selbst-Deployment)' },
-      { label: 'Ersparnis administrativer Zeit', value: '14 h/Monat', detail: 'Pro betroffene/r Mitarbeitende/r im Durchschnitt' },
-      { label: 'Reduzierung der Fehlerquote', value: '65–80 %', detail: 'Bei automatisierten Dokumentenprozessen' },
-      { label: 'Durchschnittliche Zeit bis zu ersten Ergebnissen', value: '21 Tage', detail: 'Erste messbare Gewinne nach Deployment' },
+      { label: 'KMU mit bewusster KI-Integration', value: '35 %', detail: 'AXA KMU-Arbeitsmarktstudie 2026; 39 % testen KI, 26 % nutzen sie nicht' },
+      { label: 'Zürcher KMU: fehlendes Know-how als Haupthürde', value: '40 %', detail: 'KMU ZH Monitor 2026 (ZKB/ZHAW), 1287 befragte Unternehmen' },
+      { label: 'Innosuisse-Innovationsscheck für eine Vorstudie', value: 'bis CHF 15 000', detail: 'Für Unternehmen unter 250 Vollzeitstellen mit Schweizer Forschungspartner' },
+      { label: 'Datenschutzgesetz direkt auf KI anwendbar', value: 'seit 1.9.2023', detail: 'Stellungnahme des EDÖB vom 9. November 2023' },
     ],
-    faq_title: 'Häufige Fragen — KI-Beratung für Schweizer KMU',
+    faq_title: 'Häufige Fragen zur KI-Beratung für Schweizer KMU',
     faqs: [
       {
-        q: 'Wie wird KI-Beratung für ein KMU in der Schweiz definiert?',
-        a: 'Der Umfang eines KI-Beratungsmandats hängt vom Projektumfang und dem Profil des Anbieters ab. Für eine genaue, auf Ihr KMU zugeschnittene Einschätzung bieten wir ein kostenloses 30-min?tiges Audit an, das Ihnen ermöglicht, das Potenzial und die echten Prioritäten zu bewerten.',
+        q: 'Was macht eine KI-Beratung für ein KMU konkret?',
+        a: 'Sie analysiert ausgewählte Abläufe, bewertet, wo KI einen messbaren Nutzen bringt, schlägt Werkzeuge oder Dienstleister vor, begleitet einen begrenzten Pilot und schult das Team. Ergebnis ist eine begründete Entscheidung: umsetzen, anpassen oder verzichten.',
+      },
+      {
+        q: 'Wie finde ich eine gute KI-Beratung in Zürich?',
+        a: 'Achten Sie auf Referenzen aus vergleichbaren Betrieben, offengelegte Partnerschaften, schriftliche Ziele mit Abbruchkriterium und einen klaren Umgang mit Personendaten. Prüfen Sie zusätzlich öffentliche Angebote wie die KI-Seminare der Zürcher Kantonalbank oder die Innovation Sandbox des Kantons.',
+      },
+      {
+        q: 'Wie lange dauert ein erstes KI-Projekt in einem KMU?',
+        a: 'Ein eng begrenzter Pilot für einen einzelnen Prozess, etwa die Vorbereitung von Antworten auf Standardanfragen, lässt sich oft in wenigen Wochen aufsetzen und testen. Länger dauern Vorhaben mit vielen Schnittstellen, sensiblen Daten oder Anpassungen an Branchensoftware.',
       },
       {
         q: 'Was unterscheidet einen KI-Berater von einem KI-Entwickler?',
-        a: 'Ein KI-Berater analysiert Ihre Prozesse, wählt die richtigen Tools aus und steuert das Deployment, ohne zwingend Code zu schreiben. Ein KI-Entwickler erstellt maßgeschneiderte Lösungen (ML-Modelle, APIs, Anwendungen). Für 80 % der KMU generiert ein Berater, der bestehende Lösungen orchestriert, mehr Wert.',
+        a: 'Ein Berater analysiert Abläufe, wählt Lösungen aus und steuert die Einführung. Ein Entwickler baut individuelle Software, Schnittstellen oder Modelle. Viele KMU kommen mit bestehender Software und guter Konfiguration aus; Eigenentwicklung lohnt sich vor allem, wenn ein Prozess ein echtes Alleinstellungsmerkmal ist.',
       },
       {
-        q: 'Ist KI-Beratung auch für KMU mit weniger als 10 Mitarbeitenden sinnvoll?',
-        a: 'Ja. KMU mit 2–10 Mitarbeitenden erzielen oft den höchsten ROI, weil jede eingesparte Stunde einen größeren Anteil der Gesamtkapazität darstellt. Typische Projekte: Rechnungsautomatisierung, E-Mail-Beantwortung, Terminvereinbarung — in 2–4 Wochen umsetzbar.',
+        q: 'Lohnt sich KI-Beratung auch für sehr kleine Unternehmen?',
+        a: 'Ja, wenn ein wiederkehrender Ablauf spürbar Zeit kostet und jemand im Betrieb die Lösung betreuen kann. Bei sehr kleinen Firmen ist ein schlanker Ansatz sinnvoll: ein Prozess, ein Werkzeug, eine verantwortliche Person, eine einfache Messung.',
       },
       {
-        q: 'Kann man mit einem KI-Berater für ein Deutschschweizer KMU remote zusammenarbeiten?',
-        a: 'Ja. IAPME Suisse arbeitet mit KMU in allen Sprachregionen. Unsere Berater sind zwei- oder dreisprachig (FR/DE/IT), und alle unsere Lösungen werden in den drei Regionen getestet. Die Mandate laufen überwiegend remote ab.',
+        q: 'Gilt das Datenschutzgesetz auch für ChatGPT und ähnliche Werkzeuge?',
+        a: 'Ja. Der EDÖB hält fest, dass das Datenschutzgesetz direkt auf KI-gestützte Datenbearbeitungen anwendbar ist. Sobald Personendaten von Kundschaft oder Mitarbeitenden eingegeben werden, gelten die Grundsätze wie Transparenz, Zweckbindung, Datensparsamkeit und Datensicherheit.',
       },
       {
-        q: 'Wie kann ich wissen, ob mein KMU bereit für ein KI-Projekt ist?',
-        a: 'Drei Schlüsselindikatoren: 1) Sie haben repetitive Aufgaben, die mehr als 5 h/Woche beanspruchen, 2) Sie haben ein CRM oder Verwaltungssystem (auch ein einfaches), 3) Sie sind bereit, 1–2 h/Woche über 3 Monate in das Projekt zu investieren. Ein kostenloses 30-Minuten-Audit identifiziert dann die prioritären Chancen.',
+        q: 'Gibt es in der Schweiz ein KI-Gesetz?',
+        a: 'Derzeit nicht. Der Bundesrat will die KI-Konvention des Europarats übernehmen und dafür gezielte Anpassungen vorschlagen; die Vernehmlassung ist für 2027 vorgesehen. Unternehmen mit EU-Bezug sollten zudem prüfen, ob die europäische KI-Verordnung für sie relevant ist.',
+      },
+      {
+        q: 'Gibt es Förderung für KI-Projekte von KMU?',
+        a: 'Für Vorhaben mit Forschungsanteil kann der Innovationsscheck von Innosuisse eine Vorstudie mit einem Schweizer Forschungspartner mit bis zu 15 000 Franken unterstützen. Die reine Einführung einer Standardsoftware ist in der Regel kein Forschungsprojekt. Prüfen Sie die aktuellen Bedingungen direkt bei Innosuisse.',
+      },
+      {
+        q: 'Welche Daten sollte ich vor einem Beratungsgespräch bereithalten?',
+        a: 'Hilfreich sind eine kurze Beschreibung der wichtigsten Abläufe, grobe Mengen (Anfragen pro Woche, Offerten pro Monat), die eingesetzte Software und Beispiele typischer Dokumente ohne vertrauliche Inhalte. Personendaten braucht es für ein Erstgespräch nicht.',
+      },
+      {
+        q: 'Woran erkenne ich ein unseriöses KI-Angebot?',
+        a: 'Warnzeichen sind garantierte Ergebnisse ohne Analyse, Prozentzahlen ohne Quelle, fehlende Angaben zur Datenbearbeitung, Konten, die auf den Anbieter statt auf Ihr Unternehmen laufen, und Druck, schnell einen langen Vertrag zu unterschreiben.',
+      },
+      {
+        q: 'Kann die Zusammenarbeit remote stattfinden?',
+        a: 'Ja, Analyse, Schulung und Begleitung lassen sich grösstenteils per Videokonferenz durchführen. Für die Aufnahme komplexer Abläufe oder Schulungen im Betrieb kann ein Termin vor Ort sinnvoll sein. IAPME Suisse arbeitet mit KMU in allen Sprachregionen.',
+      },
+      {
+        q: 'Wie kann ich prüfen, ob mein KMU bereit für ein KI-Projekt ist?',
+        a: 'Drei Fragen helfen: Gibt es einen wiederkehrenden Ablauf, der regelmässig Zeit kostet? Liegen die nötigen Informationen digital vor? Gibt es eine Person, die den Pilot begleitet und die Ergebnisse prüft? Wenn alle drei Antworten ja lauten, lohnt sich ein kurzes Audit.',
+      },
+      {
+        q: 'Welche Prozesse eignen sich in einem KMU am besten für einen ersten KI-Pilot?',
+        a: 'Gut geeignet sind Abläufe mit vielen ähnlichen Fällen, klaren Regeln und geringem Schaden bei einem Fehler: Vorsortieren eingehender E-Mails, Entwürfe für Standardantworten, Zusammenfassen von Gesprächsnotizen, Erfassen von Belegen oder Vorbereiten von Offerten aus Vorlagen. Weniger geeignet für den Einstieg sind Entscheide über Personen, Kredite oder Verträge, bei denen ein Fehler direkte Folgen für Betroffene hat.',
+      },
+      {
+        q: 'Wie misst man den Nutzen eines KI-Projekts sauber?',
+        a: 'Legen Sie vor dem Start eine Kennzahl fest, die heute schon messbar ist, zum Beispiel Minuten pro Offerte, Antwortzeit auf Anfragen oder Anteil korrekt erfasster Belege. Messen Sie diesen Wert einige Wochen vor und nach der Einführung mit derselben Methode, zählen Sie die Zeit für Prüfung und Korrektur mit und halten Sie fest, wie oft die KI falsch lag. Erst dieser Vergleich zeigt, ob sich ein Ausbau lohnt.',
+      },
+      {
+        q: 'Brauchen unsere Mitarbeitenden eine Schulung?',
+        a: 'Ja, und zwar früh. Laut KMU ZH Monitor 2026 ist fehlendes Know-how die meistgenannte Hürde. Sinnvoll ist eine kurze, praxisnahe Schulung mit den eigenen Abläufen: Was darf in welches Werkzeug eingegeben werden, wie prüft man Ergebnisse, wann eskaliert man an eine verantwortliche Person? Allgemeine Demonstrationen ohne Bezug zum eigenen Betrieb bringen erfahrungsgemäss wenig.',
+      },
+      {
+        q: 'Dürfen wir Kundendaten in ein KI-Werkzeug eingeben?',
+        a: 'Nur wenn der Zweck klar ist, die Betroffenen informiert sind, der Anbieter vertraglich als Auftragsbearbeiter gebunden ist und die Bekanntgabe ins Ausland zulässig ist. Viele Werkzeuge bieten Unternehmensversionen mit Zusicherungen zur Datenverwendung; kostenlose Konsumentenversionen sind für Kundendaten meist ungeeignet. Im Zweifel arbeiten Sie mit anonymisierten oder fiktiven Beispielen.',
+      },
+      {
+        q: 'Was passiert, wenn der Pilot keinen Nutzen zeigt?',
+        a: 'Dann ist das ein gültiges Ergebnis. Eine gute Beratung dokumentiert, warum der Ansatz nicht funktioniert hat, etwa wegen unvollständiger Daten, zu vieler Sonderfälle oder fehlender Akzeptanz im Team, und empfiehlt, ob ein anderer Prozess, ein anderes Werkzeug oder gar kein KI-Einsatz sinnvoller ist. Das spart Geld gegenüber einem Projekt, das ohne Messung weiterläuft.',
+      },
+      {
+        q: 'Welche Rolle spielt die Geschäftsleitung in einem KI-Projekt?',
+        a: 'Die Geschäftsleitung legt fest, welches Problem gelöst werden soll, welche Risiken akzeptabel sind und wer im Betrieb Verantwortung trägt. Sie muss nicht jedes Werkzeug kennen, sollte aber die Zielgrösse, die Regeln für Personendaten und den Abbruchpunkt selbst entscheiden. Erfahrungsgemäss scheitern Projekte seltener an der Technik als daran, dass niemand Zeit für Prüfung, Schulung und Anpassung der Abläufe erhält.',
+      },
+      {
+        q: 'Wie wählen wir zwischen mehreren Offerten für eine KI-Beratung?',
+        a: 'Vergleichen Sie die Offerten nicht nur nach Umfang, sondern nach vier Punkten: Wie genau wurde Ihr Ablauf verstanden? Welche Varianten werden geprüft? Wie wird der Erfolg gemessen? Was bleibt nach dem Mandat in Ihrem Besitz? Eine kurze, präzise Offerte mit klaren Lieferobjekten ist oft aussagekräftiger als ein langes Dokument mit allgemeinen Versprechen.',
+      },
+      {
+        q: 'Wie unterscheidet sich diese Seite vom Kantonsangebot für Zürich?',
+        a: 'Diese Seite ist eine Checkliste für die Auswahl und Beauftragung eines KI-Beraters. Den allgemeinen Leitfaden zur KI-Beratung finden Sie in unserem Blog. Unsere Seite zum Kanton Zürich fasst regionale Besonderheiten und Anlaufstellen zusammen. Für eine Einschätzung Ihres konkreten Falls können Sie ein kostenloses 30-minütiges Audit vereinbaren.',
       },
     ],
-    internal_links_title: 'Weiterführende Ressourcen — KI-Beratung & AI beratung KMU Schweiz',
+    internal_links_title: 'Weiterführende Ressourcen zur KI-Beratung für KMU',
     internal_links: [
-      { href: '/automatisation-ia-pme-suisse', label: 'KI-Automatisierung für Schweizer KMU: vollständiger Leitfaden 2026' },
+      { href: '/blog/ki-beratung-kmu-schweiz-leitfaden-2026', label: 'Vollständiger Leitfaden: KI-Beratung für KMU in der Schweiz' },
+      { href: '/automatisation-ia-pme-suisse', label: 'KI-Automatisierung für Schweizer KMU: Abläufe und Kontrolle' },
+      { href: '/cantons/zurich', label: 'KI für KMU im Kanton Zürich' },
+      { href: '/blog/ia-subventions-aides-digitalisation-pme-suisse-2026', label: 'KI-Förderung für Schweizer KMU: Orientierung 2026' },
       { href: '/formation-ia-pme', label: 'KI-Schulung für Führungskräfte und Mitarbeitende' },
-      { href: '/consulting', label: 'KI-Beratung für KMU — unsere Begleitungsangebote' },
-      { href: '/outils-ia', label: 'Die besten KI-Tools für Schweizer KMU' },
-      { href: '/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd', label: 'Kostenloses KI-Audit KMU Schweiz: nDSG-Checkliste' },
-      { href: '/blog/strategie-ia-pme-suisse-2026', label: 'KI-Strategie für Schweizer KMU: Leitfaden 2026' },
-      { href: '/blog/strategie-ia-pme-suisse-2026', label: 'KI-Strategie KMU Schweiz: Roadmap 2026' },
-      { href: '/cantons', label: 'KI nach Kanton: Genf, Waadt, Wallis, Zürich, Bern, Basel' },
-      { href: '/contact', label: 'Kostenloses KI-Audit (30 min) — Termin vereinbaren' },
+      { href: '/agence-ia-suisse', label: 'KI-Agentur Schweiz: Auswahl eines Umsetzungspartners' },
+      { href: '/consulting', label: 'Unsere Begleitungsangebote für KMU' },
+      { href: '/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd', label: 'KI-Audit für KMU: nDSG-Checkliste' },
+      { href: '/blog/strategie-ia-pme-suisse-2026', label: 'KI-Strategie für Schweizer KMU' },
+      { href: '/contact', label: 'Kostenloses KI-Audit (30 min) vereinbaren' },
     ],
   },
   en: {
@@ -445,6 +529,13 @@ const T = {
 export default async function KiBeratungPillarPage({ params }: Props) {
   const { locale } = await params;
   const tData = T[locale as keyof typeof T] ?? T.fr;
+  const labelsByLocale: Record<string, Record<'badge' | 'criterion' | 'consultant' | 'agency' | 'zurich' | 'basel' | 'rest', string>> = {
+    fr: { badge: 'Guide pilier 2026', criterion: 'Critère', consultant: 'Consultant IA', agency: 'Agence IA', zurich: 'Zurich', basel: 'Bâle', rest: 'Suisse alémanique — Saint-Gall, Lucerne, Berne' },
+    de: { badge: 'Leitfaden 2026', criterion: 'Kriterium', consultant: 'KI-Berater', agency: 'KI-Agentur', zurich: 'Zürich', basel: 'Basel', rest: 'Übrige Deutschschweiz — Bern, Luzern, St. Gallen' },
+    en: { badge: 'Pillar guide 2026', criterion: 'Criterion', consultant: 'AI consultant', agency: 'AI agency', zurich: 'Zurich', basel: 'Basel', rest: 'German-speaking Switzerland — St. Gallen, Lucerne, Bern' },
+    it: { badge: 'Guida pilastro 2026', criterion: 'Criterio', consultant: 'Consulente IA', agency: 'Agenzia IA', zurich: 'Zurigo', basel: 'Basilea', rest: 'Svizzera tedesca — San Gallo, Lucerna, Berna' },
+  };
+  const labels = labelsByLocale[locale] ?? labelsByLocale.fr;
   const t = await getTranslations({ locale, namespace: 'nav' });
   const tHome = await getTranslations({ locale, namespace: 'home' });
 
@@ -464,7 +555,7 @@ export default async function KiBeratungPillarPage({ params }: Props) {
       url: 'https://iapmesuisse.ch',
     },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: locale === 'de' ? '2026-12-09' : '2026-05-27',
     mainEntityOfPage: `https://iapmesuisse.ch/${locale}/ki-beratung-kmu-schweiz`,
     url: `https://iapmesuisse.ch/${locale}/ki-beratung-kmu-schweiz`,
   };
@@ -507,7 +598,7 @@ export default async function KiBeratungPillarPage({ params }: Props) {
       <section className="bg-white px-4 pb-12 pt-8 sm:px-6 sm:pb-16 sm:pt-12 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <div className="mb-3 inline-block rounded-full bg-red-50 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#FF0000]">
-            Guide pilier 2026
+            {labels.badge}
           </div>
           <h1 className="text-4xl font-extrabold tracking-tight text-[#1B2A4A] sm:text-5xl">
             {tData.hero_title}
@@ -566,9 +657,9 @@ export default async function KiBeratungPillarPage({ params }: Props) {
             <table className="w-full text-sm">
               <thead>
                 <tr className="border-b border-gray-200 bg-white text-left">
-                  <th className="px-4 py-3 font-semibold text-[#1B2A4A]">Critère</th>
-                  <th className="px-4 py-3 font-semibold text-[#FF0000]">Consultant IA</th>
-                  <th className="px-4 py-3 font-semibold text-[#1B2A4A]">Agence IA</th>
+                  <th className="px-4 py-3 font-semibold text-[#1B2A4A]">{labels.criterion}</th>
+                  <th className="px-4 py-3 font-semibold text-[#FF0000]">{labels.consultant}</th>
+                  <th className="px-4 py-3 font-semibold text-[#1B2A4A]">{labels.agency}</th>
                 </tr>
               </thead>
               <tbody>
@@ -592,15 +683,15 @@ export default async function KiBeratungPillarPage({ params }: Props) {
           <h2 className="text-2xl font-bold text-[#1B2A4A] sm:text-3xl">{tData.s4_title}</h2>
           <div className="mt-6 space-y-4">
             <div className="rounded-xl border border-gray-200 bg-gray-50 p-6">
-              <h3 className="text-base font-bold text-[#1B2A4A]">Zurich / Zürich</h3>
+              <h3 className="text-base font-bold text-[#1B2A4A]">{labels.zurich}</h3>
               <p className="mt-2 text-sm leading-relaxed text-gray-700">{tData.s4_zurich}</p>
             </div>
             <div className="rounded-xl border border-gray-200 bg-gray-50 p-6">
-              <h3 className="text-base font-bold text-[#1B2A4A]">Basel / Bâle</h3>
+              <h3 className="text-base font-bold text-[#1B2A4A]">{labels.basel}</h3>
               <p className="mt-2 text-sm leading-relaxed text-gray-700">{tData.s4_basel}</p>
             </div>
             <div className="rounded-xl border border-gray-200 bg-gray-50 p-6">
-              <h3 className="text-base font-bold text-[#1B2A4A]">Deutschschweiz — St. Gallen, Luzern, Bern</h3>
+              <h3 className="text-base font-bold text-[#1B2A4A]">{labels.rest}</h3>
               <p className="mt-2 text-sm leading-relaxed text-gray-700">{tData.s4_alemania}</p>
             </div>
           </div>

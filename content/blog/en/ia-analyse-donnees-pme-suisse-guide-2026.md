@@ -5,6 +5,7 @@ excerpt: "How a Swiss SME leverages AI to analyse its data: AI dashboards, forec
 author: "Laurent Duplat"
 slug: "ia-analyse-donnees-pme-suisse-guide-2026"
 image: "/images/blog/iapme-autocontrol-20260620/en-ia-analyse-donnees-pme-suisse-guide-2026.webp"
+keepPriceWords: true
 ---
 
 # AI and Data Analysis for Swiss SMEs: Turning Your Numbers into Decisions
@@ -37,7 +38,7 @@ Predictive models anticipate cash flows over 30, 60 and 90 days by integrating d
 
 ### AI Customer Segmentation
 
-AI automatically groups customers by purchase behaviour, frequency, average basket size and development potential. This enables hyper-targeted marketing campaigns with 3x less wasted budget. A Romand SME selling B2B supplies discovered through segmentation that one cluster of infrequent, high-basket buyers responded strongly to seasonal promotions — a pattern invisible in aggregate reporting that unlocked CHF 45,000 in additional annual revenue.
+AI automatically groups customers by purchase behaviour, frequency, average basket size and development potential. This enables hyper-targeted marketing campaigns with 3x less wasted budget. A Romand SME selling B2B supplies discovered through segmentation that one cluster of infrequent, high-basket buyers responded strongly to seasonal promotions — a pattern invisible in aggregate reporting that unlocked significant additional annual revenue.
 
 ### Accounting Anomaly Detection
 
@@ -49,17 +50,17 @@ Analysis of price elasticity by product and segment. AI recommends optimal price
 
 ## 3. AI BI Stack for Swiss SMEs (by Budget)
 
-### Minimal Budget (under CHF 100/month)
+### Minimal Budget
 
 - **Metabase** (self-hosted on Infomaniak) + Bexio connection via API.
 - **Microsoft Copilot in Excel** (included in Microsoft 365 Business).
 
-### Intermediate Budget (CHF 100 to 500/month)
+### Intermediate Budget
 
 - **Power BI Pro** + Bexio/Sage connector.
 - **Metabase Cloud** (EU) for a team of 5 to 20 users.
 
-### Advanced Budget (above CHF 500/month)
+### Advanced Budget
 
 - **Tableau Cloud** (EU) + Salesforce CRM.
 - **Azure Synapse** (EU tenant) for SMEs with large data volumes or multiple data sources requiring unified modelling.
@@ -85,15 +86,15 @@ Result: 3 customers were reactivated within 2 weeks of inactivity alerts firing 
 
 ### 1. A Basel Import-Export Intermediary (18 staff)
 
-This firm connected its ERP, Bexio, and a custom CRM to Power BI. The first dashboard built was customer profitability — and it revealed that 4 of their top 10 clients by revenue were generating negative net margin after factoring in credit risk, returns, and service time. After renegotiating two contracts and declining one renewal, the firm's net margin improved by 4.2 percentage points in the following fiscal year, equivalent to CHF 95,000 in additional profit on the same revenue base.
+This firm connected its ERP, Bexio, and a custom CRM to Power BI. The first dashboard built was customer profitability — and it revealed that 4 of their top 10 clients by revenue were generating negative net margin after factoring in credit risk, returns, and service time. After renegotiating two contracts and declining one renewal, the firm's net margin improved by 4.2 percentage points in the following fiscal year, a clear gain in profit on the same revenue base.
 
 ### 2. A Vaud Event Catering Company (12 staff)
 
-Seasonal revenue volatility made cash-flow planning extremely difficult — the business routinely relied on a credit line in January and March even in profitable years. After implementing a 90-day AI cash-flow forecast using historical invoice data from Bexio and confirmed bookings from their CRM, the owner identified two structural payment delay patterns that could be addressed with changed invoice terms. By shortening payment terms for B2B clients by 15 days on average, the company eliminated its need for the credit line entirely, saving approximately CHF 8,000 per year in interest and bank fees.
+Seasonal revenue volatility made cash-flow planning extremely difficult — the business routinely relied on a credit line in January and March even in profitable years. After implementing a 90-day AI cash-flow forecast using historical invoice data from Bexio and confirmed bookings from their CRM, the owner identified two structural payment delay patterns that could be addressed with changed invoice terms. By shortening payment terms for B2B clients by 15 days on average, the company eliminated its need for the credit line entirely, saving the interest and bank fees it had been paying.
 
 ### 3. A Zürich Specialty Retailer (3 stores, 22 staff)
 
-This retailer used AI price optimisation across 340 SKUs. The model identified 80 products where customers showed low price sensitivity — products where a 5 to 8% price increase would have negligible impact on volume. It also identified 45 products where existing discounts were not driving incremental volume. Implementing the model's recommendations across one category first, the retailer saw margin improvement of 5.1 percentage points on that category within 90 days, generating CHF 28,000 in additional gross profit without any change in marketing spend or store operations.
+This retailer used AI price optimisation across 340 SKUs. The model identified 80 products where customers showed low price sensitivity — products where a 5 to 8% price increase would have negligible impact on volume. It also identified 45 products where existing discounts were not driving incremental volume. Implementing the model's recommendations across one category first, the retailer saw margin improvement of 5.1 percentage points on that category within 90 days, raising gross profit without any change in marketing spend or store operations.
 
 ## Frequently Asked Questions
 

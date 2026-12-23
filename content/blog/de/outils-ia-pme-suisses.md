@@ -24,7 +24,7 @@ Wir bewerten AI Tools für Schweizer KMU nach fünf Kriterien:
 - **Integration ins Schweizer Ökosystem**: Passt das Tool zu CRM, Buchhaltung, Banken, E-Mail und Kalender?
 - **Einführungsaufwand**: Kann ein KMU-Team das Tool ohne übermässige Komplexität nutzen?
 
-Offizielle Grundlagen finden Sie auf [KMU.admin.ch zum revDSG](https://www.kmu.admin.ch/kmu/de/home/fakten-trends/digitalisierung/datenschutz/neues-datenschutzgesetz-rev-dsg.html) und zur [Digitalisierung von KMU](https://www.kmu.admin.ch/kmu/de/home/fakten-trends/digitalisierung.html).
+Offizielle Grundlagen finden Sie auf [KMU.admin.ch zum revDSG](https://www.kmu.admin.ch/de/neues-datenschutzgesetz-revdsg) und zur [Digitalisierung von KMU](https://www.kmu.admin.ch/de/unterstuetzung-bei-der-digitalisierung-der-kmu).
 
 ## Kategorie 1: Allgemeine KI-Assistenten
 
@@ -239,5 +239,5 @@ AI Tools für KMU entwickeln sich schnell. Schweizer Unternehmen gewinnen aber n
 
 ### Externe Ressourcen
 
-- [SECO-KMU-Portal: Digitalisierung](https://www.kmu.admin.ch/kmu/de/home/fakten-trends/digitalisierung.html)
+- [SECO-KMU-Portal: Digitalisierung](https://www.kmu.admin.ch/de/unterstuetzung-bei-der-digitalisierung-der-kmu)
 - [Innosuisse: Innovationsförderung für KMU](https://www.innosuisse.admin.ch/de/innovationsfoerderung-fuer-kmu)

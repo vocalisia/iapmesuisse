@@ -5,6 +5,7 @@ date: "2026-05-17"
 excerpt: "Comment utiliser ChatGPT dans votre PME suisse en 2026 : cas d'usage par métier, conformité nLPD, ChatGPT Team CHF, exemples Sion/Genève/Lausanne. Démarrage en 30 minutes."
 slug: "chatgpt-pme"
 image: "/images/blog/iapme-autocontrol-20260620/fr-chatgpt-pme.webp"
+keepPriceWords: true
 ---
 
 # Comment les PME suisses peuvent utiliser ChatGPT
@@ -51,9 +52,9 @@ Les statistiques de [bfs.admin.ch](https://www.bfs.admin.ch) confirment que la d
 
 Le marché des modèles de langage s'est diversifié. Pour une PME suisse, trois acteurs principaux se partagent les usages professionnels :
 
-- **ChatGPT (OpenAI)** : leader en notoriété, écosystème de plugins et GPTs personnalisés, intégrations natives Microsoft 365 (déployable en data residency suisse via Azure). Plan Team à environ 27 CHF par utilisateur et par mois, plan Enterprise sur devis. Voir les conditions actuelles sur [openai.com](https://openai.com).
-- **Claude (Anthropic)** : excellence en analyse de documents longs (jusqu'à 200 000 tokens, soit environ 500 pages), tonalité plus prudente et nuancée, meilleur respect des consignes complexes. Plan Pro à environ 20 USD par utilisateur et par mois. Particulièrement apprécié des fiduciaires et juristes pour l'analyse contractuelle. Détails sur [anthropic.com](https://www.anthropic.com).
-- **Mistral (France/UE)** : option européenne souveraine, hébergement possible chez Scaleway en France, conformité RGPD et nLPD facilitée. Performance comparable sur le français, nettement supérieure à ChatGPT 3.5 sur les langues européennes. Tarification à l'API souvent plus compétitive en CHF.
+- **ChatGPT (OpenAI)** : leader en notoriété, écosystème de plugins et GPTs personnalisés, intégrations natives Microsoft 365 (déployable en data residency suisse via Azure). Formules Team (par utilisateur) et Enterprise. Voir les conditions actuelles sur [openai.com](https://openai.com).
+- **Claude (Anthropic)** : excellence en analyse de documents longs (jusqu'à 200 000 tokens, soit environ 500 pages), tonalité plus prudente et nuancée, meilleur respect des consignes complexes. Formule Pro par utilisateur. Particulièrement apprécié des fiduciaires et juristes pour l'analyse contractuelle. Détails sur [anthropic.com](https://www.anthropic.com).
+- **Mistral (France/UE)** : option européenne souveraine, hébergement possible chez Scaleway en France, conformité RGPD et nLPD facilitée. Performance comparable sur le français, nettement supérieure à ChatGPT 3.5 sur les langues européennes. Tarification à l'API souvent plus compétitive.
 
 Pour les PME romandes manipulant exclusivement des données non sensibles, ChatGPT version gratuite suffit dans 70 % des cas. Pour les usages internes structurés, l'abonnement Team de ChatGPT ou Claude Pro offre un meilleur ratio fonctionnalités/prix, avec garantie de non-utilisation des données pour l'entraînement.
 
@@ -68,16 +69,16 @@ Une force de ChatGPT réside dans ses capacités d'intégration avec les outils 
 
 Pour structurer ces intégrations sans investir dans du développement sur-mesure, un [audit IA personnalisé](/fr/consulting) permet d'identifier les points de friction où l'IA générera le plus de valeur immédiate.
 
-## Coûts réels en CHF et calcul du ROI
+## Coûts et calcul du ROI
 
 Les responsables financiers de PME demandent souvent un budget annuel réaliste. Voici un ordre de grandeur observé en 2026 :
 
-- **Usage individuel basique** : 0 CHF (version gratuite ChatGPT) à 22 CHF/mois (Plus). Suffisant pour un dirigeant ou un assistant.
-- **Équipe de 5 à 20 personnes** : entre 1 500 et 7 000 CHF/an avec ChatGPT Team ou Claude Pro. Couvre rédaction, traduction, analyse documentaire.
-- **Déploiement structuré avec API** : 200 à 2 000 CHF/mois selon le volume de tokens consommés. Modèle GPT-4o à environ 2,50 CHF par million de tokens en entrée.
+- **Usage individuel basique** : version gratuite de ChatGPT ou formule Plus. Suffisant pour un dirigeant ou un assistant.
+- **Équipe de 5 à 20 personnes** : abonnement ChatGPT Team ou Claude Pro, proportionnel au nombre d'utilisateurs. Couvre rédaction, traduction, analyse documentaire.
+- **Déploiement structuré avec API** : facturation selon le volume de tokens consommés.
 - **Solution sur Azure OpenAI Suisse** : surcoût d'environ 15 à 25 % par rapport à OpenAI direct, mais souveraineté des données garantie.
 
-Le ROI typique observé chez les PME romandes accompagnées : 3 à 8 heures gagnées par collaborateur et par semaine, soit l'équivalent de 4 000 à 12 000 CHF par poste et par an au coût employeur moyen suisse. Le seuil de rentabilité est généralement atteint en moins de trois mois.
+Le ROI typique observé chez les PME romandes accompagnées : 3 à 8 heures gagnées par collaborateur et par semaine. Le seuil de rentabilité est généralement atteint en moins de trois mois.
 
 ## nLPD, secret professionnel et bonnes pratiques
 

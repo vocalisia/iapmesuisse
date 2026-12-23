@@ -5,6 +5,8 @@ import ServiceCard from '@/components/ServiceCard';
 import CTA from '@/components/CTA';
 import Image from 'next/image';
 import { buildHomeFaqSchema } from '@/lib/structured-data';
+import LocalGuide from '@/components/LocalGuide';
+import { getLocalGuide } from '@/lib/local-guides';
 
 export async function generateMetadata({
   params,
@@ -236,6 +238,8 @@ export default async function HomePage({
           </div>
         </section>
       )}
+
+      {getLocalGuide(`${locale}/home`) && <LocalGuide guide={getLocalGuide(`${locale}/home`)!} />}
 
       {/* Final CTA */}
       <CTA

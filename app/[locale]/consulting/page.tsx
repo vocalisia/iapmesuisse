@@ -1,20 +1,35 @@
+import type { ResolvingMetadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import { getAlternates } from '@/lib/metadata';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTA from '@/components/CTA';
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}) {
+export async function generateMetadata(
+  { params }: { params: Promise<{ locale: string }> },
+  parent: ResolvingMetadata
+) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'metadata.consulting' });
+  const inherited = await parent;
+  const title = t('title');
+  const description = t('description');
+  const alternates = getAlternates(locale, '/consulting');
   return {
-    title: t('title'),
-    description: t('description'),
-    alternates: getAlternates(locale, '/consulting'),
+    title,
+    description,
+    alternates,
+    openGraph: {
+      ...inherited.openGraph,
+      title,
+      description,
+      url: alternates.canonical,
+    },
+    twitter: {
+      ...inherited.twitter,
+      title,
+      description,
+    },
   };
 }
 
@@ -177,6 +192,25 @@ export default async function ConsultingPage({
           })}
         </div>
       </section>
+
+      {locale === 'de' && (
+        <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-4xl space-y-6 text-gray-700">
+            <div>
+              <h2 className="text-3xl font-bold text-[#1B2A4A]">{t('seo_heading')}</h2>
+              <p className="mt-4 leading-relaxed">{t('seo_intro')}</p>
+            </div>
+            <div>
+              <h3 className="text-xl font-semibold text-[#1B2A4A]">{t('seo_process_heading')}</h3>
+              <p className="mt-2 leading-relaxed">{t('seo_process')}</p>
+            </div>
+            <div>
+              <h3 className="text-xl font-semibold text-[#1B2A4A]">{t('seo_start_heading')}</h3>
+              <p className="mt-2 leading-relaxed">{t('seo_start')}</p>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Calendly Booking Section */}
       <section className="bg-gray-50 px-4 py-16 sm:px-6 sm:py-20 lg:px-8">

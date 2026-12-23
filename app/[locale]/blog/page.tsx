@@ -79,8 +79,8 @@ export default async function BlogPage({
         item: {
           '@type': 'BlogPosting',
           '@id': `${baseUrl}/${locale}/blog/${post.slug}#article`,
-          headline: sanitizePublicText(post.title, locale),
-          description: sanitizePublicText(post.excerpt, locale),
+          headline: post.title,
+          description: post.excerpt,
           datePublished: post.date,
           author: { '@id': `${baseUrl}/#founder` },
           publisher: { '@id': `${baseUrl}/#organization` },

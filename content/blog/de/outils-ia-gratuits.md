@@ -8,6 +8,7 @@ author: "Laurent Duplat"
 lang: "de"
 category: "KI-Tools"
 tags: ["Kostenlose KI-Tools", "KMU Schweiz", "Digitalisierung", "Produktivität", "KI-Einstieg"]
+keepPriceWords: true
 ---
 
 # 5 kostenlose KI-Tools für kleine Unternehmen
@@ -30,7 +31,7 @@ Canva bietet einen kostenlosen Plan mit integrierten KI-Funktionen: Bildgenerier
 
 **Ideal für**: visuelles Marketing, Social Media, Verkaufsunterlagen.
 
-**Praxisbeispiel**: Ein Zürcher Gastronomiebetrieb mit zwei Standorten nutzt Canva, um wöchentlich Speisekarten, Instagram-Posts und Veranstaltungsankündigungen selbst zu gestalten. Früher kostete jeder Auftrag an eine externe Agentur zwischen CHF 200 und CHF 500 — heute entstehen die Materialien intern in 30 Minuten.
+**Praxisbeispiel**: Ein Zürcher Gastronomiebetrieb mit zwei Standorten nutzt Canva, um wöchentlich Speisekarten, Instagram-Posts und Veranstaltungsankündigungen selbst zu gestalten. Früher ging jeder Auftrag an eine externe Agentur — heute entstehen die Materialien intern in 30 Minuten.
 
 ## 3. Notion AI — Organisation und Projektmanagement
 

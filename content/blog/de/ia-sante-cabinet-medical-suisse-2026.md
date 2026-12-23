@@ -5,6 +5,7 @@ excerpt: "Künstliche Intelligenz in Schweizer Arztpraxen: KI-Terminbuchung, Pat
 author: "Laurent Duplat"
 slug: "ia-sante-cabinet-medical-suisse-2026"
 image: "/images/blog/iapme-autocontrol-20260620/de-ia-sante-cabinet-medical-suisse-2026.webp"
+keepPriceWords: true
 ---
 
 # KI für Schweizer Arztpraxen: Praxisleitfaden 2026
@@ -65,10 +66,10 @@ Die medizinische Verantwortung bleibt vollständig beim Arzt. KI kann nur **assi
 
 ## 4. ROI für eine Praxis mit 2 Ärzten
 
-- KI-Telefonempfang: -8 Std./Woche Assistentin × CHF 35/Std. × 50 Wochen = **CHF 14 000/Jahr**.
-- Reduktion No-Shows (-9 %) × 20 Konsultationen/Woche × CHF 100/Konsultation × 50 Wochen = **+CHF 9 000/Jahr**.
-- Automatisierte Erneuerungen: -2 Std./Woche Arzt × CHF 200/Std. × 50 Wochen = **+CHF 20 000/Jahr freigesetzte ärztliche Zeit**.
-- **Gesamter ROI: +CHF 43 000/Jahr**.
+- KI-Telefonempfang: -8 Std./Woche Assistentin, **rund 400 Stunden pro Jahr**.
+- Reduktion No-Shows (-9 %) bei 20 Konsultationen/Woche: **rund 90 zusätzlich wahrgenommene Termine pro Jahr**.
+- Automatisierte Erneuerungen: -2 Std./Woche Arzt, **rund 100 Stunden freigesetzte ärztliche Zeit pro Jahr**.
+- **Gesamter ROI: rund 500 Stunden und 90 Termine pro Jahr**.
 
 ---
 

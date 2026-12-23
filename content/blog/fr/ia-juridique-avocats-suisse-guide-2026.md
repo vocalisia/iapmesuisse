@@ -5,6 +5,7 @@ excerpt: "IA dans les études d'avocats suisses : recherche juridique automatis�
 author: "Laurent Duplat"
 slug: "ia-juridique-avocats-suisse-guide-2026"
 image: "/images/blog/iapme-autocontrol-20260620/fr-ia-juridique-avocats-suisse-guide-2026.webp"
+keepPriceWords: true
 ---
 
 # IA pour les avocats et études juridiques suisses : guide 2026
@@ -64,8 +65,8 @@ Pour les études avec clients institutionnels sensibles : **n8n self-hosted Info
 - Recherche juridique (-5h/dossier × 200 dossiers/an) : **-1000h/an**.
 - Rédaction contrats (-4h/contrat × 80 contrats/an) : **-320h/an**.
 - Due diligence (2 opérations/an, -10 jours travaillés) : **-80h/an**.
-- Valorisation horaire moyenne collaborateur : CHF 180 à CHF 250/h.
-- **ROI total : CHF 250 000 à CHF 350 000/an de temps libéré** — facturable ou consacré au développement.
+- Valorisation du temps gagné : multipliez ces heures par le taux horaire de votre étude.
+- **ROI total : environ 1 400 heures libérées par an** — facturables ou consacrées au développement.
 
 ---
 

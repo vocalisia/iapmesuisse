@@ -1,8 +1,11 @@
 import type { MetadataRoute } from 'next';
+import { automationLocaleRevisionDate } from '@/lib/automation-locales/revision';
 import { getBlogPosts } from '@/lib/markdown';
+import { getEditorialRefreshDate } from '@/lib/editorial-refreshes';
 import { CANTONS } from '@/lib/cantons';
 import { VILLES } from '@/lib/villes';
 import { isPublicPricingSlug } from '@/lib/structured-data';
+import { isNoindexArticle } from '@/lib/news-noindex';
 
 const locales = ['fr', 'de', 'en', 'it'];
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://iapmesuisse.ch';
@@ -10,6 +13,21 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://iapmesuisse.ch';
 // A moving timestamp makes every URL look newly updated on each deployment and obscures
 // the crawl signal for genuinely changed pages.
 const siteStructureLastModified = new Date('2026-09-13T00:00:00.000Z');
+// Real content-change dates for non-blog pages, keyed by `locale + path`.
+// Only pages whose content actually changed are listed; everything else keeps the structure date.
+const pageRefreshDates: Readonly<Record<string, string>> = {
+  'de/ki-beratung-kmu-schweiz': '2026-12-09',
+  'en/agence-ia-suisse': '2026-12-09',
+  'de/cantons/zurich': '2026-12-10',
+  'de/services/marketing-ia': '2026-12-10',
+  'fr': '2026-12-10',
+};
+
+function getPageLastModified(locale: string, path: string): Date {
+  const refreshed = pageRefreshDates[`${locale}${path}`];
+  return refreshed ? new Date(`${refreshed}T00:00:00.000Z`) : siteStructureLastModified;
+}
+
 type ChangeFrequency = NonNullable<MetadataRoute.Sitemap[number]['changeFrequency']>;
 
 const excludedBlogSlugsByLocale: Record<string, Set<string>> = {
@@ -66,6 +84,8 @@ const gscOpportunityBlogSlugs = new Set([
   'ki-workshop-schulung-unternehmen-schweiz-2026',
   'consulente-ia-lugano-ticino-guida-2026',
   'consulenza-ia-pmi-svizzera-guida-2026',
+  'financer-projet-ia-pme-suisse-aides-guide-pilier-2026',
+  'ki-weiterbildung-kmu-fuehrungskraefte-leitfaden-2026',
 ]);
 
 function getPageChangeFrequency(page: string): ChangeFrequency {
@@ -135,7 +155,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const locale of locales) {
       entries.push({
         url: `${baseUrl}/${locale}${page}`,
-        lastModified: siteStructureLastModified,
+        lastModified: page === '/automatisation-ia-pme-suisse' ? new Date(automationLocaleRevisionDate+'T00:00:00.000Z') : getPageLastModified(locale, page),
         changeFrequency: getPageChangeFrequency(page),
         priority: getPagePriority(page),
         alternates: {
@@ -164,7 +184,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const isGscCantonOpportunity = canton.slug === 'zurich' && locale === 'de';
       entries.push({
         url: `${baseUrl}/${locale}/cantons/${canton.slug}`,
-        lastModified: siteStructureLastModified,
+        lastModified: getPageLastModified(locale, `/cantons/${canton.slug}`),
         changeFrequency: isGscCantonOpportunity ? 'weekly' : 'monthly',
         priority: isGscCantonOpportunity ? 0.82 : 0.7,
         alternates: {
@@ -197,9 +217,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const post of getBlogPosts(locale)) {
       const slug = post.slug;
       if (!localeSlugs[locale].has(slug)) continue;
+      if (isNoindexArticle(locale, slug)) continue;
       // Only declare hreflang alternates for locales where the article actually exists.
-      const availableLanguages = locales.filter((l) => localeSlugs[l].has(slug));
-      const articleLastModified = post.date ? new Date(post.date) : siteStructureLastModified;
+      const availableLanguages = locales.filter((l) => localeSlugs[l].has(slug) && !isNoindexArticle(l, slug));
+      const modifiedDate = getEditorialRefreshDate(locale, slug) ?? post.date;
+      const articleLastModified = modifiedDate ? new Date(modifiedDate) : siteStructureLastModified;
       entries.push({
         url: `${baseUrl}/${locale}/blog/${slug}`,
         lastModified: Number.isNaN(articleLastModified.getTime())

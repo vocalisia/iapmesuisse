@@ -5,6 +5,9 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import CTA from '@/components/CTA';
 import Image from 'next/image';
 
+import { automationContent as T, automationUi as UI } from '@/lib/automation-locales';
+import { automationLocaleRevisionDate } from '@/lib/automation-locales/revision';
+
 type Props = { params: Promise<{ locale: string }> };
 
 export async function generateMetadata({ params }: Props) {
@@ -24,7 +27,7 @@ export async function generateMetadata({ params }: Props) {
   };
 
   return {
-    title: titles[locale] ?? titles.fr,
+    title: { absolute: titles[locale] ?? titles.fr },
     description: descs[locale] ?? descs.fr,
     alternates: getAlternates(locale, '/automatisation-ia-pme-suisse'),
     openGraph: {
@@ -32,178 +35,17 @@ export async function generateMetadata({ params }: Props) {
       description: descs[locale] ?? descs.fr,
       type: 'article',
       locale,
+      images: [
+        {
+          url: 'https://iapmesuisse.ch/images/iapmesuisse-home-consultation-20260908.png',
+          width: 1200,
+          height: 630,
+          alt: 'IAPME Suisse – IA pour PME suisses',
+        },
+      ],
     },
   };
 }
-
-const T = {
-  fr: {
-    breadcrumbLabel: 'Automatisation IA PME',
-    hero_title: 'Automatisation IA pour PME suisses',
-    hero_subtitle: 'Des agents utiles, contrôlés et mesurables',
-    hero_desc: 'Transformez les demandes, messages et documents qui s\'accumulent en processus suivis. Cette page présente les agents IA que nous pouvons déployer pour une PME suisse, avec une validation humaine et un cadre nLPD dès le départ.',
-    cta_audit: 'Demander un audit gratuit',
-    cta_consulting: 'Voir nos offres de conseil',
-    s1_title: "Qu'est-ce que l'automatisation IA pour une PME suisse ?",
-    s1_p1: "L'automatisation IA combine un processus clair, des outils connectés et un contrôle humain. Elle sert à préparer une réponse, classer une demande, relancer un prospect, extraire une information d'un document ou signaler une action à traiter. Elle ne remplace pas le jugement de la direction ni la relation client lorsqu'une décision engage l'entreprise.",
-    s1_p2: "Pour une PME, le bon point de départ n'est pas un agent qui fait tout : c'est un flux concret, un responsable identifié, une règle d'escalade et un indicateur de résultat. Les études suisses soulignent que l'automatisation et l'efficacité sont les bénéfices les plus recherchés, alors que la sécurité des données et la traçabilité restent des priorités.",
-    s2_title: 'Les outils d\'automatisation IA adaptés aux PME suisses',
-    s2_tools: [
-      { name: 'Make (ex-Integromat)', use: 'Orchestration de workflows multi-étapes', deployment: 'SaaS européen possible', star: false },
-      { name: 'n8n (auto-hébergé)', use: 'Workflows connectés et contrôle de l\'hébergement', deployment: 'Auto-hébergeable', star: false },
-      { name: 'ChatGPT / Claude', use: 'Rédaction, analyse, réponse client, synthèse', deployment: 'Politique données requise', star: false },
-      { name: 'Bexio + IA', use: 'Comptabilité automatisée, facturation, rappels', deployment: 'Écosystème suisse', star: false },
-      { name: 'HubSpot CRM', use: 'Qualification de leads, nurturing automatisé', deployment: 'Connecteurs CRM', star: false },
-      { name: 'Vocalis', use: 'Accueil téléphonique et qualification des demandes', deployment: 'Routage multilingue', star: false },
-    ],
-    s2_star: 'À évaluer selon les données, les accès et le processus concerné',
-    s3_title: 'Mesurer un agent IA avant de l\'étendre',
-    s3_desc: 'Nous définissons une ligne de départ puis mesurons le flux réel. Aucun gain n\'est promis avant d\'avoir observé vos volumes, vos outils et vos règles métier.',
-    s3_stats: [
-      { label: 'Délai de première réponse', value: 'Réactivité', detail: 'Temps entre la demande et la prise en charge' },
-      { label: 'Demandes qualifiées', value: 'Qualité', detail: 'Informations complètes avant transmission à l\'équipe' },
-      { label: 'Relances utiles', value: 'Suivi', detail: 'Prospects relancés selon une règle et un consentement définis' },
-      { label: 'Escalades humaines', value: 'Contrôle', detail: 'Cas sensibles remis à la bonne personne au bon moment' },
-    ],
-    s3_calc_title: 'Le cadrage qui rend le résultat vérifiable',
-    s3_calc_desc: 'Chaque pilote commence avec un périmètre, une ligne de départ et des critères d\'arrêt explicites.',
-    s4_title: 'Spécificités suisses : nLPD, multilinguisme et hébergement local',
-    s4_nlpd_title: 'Conformité nLPD (loi fédérale sur la protection des données)',
-    s4_nlpd: "La nLPD encadre le traitement de données personnelles en Suisse. Un projet d'automatisation doit notamment définir sa finalité, limiter les données et les accès, documenter les traitements, protéger les informations et informer les personnes de manière appropriée. Les exigences précises dépendent du processus et du niveau de risque.",
-    s4_nlpd_tips: [
-      "Cartographier les données, les sous-traitants, les accès et les destinations avant le déploiement",
-      'Définir une base de connaissance approuvée et une règle d\'escalade humaine pour chaque agent',
-      'Appliquer la minimisation des données et la conservation limitée au besoin métier',
-      'Faire évaluer les traitements à risque élevé avec la personne compétente en protection des données',
-    ],
-    s4_multi_title: 'Multilinguisme : l\'avantage suisse',
-    s4_multi: "Une PME suisse peut devoir interagir en français, allemand, italien et anglais selon sa clientèle. Les langues, les contenus de référence et les règles de transfert doivent être testés sur vos cas réels avant mise en production.",
-    s5_title: 'Les 5 agents IA que votre PME peut déployer en priorité',
-    s5_cases: [
-      {
-        sector: 'Agent de qualification et de relance',
-        icon: '①',
-        uses: ['Lit les demandes entrantes, extrait les besoins et les transmet dans votre CRM', 'Demande les informations manquantes avec un scénario validé', 'Relance seulement les contacts autorisés et signale les priorités à un commercial'],
-        roi: 'À suivre : délai de réponse, complétude des demandes et rendez-vous obtenus',
-      },
-      {
-        sector: 'Assistant WhatsApp commercial',
-        icon: '②',
-        uses: ['Répond aux questions récurrentes à partir de contenus approuvés', 'Recueille le contexte avant de proposer un créneau ou un rappel', 'Bascule vers une personne quand une demande est sensible, complexe ou hors périmètre'],
-        roi: 'À suivre : délai de réponse, conversations prises en charge et qualité des transferts',
-      },
-      {
-        sector: 'Agent de prise de rendez-vous',
-        icon: '③',
-        uses: ['Propose des créneaux selon les disponibilités réellement partagées', 'Confirme, rappelle et prépare le motif du rendez-vous', 'Ne prend aucune décision commerciale, médicale, financière ou assurantielle à votre place'],
-        roi: 'À suivre : rendez-vous confirmés, annulations et temps administratif évité',
-      },
-      {
-        sector: 'Agent de dossiers et documents',
-        icon: '④',
-        uses: ['Vérifie la présence des pièces attendues sans statuer sur leur validité métier', 'Classe les documents dans le bon dossier et demande les éléments manquants', 'Conserve une trace de la source, de l\'action et du responsable de validation'],
-        roi: 'À suivre : dossiers complets, délais de traitement et erreurs détectées avant transmission',
-      },
-      {
-        sector: 'Agent de veille commerciale',
-        icon: '⑤',
-        uses: ['Surveille les sources publiques définies avec vous : appels d\'offres, changements sectoriels ou signaux de marché', 'Résume les éléments pertinents et les relie à vos secteurs ou comptes cibles', 'Laisse la vérification, la décision et toute prise de contact à votre équipe'],
-        roi: 'À suivre : alertes pertinentes, opportunités examinées et décisions documentées',
-      },
-    ],
-    s6_title: 'Roadmap 90 jours : automatiser votre PME étape par étape',
-    s6_phases: [
-      {
-        phase: 'Phase 1 — Jours 1-30',
-        title: 'Audit et diagnostic',
-        steps: [
-          'Cartographie des processus répétitifs (≥ 5h/semaine = candidat à l\'automatisation)',
-          'Sélection de 2-3 processus prioritaires (ratio impact/effort)',
-          'Choix des outils adaptés à votre secteur et contraintes nLPD',
-          'Configuration de base et tests en environnement isolé',
-        ],
-        deliverable: 'Stratégie d\'automatisation documentée + plan d\'action chiffré',
-      },
-      {
-        phase: 'Phase 2 — Jours 31-60',
-        title: 'Déploiement pilote',
-        steps: [
-          'Mise en production des premières automatisations sur périmètre restreint',
-          'Formation des collaborateurs concernés (demi-journée max)',
-          'Intégration avec systèmes existants (ERP, CRM, messagerie)',
-          'Mesure des premiers KPI : temps gagné, erreurs réduites, satisfaction',
-        ],
-        deliverable: '2-3 automatisations opérationnelles, équipes formées',
-      },
-      {
-        phase: 'Phase 3 — Jours 61-90',
-        title: 'Optimisation et extension',
-        steps: [
-          'Analyse du ROI réel vs. estimé',
-          'Ajustements et optimisations des workflows',
-          'Identification des prochains processus à automatiser',
-          'Rapport ROI à la direction + plan d\'extension 6 mois',
-        ],
-        deliverable: 'ROI mesuré, plan d\'extension validé, processus d\'amélioration continue',
-      },
-    ],
-    faq_title: 'Questions fréquentes sur l\'automatisation IA pour PME suisses',
-    faqs: [
-      {
-        q: 'Comment cadrer l\'automatisation IA pour une PME suisse ?',
-        a: 'Un projet pilote se cadre selon vos outils, vos données et le niveau d\'intégration attendu. L\'audit initial sert à définir un quick-win mesurable, les risques nLPD et les étapes de déploiement adaptées à votre PME.',
-      },
-      {
-        q: 'Faut-il des compétences techniques pour automatiser les processus ?',
-        a: 'Non. Les outils modernes comme Make, Zapier ou n8n fonctionnent en mode no-code avec des interfaces visuelles. Pour les intégrations complexes, un partenaire spécialisé comme IAPME Suisse prend en charge l\'ensemble du déploiement.',
-      },
-      {
-        q: 'L\'automatisation IA est-elle conforme à la nLPD suisse ?',
-        a: 'La conformité dépend du traitement concret : données utilisées, finalité, personnes concernées, sous-traitants, accès et mesures de sécurité. Le projet doit être cadré dès la conception et, si nécessaire, revu avec la personne compétente en protection des données.',
-      },
-      {
-        q: 'Quand sait-on si un agent IA fonctionne ?',
-        a: 'Après une phase pilote définie avec vous : le processus, les cas d\'escalade et les indicateurs sont comparés à une ligne de départ. Un agent n\'est étendu que si les résultats et les garde-fous sont validés.',
-      },
-      {
-        q: 'Peut-on automatiser en plusieurs langues pour le marché suisse ?',
-        a: 'Oui. Les solutions d\'automatisation modernes supportent nativement le français, l\'allemand, l\'italien et l\'anglais. C\'est un avantage décisif pour les PME suisses qui opèrent sur plusieurs régions linguistiques.',
-      },
-    ],
-    internal_links_title: 'Cluster complet — guides et outils',
-    internal_links: [
-      { href: '/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026', label: 'Make vs n8n vs Zapier : comparatif outils d\'automatisation pour PME suisse' },
-      { href: '/blog/n8n-auto-heberge-pme-suisse-nlpd', label: 'n8n auto-hébergé : automatisation souveraine et conformité nLPD' },
-      { href: '/blog/agents-ia-autonomes-pme-suisse-2026', label: 'Agents IA autonomes pour PME suisses (2026)' },
-      { href: '/blog/automatisation-whatsapp-business-ia-pme-suisse', label: 'Automatisation WhatsApp Business avec IA en FR/DE/IT' },
-      { href: '/blog/automatisation-emails-ia-pme-suisse-guide-2026', label: 'Automatisation des e-mails par IA : guide complet 2026' },
-      { href: '/blog/outils-ia-gratuits-pme-suisse-top-15-2026', label: 'Top 15 des outils IA gratuits pour PME suisses' },
-      { href: '/blog/integration-bexio-ia-pme-suisse-guide-2026', label: 'Intégration de Bexio avec l\'IA : guide complet 2026' },
-      { href: '/blog/copilot-microsoft-365-pme-suisse-guide-2026', label: 'Microsoft Copilot pour PME suisses : guide et conformité' },
-      { href: '/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse', label: 'DPO et nLPD face à l\'IA : obligations pratiques' },
-      { href: '/blog/automatisation-processus-ia-guide-pratique-pme-suisses', label: 'Automatisation des processus par IA : guide pratique' },
-      { href: '/blog/automatisation-service-client-ia-suisse', label: 'Automatisation du service client par IA' },
-      { href: '/blog/automatisation-ventes-prospection-suisse', label: 'Automatisation des ventes et prospection B2B' },
-      { href: '/blog/automatiser-comptabilite-ia', label: 'Automatiser la comptabilité avec l\'IA' },
-      { href: '/blog/chatbot-ia-service-client-pme-suisse', label: 'Chatbot IA pour service client multilingue' },
-      { href: '/blog/assistant-vocal-ia-pme-guide-complet', label: 'Assistant vocal IA pour PME : guide complet' },
-      { href: '/blog/roi-intelligence-artificielle-pme-suisse', label: 'Méthode complète de calcul ROI IA pour PME' },
-      { href: '/blog/nlpd-ia-obligations-pme', label: 'nLPD et IA : obligations concrètes pour les PME' },
-      { href: '/blog/ai-act-eu-pme-suisse-conformite-2026', label: 'AI Act EU : conformité PME suisse 2026' },
-      { href: '/chatbot-ia-entreprise-suisse', label: 'Chatbot IA pour entreprise suisse : guide complet 2026' },
-      { href: '/agence-ia-suisse', label: 'Agence IA pour PME suisses : choisir le bon partenaire' },
-      { href: '/ki-beratung-kmu-schweiz', label: 'KI-Beratung für KMU Schweiz : guide complet 2026' },
-      { href: '/blog/ki-beratung-kmu-schweiz-guide-2026', label: 'Comment choisir un consultant IA pour PME suisse' },
-      { href: '/blog/ia-generative-pme-suisses-guide-2026', label: 'IA générative pour PME suisses : guide pratique 2026' },
-      { href: '/blog/cloud-migration-pme-suisse-guide-2026', label: 'Migration cloud et marketing automation pour PME suisse' },
-      { href: '/formation-ia-pme', label: 'Formation IA pour dirigeants et collaborateurs de PME' },
-      { href: '/consulting', label: 'Conseil IA pour PME — nos offres d\'accompagnement' },
-      { href: '/services', label: 'Services IA pour PME suisses' },
-      { href: '/cantons', label: 'IA par canton : pages dédiées Genève, Vaud, Valais, Zurich…' },
-      { href: '/contact', label: 'Audit IA gratuit (30 min)' },
-    ],
-  },
-};
 
 const localizedInternalLinks: Record<string, Record<string, string>> = {
   de: {
@@ -230,18 +72,22 @@ function resolveInternalLink(locale: string, href: string) {
 export default async function AutomatisationPillarPage({ params }: Props) {
   const { locale } = await params;
   const tData = T[locale as keyof typeof T] ?? T.fr;
+  const uiData = UI[locale as keyof typeof UI] ?? UI.fr;
+  const pageUrl = `https://iapmesuisse.ch/${locale}/automatisation-ia-pme-suisse`;
+  const documentLanguage = ({ fr: 'fr-CH', de: 'de-CH', en: 'en-CH', it: 'it-CH' } as Record<string,string>)[locale] ?? 'fr-CH';
   const t = await getTranslations({ locale, namespace: 'nav' });
   const tHome = await getTranslations({ locale, namespace: 'home' });
 
   const articleSchema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: 'Automatisation IA pour PME suisses',
+    headline: tData.hero_title,
+    inLanguage: documentLanguage,
     description: tData.hero_desc,
     author: {
       '@type': 'Person',
       name: 'Laurent Duplat',
-      jobTitle: 'Consultant IA & Transformation digitale PME',
+      jobTitle: uiData.author_role,
       sameAs: [
         'https://www.linkedin.com/in/vocalisia/',
         'https://x.com/VocalisAi',
@@ -253,15 +99,17 @@ export default async function AutomatisationPillarPage({ params }: Props) {
       url: 'https://iapmesuisse.ch',
     },
     datePublished: '2026-05-08',
-    dateModified: '2026-09-12',
-    mainEntityOfPage: `https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse`,
-    url: `https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse`,
+    dateModified: automationLocaleRevisionDate,
+    mainEntityOfPage: pageUrl,
+    url: pageUrl,
+    citation: [uiData.study_url, uiData.regulator_url],
     image: 'https://iapmesuisse.ch/images/iapmesuisse-automatisation-ia-pme-pilier-20260912.png',
   };
 
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
+    inLanguage: documentLanguage,
     mainEntity: tData.faqs.map((faq) => ({
       '@type': 'Question',
       name: faq.q,
@@ -297,7 +145,7 @@ export default async function AutomatisationPillarPage({ params }: Props) {
       <section className="bg-white px-4 pb-12 pt-8 sm:px-6 sm:pb-16 sm:pt-12 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <div className="mb-3 inline-block rounded-full bg-red-50 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#FF0000]">
-            Guide pilier 2026
+            {uiData.guide_label}
           </div>
           <h1 className="text-4xl font-extrabold tracking-tight text-[#1B2A4A] sm:text-5xl">
             {tData.hero_title}
@@ -325,14 +173,14 @@ export default async function AutomatisationPillarPage({ params }: Props) {
           <figure className="mt-10 overflow-hidden rounded-2xl border border-gray-200 bg-gray-50">
             <Image
               src="/images/iapmesuisse-automatisation-ia-pme-pilier-20260912.png"
-              alt="Équipe de PME suisse qui valide un processus d'automatisation IA"
+              alt={uiData.image_alt}
               width={1672}
               height={940}
               className="h-auto w-full object-cover"
               priority
             />
             <figcaption className="px-4 py-3 text-xs leading-relaxed text-gray-600">
-              Illustration créée pour IAPME Suisse : l&apos;automatisation prépare et trace les actions, l&apos;équipe garde la décision.
+              {uiData.image_caption}
             </figcaption>
           </figure>
         </div>
@@ -355,9 +203,9 @@ export default async function AutomatisationPillarPage({ params }: Props) {
             <table className="w-full text-sm">
               <thead>
                 <tr className="border-b border-gray-200 bg-gray-50 text-left">
-                  <th className="px-4 py-3 font-semibold text-[#1B2A4A]">Outil</th>
-                  <th className="px-4 py-3 font-semibold text-[#1B2A4A]">Usage principal</th>
-                  <th className="px-4 py-3 font-semibold text-[#1B2A4A]">Déploiement</th>
+                  <th className="px-4 py-3 font-semibold text-[#1B2A4A]">{uiData.tool}</th>
+                  <th className="px-4 py-3 font-semibold text-[#1B2A4A]">{uiData.main_use}</th>
+                  <th className="px-4 py-3 font-semibold text-[#1B2A4A]">{uiData.deployment}</th>
                 </tr>
               </thead>
               <tbody>
@@ -367,7 +215,7 @@ export default async function AutomatisationPillarPage({ params }: Props) {
                       {tool.name}
                       {tool.star && (
                         <span className="ml-2 rounded bg-green-100 px-1.5 py-0.5 text-xs font-semibold text-green-700">
-                          nLPD
+                          {uiData.data_law}
                         </span>
                       )}
                     </td>
@@ -407,25 +255,25 @@ export default async function AutomatisationPillarPage({ params }: Props) {
             <p className="mt-2 text-sm text-gray-300">{tData.s3_calc_desc}</p>
             <div className="mt-6 grid gap-4 sm:grid-cols-3">
               <div className="rounded-lg bg-white/10 p-4">
-                <p className="text-sm font-semibold text-gray-200">Périmètre</p>
-                <p className="mt-1 text-lg font-bold">Un flux précis</p>
-                <p className="text-xs text-gray-400">Une source, un responsable et une sortie définis</p>
+                <p className="text-sm font-semibold text-gray-200">{uiData.scope_label}</p>
+                <p className="mt-1 text-lg font-bold">{uiData.scope_title}</p>
+                <p className="text-xs text-gray-400">{uiData.scope_detail}</p>
               </div>
               <div className="rounded-lg bg-white/10 p-4">
-                <p className="text-sm font-semibold text-gray-200">Contrôle</p>
-                <p className="mt-1 text-lg font-bold">Validation humaine</p>
-                <p className="text-xs text-gray-400">Escalade obligatoire pour les exceptions et les cas sensibles</p>
+                <p className="text-sm font-semibold text-gray-200">{uiData.control_label}</p>
+                <p className="mt-1 text-lg font-bold">{uiData.control_title}</p>
+                <p className="text-xs text-gray-400">{uiData.control_detail}</p>
               </div>
               <div className="rounded-lg bg-[#FF0000]/80 p-4">
-                <p className="text-sm font-semibold text-white">Décision</p>
-                <p className="mt-1 text-lg font-bold">Mesure avant extension</p>
-                <p className="text-xs text-red-200">Les indicateurs réels guident la suite du déploiement</p>
+                <p className="text-sm font-semibold text-white">{uiData.decision_label}</p>
+                <p className="mt-1 text-lg font-bold">{uiData.decision_title}</p>
+                <p className="text-xs text-red-200">{uiData.decision_detail}</p>
               </div>
             </div>
             <p className="mt-4 text-xs text-gray-400">
-              La méthode de mesure est adaptée à votre processus, vos données et vos obligations.{' '}
+              {uiData.measurement_note}{' '}
               <Link href="/blog/roi-intelligence-artificielle-pme-suisse" className="underline hover:text-white">
-                Voir la méthode complète de calcul ROI
+                {uiData.roi_link}
               </Link>
             </p>
           </div>
@@ -479,18 +327,17 @@ export default async function AutomatisationPillarPage({ params }: Props) {
             ))}
           </div>
           <div className="mt-6 rounded-xl border border-gray-200 bg-white p-5 text-sm leading-relaxed text-gray-700">
-            <h3 className="font-bold text-[#1B2A4A]">Le cadre de confiance d&apos;un agent IA</h3>
+            <h3 className="font-bold text-[#1B2A4A]">{uiData.trust_title}</h3>
             <p className="mt-2">
-              L&apos;agent travaille dans un périmètre documenté : données minimisées, accès limités, journal des actions,
-              contenu approuvé et relais humain. Il n&apos;effectue pas de décision automatisée à fort impact et ne remplace
-              pas l&apos;expertise métier. Ces points sont particulièrement importants lorsque des données personnelles sont traitées.
+              {uiData.trust_body}
             </p>
             <p className="mt-3 text-xs text-gray-500">
-              Contexte : l&apos;<a href="https://www.raiffeisen.ch/content/dam/www/rch/firmenkunden/unternehmerthemen/mittelstandstudie/2024/kmu-mittelstandstudie-2024-fr.pdf" className="text-[#FF0000] hover:underline" rel="noreferrer">Étude PME Suisse 2024 de Raiffeisen</a>
-              identifie l&apos;automatisation et les gains d&apos;efficacité parmi les principaux bénéfices perçus, tout en soulignant
-              les enjeux de sécurité des données et de traçabilité. Le <a href="https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees" className="text-[#FF0000] hover:underline" rel="noreferrer">PFPDT rappelle que la LPD s&apos;applique directement aux traitements de données recourant à l&apos;IA</a>.
-              Pour les obligations applicables, consultez aussi notre{' '}
-              <Link href="/blog/nlpd-ia-obligations-pme" className="text-[#FF0000] hover:underline">guide nLPD pour PME</Link>.
+              {uiData.context_label}{' '}
+              <a href={uiData.study_url} className="text-[#FF0000] hover:underline" rel="noreferrer">{uiData.study_label}</a>{' '}
+              {uiData.study_summary}{' '}
+              <a href={uiData.regulator_url} className="text-[#FF0000] hover:underline" rel="noreferrer">{uiData.regulator_label}</a>.{' '}
+              {uiData.further_guidance}{' '}
+              <Link href="/blog/nlpd-ia-obligations-pme" className="text-[#FF0000] hover:underline">{uiData.data_guide_link}</Link>.
             </p>
           </div>
         </div>
@@ -519,7 +366,7 @@ export default async function AutomatisationPillarPage({ params }: Props) {
                       ))}
                     </ul>
                     <p className="mt-3 text-xs font-medium text-gray-500">
-                      Livrable : {phase.deliverable}
+                      {uiData.deliverable_label} {phase.deliverable}
                     </p>
                   </div>
                 </div>

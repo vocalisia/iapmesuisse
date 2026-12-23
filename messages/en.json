@@ -289,6 +289,11 @@
     "title": "Contact us",
     "subtitle": "Ready to take the next step? Let's talk about your project.",
     "form": {
+      "phone": "Phone",
+      "phone_invalid": "Invalid format — e.g. +41 79 123 45 67",
+      "phone_required": "Phone number required — e.g. +41 79 123 45 67",
+      "website": "Company website",
+      "website_placeholder": "https://your-company.ch",
       "name": "Full name",
       "email": "Email",
       "company": "Company",
@@ -723,7 +728,7 @@
       "email_placeholder": "john@company.ch",
       "submit": "Subscribe",
       "consent": "By subscribing, you accept our privacy policy. You may unsubscribe at any time.",
-      "success": "Welcome! Please check your inbox to confirm your subscription."
+      "success": "Thank you! Your subscription has been received."
     },
     "count": "Join our community of innovative SMEs",
     "banner_text": "Receive our weekly AI tips",

@@ -5,6 +5,7 @@ excerpt: "Prozessautomatisierung guide for Swiss SMEs: RPA, n8n, Make, priority 
 author: "Laurent Duplat"
 slug: "process-automation-sme-switzerland-2026"
 image: "/images/blog/iapme-autocontrol-20260620/en-process-automation-sme-switzerland-2026.webp"
+keepPriceWords: true
 ---
 
 # Process Automation for Swiss SMEs: The Practical Guide 2026
@@ -36,7 +37,7 @@ Make is the most widely adopted workflow automation tool by Swiss SMEs in 2026. 
 - Invoice received by email → OCR → data extraction → booking in Bexio/Abacus
 - Shopify order → ERP stock update → logistics notification → multilingual customer confirmation
 
-**Pricing**: from CHF 9/month for small SMEs, scalable. Data can be processed on EU-hosted Make servers (nFADP-compliant option).
+**Pricing**: entry-level subscription for small SMEs, scalable. Data can be processed on EU-hosted Make servers (nFADP-compliant option).
 
 ### n8n: The Self-Hosted Open-Source Alternative
 
@@ -61,12 +62,12 @@ For processes that require interacting with existing software interfaces (legacy
 
 ### Recommended Stack for a Swiss SME with 10–50 Employees
 
-| Need | Recommended tool | Estimated monthly budget |
+| Need | Recommended tool | Cost level |
 |---|---|---|
-| Simple workflows, quick start | Make | CHF 20–80 |
-| Complex workflows, sensitive data | n8n (self-hosted) | CHF 50–200 (hosting) |
-| Processes in legacy interfaces | Power Automate | CHF 15–40/user |
-| Advanced AI orchestration | n8n + OpenAI/Claude API | CHF 100–400 |
+| Simple workflows, quick start | Make | Low |
+| Complex workflows, sensitive data | n8n (self-hosted) | Low to moderate (hosting) |
+| Processes in legacy interfaces | Power Automate | Low, per user |
+| Advanced AI orchestration | n8n + OpenAI/Claude API | Moderate |
 
 ## Priority Processes by Sector
 
@@ -77,10 +78,10 @@ For processes that require interacting with existing software interfaces (legacy
 - Tools: Make + ERP API (Bexio, SAP B1, Abacus)
 
 **Process 2: Returns Management** (average gain: 4 hours/week)
-- Return request by email → AI classification (defect / order error / dissatisfaction) → automatic return label → automatic refund if < CHF 100 → human review if > CHF 100
+- Return request by email → AI classification (defect / order error / dissatisfaction) → automatic return label → automatic refund below a set limit → human review above it
 
 **Process 3: Predictive Restocking** (gain: -20–30% overstock)
-- Sales history → predictive model → automatic order when stock < threshold → human validation if order > CHF 5,000
+- Sales history → predictive model → automatic order when stock < threshold → human validation if the order exceeds a set limit
 
 ### Professional Services (Fiduciaries, Law Firms, Consulting)
 
@@ -104,15 +105,13 @@ For processes that require interacting with existing software interfaces (legacy
 **Process 3: Complex Quote Management** (gain: quote turnaround from 3 days to 4 hours)
 - Customer request → AI parameter extraction → material/time/margin calculation → structured quote generated → customer sent + CRM update
 
-### Healthcare (Swissmedic Compliance)
+### Healthcare: administrative workflows
 
-**Process 1: Appointment Management** (gain: -70% receptionist workload)
-- Online appointment request → availability check → confirmation → reminder D-1 and H-2 → patient file automatically prepared
+**Example 1: Appointment coordination.** In a pilot with fictitious records, check whether a reminder would be scheduled correctly and route exceptions to staff for review. Do not send live reminders during testing.
 
-**Process 2: TARMED/TARCO Billing** (gain: -60% billing errors)
-- Acts recorded → AI TARMED code validation → compliant invoice generated → Tarmed/insurer transmission → payment tracking
+**Example 2: Outpatient billing pre-check.** [The Federal Office of Public Health](https://www.bag.admin.ch/fr/tardoc-et-forfaits-ambulatoires) explains that TARDOC and outpatient flat rates replaced TARMED on 1 January 2026. [The Federal Council approved the first revision](https://www.admin.ch/fr/newnsb/w2F0cBGGpPHX), effective 1 January 2027. In a fictitious test, the recorded service date is 4 January 2027 but the reference table is marked 2026. Flag the mismatch, pause the draft and have a billing specialist confirm the applicable tariff version and the proposed correction. The tool neither creates a final invoice nor submits it to an insurer. This example does not report a measured reduction in errors.
 
-**nFADP note**: In healthcare, any automation processing health data requires a DPIA and storage on certified Swiss servers.
+**Data protection.** Under the Swiss Federal Act on Data Protection (FADP), a [data protection impact assessment](https://www.edoeb.admin.ch/fr/analyse-dimpact-relative-a-la-protection-des-donnees-personnelles) is required when the planned processing is likely to result in a high risk to personality or fundamental rights. Assess the actual scope, access, storage locations, subprocessors, cross-border disclosures and any applicable professional secrecy obligations before using real data. Swiss hosting by itself does not establish compliance.
 
 ## nFADP Compliance in Process Automation Projects
 

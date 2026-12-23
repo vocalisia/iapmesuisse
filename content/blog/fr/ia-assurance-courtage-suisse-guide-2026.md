@@ -5,11 +5,12 @@ excerpt: "Intelligence artificielle dans l'assurance suisse : souscription IA, d
 author: "Laurent Duplat"
 slug: "ia-assurance-courtage-suisse-guide-2026"
 image: "/images/blog/iapme-autocontrol-20260620/fr-ia-assurance-courtage-suisse-guide-2026.webp"
+keepPriceWords: true
 ---
 
 # IA pour le secteur de l'assurance et le courtage suisses : guide 2026
 
-L'assurance suisse représente **CHF 200 milliards de primes** annuelles. C'est un secteur traditionnel transformé par l'IA sur tous ses fronts : souscription, gestion des sinistres, détection de fraude, service client et conformité FINMA. Pour les courtiers indépendants et les petits assureurs suisses, l'IA est devenue un impératif de survie face aux grandes compagnies.
+L'assurance est l'un des poids lourds de l'économie suisse. C'est un secteur traditionnel transformé par l'IA sur tous ses fronts : souscription, gestion des sinistres, détection de fraude, service client et conformité FINMA. Pour les courtiers indépendants et les petits assureurs suisses, l'IA est devenue un impératif de survie face aux grandes compagnies.
 
 > Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](/fr/automatisation-ia-pme-suisse).
 
@@ -55,7 +56,7 @@ Voir [DPO et nLPD face à l'IA](/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-s
 ## 4. ROI pour un cabinet de courtage de 8 personnes
 
 - Traitement sinistres (-60 %) : **-400h/an**.
-- Nouvelles souscriptions traités (+150 %) : **+CHF 80 000 à 200 000/an de commissions supplémentaires**.
+- Nouvelles souscriptions traitées (+150 %) : **des commissions supplémentaires à la clé**.
 - Réduction fraude (-30 %) : dépend du volume de sinistres, significatif.
 - **ROI : positif dès le premier semestre pour un cabinet actif**.
 

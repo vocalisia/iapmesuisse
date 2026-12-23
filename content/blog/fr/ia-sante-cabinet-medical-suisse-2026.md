@@ -5,6 +5,7 @@ excerpt: "Intelligenge artificielle dans les cabinets médicaux suisses : prise 
 author: "Laurent Duplat"
 slug: "ia-sante-cabinet-medical-suisse-2026"
 image: "/images/blog/iapme-autocontrol-20260620/fr-ia-sante-cabinet-medical-suisse-2026.webp"
+keepPriceWords: true
 ---
 
 # IA pour les cabinets médicaux suisses : guide pratique 2026
@@ -63,10 +64,10 @@ La responsabilité médicale reste intégralement chez le médecin. L'IA ne peut
 
 ## 4. ROI pour un cabinet de 2 médecins
 
-- Réception téléphonique IA : -8h/semaine assistante × CHF 35/h × 50 semaines = **CHF 14 000/an**.
-- Réduction no-shows (-9 %) × 20 consultations/semaine × CHF 100/consultation × 50 semaines = **+CHF 9 000/an**.
-- Renouvellements automatisés : -2h/semaine médecin × CHF 200/h × 50 semaines = **+CHF 20 000/an de temps médical libéré**.
-- **ROI total : +CHF 43 000/an**.
+- Réception téléphonique IA : -8h/semaine assistante × 50 semaines = **400 heures par an**.
+- Réduction no-shows (-9 %) × 20 consultations/semaine × 50 semaines = **environ 90 consultations récupérées par an**.
+- Renouvellements automatisés : -2h/semaine médecin × 50 semaines = **100 heures de temps médical libéré par an**.
+- **Bilan : environ 500 heures et 90 consultations par an**.
 
 ---
 

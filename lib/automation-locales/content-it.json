@@ -1,0 +1,319 @@
+{
+  "breadcrumbLabel": "Automazione IA per PMI",
+  "hero_title": "Automazione IA per le PMI svizzere",
+  "hero_subtitle": "Agenti utili, controllati e misurabili",
+  "hero_desc": "Trasformate le richieste, i messaggi e i documenti che si accumulano in processi tracciati. Questa pagina presenta gli agenti IA che possiamo implementare per una PMI svizzera, con validazione umana e un quadro che tiene conto della nLPD fin dall'inizio.",
+  "cta_audit": "Richiedere un audit gratuito",
+  "cta_consulting": "Scoprire le nostre offerte di consulenza",
+  "s1_title": "Che cos'è l'automazione IA per una PMI svizzera?",
+  "s1_p1": "L'automazione IA combina un processo chiaro, strumenti collegati e supervisione umana. Serve a preparare una risposta, classificare una richiesta, ricontattare un potenziale cliente, estrarre informazioni da un documento o segnalare un'azione da svolgere. Non sostituisce il giudizio della direzione né la relazione con il cliente quando una decisione impegna l'azienda.",
+  "s1_p2": "Per una PMI, il punto di partenza giusto è un flusso concreto, un responsabile identificato, una regola di passaggio a una persona e un indicatore di risultato. Lo studio sulle PMI svizzere 2024 di Raiffeisen, citato più avanti, individua l'automazione e i guadagni di efficienza tra i principali benefici percepiti, evidenziando i rischi legati alla sicurezza dei dati e alla tracciabilità.",
+  "s2_title": "Strumenti di automazione IA adatti alle PMI svizzere",
+  "s2_tools": [
+    {
+      "name": "Make (già Integromat)",
+      "use": "Orchestrazione di flussi di lavoro a più fasi",
+      "deployment": "SaaS; verificare regione dei dati e contratto",
+      "star": false
+    },
+    {
+      "name": "n8n (hosting proprio)",
+      "use": "Flussi di lavoro collegati e controllo dell'hosting",
+      "deployment": "Installabile su infrastruttura propria",
+      "star": false
+    },
+    {
+      "name": "ChatGPT / Claude",
+      "use": "Redazione, analisi, risposte ai clienti e sintesi",
+      "deployment": "Politica sui dati necessaria",
+      "star": false
+    },
+    {
+      "name": "Bexio + IA",
+      "use": "Contabilità automatizzata, fatturazione e solleciti",
+      "deployment": "Ecosistema svizzero",
+      "star": false
+    },
+    {
+      "name": "HubSpot CRM",
+      "use": "Qualificazione dei contatti e coltivazione automatizzata delle relazioni",
+      "deployment": "Connettori CRM",
+      "star": false
+    },
+    {
+      "name": "Vocalis",
+      "use": "Accoglienza telefonica e qualificazione delle richieste",
+      "deployment": "Instradamento multilingue",
+      "star": false
+    }
+  ],
+  "s2_star": "Da valutare in base ai dati, agli accessi e al processo interessato",
+  "s3_title": "Misurare un agente IA prima di estenderne l'impiego",
+  "s3_desc": "Definiamo una situazione iniziale di riferimento e poi misuriamo il flusso reale. Nessun beneficio viene promesso prima di aver esaminato i vostri volumi, strumenti e regole operative.",
+  "s3_stats": [
+    {
+      "label": "Tempo di prima risposta",
+      "value": "Reattività",
+      "detail": "Tempo tra la richiesta e la presa a carico"
+    },
+    {
+      "label": "Richieste qualificate",
+      "value": "Qualità",
+      "detail": "Informazioni complete prima della trasmissione al team"
+    },
+    {
+      "label": "Ricontatti utili",
+      "value": "Seguito",
+      "detail": "Potenziali clienti ricontattati secondo regole e modalità di consenso definite"
+    },
+    {
+      "label": "Passaggi a una persona",
+      "value": "Controllo",
+      "detail": "Casi sensibili affidati alla persona giusta al momento giusto"
+    }
+  ],
+  "s3_calc_title": "Un perimetro chiaro rende verificabile il risultato",
+  "s3_calc_desc": "Ogni progetto pilota parte da un perimetro, una situazione iniziale di riferimento e criteri di arresto espliciti.",
+  "s4_title": "Specificità svizzere: nLPD, multilinguismo e hosting locale",
+  "s4_nlpd_title": "Conformità alla nLPD (legge federale sulla protezione dei dati)",
+  "s4_nlpd": "La nLPD disciplina il trattamento dei dati personali in Svizzera. Un progetto di automazione deve in particolare definire la propria finalità, limitare dati e accessi, documentare i trattamenti, proteggere le informazioni e informare adeguatamente le persone. I requisiti precisi dipendono dal processo e dal livello di rischio.",
+  "s4_nlpd_tips": [
+    "Mappare dati, responsabili del trattamento, accessi e destinazioni prima dell'implementazione",
+    "Definire una base di conoscenze approvata e una regola di passaggio a una persona per ogni agente",
+    "Applicare la minimizzazione dei dati e limitarne la conservazione alle esigenze operative",
+    "Far valutare i trattamenti ad alto rischio con la persona competente in materia di protezione dei dati"
+  ],
+  "s4_multi_title": "Multilinguismo: il vantaggio svizzero",
+  "s4_multi": "A seconda della clientela, una PMI svizzera può dover comunicare in francese, tedesco, italiano e inglese. Le lingue, i contenuti di riferimento e le regole di trasferimento devono essere testati sui vostri casi reali prima della messa in produzione.",
+  "s5_title": "I 5 agenti IA che la vostra PMI può implementare in via prioritaria",
+  "s5_cases": [
+    {
+      "sector": "Agente di qualificazione e ricontatto",
+      "icon": "①",
+      "uses": [
+        "Legge le richieste in entrata, individua le esigenze e le trasmette al vostro CRM",
+        "Richiede le informazioni mancanti seguendo uno schema approvato",
+        "Ricontatta solo le persone autorizzate e segnala le priorità a un commerciale"
+      ],
+      "roi": "Da monitorare: tempo di risposta, completezza delle richieste e appuntamenti ottenuti"
+    },
+    {
+      "sector": "Assistente commerciale WhatsApp",
+      "icon": "②",
+      "uses": [
+        "Risponde alle domande ricorrenti sulla base di contenuti approvati",
+        "Raccoglie il contesto prima di proporre un appuntamento o una richiamata",
+        "Passa a una persona quando una richiesta è sensibile, complessa o fuori perimetro"
+      ],
+      "roi": "Da monitorare: tempo di risposta, conversazioni gestite e qualità dei trasferimenti"
+    },
+    {
+      "sector": "Agente per la gestione degli appuntamenti",
+      "icon": "③",
+      "uses": [
+        "Propone orari in base alle disponibilità effettivamente condivise",
+        "Conferma gli appuntamenti, invia promemoria e prepara il motivo dell'incontro",
+        "Non prende alcuna decisione commerciale, medica, finanziaria o assicurativa al vostro posto"
+      ],
+      "roi": "Da monitorare: appuntamenti confermati, annullamenti e tempo amministrativo risparmiato"
+    },
+    {
+      "sector": "Agente per pratiche e documenti",
+      "icon": "④",
+      "uses": [
+        "Verifica la presenza dei documenti previsti senza pronunciarsi sulla loro validità per il processo operativo",
+        "Archivia i documenti nella pratica corretta e richiede gli elementi mancanti",
+        "Conserva una traccia della fonte, dell'azione e del responsabile della validazione"
+      ],
+      "roi": "Da monitorare: pratiche complete, tempi di trattamento ed errori rilevati prima della trasmissione"
+    },
+    {
+      "sector": "Agente di monitoraggio commerciale",
+      "icon": "⑤",
+      "uses": [
+        "Monitora le fonti pubbliche concordate con voi: bandi di gara, cambiamenti di settore o segnali di mercato",
+        "Riassume gli elementi pertinenti e li collega ai vostri settori o alle aziende destinatarie",
+        "Lascia al vostro team la verifica, la decisione e qualsiasi presa di contatto"
+      ],
+      "roi": "Da monitorare: segnalazioni pertinenti, opportunità esaminate e decisioni documentate"
+    }
+  ],
+  "s6_title": "Tabella di marcia indicativa di 90 giorni: automatizzare la vostra PMI passo dopo passo, adattandola alle vostre esigenze",
+  "s6_phases": [
+    {
+      "phase": "Fase 1 — Giorni 1-30",
+      "title": "Audit e diagnosi",
+      "steps": [
+        "Mappatura dei processi ripetitivi (≥ 5 ore/settimana = candidato all'automazione)",
+        "Selezione di 2-3 processi prioritari (rapporto impatto/impegno)",
+        "Scelta degli strumenti adatti al vostro settore e ai vincoli della nLPD",
+        "Configurazione di base e test in un ambiente isolato"
+      ],
+      "deliverable": "Risultato atteso, subordinato al perimetro, agli esiti e alla validazione: strategia di automazione documentata + piano d'azione con stima dei costi"
+    },
+    {
+      "phase": "Fase 2 — Giorni 31-60",
+      "title": "Implementazione pilota",
+      "steps": [
+        "Messa in produzione delle prime automazioni su un perimetro limitato",
+        "Formazione dei collaboratori interessati (mezza giornata come durata indicativa, da adattare alle loro esigenze)",
+        "Integrazione con i sistemi esistenti (ERP, CRM, posta elettronica)",
+        "Misurazione dei primi KPI: tempo risparmiato, riduzione degli errori e soddisfazione"
+      ],
+      "deliverable": "Risultato atteso, subordinato al perimetro, agli esiti e alla validazione: 2-3 automazioni operative e team formati"
+    },
+    {
+      "phase": "Fase 3 — Giorni 61-90",
+      "title": "Ottimizzazione ed estensione",
+      "steps": [
+        "Analisi del ROI reale rispetto a quello stimato",
+        "Adeguamento e ottimizzazione dei flussi di lavoro",
+        "Identificazione dei prossimi processi da automatizzare",
+        "Rapporto sul ROI per la direzione + piano di estensione a 6 mesi"
+      ],
+      "deliverable": "Risultato atteso, subordinato al perimetro, agli esiti e alla validazione: ROI misurato, piano di estensione approvato e processo di miglioramento continuo"
+    }
+  ],
+  "faq_title": "Domande frequenti sull'automazione IA per le PMI svizzere",
+  "faqs": [
+    {
+      "q": "Come definire il perimetro dell'automazione IA per una PMI svizzera?",
+      "a": "Un progetto pilota viene definito in base ai vostri strumenti, ai vostri dati e al livello di integrazione previsto. L'audit iniziale serve a individuare un primo risultato rapido e misurabile, i rischi legati alla nLPD e le fasi di implementazione adatte alla vostra PMI."
+    },
+    {
+      "q": "Servono competenze tecniche per automatizzare i processi?",
+      "a": "Non necessariamente. Gli strumenti moderni come Make, Zapier o n8n funzionano in modalità no-code con interfacce visuali. Per le integrazioni complesse, un partner specializzato come IAPME Suisse vi affianca e si occupa dell'implementazione."
+    },
+    {
+      "q": "L'automazione IA è conforme alla nLPD svizzera?",
+      "a": "La conformità dipende dal trattamento concreto: dati utilizzati, finalità, persone interessate, responsabili del trattamento, accessi e misure di sicurezza. Il progetto deve essere definito fin dalla progettazione e, se necessario, riesaminato con la persona competente in materia di protezione dei dati."
+    },
+    {
+      "q": "Quando si sa se un agente IA funziona?",
+      "a": "Dopo una fase pilota concordata con voi: il processo, i casi di passaggio a una persona e gli indicatori vengono confrontati con una situazione iniziale di riferimento. L'impiego di un agente viene esteso solo se i risultati e le misure di controllo sono stati convalidati."
+    },
+    {
+      "q": "Si può automatizzare in più lingue per il mercato svizzero?",
+      "a": "Sì. Le moderne soluzioni di automazione supportano nativamente francese, tedesco, italiano e inglese. È un vantaggio decisivo per le PMI svizzere che operano in più regioni linguistiche."
+    }
+  ],
+  "internal_links_title": "Guide e strumenti correlati",
+  "internal_links": [
+    {
+      "href": "/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026",
+      "label": "Make vs n8n vs Zapier: confronto degli strumenti di automazione per le PMI svizzere"
+    },
+    {
+      "href": "/blog/n8n-auto-heberge-pme-suisse-nlpd",
+      "label": "n8n su infrastruttura propria: automazione sovrana e conformità alla nLPD"
+    },
+    {
+      "href": "/blog/agents-ia-autonomes-pme-suisse-2026",
+      "label": "Agenti IA autonomi per le PMI svizzere (2026)"
+    },
+    {
+      "href": "/blog/automatisation-whatsapp-business-ia-pme-suisse",
+      "label": "Automazione di WhatsApp Business con IA in francese, tedesco e italiano"
+    },
+    {
+      "href": "/blog/automatisation-emails-ia-pme-suisse-guide-2026",
+      "label": "Automazione delle e-mail con l'IA: guida completa 2026"
+    },
+    {
+      "href": "/blog/outils-ia-gratuits-pme-suisse-top-15-2026",
+      "label": "I 15 migliori strumenti IA gratuiti per le PMI svizzere"
+    },
+    {
+      "href": "/blog/integration-bexio-ia-pme-suisse-guide-2026",
+      "label": "Integrazione di Bexio con l'IA: guida completa 2026"
+    },
+    {
+      "href": "/blog/copilot-microsoft-365-pme-suisse-guide-2026",
+      "label": "Microsoft Copilot per le PMI svizzere: guida e conformità"
+    },
+    {
+      "href": "/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse",
+      "label": "DPO e nLPD di fronte all'IA: obblighi pratici"
+    },
+    {
+      "href": "/blog/automatisation-processus-ia-guide-pratique-pme-suisses",
+      "label": "Automazione dei processi con l'IA: guida pratica"
+    },
+    {
+      "href": "/blog/automatisation-service-client-ia-suisse",
+      "label": "Automazione del servizio clienti con l'IA"
+    },
+    {
+      "href": "/blog/automatisation-ventes-prospection-suisse",
+      "label": "Automazione delle vendite e prospezione B2B"
+    },
+    {
+      "href": "/blog/automatiser-comptabilite-ia",
+      "label": "Automatizzare la contabilità con l'IA"
+    },
+    {
+      "href": "/blog/chatbot-ia-service-client-pme-suisse",
+      "label": "Chatbot IA per un servizio clienti multilingue"
+    },
+    {
+      "href": "/blog/assistant-vocal-ia-pme-guide-complet",
+      "label": "Assistente vocale IA per PMI: guida completa"
+    },
+    {
+      "href": "/blog/roi-intelligence-artificielle-pme-suisse",
+      "label": "Metodo completo per calcolare il ROI dell'IA nelle PMI"
+    },
+    {
+      "href": "/blog/nlpd-ia-obligations-pme",
+      "label": "nLPD e IA: obblighi concreti per le PMI"
+    },
+    {
+      "href": "/blog/ai-act-eu-pme-suisse-conformite-2026",
+      "label": "AI Act dell'UE: conformità per le PMI svizzere nel 2026"
+    },
+    {
+      "href": "/chatbot-ia-entreprise-suisse",
+      "label": "Chatbot IA per aziende svizzere: guida completa 2026"
+    },
+    {
+      "href": "/agence-ia-suisse",
+      "label": "Agenzia IA per le PMI svizzere: scegliere il partner giusto"
+    },
+    {
+      "href": "/ki-beratung-kmu-schweiz",
+      "label": "Consulenza IA per le PMI svizzere: guida completa 2026"
+    },
+    {
+      "href": "/blog/ki-beratung-kmu-schweiz-guide-2026",
+      "label": "Come scegliere un consulente IA per una PMI svizzera"
+    },
+    {
+      "href": "/blog/ia-generative-pme-suisses-guide-2026",
+      "label": "IA generativa per le PMI svizzere: guida pratica 2026"
+    },
+    {
+      "href": "/blog/cloud-migration-pme-suisse-guide-2026",
+      "label": "Migrazione al cloud e automazione del marketing per le PMI svizzere"
+    },
+    {
+      "href": "/formation-ia-pme",
+      "label": "Formazione IA per dirigenti e collaboratori delle PMI"
+    },
+    {
+      "href": "/consulting",
+      "label": "Consulenza IA per PMI — le nostre offerte di accompagnamento"
+    },
+    {
+      "href": "/services",
+      "label": "Servizi IA per le PMI svizzere"
+    },
+    {
+      "href": "/cantons",
+      "label": "IA per cantone: pagine dedicate a Ginevra, Vaud, Vallese, Zurigo…"
+    },
+    {
+      "href": "/contact",
+      "label": "Audit IA gratuito (30 min)"
+    }
+  ]
+}

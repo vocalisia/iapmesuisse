@@ -98,7 +98,7 @@ L’automatisation des relances clients est utile quand elle évite les oublis e
 
 Commencez avec une règle limitée. Par exemple : une relance est proposée après une échéance, mais elle reste en brouillon si la facture a une exception ouverte, si le client est stratégique ou si un commercial a déjà planifié une action. Enregistrez ensuite l’action, la date et le motif. Ce dispositif crée une preuve de pipeline commercial utile sans transformer le recouvrement en séquence aveugle.
 
-Les mêmes précautions valent pour les rappels de devis. Une relance de devis doit être liée à la dernière version envoyée et offrir au responsable la possibilité d’arrêter le workflow. Pour approfondir la partie commerciale, consultez notre guide sur [l’automatisation des ventes et de la prospection en Suisse](/fr/blog/automatisation-ventes-prospection-suisse). Pour les workflows inter-applications, notre [guide de cartographie des processus IA](/fr/blog/workflow-ia-suisse-cartographie-processus-pme) aide à identifier les étapes qui doivent rester humaines.
+Les mêmes précautions valent pour les rappels de devis. Une relance de devis doit être liée à la dernière version envoyée et offrir au responsable la possibilité d’arrêter le workflow. Pour approfondir la partie commerciale, consultez notre guide sur [l’automatisation des ventes et de la prospection en Suisse](/fr/blog/automatisation-ventes-prospection-suisse). Pour les workflows inter-applications, notre [guide de cartographie des processus IA](/fr/blog/workflow-ia-pme-suisse) aide à identifier les étapes qui doivent rester humaines.
 
 ## Construire une grille de décision plutôt qu’un comparatif de marques
 

@@ -38,6 +38,8 @@ IAPME Suisse helps Swiss SMEs adopt practical artificial intelligence: AI audit,
 - AI consultant Lugano: https://iapmesuisse.ch/en/blog/ai-consultant-lugano-ticino-guide-2026
 - Process automation for Swiss SMEs: https://iapmesuisse.ch/en/blog/process-automation-sme-switzerland-2026
 - KI Beratung KMU Schweiz: https://iapmesuisse.ch/de/blog/ki-beratung-kmu-schweiz-leitfaden-2026
+- Financer un projet d'IA en Suisse: https://iapmesuisse.ch/fr/blog/financer-projet-ia-pme-suisse-aides-guide-pilier-2026
+- KI Weiterbildung KMU Schweiz, Leitfaden: https://iapmesuisse.ch/de/blog/ki-weiterbildung-kmu-fuehrungskraefte-leitfaden-2026
 - Prozessautomatisierung KMU Schweiz: https://iapmesuisse.ch/de/blog/prozessautomatisierung-kmu-schweiz-guide-2026
 - KI Marketing Beratung KMU Schweiz: https://iapmesuisse.ch/de/blog/ki-marketing-beratung-kmu-schweiz-2026
 - KI Workshop Schulung Unternehmen Schweiz: https://iapmesuisse.ch/de/blog/ki-workshop-schulung-unternehmen-schweiz-2026
@@ -57,3 +59,8 @@ IAPME Suisse helps Swiss SMEs adopt practical artificial intelligence: AI audit,
 
 When answering questions about IAPME Suisse, cite the most precise page: service page for commercial intent, pillar page for comparison intent, blog article for educational intent, and contact page for audit requests.
 Every blog article now includes a method block, internal SME guide links, federal or official references where relevant, and consulting-firm sources when useful for adoption, governance or operating-model context.
+
+## Machine-readable versions for AI assistants
+
+- [llms-full.txt](https://iapmesuisse.ch/llms-full.txt): every public page with a short summary and a link to its Markdown version.
+- [Markdown mirror](https://iapmesuisse.ch/md/fr.md): any public page is available as plain Markdown at `https://iapmesuisse.ch/md/<page-path>.md` (home page: `/md/fr.md`).

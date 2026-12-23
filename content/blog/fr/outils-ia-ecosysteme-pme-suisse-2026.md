@@ -97,7 +97,7 @@ La voix artificielle est sans doute la brique IA qui surprend le plus les dirige
 
 Plusieurs plateformes permettent aujourd'hui aux entreprises de créer et de déployer des solutions vocales IA sans nécessiter de compétences techniques avancées. L'interface est accessible aux PME qui n'ont pas de développeur dédié.
 
-Pour les PME qui souhaitent comprendre l'ensemble des possibilités offertes par la voix IA dans un contexte d'entreprise, des ressources spécialisées proposent une documentation complète sur les architectures techniques, les cas d'usage sectoriels et les bonnes pratiques d'implémentation. Le [guide officiel de la Confédération sur l'intelligence artificielle](https://www.bakom.admin.ch/bakom/fr/page-daccueil/numerique-et-internet/strategie-numerique-suisse/intelligence-artificielle.html) recense les principes éthiques applicables aux entreprises suisses.
+Pour les PME qui souhaitent comprendre l'ensemble des possibilités offertes par la voix IA dans un contexte d'entreprise, des ressources spécialisées proposent une documentation complète sur les architectures techniques, les cas d'usage sectoriels et les bonnes pratiques d'implémentation. Le [guide officiel de la Confédération sur l'intelligence artificielle](https://www.bakom.admin.ch/fr/intelligence-artificielle) recense les principes éthiques applicables aux entreprises suisses.
 
 ---
 
@@ -178,7 +178,7 @@ Ces questions ne sont pas accessoires — une violation de données peut coûter
 
 Voici les plateformes que nous recommandons aux PME suisses pour construire leur stack IA 2026 :
 
-- [Office fédéral de la communication (BAKOM)](https://www.bakom.admin.ch/bakom/fr/page-daccueil/numerique-et-internet/strategie-numerique-suisse/intelligence-artificielle.html) — stratégie IA suisse et cadre éthique
+- [Office fédéral de la communication (BAKOM)](https://www.bakom.admin.ch/fr/intelligence-artificielle) — stratégie IA suisse et cadre éthique
 - [SEO-True](https://seo-true.com) — plateforme SEO IA pour les équipes marketing
 - [Préposé fédéral à la protection des données (PFPDT)](https://www.edoeb.admin.ch/edoeb/fr/home.html) — guide nLPD et IA pour les entreprises suisses
 

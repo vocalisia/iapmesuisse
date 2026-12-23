@@ -96,7 +96,7 @@ La voce artificiale è probabilmente il componente IA che sorprende di più i di
 
 Diverse piattaforme consentono oggi alle aziende di creare e implementare soluzioni vocali IA senza richiedere competenze tecniche avanzate. L'interfaccia è accessibile anche alle PMI senza sviluppatori dedicati.
 
-Per le PMI che desiderano comprendere tutte le possibilità offerte dalla voce IA in un contesto aziendale, risorse specializzate offrono documentazione completa su architetture tecniche, casi d'uso settoriali e buone pratiche di implementazione. La [guida ufficiale della Confederazione sull'intelligenza artificiale](https://www.bakom.admin.ch/bakom/it/pagina-iniziale/digitale-e-internet/strategia-digitale-svizzera/intelligenza-artificiale.html) elenca i principi etici applicabili alle aziende svizzere.
+Per le PMI che desiderano comprendere tutte le possibilità offerte dalla voce IA in un contesto aziendale, risorse specializzate offrono documentazione completa su architetture tecniche, casi d'uso settoriali e buone pratiche di implementazione. La [guida ufficiale della Confederazione sull'intelligenza artificiale](https://www.bakom.admin.ch/it/intelligenza-artificiale) elenca i principi etici applicabili alle aziende svizzere.
 
 ---
 
@@ -177,7 +177,7 @@ Queste domande non sono accessorie — una violazione dei dati può costare fino
 
 Ecco le piattaforme che raccomandiamo alle PMI svizzere per costruire il loro stack IA 2026:
 
-- [Ufficio federale delle comunicazioni (BAKOM)](https://www.bakom.admin.ch/bakom/it/pagina-iniziale/digitale-e-internet/strategia-digitale-svizzera/intelligenza-artificiale.html) — strategia IA svizzera e quadro etico
+- [Ufficio federale delle comunicazioni (BAKOM)](https://www.bakom.admin.ch/it/intelligenza-artificiale) — strategia IA svizzera e quadro etico
 - [SEO-True](https://seo-true.com) — piattaforma SEO IA per i team marketing
 - [Incaricato federale della protezione dei dati (IFPDT)](https://www.edoeb.admin.ch/edoeb/it/home.html) — guida nLPD e IA per le aziende svizzere
 

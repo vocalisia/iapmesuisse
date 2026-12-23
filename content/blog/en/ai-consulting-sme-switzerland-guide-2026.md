@@ -1,152 +1,286 @@
 ---
 title: "AI Consulting for Swiss SMEs: The Complete Guide to Choosing Your Partner in 2026"
-date: "2026-05-27"
-excerpt: "How to choose the right AI consultant for your Swiss SME in 2026. Selection criteria, key cities (Zurich, Bern, Basel, Geneva, Lausanne), questions to ask, ROI expectations, nFADP compliance."
+date: "2026-12-09"
+excerpt: "A practical pillar guide to AI consulting for Swiss SMEs: what a consultant delivers, how to pick a first use case, which legal checks come first, how to compare providers and how to accept the result."
 author: "Laurent Duplat"
 slug: "ai-consulting-sme-switzerland-guide-2026"
 image: "/images/blog/iapme-autocontrol-20260620/en-ai-consulting-sme-switzerland-guide-2026.webp"
 ---
 
-# AI Consulting for Swiss SMEs: The Complete Guide to Choosing Your Partner in 2026
+AI consulting for a Swiss SME is useful when it ends with a decision you can defend: one process chosen for a reason, a legal position written down, a pilot with an acceptance test, and a named owner inside the company. It is not useful when it ends with a slide deck about "opportunities". This guide explains how to scope an engagement, which questions to put to a provider, what the Swiss and European rules change in practice, and how to check that the work did what it was meant to do.
 
-Artificial intelligence is no longer a luxury reserved for large corporations. In 2026, more than **42% of Swiss SMEs** are actively planning to integrate AI solutions into their operations — a figure confirmed by both the Federal Statistical Office (FSO) and Digitalswitzerland. But the gap between marketing promises and operational reality remains significant. That's where AI consulting steps in: a structured engagement that converts enthusiasm into measurable outcomes.
+The text is a method, not a market survey. It contains no performance figures from named clients, no price list and no ranking of vendors. Where a number appears in a worked example, it is an invented illustration and is labelled as such. For a side-by-side look at provider categories, the [comparison of AI agencies for Swiss SMEs](/en/blog/agence-ia-pme-suisse-comparatif) goes through the market; this page explains how to decide before you compare.
 
-> For broader context on AI adoption in Swiss SMEs, see our [pillar guide on AI automation for Swiss SMEs](/fr/automatisation-ia-pme-suisse).
+## The short answer
 
-## What Is AI Consulting for SMEs?
+A Swiss SME should buy AI consulting when three conditions are met. First, a concrete process hurts: it takes too long, produces too many corrections or depends on one person. Second, someone in the company can own the result after the consultant leaves. Third, the data involved can lawfully be processed by the tools being considered. If one of those is missing, the first purchase should be a short diagnostic, not a build.
 
-AI consulting covers all services that help organisations integrate artificial intelligence into their workflows. For a Swiss SME, this spans from a simple process audit to full deployment of AI agents — including team training and nFADP compliance (Switzerland's new Federal Act on Data Protection, equivalent to GDPR).
+Expect a good engagement to deliver five things in writing: a ranked list of candidate processes with the reason for each rank, a data and legal assessment for the chosen one, a pilot plan with success and stop criteria, the pilot itself or a specification precise enough for another party to build it, and a handover file that a non-specialist employee can follow. Anything beyond that, such as a roadmap for several years, is optional and should be justified by what the diagnostic found.
 
-It is not the same as a digital marketing agency. An agency builds websites and runs ad campaigns. An AI consultant analyses your workflows, identifies bottlenecks and proposes concrete AI solutions: automated quote generation, order processing, multilingual customer service, predictive inventory analysis.
+## What an AI consultant actually does
 
-### The Three Tiers of AI Consulting
+The word "consulting" covers different jobs. Naming the job you want avoids paying for another one.
 
-**Tier 1 — Audit and Strategy**: The consultant analyses your processes, evaluates AI opportunities, and produces a prioritised roadmap with ROI estimates. Typical duration: 2 to 4 days.
-
-**Tier 2 — Assisted Implementation**: The consultant leads the deployment of AI tools (Make, n8n, Azure AI, OpenAI API) alongside your teams. Duration: 4 to 12 weeks depending on complexity. Output: automated workflows running in production.
-
-**Tier 3 — Ongoing Partnership**: The consultant becomes your standing AI reference, adjusting systems, training new staff, and monitoring performance. Monthly retainer model.
-
-## The Swiss AI Consulting Market in 2026
-
-The Swiss AI consulting market is growing rapidly. Economiesuisse estimates Swiss companies will invest **over CHF 2 billion in AI-driven digital transformation by 2027**. This is attracting many new players — making the selection process more critical than ever.
-
-### Zurich: The National Hub
-
-Zurich has the highest density of AI consultants in Switzerland, built around the ETH Zurich ecosystem that generates AI-focused spin-offs every year. Major consultancies (Accenture, Deloitte, McKinsey) have established AI centres of excellence here, alongside specialised SME boutiques often founded by former ETH or EPFL engineers.
-
-For a Zurich-based SME: advantage is access to world-class technical talent. The trade-off is generally higher rates than elsewhere in Switzerland.
-
-### Bern: Public Administration and Industrial SMEs
-
-The federal capital sees growing demand for AI consulting in administrative, medical, and industrial SMEs. Proximity to federal authorities creates process automation projects that benefit SME subcontractors.
-
-### Basel: Life Sciences and Chemicals
-
-Basel is the life sciences territory — Roche, Novartis, and their SME suppliers. AI consulting here is heavily focused on regulatory compliance (FDA, Swissmedic), clinical data validation, and lab automation. A Basel AI consultant must understand pharma-specific requirements in addition to AI fundamentals.
-
-### Geneva and Lausanne: Finance, Medtech, and Startups
-
-French-speaking Switzerland combines three SME profiles: fintechs and multi-family offices in Geneva, medtech and deeptech startups in Lausanne (Arc lémanique, EPFL campus), and traditional SMEs across the cantons of Vaud, Fribourg, and Valais. AI consulting in Romandie must often also manage the DE/FR language barrier across tools and teams.
-
-## Key Criteria for Selecting Your AI Consultant
-
-### 1. Sector-Specific Experience
-
-Applied AI is deeply contextual. A consultant who has deployed AI solutions for Bernese medical practices is not automatically equipped to automate your supply chain. Ask:
-
-- "Can you show me 3 concrete cases in my sector?"
-- "What were the measurable before/after results?"
-- "Which specific tools did you work with?"
-
-### 2. Swiss Multilingualism Expertise
-
-The Swiss specificity is non-negotiable: your data, interfaces, chatbots, and reports must often function in German, French, and Italian. A Swiss AI consultant must be proficient in multilingual NLP tools and able to configure language models that handle regional dialects.
-
-### 3. nFADP Compliance (New Federal Act on Data Protection)
-
-In force since September 2023, Switzerland's nFADP imposes strict requirements on automated personal data processing. Your consultant must:
-
-- Conduct data protection impact assessments (DPIA) for sensitive AI processing
-- Document the legal bases for automated processing
-- Ensure data access and portability rights for AI-processed personal data
-
-A consultant who doesn't raise nFADP compliance in the first conversation is a red flag.
-
-### 4. Pedagogical Approach and Knowledge Transfer
-
-The classic AI consulting trap: creating dependency. A good consultant trains your teams to maintain and evolve AI systems independently. Ask explicitly how knowledge transfer works and whether operational documentation is included in the engagement.
-
-### 5. Transparency on Tools and Running Costs
-
-AI carries ongoing operational costs (OpenAI API, Make/n8n licences, cloud infrastructure). A serious consultant provides a clear estimate of recurring costs — not just consulting fees. Be wary of recommendations that lock you into expensive proprietary solutions with no open-source alternative.
-
-## Questions to Ask Before Signing
-
-The 10 questions every Swiss SME owner should ask an AI consultant:
-
-1. **What is your process audit methodology?** (There should be a structured framework, not an ad hoc visit.)
-2. **How do you measure ROI for your engagements?** (Specific KPIs, documented before/after.)
-3. **Do you have experience with nFADP and automated data processing?**
-4. **Which tools do you recommend and why not the alternatives?**
-5. **Who does the actual work — you or offshore subcontractors?** (Legitimate question for confidentiality.)
-6. **How do you handle a failed deployment?**
-7. **Do you offer a low-risk pilot phase before a full commitment?**
-8. **How does the knowledge transfer to my teams work?**
-9. **What recent AI certifications or training have you completed?** (The field evolves fast.)
-10. **Can you connect me with 2 SME reference clients?**
-
-## AI Consulting vs. Digital Agency vs. System Integrator
-
-| | AI Consulting | Digital Agency | System Integrator |
+| Job | What you receive | Typical owner on your side | Evidence it was done well |
 |---|---|---|---|
-| **Focus** | AI strategy and processes | Marketing and communications | Technical deployment |
-| **Deliverable** | Roadmap + implementation | Campaigns, websites, content | Configured software |
-| **Typical duration** | 3–12 months | Monthly contract | 1–6 months per project |
-| **nFADP expertise** | Strong | Basic | Variable |
-| **Multilingualism** | Natively handled | Often outsourced | Tool-dependent |
+| Diagnostic | Map of processes, candidate use cases, constraints | Managing director or operations lead | Each candidate has a stated baseline and a reason it was kept or dropped |
+| Legal and data review | Record of data categories, tool locations, retention, risk notes | Person in charge of data protection, or an external adviser | Every data flow is traced to a purpose and a legal basis |
+| Pilot design | Scope, test set, acceptance criteria, stop rule | Process owner | A colleague could run the acceptance test without the consultant |
+| Build or configuration | Working automation, assistant or integration | Process owner and IT | Documented inputs, outputs, exceptions and rollback |
+| Training | Sessions and exercises tied to your own documents | Team lead | Participants complete a real task afterwards |
+| Governance support | Usage policy, approval rules, review calendar | Management | The policy names who can approve a new tool |
 
-For an SME just starting out, the best entry point is often a **2-day AI audit** with an independent consultant before signing a long-term contract with a large firm.
+Many engagements bundle several of these. That is fine, but ask for each to be described separately so you can see which part you are paying for and which deliverable proves it exists.
 
-## Expected ROI: Swiss Figures for 2026
+### What a consultant should not do on your behalf
 
-Studies of Swiss SMEs that have deployed AI solutions show consistent results:
+A consultant can recommend, prepare and test. Three decisions stay with you. The first is whether a process may be handled by a system at all, which involves your professional duties and your contracts with clients. The second is which personal data may leave your environment. The third is who is accountable when the output is wrong. If a provider presents these as technical details to be settled on their side, treat that as a warning sign.
 
-- **Invoice and quote automation**: -60 to 80% of administrative time → average saving of 15 hours/week for a 20-person SME.
-- **Multilingual AI customer service**: -40% of tickets handled by humans → saving of 0.5 to 1 FTE.
-- **AI-driven inventory management**: -20 to 30% overstock → working capital released.
-- **Qualified lead generation**: +35% conversion on inbound prospects with automated qualification.
+## When you do not need a consultant
 
-These results typically materialise **3 to 9 months** after deployment begins. Any consultant promising results within 4 weeks lacks credibility.
+Consulting has a cost in time even before any invoice. Several situations are better served by a simpler route.
 
-## Swiss Funding and Support Programmes
+If you want to try a general assistant for drafting and summarising, a small internal trial with a written rule on what may be pasted into it is enough. The [guide to free AI tools for Swiss SMEs](/en/blog/outils-ia-gratuits) covers that starting point. If your problem is that nobody has time to learn the tools, training is the better purchase, and the [executive AI training guide](/en/blog/formation-ia-dirigeants) describes what to ask for. If your question is purely legal, such as whether a tool complies with the revised Federal Act on Data Protection, a lawyer or a data protection adviser answers it more reliably than a technical consultant.
 
-Swiss SMEs have access to several support mechanisms:
+Consulting becomes worth the effort when a process crosses several systems or several people, when the data is sensitive, or when the cost of a wrong output is high enough that you need an acceptance method and not just a demonstration.
 
-- **Innosuisse**: grants for AI R&D projects in collaboration with a university (ETH, EPFL, UAS).
-- **Cantonal programmes**: cantons such as Vaud, Geneva, and Zurich offer digital vouchers or co-financing for digital transformation support.
-- **Digitalswitzerland**: network and resources for SMEs engaged in digital transition.
+## Choosing the first use case
 
-A strong AI consultant knows these programmes and helps you mobilise them — sometimes cutting the cost of the engagement by half.
+Most failed projects pick the use case because it is fashionable or because a vendor demonstrated it well. A better method starts from the work.
 
-## Next Steps
+### Step 1: list candidate processes
 
-Choosing an AI consultant is not a decision to be made based on a quote received by email. It is a strategic partnership that engages your organisation for months. Take the time to meet several providers, check references, and evaluate pedagogical quality as rigorously as technical capability.
+Ask each team to name the tasks that generate rework, delays or complaints. Keep tasks that repeat at least weekly, because a rare task gives you too few examples to test. Write each as a verb phrase with an input and an output, for example "turn a supplier email with an attachment into a filed record with the right reference".
 
-For a first, no-obligation orientation, our team offers a **free 30-minute audit** to assess your priority AI opportunities and direct you to the right partners for your sector and canton.
+### Step 2: score with criteria you can verify
 
----
+Use a short matrix and fill it with observed facts, not opinions. The following criteria work for most SMEs.
 
-## Further Reading
+| Criterion | Question to answer | How to check it |
+|---|---|---|
+| Frequency | How often does the task occur? | Count occurrences in the last four weeks |
+| Time per occurrence | How long does a competent person spend? | Time five real cases |
+| Error cost | What happens when the output is wrong? | Name the last two errors and their consequence |
+| Data sensitivity | Does it involve personal, client or confidential data? | List the fields actually present |
+| Input quality | Are inputs consistent enough to test? | Collect twenty real examples |
+| Ownership | Who will maintain and review it? | Name a person, not a department |
 
-- [Pillar guide: AI automation for Swiss SMEs](/fr/automatisation-ia-pme-suisse)
-- [AI consulting for SMEs](/fr/consulting)
-- [AI training for SMEs](/fr/formation-ia-pme)
-- [Free 30-min AI audit](/fr/contact)
+Score each criterion on a three-level scale and write one sentence of evidence beside it. A candidate with high frequency, moderate error cost, low data sensitivity and a named owner is a better first pilot than a spectacular case with ambiguous ownership.
+
+### Step 3: define the baseline before touching a tool
+
+A baseline is the current performance measured the same way you will measure the pilot. For a document task, record the time per document, the proportion needing correction and the number of exceptions. Without it, any improvement is a feeling. This step is where a consultant adds value cheaply, because it forces precision about a process that everyone believes they understand.
+
+### An illustrative calculation
+
+The following arithmetic is an invented example to show the method, not a result from a client. Suppose a team handles forty incoming documents a week, each taking twelve minutes, so about eight hours weekly. A pilot is accepted only if a reviewer needs on average no more than five minutes per document including corrections, and if fewer than one document in ten is returned for rework. If the measured result is seven minutes with one document in five returned, the pilot fails its own test and the right outcome is to adjust the scope or stop. The point of writing the thresholds down first is that the decision no longer depends on enthusiasm.
+
+## The Swiss legal and governance gate
+
+Before a pilot touches real data, the company needs a written position on a few legal questions. This does not require a long document. It requires that each question has an answer and a date.
+
+### The revised Federal Act on Data Protection
+
+The revised Federal Act on Data Protection (FADP, in French nLPD, in German nDSG) has applied since 1 September 2023. For an AI project the practical consequences are these. You must know which personal data the system processes and for what purpose. You must inform the people concerned in a way that matches the processing. If a processor outside Switzerland receives personal data, the transfer needs a recognised basis, and the contract with the provider must cover security and the use of the data. Automated individual decisions with significant effects on a person carry specific duties. The Federal Data Protection and Information Commissioner publishes guidance on the Act, and it is the reference to read before relying on a vendor's marketing statement. Our [overview of nLPD obligations for AI projects](/en/blog/nlpd-ia-obligations-pme) goes deeper into the checklist.
+
+### The European AI Act and Swiss companies
+
+Switzerland is not an EU member, but Regulation (EU) 2024/1689, the AI Act, can still matter to a Swiss SME. It applies to providers placing AI systems on the EU market and to certain uses where the output is used in the Union. A Swiss company serving customers in Germany, France or Italy should check whether its product or service falls within that scope. The Regulation entered into force on 1 August 2024, with obligations applying in stages; the ban on certain practices applied first, and further obligations follow on later dates that the institutions have been adjusting. Verify the current timetable on EUR-Lex or with an adviser before relying on a date from any article, including this one. The [AI Act guide for Swiss SMEs](/en/blog/ai-act-eu-pme-suisse-conformite-2026) explains the classification logic.
+
+Switzerland has also chosen to align with the Council of Europe's framework convention on artificial intelligence and to prefer sector-specific adjustments over a single horizontal law. The details continue to evolve, so a consultant should tell you the date on which they checked the status.
+
+### Professional secrecy and sector rules
+
+Some activities carry duties that exceed data protection. Lawyers, physicians, fiduciaries and some financial intermediaries handle information under professional secrecy or supervisory rules. For them, the question is not only whether a tool is secure but whether sending a case file to it is consistent with the duty owed to the client. In regulated finance, the supervisor's expectations on outsourcing and risk apply. A consultant who has not asked which profession you practise has skipped the most important question.
+
+### Employees and monitoring
+
+Tools that observe employees, score their productivity or analyse their communications raise labour-law and data protection issues. A pilot that uses staff emails to train or tune a system needs a clear internal communication and a legal check. Keep staff-facing tools in the diagnostic, not in the first pilot.
+
+### A one-page legal record
+
+For the chosen use case, ask the consultant to produce a record with these fields: purpose; categories of data and whether special categories are involved; data subjects; tool and hosting location; provider and sub-processors; retention; who can access outputs; transfer basis if data leaves Switzerland; human review step; date and author. This record is also what you hand to an auditor, an insurer or a large client who asks how you use AI.
+
+## Provider types and what each is good at
+
+No category is better in general. The fit depends on the size of your problem and the people available to you.
+
+| Provider type | Strengths | Weaknesses to probe | Good fit |
+|---|---|---|---|
+| Independent consultant | Direct access, flexible scope | Capacity, continuity if unavailable | Diagnostic, small pilot |
+| Boutique AI agency | Hands-on build, tool knowledge | Dependence on a few people, tool bias | Pilot and integration |
+| Large consultancy | Governance, programme management | Distance from SME reality, team rotation | Regulated or multi-site organisations |
+| Software vendor services | Deep knowledge of their own product | Neutrality, lock-in | When the tool is already chosen |
+| Fiduciary or IT service provider already serving you | Knows your systems and people | May lack AI-specific experience | Extending an existing relationship |
+| Universities and innovation agencies | Research depth, access to funding schemes | Slower pace, different incentives | Projects with a research component |
+
+Ask any provider to name a case in which they advised against building something. A consultant who has never recommended stopping is selling a service, not giving advice.
+
+### Language and region
+
+Swiss SMEs operate in several languages. A consultant serving a Zurich company needs to handle Swiss German context and standard German documents; one serving Romandie needs French legal and administrative vocabulary; Ticino adds Italian. If your documents are multilingual, the test set must be too, and acceptance must be run by someone who reads each language. Region-specific resources on this site include the [guide for AI consultants in Lugano and Ticino](/en/blog/ai-consultant-lugano-ticino-guide-2026) and the Swiss SME consulting guide.
+
+## Questions to put to a provider
+
+Use the same questions with every candidate, and write down the answers so you can compare them later.
+
+1. Which part of the work will be done by whom, and who will be the contact if that person leaves?
+2. Which tools will you recommend, and do you have a commercial relationship with any of them?
+3. Where will our data be processed, and which sub-processors are involved?
+4. How do you test a pilot, and who writes the acceptance criteria?
+5. What would make you recommend that we stop?
+6. What do we own at the end: documents, prompts, configurations, test sets, scripts?
+7. What happens when the underlying model or tool changes its behaviour?
+8. How do you document the human review step?
+9. Can you show an example of a handover document, with client details removed?
+10. How do you handle a case where the output is wrong and the client has acted on it?
+
+The answers matter less than their precision. A vague answer to question three is a reason to ask again in writing.
+
+### Warning signs
+
+Be cautious when a provider guarantees a percentage improvement before seeing your process, refuses to name the tools involved, treats the legal gate as a later step, proposes to start with your most sensitive data, cannot say what happens at the end of the contract, or presents a demonstration built on invented data as proof of fit. None of these proves bad faith, but each indicates that the scoping work has not been done.
+
+## Scoping the engagement in writing
+
+A written scope protects both sides. Here is what it should contain.
+
+**Objective.** One sentence naming the process and the intended change, for example "reduce the manual preparation of supplier documents to a review task".
+
+**Inputs and outputs.** What goes in, what comes out, in which format and into which system.
+
+**Out of scope.** Explicit exclusions. These are often more useful than the inclusions, because they stop scope growth.
+
+**Data.** The categories involved, where they are processed, and what is forbidden, such as client files under professional secrecy.
+
+**Acceptance.** The test set, how it is built, who runs it, the thresholds and the stop rule.
+
+**Roles.** The process owner, the reviewer, the technical contact, the data protection contact and the decision-maker.
+
+**Deliverables and dates.** Each deliverable named, with the evidence of completion.
+
+**Handover.** What documentation is delivered, and a session in which your team runs the process without the consultant.
+
+**Change control.** How a change in scope is requested and approved.
+
+**Exit.** What happens to data, accounts and configurations at the end.
+
+## Running the pilot
+
+A pilot is a limited, supervised use of a system on real work. It differs from a demonstration because it can fail.
+
+### Build the test set first
+
+Collect real examples before building anything. Include ordinary cases, difficult cases and cases that should be refused or escalated. Keep a portion aside that nobody uses while tuning, so the final test is honest. If real documents contain personal data, decide before collection how they are anonymised or protected.
+
+### Keep a person in the loop
+
+During the pilot, a named reviewer checks every output. Record what the reviewer changed and why. The categories of change are more informative than the totals: wrong extraction, wrong classification, missing context, wrong tone, a case that should have been escalated. These categories tell you whether the fix is configuration, better inputs, a narrower scope or an unsuitable process.
+
+### Log exceptions
+
+An exception is a case the system could not handle or handled incorrectly. Count them, describe them and decide for each whether to handle it by a rule, by training, or by leaving it to a person permanently. Leaving a category to a person is a legitimate design decision, not a failure.
+
+### Decide with the stop rule
+
+At the end of the planned period, compare the measured result with the thresholds. There are three honest outcomes: accept and extend, adjust and retest, or stop. Stopping is a successful outcome of a pilot when it prevents a larger mistake.
+
+## Measuring results without inflating them
+
+Measure the same things as in the baseline: time per case, proportion corrected, exceptions, and where relevant the delay between receipt and completion. Add the time spent on review and maintenance, because a system that saves ten minutes of typing and costs ten minutes of checking has saved nothing. Report results as ranges with the number of cases they are based on. A result computed on twenty cases is a signal, not a proof.
+
+Separate effects you can attribute from effects you cannot. A faster turnaround may come from the automation or from a quieter month. If seasonality matters, compare like periods. Do not publish or tell clients a figure you cannot reproduce from your own records.
+
+## Governance after the pilot
+
+A first success creates the next problem: staff start using other tools without telling anyone. A light governance layer prevents that.
+
+Write a usage policy of one or two pages. It says which tools are approved, what data may be entered, what must never be entered, who may approve a new tool and how to report a problem. Keep a register of tools and processes using AI, with the owner and the review date. Schedule a review each quarter to check whether the tools, the terms of service or the regulation have changed. Train people on the policy with examples from their own work, not abstract rules.
+
+The [guide to the data protection officer role for AI](/en/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse) describes how to allocate these responsibilities in a small company, and the [free AI audit checklist](/en/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd) gives a self-assessment you can run before involving any provider.
+
+## Funding and support
+
+Several public schemes can reduce the cost of a project that involves research or innovation, and a consultant familiar with them can save you weeks. Innosuisse, the Swiss innovation agency, offers instruments for SMEs that cooperate with research institutions, and cantons run their own programmes with different conditions. Eligibility rules, deadlines and the nature of the support change, so confirm them on the official pages before planning around them. The [guide to AI subsidies and digitalisation aid](/en/blog/ia-subventions-aides-digitalisation-pme-suisse-2026) summarises where to look, without quoting amounts that would soon be out of date.
+
+## A 90-day plan
+
+The plan below is a template to adapt, not a promise.
+
+**Days 1 to 15: diagnosis.** Interview each team, list candidate processes, collect examples, time five cases of each shortlisted process and write the baseline. Deliverable: a ranked list with evidence.
+
+**Days 16 to 30: gate.** Choose one process. Complete the legal record, define the test set, agree roles and write the acceptance criteria. Deliverable: signed scope and legal record.
+
+**Days 31 to 60: pilot.** Build or configure the minimum system, run it on the test set, then on live cases with a reviewer. Log exceptions weekly. Deliverable: pilot log.
+
+**Days 61 to 75: decision.** Compare results with thresholds, decide to accept, adjust or stop, and write the decision with its reasons.
+
+**Days 76 to 90: handover and policy.** Document the process, train the owner, publish the usage policy, set the quarterly review date and choose the next candidate from the ranked list.
+
+If the first fifteen days show that no candidate has a clear owner or usable inputs, stop there. The diagnostic will have been worth its cost.
+
+## Typical mistakes and how to avoid them
+
+**Starting with the tool.** A tool chosen before the process is understood tends to shape the process around itself. Choose the process first and the tool second.
+
+**Testing on perfect examples.** Clean samples produce impressive results that do not survive real mail. Use messy, real cases.
+
+**No owner.** A system without an owner decays. Name a person with time allocated.
+
+**Ignoring the exceptions.** The cases the system cannot handle often carry the highest risk. Design what happens to them.
+
+**Confusing a draft with a decision.** An assistant can prepare a letter or a classification. A person signs it, and your documentation should show that.
+
+**Letting data drift into free tools.** Employees under time pressure paste what they have. Give them an approved alternative and a clear rule.
+
+**Reporting uncontrolled gains.** An unverifiable improvement figure becomes a liability when a client or auditor asks for its basis.
+
+## Frequently asked questions
+
+**How long should an AI consulting engagement last for a small company?** A diagnostic usually fits in a few weeks, and a first pilot in one to two months after that. If a provider proposes a long programme before any pilot has run, ask what the first checkpoint is and what decision it informs.
+
+**Do we need to hire an AI specialist first?** Not necessarily. You need a process owner and someone who can answer for data protection. Technical depth can be supplied by the provider, provided that the handover leaves your team able to run and review the system.
+
+**Can a consultant guarantee compliance?** No honest provider can guarantee it in general. A consultant can document the analysis, point out the applicable rules and propose measures. The responsibility for the decision stays with the company, and complex questions belong to a lawyer.
+
+**Is it safe to use public AI assistants with client data?** It depends on the contract and settings of the service, the nature of the data and your professional duties. As a default, do not enter client personal data or secrets into a service you have not reviewed. Prefer an approved tool with documented data handling.
+
+**What if our documents are in several languages?** Build the test set in every language you use and have someone who reads each one accept the results. Performance often differs between languages and between standard and dialect-influenced writing.
+
+**How do we compare two proposals?** Put them in the scope structure above and compare the deliverables, the acceptance criteria, the data handling and the exit conditions. A proposal that cannot be mapped to that structure is incomplete.
+
+**When should we stop?** When the pilot misses the thresholds you set and the exception analysis shows no cheap fix, when the legal review finds a blocker, or when no one can own the result. Document the reasons so that the next attempt starts from them.
+
+## Limits of this guide
+
+This guide describes a method. It does not replace legal advice, and the rules it mentions are changing; check the official sources named below on the day you decide. It does not evaluate individual providers, and it does not promise any particular result. Examples are illustrative. If your activity is regulated, involve the relevant adviser before the pilot and not after.
 
 
-## Related Articles
+## Cities and regions
 
-- [AI Consulting for Swiss SMEs : Complete Guide 2026](/en/ki-beratung-kmu-schweiz)
-- [AI Agency for Swiss SMEs : Comparison and Selection 2026](/en/agence-ia-suisse)
-- [AI Chatbot for Swiss Businesses : Solutions and ROI 2026](/en/chatbot-ia-entreprise-suisse)
+The method above applies in every region, but the practical setting differs. Zurich, Basel and Bern concentrate German-speaking finance, insurance, industry and public bodies; Geneva and Lausanne bring French-language administration, international organisations and a strong research base; Ticino adds Italian and cross-border business with Lombardy. Choose a provider who can work in the languages of your documents and who knows the regulators your sector answers to. Regional detail is on the [cantons pages](/en/cantons) and in the [guide for Lugano and Ticino](/en/blog/ai-consultant-lugano-ticino-guide-2026).
+
+## Where to continue
+
+This page is the hub of a group of guides. Go to the one that matches your next question.
+
+- Choosing between providers: [AI agencies for Swiss SMEs compared](/en/blog/agence-ia-pme-suisse-comparatif)
+- Regional context: AI consulting in Switzerland for SMEs and [Lugano and Ticino](/en/blog/ai-consultant-lugano-ticino-guide-2026)
+- Legal framework: [nLPD obligations](/en/blog/nlpd-ia-obligations-pme) and [the EU AI Act for Swiss SMEs](/en/blog/ai-act-eu-pme-suisse-conformite-2026)
+- Self-assessment: [free AI audit checklist](/en/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd)
+- Value and measurement: [return on AI and digital transformation](/en/blog/roi-ai-digital-transformation-swiss-sme-2026)
+- Funding: [subsidies and digitalisation aid](/en/blog/ia-subventions-aides-digitalisation-pme-suisse-2026)
+- Service page: [AI consulting](/en/consulting)
+
+To discuss a specific process, [request a short exchange](/en/contact). The first step is a conversation about your process and your constraints, not a proposal.
+
+## Official sources to check
+
+- Federal Act on Data Protection and ordinance, on the Swiss federal legislation portal (fedlex.admin.ch)
+- Federal Data Protection and Information Commissioner, guidance on artificial intelligence and data protection (edoeb.admin.ch)
+- Regulation (EU) 2024/1689 on artificial intelligence, on EUR-Lex (eur-lex.europa.eu)
+- Council of Europe Framework Convention on Artificial Intelligence and human rights, democracy and the rule of law (coe.int)
+- Innosuisse, the Swiss Innovation Agency, funding instruments for SMEs (innosuisse.ch)
+- Federal Council publications on the Swiss approach to AI regulation (admin.ch)
+
+Reviewed on 9 December 2026. Regulatory dates and funding conditions can change; verify them at the source before acting.

@@ -242,3 +242,7 @@ Und wenn Sie nicht wissen, wo Sie anfangen sollen, **iapmesuisse.ch** ist da, um
 - [ROI von KI für Schweizer KMU: Zahlen und Berechnungsmethode 2026](/fr/blog/roi-intelligence-artificielle-pme-suisse)
 - [KI-Strategie für Schweizer KMU: Der vollständige Aktionsplan 2026](/fr/blog/strategie-ia-pme-suisse-2026)
 - [KI-Audit: Bewertung der digitalen Reife Ihres KMU](/fr/blog/audit-ia-maturite-pme)
+
+## Weiterführender Leitfaden
+
+Wie Sie einen KI-Beratungsauftrag von der Standortbestimmung bis zur Abnahme planen, zeigt der [Entscheidungsleitfaden zur KI-Beratung für KMU](/de/blog/ki-beratung-kmu-schweiz-leitfaden-2026).

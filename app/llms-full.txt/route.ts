@@ -1,6 +1,6 @@
 import { getAllSeoReferenceSources, type BlogLocale } from '@/lib/blog-seo';
 import { getBlogPosts } from '@/lib/markdown';
-import { sanitizePublicText } from '@/lib/public-text';
+import { sanitizePublicMetaText } from '@/lib/public-text';
 
 export const dynamic = 'force-static';
 export const revalidate = false;
@@ -16,7 +16,7 @@ const localeNames: Record<BlogLocale, string> = {
 };
 
 function clean(value: string, locale: BlogLocale) {
-  return sanitizePublicText(value.replace(/\s+/g, ' ').trim(), locale);
+  return sanitizePublicMetaText(value.replace(/\s+/g, ' ').trim(), locale);
 }
 
 export function GET() {

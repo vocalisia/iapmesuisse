@@ -5,6 +5,7 @@ excerpt: "The 15 best free or freemium AI tools for French-, German- and Italian
 author: "Laurent Duplat"
 slug: "outils-ia-gratuits-pme-suisse-top-15-2026"
 image: "/images/blog/iapme-autocontrol-20260620/en-outils-ia-gratuits-pme-suisse-top-15-2026.webp"
+keepPriceWords: true
 ---
 
 # Free AI tools for Swiss SMEs: top 15 (2026)
@@ -100,15 +101,15 @@ Getting started with AI in an SME should never begin with a large investment. In
 
 ### Combo "gentle start"
 - Mistral Le Chat + Make Free + Microsoft Designer.
-- **Cost: CHF 0.** Lets you test AI on 80% of common SME use cases.
+- **Cost: free.** Lets you test AI on 80% of common SME use cases.
 
 ### Combo "maximum sovereignty"
 - n8n self-hosted (Infomaniak) + Mistral via API + Whisper local.
-- **Cost: ~CHF 30–50/month** for the server.
+- **Cost: server hosting only.**
 
 ### Combo "commercial productivity"
 - Claude Free + Make Free + HubSpot CRM Free.
-- **Cost: CHF 0.**
+- **Cost: free.**
 
 ---
 

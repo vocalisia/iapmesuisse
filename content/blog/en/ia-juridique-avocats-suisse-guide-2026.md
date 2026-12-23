@@ -5,6 +5,7 @@ excerpt: "AI in Swiss law firms: automated legal research, AI contract drafting,
 author: "Laurent Duplat"
 slug: "ia-juridique-avocats-suisse-guide-2026"
 image: "/images/blog/iapme-autocontrol-20260620/en-ia-juridique-avocats-suisse-guide-2026.webp"
+keepPriceWords: true
 ---
 
 # AI for Swiss Lawyers and Law Firms: 2026 Guide
@@ -64,8 +65,8 @@ For firms with sensitive institutional clients: **n8n self-hosted Infomaniak** +
 - Legal research (-5h/matter × 200 matters/year): **-1,000 h/year**.
 - Contract drafting (-4h/contract × 80 contracts/year): **-320 h/year**.
 - Due diligence (2 transactions/year, -10 working days): **-80 h/year**.
-- Average hourly rate per staff member: CHF 180–CHF 250/h.
-- **Total ROI: CHF 250,000–CHF 350,000/year in freed-up time** — billable or devoted to business development.
+- Value of the time saved: multiply these hours by your firm's own hourly rate.
+- **Total ROI: around 1,400 hours freed up per year** — billable or devoted to business development.
 
 ---
 

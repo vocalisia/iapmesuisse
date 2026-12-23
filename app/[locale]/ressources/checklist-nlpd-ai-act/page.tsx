@@ -1,6 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
-import { getAlternates } from '@/lib/metadata';
+import { getAlternates, getPageTitle } from '@/lib/metadata';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTA from '@/components/CTA';
 
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props) {
     it: 'Checklist 12 punti conformità nLPD + AI Act per PMI svizzere. Lettura online immediata, versione PDF su richiesta.',
   };
   return {
-    title: titles[locale] ?? titles.fr,
+    title: getPageTitle(titles[locale] ?? titles.fr),
     description: descs[locale] ?? descs.fr,
     alternates: getAlternates(locale, '/ressources/checklist-nlpd-ai-act'),
   };

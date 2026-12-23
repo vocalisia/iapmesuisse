@@ -4,8 +4,8 @@
   },
   "metadata": {
     "home": {
-      "title": "Agence IA PME Suisse | Audit IA gratuit",
-      "description": "Automatisation IA pour PME suisses: audit IA, formation ChatGPT et Copilot, conformité nLPD et accompagnement à Sion, Genève, Lausanne et Zurich."
+      "title": "Agence IA PME Suisse | Audit IA gratuit de 30 minutes",
+      "description": "Automatisation IA pour PME suisses: audit gratuit de 30 min, formation ChatGPT et Copilot, conformité nLPD. Sion, Genève, Lausanne et Zurich."
     },
     "services": {
       "title": "Services IA pour PME suisses",
@@ -84,12 +84,12 @@
       "description": "Testez vos compétences en rédaction de prompts IA."
     },
     "generationLeads": {
-      "title": "Generation de leads IA pour PME suisses - IAPME",
-      "description": "Automatisez votre prospection B2B avec l'IA. Generez plus de leads qualifies et boostez votre pipeline commercial. Audit gratuit."
+      "title": "Génération de leads IA pour PME suisses - IAPME",
+      "description": "Automatisez votre prospection B2B avec l'IA. Générez plus de leads qualifiés et boostez votre pipeline commercial. Audit gratuit."
     },
     "marketingIa": {
-      "title": "Marketing automatise IA pour PME - IAPME Suisse",
-      "description": "Automatisez votre marketing avec l'IA: contenu, emails, reseaux sociaux, SEO et publicites. Augmentez votre ROI marketing."
+      "title": "Marketing automatisé IA pour PME - IAPME Suisse",
+      "description": "Automatisez votre marketing avec l'IA: contenu, emails, réseaux sociaux, SEO et publicités. Augmentez votre ROI marketing."
     },
     "priseDeRdv": {
       "title": "Prise de RDV automatique IA 24/7 - IAPME Suisse",
@@ -116,7 +116,7 @@
     "partenaires": "Partenaires",
     "more": "Plus",
     "quiz": "Quiz IA",
-    "quiz_cta": "Testez votre maturite IA",
+    "quiz_cta": "Testez votre maturité IA",
     "games": "Jeux IA"
   },
   "hero": {
@@ -213,23 +213,23 @@
     },
     "cta": "En savoir plus",
     "generationLeads": {
-      "title": "Generation de leads IA",
+      "title": "Génération de leads IA",
       "description": "Automatisez votre prospection B2B avec l'IA. Identifiez, qualifiez et nurturez vos prospects automatiquement.",
       "features": [
         "Lead scoring automatique",
-        "Sequences outreach personnalisees",
-        "Integration CRM",
-        "Reporting temps reel"
+        "Séquences outreach personnalisées",
+        "Intégration CRM",
+        "Reporting temps réel"
       ]
     },
     "marketingIa": {
-      "title": "Marketing automatise IA",
-      "description": "Creez, publiez et optimisez tout votre marketing automatiquement. Contenu, emails, social media, SEO.",
+      "title": "Marketing automatisé IA",
+      "description": "Créez, publiez et optimisez tout votre marketing automatiquement. Contenu, emails, social media, SEO.",
       "features": [
-        "Creation de contenu IA",
-        "Campagnes email automatisees",
+        "Création de contenu IA",
+        "Campagnes email automatisées",
         "Social media automatique",
-        "Analytics predictif"
+        "Analytics prédictif"
       ]
     },
     "priseRdv": {
@@ -289,6 +289,11 @@
     "title": "Contactez-nous",
     "subtitle": "Prêt à franchir le pas? Parlons de votre projet.",
     "form": {
+      "phone": "Téléphone",
+      "phone_invalid": "Format invalide — ex: +41 79 123 45 67",
+      "phone_required": "Numéro requis — ex: +41 79 123 45 67",
+      "website": "Site web de votre entreprise",
+      "website_placeholder": "https://votre-entreprise.ch",
       "name": "Nom complet",
       "email": "Email",
       "company": "Entreprise",
@@ -1001,7 +1006,7 @@
       "email_placeholder": "jean@entreprise.ch",
       "submit": "S'abonner",
       "consent": "En vous inscrivant, vous acceptez notre politique de confidentialité. Désabonnement possible à tout moment.",
-      "success": "Bienvenue! Vérifiez votre boîte mail pour confirmer votre inscription."
+      "success": "Merci ! Votre inscription a bien été reçue."
     },
     "count": "Rejoignez notre communauté de PME innovantes",
     "banner_text": "Recevez nos astuces IA chaque semaine",
@@ -1113,29 +1118,29 @@
     }
   },
   "generationLeads": {
-    "breadcrumb": "Generation de leads",
-    "badge": "Prospection B2B automatisee",
-    "title": "Generez des leads qualifies grace a l'IA",
-    "subtitle": "Automatisez votre prospection commerciale et remplissez votre pipeline avec des prospects reellement interesses par vos offres.",
+    "breadcrumb": "Génération de leads",
+    "badge": "Prospection B2B automatisée",
+    "title": "Générez des leads qualifiés grâce à l'IA",
+    "subtitle": "Automatisez votre prospection commerciale et remplissez votre pipeline avec des prospects réellement intéressés par vos offres.",
     "schema": {
-      "name": "Generation de leads IA pour PME suisses",
-      "description": "Solution IA de generation de leads B2B: scoring automatique, nurturing personnalise, integration CRM et reporting."
+      "name": "Génération de leads IA pour PME suisses",
+      "description": "Solution IA de génération de leads B2B: scoring automatique, nurturing personnalisé, intégration CRM et reporting."
     },
     "hero": {
-      "point1": "Identification automatique des prospects a fort potentiel",
+      "point1": "Identification automatique des prospects à fort potentiel",
       "point2": "Scoring IA pour prioriser vos efforts commerciaux",
-      "point3": "Integration directe dans votre CRM existant",
+      "point3": "Intégration directe dans votre CRM existant",
       "cta": "Obtenir un audit gratuit",
       "ctaSecondary": "Voir tous nos services"
     },
     "stats": {
       "leads": {
         "value": "+340%",
-        "label": "de leads qualifies en moyenne"
+        "label": "de leads qualifiés en moyenne"
       },
       "conversion": {
         "value": "x2.8",
-        "label": "taux de conversion ameliore"
+        "label": "taux de conversion amélioré"
       },
       "roi": {
         "value": "6 mois",
@@ -1143,107 +1148,107 @@
       },
       "setup": {
         "value": "4 sem.",
-        "label": "mise en place complete"
+        "label": "mise en place complète"
       }
     },
     "process": {
-      "title": "Comment ca fonctionne",
-      "subtitle": "Un processus structure en 4 etapes pour une prospection IA efficace des le premier mois",
+      "title": "Comment ça fonctionne",
+      "subtitle": "Un processus structuré en 4 étapes pour une prospection IA efficace dès le premier mois",
       "analyse": {
         "title": "Analyse de votre ICP",
-        "desc": "Identification precise de votre client ideal: secteur, taille entreprise, poste decisionnel, signaux achat."
+        "desc": "Identification précise de votre client idéal: secteur, taille entreprise, poste décisionnel, signaux achat."
       },
       "ciblage": {
         "title": "Ciblage IA",
-        "desc": "L'IA identifie et qualifie les prospects correspondant a votre ICP dans votre marche cible suisse et international."
+        "desc": "L'IA identifie et qualifie les prospects correspondant à votre ICP dans votre marché cible suisse et international."
       },
       "automatisation": {
         "title": "Automatisation",
-        "desc": "Sequences outreach personnalisees par email, LinkedIn et telephone. Relances automatiques intelligentes."
+        "desc": "Séquences outreach personnalisées par email, LinkedIn et téléphone. Relances automatiques intelligentes."
       },
       "suivi": {
         "title": "Suivi et optimisation",
-        "desc": "Dashboard en temps reel, A/B testing automatique et optimisation continue des performances."
+        "desc": "Dashboard en temps réel, A/B testing automatique et optimisation continue des performances."
       }
     },
     "features": {
-      "title": "Fonctionnalites incluses",
+      "title": "Fonctionnalités incluses",
       "crm": {
-        "title": "Integration CRM",
+        "title": "Intégration CRM",
         "desc": "Synchronisation automatique avec Salesforce, HubSpot, Pipedrive et 50+ outils."
       },
       "scoring": {
         "title": "Lead scoring IA",
-        "desc": "Chaque prospect score selon 40+ criteres comportementaux et firmographiques."
+        "desc": "Chaque prospect scoré selon 40+ critères comportementaux et firmographiques."
       },
       "nurturing": {
-        "title": "Nurturing automatise",
-        "desc": "Sequences email personnalisees qui eduquent et convertissent a votre place."
+        "title": "Nurturing automatisé",
+        "desc": "Séquences email personnalisées qui éduquent et convertissent à votre place."
       },
       "reporting": {
-        "title": "Reporting temps reel",
-        "desc": "Tableau de bord complet: cout par lead, taux de conversion, pipeline revenue."
+        "title": "Reporting temps réel",
+        "desc": "Tableau de bord complet: coût par lead, taux de conversion, pipeline revenue."
       },
       "multichannel": {
         "title": "Multi-canal",
-        "desc": "Email, LinkedIn, WhatsApp Business et telephone coordonnes par l'IA."
+        "desc": "Email, LinkedIn, WhatsApp Business et téléphone coordonnés par l'IA."
       },
       "rgpd": {
         "title": "Conforme RGPD/LPD",
-        "desc": "Collecte et traitement des donnees conformes au droit suisse et europeen."
+        "desc": "Collecte et traitement des données conformes au droit suisse et européen."
       }
     },
     "cta": {
-      "title": "Pret a remplir votre pipeline?",
-      "description": "Obtenez un audit gratuit de votre strategie de prospection actuelle et decouvrez votre potentiel de croissance.",
+      "title": "Prêt à remplir votre pipeline?",
+      "description": "Obtenez un audit gratuit de votre stratégie de prospection actuelle et découvrez votre potentiel de croissance.",
       "button": "Demander mon audit gratuit"
     }
   },
   "marketingIa": {
     "breadcrumb": "Marketing IA",
-    "badge": "Marketing automatise par IA",
+    "badge": "Marketing automatisé par IA",
     "title": "Multipliez votre impact marketing avec l'IA",
-    "subtitle": "Creez, publiez et optimisez l'ensemble de votre marketing en automatique. Votre equipe se concentre sur la strategie, l'IA execute.",
+    "subtitle": "Créez, publiez et optimisez l'ensemble de votre marketing en automatique. Votre équipe se concentre sur la stratégie, l'IA exécute.",
     "schema": {
-      "name": "Marketing automatise IA pour PME suisses",
-      "description": "Automatisation marketing complete par IA: contenu, email, reseaux sociaux, SEO et publicites pour PME suisses."
+      "name": "Marketing automatisé IA pour PME suisses",
+      "description": "Automatisation marketing complète par IA: contenu, email, réseaux sociaux, SEO et publicités pour PME suisses."
     },
     "hero": {
-      "cta": "Demarrer maintenant",
+      "cta": "Démarrer maintenant",
       "ctaSecondary": "Voir tous nos services"
     },
     "pillars": {
       "title": "Les 6 piliers du marketing IA",
-      "subtitle": "Une solution complete qui couvre tous vos canaux marketing, synchronisee et optimisee en continu",
+      "subtitle": "Une solution complète qui couvre tous vos canaux marketing, synchronisée et optimisée en continu",
       "content": {
-        "title": "Creation de contenu IA",
-        "desc": "Articles de blog, fiches produits, pages web et scripts video generes et optimises SEO automatiquement."
+        "title": "Création de contenu IA",
+        "desc": "Articles de blog, fiches produits, pages web et scripts vidéo générés et optimisés SEO automatiquement."
       },
       "email": {
-        "title": "Email marketing automatise",
-        "desc": "Campagnes personnalisees, segmentation IA, A/B testing automatique et envoi au moment optimal."
+        "title": "Email marketing automatisé",
+        "desc": "Campagnes personnalisées, segmentation IA, A/B testing automatique et envoi au moment optimal."
       },
       "social": {
-        "title": "Reseaux sociaux",
-        "desc": "Publication automatique sur LinkedIn, Instagram, Facebook avec visuels IA et timing optimise."
+        "title": "Réseaux sociaux",
+        "desc": "Publication automatique sur LinkedIn, Instagram, Facebook avec visuels IA et timing optimisé."
       },
       "seo": {
         "title": "SEO IA",
-        "desc": "Recherche de mots-cles, optimisation on-page et contenu SEO adapte au marche suisse."
+        "desc": "Recherche de mots-clés, optimisation on-page et contenu SEO adapté au marché suisse."
       },
       "ads": {
-        "title": "Publicites IA",
-        "desc": "Creation, test et optimisation automatique de vos campagnes Google Ads et Meta Ads."
+        "title": "Publicités IA",
+        "desc": "Création, test et optimisation automatique de vos campagnes Google Ads et Meta Ads."
       },
       "analytics": {
-        "title": "Analytics predictif",
-        "desc": "Anticipez les tendances, identifiez les opportunites et prenez des decisions basees sur les donnees."
+        "title": "Analytics prédictif",
+        "desc": "Anticipez les tendances, identifiez les opportunités et prenez des décisions basées sur les données."
       }
     },
     "results": {
       "time": {
         "value": "-70%",
-        "label": "de temps passe sur le marketing"
+        "label": "de temps passé sur le marketing"
       },
       "engagement": {
         "value": "+180%",
@@ -1251,80 +1256,80 @@
       },
       "cost": {
         "value": "-45%",
-        "label": "de cout d'acquisition client"
+        "label": "de coût d'acquisition client"
       }
     },
     "usecases": {
-      "title": "Adapte a votre secteur",
+      "title": "Adapté à votre secteur",
       "ecommerce": {
         "title": "E-commerce",
-        "desc": "Fiches produits, emails de panier abandonne, retargeting automatique.",
-        "a": "Descriptions produits optimisees SEO en masse",
+        "desc": "Fiches produits, emails de panier abandonné, retargeting automatique.",
+        "a": "Descriptions produits optimisées SEO en masse",
         "b": "Relances paniers abandonnes personnalisees",
         "c": "Recommandations produits dynamiques"
       },
       "services": {
         "title": "Services B2C",
-        "desc": "Temoignages clients, contenu educatif et nurturing automatise.",
+        "desc": "Témoignages clients, contenu éducatif et nurturing automatisé.",
         "a": "Campagnes de notoriete locales automatisees",
-        "b": "Contenu educatif personnalise par segment",
-        "c": "Gestion avis Google et reseaux sociaux"
+        "b": "Contenu éducatif personnalisé par segment",
+        "c": "Gestion avis Google et réseaux sociaux"
       },
       "b2b": {
         "title": "B2B Services aux entreprises",
         "desc": "Thought leadership, LinkedIn outreach et nurturing de leads long cycle.",
         "a": "Articles thought leadership sur LinkedIn",
-        "b": "Sequences nurturing selon le cycle d'achat",
+        "b": "Séquences nurturing selon le cycle d'achat",
         "c": "Alertes intelligence concurrentielle"
       },
       "local": {
         "title": "Commerce local et artisans",
-        "desc": "Google My Business, SEO local et campagnes saisonnieres automatisees.",
-        "a": "Gestion Google My Business automatisee",
+        "desc": "Google My Business, SEO local et campagnes saisonnières automatisées.",
+        "a": "Gestion Google My Business automatisée",
         "b": "Campagnes promotionnelles saisonnieres",
-        "c": "Referencement local dominant en Suisse"
+        "c": "Référencement local dominant en Suisse"
       }
     },
     "cta": {
       "title": "Votre marketing, en pilote automatique",
-      "description": "Decouvrez comment automatiser 80% de vos taches marketing et concentrer votre energie sur la croissance.",
-      "button": "Obtenir une demo"
+      "description": "Découvrez comment automatiser 80% de vos tâches marketing et concentrer votre énergie sur la croissance.",
+      "button": "Obtenir une démo"
     }
   },
   "priseDeRdv": {
     "breadcrumb": "Prise de RDV automatique",
     "badge": "Agent IA de prise de RDV",
     "title": "Remplissez votre agenda automatiquement, 24h/24",
-    "subtitle": "Un agent IA prend en charge toute votre prise de rendez-vous: qualification, creneaux, confirmation et rappels. Sans secretaire.",
+    "subtitle": "Un agent IA prend en charge toute votre prise de rendez-vous: qualification, créneaux, confirmation et rappels. Sans secrétaire.",
     "schema": {
       "name": "Prise de RDV automatique IA pour PME suisses",
       "description": "Agent IA de prise de rendez-vous disponible 24/7: qualification, planification, confirmation et suivi pour PME suisses."
     },
     "hero": {
-      "point1": "Disponible 24h/24, 7j/7, meme les jours feries suisses",
+      "point1": "Disponible 24h/24, 7j/7, même les jours fériés suisses",
       "point2": "Qualifie les prospects avant de confirmer le RDV",
-      "point3": "Sync en temps reel avec Google Calendar, Outlook et Calendly",
-      "cta": "Voir une demo live",
+      "point3": "Sync en temps réel avec Google Calendar, Outlook et Calendly",
+      "cta": "Voir une démo live",
       "ctaSecondary": "Voir tous nos services",
       "availability": "Disponible sans interruption",
-      "noWaiting": "Zero temps d'attente pour vos prospects",
+      "noWaiting": "Zéro temps d'attente pour vos prospects",
       "autoConfirm": "Confirmation automatique par email et SMS",
-      "syncCalendar": "Synchronisation temps reel de votre agenda"
+      "syncCalendar": "Synchronisation temps réel de votre agenda"
     },
     "how": {
       "title": "Comment fonctionne l'agent IA",
-      "subtitle": "De la premiere prise de contact a la confirmation du RDV, tout est automatise",
+      "subtitle": "De la première prise de contact à la confirmation du RDV, tout est automatisé",
       "qualify": {
         "title": "Qualification",
-        "desc": "L'IA pose les bonnes questions pour qualifier le prospect selon vos criteres avant de proposer un creneau."
+        "desc": "L'IA pose les bonnes questions pour qualifier le prospect selon vos critères avant de proposer un créneau."
       },
       "schedule": {
         "title": "Planification",
-        "desc": "Propose automatiquement des creneaux disponibles selon vos regles: duree, buffer, jours travailles."
+        "desc": "Propose automatiquement des créneaux disponibles selon vos règles: durée, buffer, jours travaillés."
       },
       "remind": {
         "title": "Rappels automatiques",
-        "desc": "SMS et emails de confirmation puis rappels J-1 et H-2 pour reduire les no-shows."
+        "desc": "SMS et emails de confirmation puis rappels J-1 et H-2 pour réduire les no-shows."
       },
       "followup": {
         "title": "Suivi post-RDV",
@@ -1335,47 +1340,47 @@
       "title": "Pourquoi automatiser votre prise de RDV?",
       "available": {
         "title": "Disponible 24/7",
-        "desc": "Captez les prospects la nuit, le week-end et les jours feries. Ne ratez plus aucune opportunite."
+        "desc": "Captez les prospects la nuit, le week-end et les jours fériés. Ne ratez plus aucune opportunité."
       },
       "noshow": {
         "title": "Moins de no-shows",
-        "desc": "Les rappels automatiques reduisent les absences de 60% en moyenne."
+        "desc": "Les rappels automatiques réduisent les absences de 60% en moyenne."
       },
       "qualify": {
-        "title": "Prospects qualifies",
-        "desc": "Seuls les prospects correspondant a vos criteres obtiennent un creneau dans votre agenda."
+        "title": "Prospects qualifiés",
+        "desc": "Seuls les prospects correspondant à vos critères obtiennent un créneau dans votre agenda."
       },
       "crm": {
         "title": "Sync CRM automatique",
-        "desc": "Chaque RDV est automatiquement cree dans votre CRM avec les informations du prospect."
+        "desc": "Chaque RDV est automatiquement créé dans votre CRM avec les informations du prospect."
       },
       "multilang": {
         "title": "Multilingue",
-        "desc": "Communique en francais, allemand, italien et anglais selon la preference du prospect."
+        "desc": "Communique en français, allemand, italien et anglais selon la préférence du prospect."
       },
       "reporting": {
         "title": "Reporting complet",
-        "desc": "Taux de conversion, motifs d'annulation, pics de demande: visualisez tout en un coup d'oeil."
+        "desc": "Taux de conversion, motifs d'annulation, pics de demande: visualisez tout en un coup d'œil."
       }
     },
     "stats": {
       "noshow": {
         "value": "-60%",
-        "label": "de no-shows grace aux rappels automatiques"
+        "label": "de no-shows grâce aux rappels automatiques"
       },
       "hours": {
         "value": "24/7",
-        "label": "disponibilite de prise de RDV"
+        "label": "disponibilité de prise de RDV"
       },
       "satisfaction": {
         "value": "+92%",
-        "label": "de satisfaction prospects vs. telephone"
+        "label": "de satisfaction prospects vs. téléphone"
       }
     },
     "cta": {
-      "title": "Liberez-vous des appels entrants",
-      "description": "Laissez l'IA gerer votre agenda et concentrez-vous sur vos rendez-vous. Demo en 15 minutes.",
-      "button": "Voir la demo live"
+      "title": "Libérez-vous des appels entrants",
+      "description": "Laissez l'IA gérer votre agenda et concentrez-vous sur vos rendez-vous. Démo en 15 minutes.",
+      "button": "Voir la démo live"
     }
   }
 }

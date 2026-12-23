@@ -5,6 +5,7 @@ excerpt: "Discover how small and medium-sized enterprises in Switzerland are usi
 slug: "chatgpt-pme"
 image: "/images/blog/iapme-autocontrol-20260620/en-chatgpt-pme.webp"
 author: "Laurent Duplat"
+keepPriceWords: true
 ---
 
 ## How Swiss SMEs Can Leverage ChatGPT
@@ -61,11 +62,11 @@ AI adoption among Swiss SMEs is accelerating rapidly. Those who start today will
 
 ## Three Swiss SME Success Stories
 
-**A Fribourg-based accounting firm (16 employees)** began using ChatGPT for client report drafting and regulatory summary documents. Senior accountants now spend 60% less time on first-draft writing, reviewing and refining AI output instead of composing from scratch. The firm estimates CHF 38,000 per year in recovered billable time, with measurable improvement in report consistency across the team.
+**A Fribourg-based accounting firm (16 employees)** began using ChatGPT for client report drafting and regulatory summary documents. Senior accountants now spend 60% less time on first-draft writing, reviewing and refining AI output instead of composing from scratch. The firm reports significant billable time recovered, with measurable improvement in report consistency across the team.
 
-**A Romandy logistics SME (27 employees)** deployed a ChatGPT-powered website chatbot to handle carrier enquiries, shipment status questions, and quote requests in French and German. The chatbot handles 68% of inbound enquiries autonomously, with complex cases escalated to operations staff. Customer service call volume dropped by 40%, saving approximately CHF 29,000 per year in support overhead.
+**A Romandy logistics SME (27 employees)** deployed a ChatGPT-powered website chatbot to handle carrier enquiries, shipment status questions, and quote requests in French and German. The chatbot handles 68% of inbound enquiries autonomously, with complex cases escalated to operations staff. Customer service call volume dropped by 40%, reducing support overhead.
 
-**A Graubünden tourism operator (9 employees)** uses ChatGPT to generate multilingual content for their booking platform: activity descriptions, seasonal promotions, and guest communications in German, English, French, and Italian. Content production time dropped by 75%, enabling the team to publish four times more seasonal content than previously, contributing to a 31% increase in direct online bookings — estimated incremental revenue of CHF 72,000 per year.
+**A Graubünden tourism operator (9 employees)** uses ChatGPT to generate multilingual content for their booking platform: activity descriptions, seasonal promotions, and guest communications in German, English, French, and Italian. Content production time dropped by 75%, enabling the team to publish four times more seasonal content than previously, contributing to a 31% increase in direct online bookings.
 
 ## FAQ: ChatGPT for Swiss SMEs
 

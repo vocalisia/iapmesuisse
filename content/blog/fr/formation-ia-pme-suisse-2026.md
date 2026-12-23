@@ -75,7 +75,7 @@ Le format le plus efficace pour les PME : une agence IA qui forme les équipes p
 
 ### Au niveau fédéral
 
-**CTI/Innosuisse** — Soutient les projets d'innovation incluant des volets formation. Les PME peuvent obtenir des cofinancements pour des projets de digitalisation incluant une composante formation. Montants variables selon le projet.
+**Innosuisse** — Soutient les projets d'innovation incluant des volets formation. Les PME peuvent obtenir des cofinancements pour des projets de digitalisation incluant une composante formation. Montants variables selon le projet.
 
 **Chèques formation** — La Confédération subventionne la formation professionnelle des adultes. Certains programmes IA pour PME sont éligibles aux chèques formation cantonaux et fédéraux.
 

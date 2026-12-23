@@ -1,7 +1,7 @@
 ---
 title: "Coaching PME Suisse 2026 : InnoSuisse, IA et transformation numérique — guide complet"
 date: "2026-05-26"
-excerpt: "Coaching PME en Suisse : Innosuisse Coaching Innovation (CHF 75 000), coachs certifiés, programmes cantonaux. Comment l'IA amplifie les résultats du coaching et transforme les PME suisses."
+excerpt: "Coaching PME en Suisse : Innosuisse Coaching Innovation, coachs certifiés, programmes cantonaux. Comment l'IA amplifie les résultats du coaching et transforme les PME suisses."
 slug: "coaching-pme-suisse-innovation-ia"
 category: "Innovation & Financement"
 author: "Laurent Duplat"
@@ -62,7 +62,7 @@ Pour les PME en transformation digitale ou de business model.
 
 ### Comment candidater au Coaching InnoSuisse
 
-1. **Trouver un coach certifié** : liste sur [innosuisse.admin.ch](https://www.innosuisse.admin.ch/innosuisse/fr/home/coaching/coachs-certifies.html)
+1. **Trouver un coach certifié** : liste sur [innosuisse.admin.ch](https://www.innosuisse.admin.ch/fr/les-coachs-innosuisse)
 2. **Premier entretien avec le coach** : alignement sur les besoins et définition des objectifs
 3. **Soumission du dossier** : le coach aide à préparer la demande en ligne
 4. **Décision** : généralement sous 4–6 semaines

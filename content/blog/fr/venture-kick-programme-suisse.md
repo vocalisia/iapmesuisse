@@ -1,7 +1,7 @@
 ---
 title: "Venture Kick Suisse 2026 : guide complet — comment candidater et maximiser vos chances"
 date: "2026-05-26"
-excerpt: "Venture Kick : tout ce que vous devez savoir sur ce programme de financement de startups suisses (CHF 150 000 non dilutifs). Phases, critères, candidature, et comment l'IA vous donne un avantage."
+excerpt: "Venture Kick : tout ce que vous devez savoir sur ce programme de financement de startups suisses (financement non dilutif). Phases, critères, candidature, et comment l'IA vous donne un avantage."
 slug: "venture-kick-programme-suisse"
 category: "Innovation & Financement"
 author: "Laurent Duplat"

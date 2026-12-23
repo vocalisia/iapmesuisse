@@ -6,13 +6,14 @@ slug: "formation-ia-dirigeants"
 category: "IA PME Suisses"
 pillar: "intelligence-artificielle-pme-suisses-guide-complet-2026"
 image: "/images/blog/iapme-autocontrol-20260620/de-formation-ia-dirigeants.webp"
+keepPriceWords: true
 ---
 
 # KI-Schulungen für Führungskräfte: Wo anfangen?
 
 Die Frage stellt sich nicht mehr: Führungskräfte von KMU müssen die Grundlagen der Künstlichen Intelligenz (KI) verstehen. Nicht, um selbst zu KI-Ingenieuren zu werden, sondern um fundierte Entscheidungen zu treffen, Chancen zu bewerten, Risiken vorherzusehen und die Transformation ihres Unternehmens zu begleiten.
 
-Angesichts der Vielzahl an Schulungsangeboten – von Online-Kursen für 50 CHF bis hin zu Executive-Programmen für 15'000 CHF – ist es jedoch schwierig, sich zu orientieren. Dieser Artikel hilft Ihnen, die passende KI-Schulung für Ihr Profil, Ihr Niveau und Ihre Ziele zu finden.
+Angesichts der Vielzahl an Schulungsangeboten – von kurzen Online-Kursen bis hin zu mehrwöchigen Executive-Programmen – ist es jedoch schwierig, sich zu orientieren. Dieser Artikel hilft Ihnen, die passende KI-Schulung für Ihr Profil, Ihr Niveau und Ihre Ziele zu finden.
 
 ## Warum Führungskräfte sich mit KI auskennen müssen
 
@@ -85,31 +86,31 @@ Mitarbeitende beobachten ihre Führung. Eine Führungskraft, die KI versteht, si
 
 ### Kurzschulungen (1–3 Tage)
 
-| Schulung | Anbieter | Dauer | Preis (CHF) | Format |
-|---|---|---|---|---|
-| KI für Entscheidungsträger | HES-SO | 2 Tage | 1'800 | Präsenz |
-| Einführung in KI für KMU | EPFL Extension School | 3 Tage | 2'400 | Hybrid |
-| KI und digitale Transformation | IMD Lausanne | 2 Tage | 3'500 | Präsenz |
-| KI-Leadership | Handelskammer VD | 1 Tag | 890 | Präsenz |
-| Praktischer KI-Workshop | Swiss AI Academy | 1 Tag | 650 | Präsenz |
+| Schulung | Anbieter | Dauer | Format |
+|---|---|---|---|
+| KI für Entscheidungsträger | HES-SO | 2 Tage | Präsenz |
+| Einführung in KI für KMU | EPFL Extension School | 3 Tage | Hybrid |
+| KI und digitale Transformation | IMD Lausanne | 2 Tage | Präsenz |
+| KI-Leadership | Handelskammer VD | 1 Tag | Präsenz |
+| Praktischer KI-Workshop | Swiss AI Academy | 1 Tag | Präsenz |
 
 ### Zertifizierte Schulungen (4–12 Wochen)
 
-| Schulung | Anbieter | Dauer | Preis (CHF) | Format |
-|---|---|---|---|---|
-| CAS in Künstlicher Intelligenz | Universität Genf | 12 Wochen | 8'500 | Hybrid |
-| CAS Digital Business Transformation | HEG Genf | 10 Wochen | 7'200 | Hybrid |
-| Certificate in AI Strategy | EPFL | 8 Wochen | 5'800 | Online |
-| Diploma AI for Business Leaders | ETH Zürich | 6 Wochen | 6'500 | Hybrid |
+| Schulung | Anbieter | Dauer | Format |
+|---|---|---|---|
+| CAS in Künstlicher Intelligenz | Universität Genf | 12 Wochen | Hybrid |
+| CAS Digital Business Transformation | HEG Genf | 10 Wochen | Hybrid |
+| Certificate in AI Strategy | EPFL | 8 Wochen | Online |
+| Diploma AI for Business Leaders | ETH Zürich | 6 Wochen | Hybrid |
 
 ### Online-Schulungen
 
-| Schulung | Plattform | Dauer | Preis (CHF) | Sprache |
-|---|---|---|---|---|
-| AI for Business | Coursera (Wharton) | 16 Stunden | 80 | Englisch (untertitelt) |
-| KI für Manager | OpenClassrooms | 20 Stunden | Kostenlos | Französisch |
-| Generative AI for Business Leaders | LinkedIn Learning | 8 Stunden | 30/Monat | Englisch |
-| Prompt Engineering Masterclass | Udemy | 12 Stunden | 50 | Französisch |
+| Schulung | Plattform | Dauer | Sprache |
+|---|---|---|---|
+| AI for Business | Coursera (Wharton) | 16 Stunden | Englisch (untertitelt) |
+| KI für Manager | OpenClassrooms | 20 Stunden | Französisch |
+| Generative AI for Business Leaders | LinkedIn Learning | 8 Stunden | Englisch |
+| Prompt Engineering Masterclass | Udemy | 12 Stunden | Französisch |
 
 ## Wie wählt man die richtige Schulung aus?
 
@@ -200,7 +201,7 @@ Wenn wir das perfekte Schulungsprogramm für eine Schweizer KMU-Führungskraft e
 - Schweizer KI-Ökosystem: Partner, Events, Netzwerke
 - Individueller Aktionsplan: Die ersten 90 Tage
 
-**Geschätzte Kosten für ein solches Programm**: 3'500–5'000 CHF, eine Investition, die sich schnell durch die Qualität der daraus resultierenden Entscheidungen amortisiert.
+**Aufwand für ein solches Programm**: überschaubar im Verhältnis zu den Entscheidungen, die davon abhängen. Die Investition amortisiert sich schnell durch deren Qualität.
 
 ## Teams schulen: Der nächste Schritt
 
@@ -211,7 +212,7 @@ Die Schulung der Führungskraft ist nur der Anfang. Damit KI greifbare Ergebniss
 - **Fortgeschrittene Schulung** (3–5 Tage): für KI-Referenten und Power-User
 - **Praxisgemeinschaft**: monatliche Sitzungen zum Erfahrungsaustausch
 
-**Budget für Team-Schulungen**: Rechnen Sie mit 500 bis 1'500 CHF pro Mitarbeitenden für ein vollständiges Sensibilisierungs- und Fachschulungsprogramm.
+**Budget für Team-Schulungen**: Planen Sie pro Mitarbeitenden ein eigenes Budget für ein vollständiges Sensibilisierungs- und Fachschulungsprogramm ein, abgestuft nach Rolle.
 
 ## Fehler bei der Schulung vermeiden
 
@@ -242,3 +243,7 @@ Wichtig ist nicht, von Anfang an perfekt zu sein, sondern anzufangen, zu experim
 ### Externe Ressource
 
 - [EPFL Extension School — KI-Schulungen](https://www.extensionschool.ch)
+
+## Weiterführender Leitfaden
+
+Lernziele, Formate und Erfolgsmessung für Führungskräfte und Teams beschreibt der [Leitfaden zur KI-Weiterbildung für KMU](/de/blog/ki-weiterbildung-kmu-fuehrungskraefte-leitfaden-2026).

@@ -1,11 +1,13 @@
 import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
-import { getAlternates } from '@/lib/metadata';
+import { getAlternates, getPageTitle } from '@/lib/metadata';
 import { CANTONS, getCantonBySlug } from '@/lib/cantons';
 import { VILLES } from '@/lib/villes';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTA from '@/components/CTA';
 import { notFound } from 'next/navigation';
+import LocalGuide, { buildGuideFaqEntities } from '@/components/LocalGuide';
+import { getLocalGuide } from '@/lib/local-guides';
 
 const VILLE_SLUG_BY_CITY: Record<string, string> = (() => {
   const map: Record<string, string> = {};
@@ -67,7 +69,7 @@ export async function generateMetadata({ params }: Props) {
   };
 
   return {
-    title: titles[locale] ?? titles.fr,
+    title: getPageTitle(titles[locale] ?? titles.fr),
     description: descs[locale] ?? descs.fr,
     alternates: getAlternates(locale, path),
   };
@@ -331,6 +333,7 @@ export default async function CantonPage({ params }: Props) {
     ],
   };
   const cantonFaq = faqMap[locale] ?? faqMap.fr;
+  const guide = getLocalGuide(`${locale}/cantons/${slug}`);
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -338,7 +341,7 @@ export default async function CantonPage({ params }: Props) {
       '@type': 'Question',
       name: f.q,
       acceptedAnswer: { '@type': 'Answer', text: f.a },
-    })),
+    })).concat(guide ? buildGuideFaqEntities(guide) : []),
   };
 
   return (
@@ -468,6 +471,8 @@ export default async function CantonPage({ params }: Props) {
           </ul>
         </div>
       </section>
+
+      {guide && <LocalGuide guide={guide} />}
 
       {/* Related resources */}
       <section className="bg-gray-light px-4 py-16 sm:px-6 sm:py-20 lg:px-8">

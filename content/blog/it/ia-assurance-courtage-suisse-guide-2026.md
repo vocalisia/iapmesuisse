@@ -5,11 +5,12 @@ excerpt: "Intelligenza artificiale nel settore assicurativo svizzero: sottoscriz
 author: "Laurent Duplat"
 slug: "ia-assurance-courtage-suisse-guide-2026"
 image: "/images/blog/iapme-autocontrol-20260620/it-ia-assurance-courtage-suisse-guide-2026.webp"
+keepPriceWords: true
 ---
 
 ## Introduzione
 
-Il settore assicurativo svizzero rappresenta **CHF 200 miliardi di premi** annui. È un settore tradizionale trasformato dall'IA su tutti i fronti: sottoscrizione, gestione dei sinistri, rilevamento delle frodi, servizio clienti e conformità FINMA. Per i mediatori indipendenti e le piccole compagnie assicurative svizzere, l'IA è diventata un imperativo di sopravvivenza di fronte alle grandi compagnie che investono centinaia di milioni in automazione.
+Il settore assicurativo svizzero rappresenta **un volume di premi molto elevato**. È un settore tradizionale trasformato dall'IA su tutti i fronti: sottoscrizione, gestione dei sinistri, rilevamento delle frodi, servizio clienti e conformità FINMA. Per i mediatori indipendenti e le piccole compagnie assicurative svizzere, l'IA è diventata un imperativo di sopravvivenza di fronte alle grandi compagnie che investono centinaia di milioni in automazione.
 
 La buona notizia per le PMI del settore: le stesse tecnologie disponibili per i grandi assicuratori sono oggi accessibili tramite API e piattaforme SaaS a costi compatibili con uno studio di mediazione di 5–15 persone. Il vantaggio competitivo non deriva più dalla scala, ma dalla velocità di adozione.
 
@@ -57,7 +58,7 @@ Vedere [DPO e nLPD di fronte all'IA — obblighi pratici per le PMI svizzere](/i
 ## 4. ROI per uno studio di mediazione di 8 persone
 
 - Gestione sinistri automatizzata (-60% ore manuali): **-400 h/anno** di lavoro amministrativo.
-- Nuove sottoscrizioni elaborate (+150% capacità): **+CHF 80 000–200 000/anno di commissioni aggiuntive** stimate su portafoglio attivo.
+- Nuove sottoscrizioni elaborate (+150% capacità): **un netto aumento delle commissioni** sul portafoglio attivo.
 - Riduzione frodi (-30% sinistri fraudolenti identificati): dipende dal volume, significativo su portafogli RC e auto.
 - Soddisfazione clienti (+NPS stimato +15 punti): impatto diretto sul rinnovo delle polizze e sul passaparola.
 - **ROI: positivo dal primo semestre per uno studio attivo con portafoglio consolidato**.
@@ -66,7 +67,7 @@ Vedere [DPO e nLPD di fronte all'IA — obblighi pratici per le PMI svizzere](/i
 
 ### Studio di mediazione di 6 persone a Lugano
 
-Uno studio ticinese specializzato in RC professionale e assicurazioni aziendali ha implementato un agente IA per la gestione delle richieste di preventivo. Prima: ogni preventivo richiedeva 45–90 minuti di raccolta dati manuale e analisi. Dopo: l'agente raccoglie i dati via form intelligente, pre-compila la proposta e la sottopone al mediatore per approvazione finale in **12 minuti**. In 8 mesi, il numero di preventivi elaborati al mese è passato da 35 a 89. Commissioni aggiuntive stimate: **CHF 95 000 annui**.
+Uno studio ticinese specializzato in RC professionale e assicurazioni aziendali ha implementato un agente IA per la gestione delle richieste di preventivo. Prima: ogni preventivo richiedeva 45–90 minuti di raccolta dati manuale e analisi. Dopo: l'agente raccoglie i dati via form intelligente, pre-compila la proposta e la sottopone al mediatore per approvazione finale in **12 minuti**. In 8 mesi, il numero di preventivi elaborati al mese è passato da 35 a 89. Il volume di commissioni è cresciuto di conseguenza.
 
 ### Assicuratore regionale nel canton Berna con clienti italofoni
 

@@ -185,3 +185,7 @@ En général, les subventions reçues constituent un produit imposable (sous dé
 Pour approfondir ce sujet, consultez [Aides à l'innovation Suisse 2026 : guide complet pour PME et startups](/fr/blog/aides-innovation-suisse-2026).
 
 Pour approfondir ce sujet, consultez [Subventions PME Suisse 2026 : guide complet des aides fédérales, cantonales et européennes](/fr/blog/subventions-pme-suisse-guide-2026).
+
+## Guide pilier associé
+
+Pour articuler aides fédérales, aides cantonales et partenaire de recherche, consultez le [guide pour financer un projet d'IA en Suisse](/fr/blog/financer-projet-ia-pme-suisse-aides-guide-pilier-2026).

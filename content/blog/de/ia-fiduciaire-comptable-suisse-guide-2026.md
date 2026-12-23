@@ -30,7 +30,7 @@ Nach einer Lernphase von 2 bis 3 Monaten kennt das KI-System die spezifischen Ka
 
 ### Automatisierte MWST-Abrechnung
 
-Die Quartalsabrechnung gehört zu den zeitintensivsten Routineaufgaben. KI-gestützte Systeme extrahieren Verkaufs- und Einkaufsdaten automatisch, berechnen die Mehrwertsteuer nach Schweizer Sätzen (7,7 % / 3,7 % / 2,5 %), erstellen das Formular für die Eidgenössische Steuerverwaltung (ESTV) und markieren Ausnahme-tatbestände zur manuellen Prüfung. Kanzleien berichten von einer Einsparung von **4 bis 8 Stunden pro Mandant pro Quartal** — bei höherer Zuverlässigkeit.
+Die Quartalsabrechnung gehört zu den zeitintensivsten Routineaufgaben. KI-gestützte Systeme extrahieren Verkaufs- und Einkaufsdaten automatisch, berechnen die Mehrwertsteuer nach Schweizer Sätzen (8,1 % / 3,8 % / 2,6 %), erstellen das Formular für die Eidgenössische Steuerverwaltung (ESTV) und markieren Ausnahme-tatbestände zur manuellen Prüfung. Kanzleien berichten von einer Einsparung von **4 bis 8 Stunden pro Mandant pro Quartal** — bei höherer Zuverlässigkeit.
 
 ### KI-gestützter Jahresabschluss
 

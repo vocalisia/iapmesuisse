@@ -5,6 +5,7 @@ excerpt: "A practical guide to AI training options for Swiss businesses: HES-SO,
 author: "Laurent Duplat"
 slug: "ai-training-workshop-swiss-companies-2026"
 image: "/images/blog/iapme-autocontrol-20260620/en-ai-training-workshop-swiss-companies-2026.webp"
+keepPriceWords: true
 ---
 
 # AI Training and Workshops for Swiss Companies: A 2026 Guide
@@ -117,9 +118,9 @@ For our dedicated offering, see our [AI training programme for SMEs](/fr/formati
 
 Recognised certifications accessible in Switzerland:
 
-- **CAS HES-SO in Applied AI**: ~15 ECTS, ~4 months, approximately CHF 4,500–7,000. Well-regarded in the French-speaking Swiss business community.
-- **EPFL Certificate in AI**: modular programme, intensive sessions, CHF 3,000–8,000 depending on track.
-- **ZHAW CAS AI Management**: for German-speaking market managers, ~CHF 6,000.
+- **CAS HES-SO in Applied AI**: ~15 ECTS, ~4 months. Well-regarded in the French-speaking Swiss business community.
+- **EPFL Certificate in AI**: modular programme with intensive sessions.
+- **ZHAW CAS AI Management**: for managers in the German-speaking market.
 - **Google Cloud Professional AI** / **Microsoft Azure AI**: international certifications, broadly recognised for technical profiles.
 - **BFH CAS Data Science & AI**: practical focus, taught in German.
 
@@ -134,7 +135,7 @@ Investing in AI training delivers measurable returns:
 - AI tool adoption rates are **3 to 5 times higher** in trained teams versus untrained ones.
 - Change resistance — the primary obstacle to AI adoption — is reduced by 60% with appropriate training.
 
-For a 20-person SME, training 10 operational staff (one full-day workshop + online foundations) generates an estimated **CHF 8,000 to CHF 20,000 in annual productivity value**, at a training investment of CHF 3,000 to CHF 6,000. The payback period is typically under 6 months.
+For a 20-person SME, training 10 operational staff (one full-day workshop + online foundations) generates annual productivity value worth several times the training investment. The payback period is typically under 6 months.
 
 ## A Practical Starting Point for Swiss Companies
 

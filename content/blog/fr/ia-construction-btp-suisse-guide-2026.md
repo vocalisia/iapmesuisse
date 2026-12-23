@@ -5,6 +5,7 @@ excerpt: "Intelligence artificielle dans le BTP suisse : plans IA, appels d'offr
 author: "Laurent Duplat"
 slug: "ia-construction-btp-suisse-guide-2026"
 image: "/images/blog/iapme-autocontrol-20260620/fr-ia-construction-btp-suisse-guide-2026.webp"
+keepPriceWords: true
 ---
 
 # IA pour la construction et le BTP suisses : guide pratique 2026
@@ -51,8 +52,8 @@ Les données du BTP incluent des informations sur les sous-traitants, les employ
 
 ## 4. ROI pour une PME de construction de 30 personnes
 
-- Qualification AO : -105h/an × CHF 60/h = **CHF 6 300/an**.
-- Réduction dérives budgétaires (3 % de CHF 5M/an) : **CHF 150 000/an**.
+- Qualification AO : **-105h/an**.
+- Réduction dérives budgétaires : **3 % du volume annuel préservé**.
 - Réduction accidents (-20 %) : diminution primes SUVA, moins d'arrêts. Valeur difficile à chiffrer mais réelle.
 - **ROI total significatif dès la première année**.
 

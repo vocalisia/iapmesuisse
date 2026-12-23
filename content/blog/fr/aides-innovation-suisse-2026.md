@@ -7,6 +7,7 @@ category: "Innovation & Financement"
 author: "Laurent Duplat"
 locale: "fr"
 image: "/images/blog/iapme-autocontrol-20260620/fr-aides-innovation-suisse-2026.webp"
+keepPriceWords: true
 ---
 
 # Aides à l'innovation Suisse 2026
@@ -31,7 +32,7 @@ Ce guide vise à corriger cela.
 #### 1. Innovationscheck InnoSuisse
 **Le plus accessible** pour démarrer.
 
-- Montant : **CHF 7 500** (standard) / **CHF 15 000** (étendu)
+- Montant : une version **standard** et une version **étendue**, plafonds à vérifier auprès d'Innosuisse
 - Pour : étude de faisabilité ou PoC avec une haute école suisse
 - Délai : 4–6 semaines
 - Taux d'acceptation : ~85%
@@ -42,7 +43,7 @@ Ce guide vise à corriger cela.
 #### 2. Projet d'innovation InnoSuisse (R&D)
 **Le plus généreux** pour les projets structurés.
 
-- Montant : jusqu'à **50 % des coûts de recherche**, max ~CHF 1 million
+- Montant : jusqu'à **50 % des coûts de recherche**, selon le projet
 - Pour : projets R&D de 12–36 mois avec partenaire académique
 - Délai d'instruction : 4–6 mois
 - Conditions : partenariat obligatoire avec une HES, EPFL, ETH ou université suisse ; cofinancement 50% par la PME
@@ -50,7 +51,7 @@ Ce guide vise à corriger cela.
 #### 3. Coaching Innovation InnoSuisse
 **Le plus stratégique** pour structurer votre démarche.
 
-- Valeur : jusqu'à **CHF 75 000** (coaching pris en charge)
+- Valeur : un coaching **pris en charge**, dans la limite d'un plafond
 - Pour : accompagnement entrepreneurial sur stratégie, financement, internationalisation
 - Durée : 6–18 mois selon le programme
 - Expert certifié : liste disponible sur innosuisse.ch
@@ -66,25 +67,25 @@ Pour les jeunes entreprises innovantes (moins de 5 ans).
 **Depuis 2020**, les entreprises qui réalisent des travaux R&D en Suisse bénéficient d'une déduction fiscale de **150 %** de leurs dépenses de personnel R&D (vs 100 % standard).
 
 **Calcul :**
-- CHF 100 000 de salaires R&D → déduction de CHF 150 000
-- Économie d'impôt effective : CHF 3 000 à CHF 25 000 selon taux cantonal (12–22%)
+- Les salaires R&D sont déductibles à **150 %** de leur montant
+- L'économie d'impôt effective dépend du taux cantonal (12–22 %)
 
 **Conditions :** travaux R&D réalisés en Suisse, documentation précise des activités (cahier de recherche, relevés temps).
 
 ### C. Aides cantonales principales
 
-| Canton | Programme | Montant max | Type |
-|---|---|---|---|
-| Vaud | PME Numériques | CHF 30 000 | Subvention directe |
-| Vaud | Innovative Vaud | CHF 50 000 | Prêt/subvention |
-| Genève | Genève Numérique | Variable | Accompagnement + aide |
-| Genève | OPI prêt innovation | CHF 200 000 | Prêt à taux réduit |
-| Zurich | Digitalisierungsbonus | CHF 20 000 | Subvention |
-| Berne | BEF Innovation | CHF 30 000 | Subvention |
-| Valais | Wallis Digital | CHF 25 000 | Subvention |
-| Fribourg | Fribourg Digital | CHF 15 000 | Accompagnement |
-| Neuchâtel | Neuchâtel Innov. | CHF 50 000 | Prêt |
-| Soleure | KMU Digital | CHF 10 000 | Subvention |
+| Canton | Programme | Type |
+|---|---|---|
+| Vaud | PME Numériques | Subvention directe |
+| Vaud | Innovative Vaud | Prêt/subvention |
+| Genève | Genève Numérique | Accompagnement + aide |
+| Genève | OPI prêt innovation | Prêt à taux réduit |
+| Zurich | Digitalisierungsbonus | Subvention |
+| Berne | BEF Innovation | Subvention |
+| Valais | Wallis Digital | Subvention |
+| Fribourg | Fribourg Digital | Accompagnement |
+| Neuchâtel | Neuchâtel Innov. | Prêt |
+| Soleure | KMU Digital | Subvention |
 
 ### D. Aides sectorielles spécialisées
 
@@ -111,43 +112,43 @@ Pour les jeunes entreprises innovantes (moins de 5 ans).
 ### E. Aides européennes accessibles
 
 #### Eurostars (PME innovantes avec partenaires EU)
-- Financement de **50 % des coûts** du projet, max EUR 500 000
+- Financement de **50 % des coûts** du projet, dans la limite d'un plafond
 - Condition : collaboration avec au moins un partenaire dans un pays Eurostars
 - Domaines : tous secteurs technologiques
 - Appels : deux fois par an
 
 #### EIC Accelerator (Horizon Europe)
 La Suisse a un accès partiel à l'EIC en 2026 (statut d'association en cours de négociation) :
-- **EIC Pathfinder** : technologies émergentes, financement EUR 3–5 millions
-- **EIC Transition** : mise à l'échelle, EUR 2–5 millions
+- **EIC Pathfinder** : technologies émergentes, financement de plusieurs millions
+- **EIC Transition** : mise à l'échelle, financement de plusieurs millions
 
 #### Life Sciences Switzerland (lien EU)
 Pour les entreprises biotech/medtech avec partenaires EU : Innovative Medicines Initiative (IMI), EUREKA, Clean Hydrogen JU.
 
 ### F. Fondations privées et philanthropiques
 
-| Fondation | Focus | Montant type |
-|---|---|---|
-| Gebert Rüf | Science, technologie, spin-offs HE | CHF 50 000–500 000 |
-| Mercator Suisse | Education, intégration, changement climatique | Variable |
-| Avina | Durabilité, démocratie | CHF 20 000–200 000 |
-| Ernst Göhner | PME, culture, recherche | CHF 10 000–100 000 |
-| Sophie & Karl Binding | Bâle-Ville, culture, éducation | Variable |
-| Fondation BNP Paribas | IA, climat, inclusion | EUR 20 000–100 000 |
+| Fondation | Focus |
+|---|---|
+| Gebert Rüf | Science, technologie, spin-offs HE |
+| Mercator Suisse | Education, intégration, changement climatique |
+| Avina | Durabilité, démocratie |
+| Ernst Göhner | PME, culture, recherche |
+| Sophie & Karl Binding | Bâle-Ville, culture, éducation |
+| Fondation BNP Paribas | IA, climat, inclusion |
 
 ## Stratégie de cumul : maximiser l'enveloppe
 
 Les aides suisses à l'innovation sont **cumulables** à condition de ne pas financer deux fois la même dépense. Voici une stratégie en 5 étapes :
 
 ```
-Mois 1–2   → Innovationscheck (CHF 15 000) : valider la faisabilité IA
-Mois 2–4   → Aide cantonale (CHF 20 000–30 000) : prototype + 1er client
+Mois 1–2   → Innovationscheck : valider la faisabilité IA
+Mois 2–4   → Aide cantonale : prototype + 1er client
 Mois 3–6   → Dossier Projet InnoSuisse R&D : financer le développement complet
-Mois 6+    → Coaching Innovation (CHF 75 000) : structurer la croissance
+Mois 6+    → Coaching Innovation : structurer la croissance
 Continu    → Crédit R&D 150% : optimisation fiscale sur toute la période
 ```
 
-**Enveloppe totale potentielle sur 24 mois : CHF 200 000 à CHF 700 000 selon la taille et la nature du projet.**
+**L'enveloppe totale sur 24 mois varie fortement selon la taille et la nature du projet.**
 
 ## L'IA au service du montage des dossiers
 
@@ -179,7 +180,7 @@ Notre équipe peut vous aider à monter un dossier InnoSuisse pour votre projet 
 ## FAQ — Aides à l'innovation Suisse
 
 **Quelle est la première aide à demander pour une PME qui démarre un projet IA ?**
-L'Innovationscheck InnoSuisse (CHF 7 500–15 000) est le point de départ idéal. Délai court (4–6 semaines), taux d'acceptation élevé (~85%), et il finance exactement le type d'étude de faisabilité nécessaire avant de s'engager dans un grand projet.
+L'Innovationscheck InnoSuisse est le point de départ idéal. Délai court (4–6 semaines), taux d'acceptation élevé (~85%), et il finance exactement le type d'étude de faisabilité nécessaire avant de s'engager dans un grand projet.
 
 **Peut-on cumuler une aide cantonale et une aide InnoSuisse ?**
 Oui, dans la mesure où les aides ne financent pas les mêmes dépenses. Une aide cantonale pour les coûts de personnel internes et un Innovationscheck pour les coûts de la haute école sont tout à fait cumulables.
@@ -196,3 +197,7 @@ Ce n'est pas obligatoire mais fortement recommandé pour les projets InnoSuisse 
 ## Pour aller plus loin
 
 Pour approfondir ce sujet, consultez [Subventions PME Suisse 2026 : guide complet des aides fédérales, cantonales et européennes](/fr/blog/subventions-pme-suisse-guide-2026).
+
+## Guide pilier associé
+
+Pour articuler aides fédérales, aides cantonales et partenaire de recherche, consultez le [guide pour financer un projet d'IA en Suisse](/fr/blog/financer-projet-ia-pme-suisse-aides-guide-pilier-2026).

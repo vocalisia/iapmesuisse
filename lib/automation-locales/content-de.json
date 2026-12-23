@@ -1,0 +1,319 @@
+{
+  "breadcrumbLabel": "KI-Automatisierung für KMU",
+  "hero_title": "KI-Automatisierung für Schweizer KMU",
+  "hero_subtitle": "Nützliche, kontrollierte und messbare Agenten",
+  "hero_desc": "Überführen Sie eingehende Anfragen, Nachrichten und Dokumente in nachvollziehbare Prozesse. Diese Seite stellt KI-Agenten vor, die wir für ein Schweizer KMU einsetzen können – mit menschlicher Prüfung und einem Rahmen nach nDSG von Beginn an.",
+  "cta_audit": "Kostenlose Analyse anfragen",
+  "cta_consulting": "Unsere Beratungsangebote ansehen",
+  "s1_title": "Was bedeutet KI-Automatisierung für ein Schweizer KMU?",
+  "s1_p1": "KI-Automatisierung verbindet einen klaren Prozess, vernetzte Werkzeuge und menschliche Kontrolle. Sie dient dazu, eine Antwort vorzubereiten, eine Anfrage einzuordnen, bei einem Interessenten nachzufassen, Informationen aus einem Dokument zu extrahieren oder auf eine anstehende Aufgabe hinzuweisen. Sie ersetzt weder das Urteil der Geschäftsleitung noch den Kundenkontakt, wenn eine Entscheidung das Unternehmen bindet.",
+  "s1_p2": "Für ein KMU ist der geeignete Einstieg ein konkreter Ablauf mit einer benannten verantwortlichen Person, einer Eskalationsregel und einer Kennzahl zur Ergebnismessung. Die KMU-Mittelstandstudie 2024 von Raiffeisen nennt Automatisierung und Effizienzsteigerungen als wesentliche wahrgenommene Vorteile und hebt zugleich die Herausforderungen bei Datensicherheit und Nachvollziehbarkeit hervor.",
+  "s2_title": "Geeignete Werkzeuge zur KI-Automatisierung für Schweizer KMU",
+  "s2_tools": [
+    {
+      "name": "Make (ehemals Integromat)",
+      "use": "Steuerung mehrstufiger Arbeitsabläufe",
+      "deployment": "SaaS; tatsächliche Datenregion und Vertrag prüfen",
+      "star": false
+    },
+    {
+      "name": "n8n (selbst gehostet)",
+      "use": "Vernetzte Arbeitsabläufe und Kontrolle über das Hosting",
+      "deployment": "Selbsthosting möglich",
+      "star": false
+    },
+    {
+      "name": "ChatGPT / Claude",
+      "use": "Texterstellung, Analyse, Kundenantworten, Zusammenfassungen",
+      "deployment": "Richtlinie zum Umgang mit Daten erforderlich",
+      "star": false
+    },
+    {
+      "name": "Bexio + KI",
+      "use": "Automatisierte Buchhaltung, Rechnungsstellung, Erinnerungen",
+      "deployment": "Schweizer Ökosystem",
+      "star": false
+    },
+    {
+      "name": "HubSpot CRM",
+      "use": "Qualifizierung und automatisierte Betreuung von Interessenten",
+      "deployment": "CRM-Schnittstellen",
+      "star": false
+    },
+    {
+      "name": "Vocalis",
+      "use": "Telefonischer Empfang und Qualifizierung von Anfragen",
+      "deployment": "Mehrsprachige Weiterleitung",
+      "star": false
+    }
+  ],
+  "s2_star": "Je nach Daten, Zugriffsrechten und betroffenem Prozess zu prüfen",
+  "s3_title": "Einen KI-Agenten messen, bevor sein Einsatz ausgeweitet wird",
+  "s3_desc": "Wir bestimmen einen Ausgangswert und messen anschliessend den tatsächlichen Ablauf. Bevor wir Ihr Anfragevolumen, Ihre Werkzeuge und Ihre betrieblichen Regeln geprüft haben, versprechen wir keine Verbesserungen.",
+  "s3_stats": [
+    {
+      "label": "Zeit bis zur ersten Antwort",
+      "value": "Reaktionsfähigkeit",
+      "detail": "Zeit zwischen Eingang und Bearbeitungsbeginn einer Anfrage"
+    },
+    {
+      "label": "Qualifizierte Anfragen",
+      "value": "Qualität",
+      "detail": "Vollständige Informationen vor der Übergabe an das Team"
+    },
+    {
+      "label": "Sinnvolles Nachfassen",
+      "value": "Nachverfolgung",
+      "detail": "Nachfassen bei Interessenten nach festgelegten Regeln und mit definierter Einwilligung"
+    },
+    {
+      "label": "Übergaben an Menschen",
+      "value": "Kontrolle",
+      "detail": "Sensible Fälle werden rechtzeitig an die richtige Person übergeben"
+    }
+  ],
+  "s3_calc_title": "Ein klarer Rahmen macht das Ergebnis überprüfbar",
+  "s3_calc_desc": "Jeder Pilot beginnt mit einem festgelegten Umfang, einem Ausgangswert und ausdrücklichen Abbruchkriterien.",
+  "s4_title": "Schweizer Besonderheiten: nDSG, Mehrsprachigkeit und lokales Hosting",
+  "s4_nlpd_title": "Einhaltung des nDSG (Bundesgesetz über den Datenschutz)",
+  "s4_nlpd": "Das nDSG regelt die Bearbeitung von Personendaten in der Schweiz. Bei einem Automatisierungsprojekt müssen insbesondere der Zweck definiert, Daten und Zugriffsrechte begrenzt, Bearbeitungen dokumentiert, Informationen geschützt und betroffene Personen angemessen informiert werden. Die konkreten Anforderungen hängen vom Prozess und vom Risikoniveau ab.",
+  "s4_nlpd_tips": [
+    "Daten, Auftragsbearbeiter, Zugriffsrechte und Übermittlungsziele vor dem Einsatz erfassen",
+    "Für jeden Agenten eine freigegebene Wissensbasis und eine Regel zur Eskalation an einen Menschen festlegen",
+    "Daten auf das notwendige Mass beschränken und nur so lange aufbewahren, wie es der betriebliche Bedarf erfordert",
+    "Bearbeitungen mit hohem Risiko gemeinsam mit der zuständigen Datenschutzfachperson beurteilen lassen"
+  ],
+  "s4_multi_title": "Mehrsprachigkeit als Schweizer Vorteil",
+  "s4_multi": "Je nach Kundschaft muss ein Schweizer KMU auf Französisch, Deutsch, Italienisch und Englisch kommunizieren können. Sprachen, Referenzinhalte und Übergaberegeln müssen vor dem produktiven Einsatz anhand Ihrer tatsächlichen Fälle getestet werden.",
+  "s5_title": "Die 5 KI-Agenten, die Ihr KMU vorrangig einsetzen kann",
+  "s5_cases": [
+    {
+      "sector": "Agent zur Qualifizierung und Nachverfolgung",
+      "icon": "①",
+      "uses": [
+        "Liest eingehende Anfragen, erfasst den Bedarf und überträgt ihn in Ihr CRM",
+        "Fragt fehlende Informationen nach einem freigegebenen Gesprächsablauf ab",
+        "Fasst ausschliesslich bei freigegebenen Kontakten nach und meldet Prioritäten an den Vertrieb"
+      ],
+      "roi": "Zu messen: Antwortzeit, Vollständigkeit der Anfragen und vereinbarte Termine"
+    },
+    {
+      "sector": "WhatsApp-Assistent für den Vertrieb",
+      "icon": "②",
+      "uses": [
+        "Beantwortet wiederkehrende Fragen auf Grundlage freigegebener Inhalte",
+        "Erfasst den Kontext, bevor er einen Termin oder Rückruf vorschlägt",
+        "Übergibt an eine Person, wenn eine Anfrage sensibel, komplex oder ausserhalb seines Aufgabenbereichs liegt"
+      ],
+      "roi": "Zu messen: Antwortzeit, bearbeitete Gespräche und Qualität der Übergaben"
+    },
+    {
+      "sector": "Agent zur Terminvereinbarung",
+      "icon": "③",
+      "uses": [
+        "Schlägt Termine anhand der tatsächlich freigegebenen Verfügbarkeiten vor",
+        "Bestätigt Termine, versendet Erinnerungen und bereitet den Gesprächsanlass vor",
+        "Trifft keine geschäftlichen, medizinischen, finanziellen oder versicherungsbezogenen Entscheidungen an Ihrer Stelle"
+      ],
+      "roi": "Zu messen: bestätigte Termine, Absagen und eingesparter Verwaltungsaufwand"
+    },
+    {
+      "sector": "Agent für Dossiers und Dokumente",
+      "icon": "④",
+      "uses": [
+        "Prüft, ob die erwarteten Unterlagen vorliegen, ohne über ihre fachliche Gültigkeit zu entscheiden",
+        "Ordnet Dokumente dem richtigen Dossier zu und fordert fehlende Unterlagen an",
+        "Dokumentiert die Quelle, die Aktion und die für die Freigabe verantwortliche Person"
+      ],
+      "roi": "Zu messen: vollständige Dossiers, Bearbeitungszeiten und vor der Übergabe erkannte Fehler"
+    },
+    {
+      "sector": "Agent zur Marktbeobachtung",
+      "icon": "⑤",
+      "uses": [
+        "Beobachtet die mit Ihnen festgelegten öffentlichen Quellen: Ausschreibungen, Branchenentwicklungen oder Marktsignale",
+        "Fasst relevante Informationen zusammen und ordnet sie Ihren Zielbranchen oder Zielkunden zu",
+        "Überlässt die Überprüfung, die Entscheidung und jede Kontaktaufnahme Ihrem Team"
+      ],
+      "roi": "Zu messen: relevante Hinweise, geprüfte Chancen und dokumentierte Entscheidungen"
+    }
+  ],
+  "s6_title": "Beispiel für einen 90-Tage-Plan: Ihr KMU schrittweise automatisieren",
+  "s6_phases": [
+    {
+      "phase": "Phase 1 — Tage 1–30 als Planungsbeispiel",
+      "title": "Analyse und Bestandsaufnahme",
+      "steps": [
+        "Wiederkehrende Prozesse erfassen (≥ 5 Std./Woche als möglicher Anhaltspunkt für Automatisierung)",
+        "2–3 vorrangige Prozesse nach dem Verhältnis von Wirkung zu Aufwand auswählen",
+        "Geeignete Werkzeuge unter Berücksichtigung Ihrer Branche und der Anforderungen des nDSG auswählen",
+        "Grundkonfiguration und Tests in einer isolierten Umgebung vorsehen"
+      ],
+      "deliverable": "Vorgesehen, an den Projektumfang anzupassen: dokumentierte Automatisierungsstrategie und bezifferter Massnahmenplan"
+    },
+    {
+      "phase": "Phase 2 — Tage 31–60 als Planungsbeispiel",
+      "title": "Pilotbetrieb",
+      "steps": [
+        "Erste Automatisierungen in einem begrenzten Bereich produktiv einsetzen, sofern freigegeben",
+        "Schulung der betroffenen Mitarbeitenden vorsehen (maximal ein halber Tag als Planungsannahme, je nach Bedarf anzupassen)",
+        "Anbindung an bestehende Systeme (ERP, CRM, E-Mail) vorsehen",
+        "Erste Kennzahlen messen: Zeitersparnis, Fehlerreduktion und Zufriedenheit"
+      ],
+      "deliverable": "Als Ziel vorgesehen, abhängig von Umfang und Freigabe: 2–3 betriebsbereite Automatisierungen und geschulte Teams"
+    },
+    {
+      "phase": "Phase 3 — Tage 61–90 als Planungsbeispiel",
+      "title": "Optimierung und Ausweitung",
+      "steps": [
+        "Tatsächlichen und geschätzten ROI vergleichen",
+        "Arbeitsabläufe anpassen und optimieren",
+        "Weitere Prozesse für eine mögliche Automatisierung identifizieren",
+        "ROI-Bericht für die Geschäftsleitung und einen möglichen Ausbauplan über 6 Monate vorbereiten"
+      ],
+      "deliverable": "Vorgesehen, abhängig von Messdaten und Freigabe: gemessener ROI, genehmigter Ausbauplan und Prozess zur kontinuierlichen Verbesserung"
+    }
+  ],
+  "faq_title": "Häufige Fragen zur KI-Automatisierung für Schweizer KMU",
+  "faqs": [
+    {
+      "q": "Wie wird der Rahmen für KI-Automatisierung in einem Schweizer KMU festgelegt?",
+      "a": "Ein Pilotprojekt wird anhand Ihrer Werkzeuge, Ihrer Daten und des gewünschten Integrationsgrads abgegrenzt. Die erste Analyse dient dazu, eine messbare, kurzfristig umsetzbare Verbesserung, Risiken im Zusammenhang mit dem nDSG und passende Einführungsschritte für Ihr KMU zu bestimmen."
+    },
+    {
+      "q": "Braucht es technische Kenntnisse, um Prozesse zu automatisieren?",
+      "a": "Nicht unbedingt. Werkzeuge wie Make, Zapier oder n8n bieten für bestimmte Aufgaben No-Code-Funktionen mit visuellen Oberflächen. Komplexe Integrationen und Selbsthosting erfordern jedoch technische Kenntnisse oder fachliche Begleitung, etwa durch einen spezialisierten Partner wie IAPME Suisse."
+    },
+    {
+      "q": "Entspricht KI-Automatisierung dem Schweizer nDSG?",
+      "a": "Die Einhaltung hängt von der konkreten Datenbearbeitung ab: verwendete Daten, Zweck, betroffene Personen, Auftragsbearbeiter, Zugriffsrechte und Sicherheitsmassnahmen. Das Projekt muss bereits bei der Konzeption entsprechend gestaltet und bei Bedarf mit der zuständigen Datenschutzfachperson geprüft werden."
+    },
+    {
+      "q": "Wann lässt sich beurteilen, ob ein KI-Agent funktioniert?",
+      "a": "Nach einer gemeinsam mit Ihnen festgelegten Pilotphase: Der Prozess, die Eskalationsfälle und die Kennzahlen werden mit dem Ausgangswert verglichen. Der Einsatz eines Agenten wird erst ausgeweitet, wenn Ergebnisse und Schutzmassnahmen freigegeben sind."
+    },
+    {
+      "q": "Lässt sich für den Schweizer Markt mehrsprachig automatisieren?",
+      "a": "Ja. Moderne Automatisierungslösungen unterstützen Französisch, Deutsch, Italienisch und Englisch. Das ist ein entscheidender Vorteil für Schweizer KMU, die in mehreren Sprachregionen tätig sind."
+    }
+  ],
+  "internal_links_title": "Weiterführende Ratgeber und Werkzeuge",
+  "internal_links": [
+    {
+      "href": "/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026",
+      "label": "Make, n8n und Zapier: Automatisierungswerkzeuge für Schweizer KMU im Vergleich"
+    },
+    {
+      "href": "/blog/n8n-auto-heberge-pme-suisse-nlpd",
+      "label": "n8n selbst hosten: souveräne Automatisierung und Einhaltung des nDSG"
+    },
+    {
+      "href": "/blog/agents-ia-autonomes-pme-suisse-2026",
+      "label": "Autonome KI-Agenten für Schweizer KMU (2026)"
+    },
+    {
+      "href": "/blog/automatisation-whatsapp-business-ia-pme-suisse",
+      "label": "WhatsApp Business mit KI auf Französisch, Deutsch und Italienisch automatisieren"
+    },
+    {
+      "href": "/blog/automatisation-emails-ia-pme-suisse-guide-2026",
+      "label": "E-Mails mit KI automatisieren: umfassender Ratgeber 2026"
+    },
+    {
+      "href": "/blog/outils-ia-gratuits-pme-suisse-top-15-2026",
+      "label": "Die 15 besten kostenlosen KI-Werkzeuge für Schweizer KMU"
+    },
+    {
+      "href": "/blog/integration-bexio-ia-pme-suisse-guide-2026",
+      "label": "Bexio mit KI verbinden: umfassender Ratgeber 2026"
+    },
+    {
+      "href": "/blog/copilot-microsoft-365-pme-suisse-guide-2026",
+      "label": "Microsoft Copilot für Schweizer KMU: Ratgeber und Datenschutzkonformität"
+    },
+    {
+      "href": "/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse",
+      "label": "Datenschutzbeauftragte, nDSG und KI: Pflichten in der Praxis"
+    },
+    {
+      "href": "/blog/automatisation-processus-ia-guide-pratique-pme-suisses",
+      "label": "Prozesse mit KI automatisieren: praktischer Ratgeber"
+    },
+    {
+      "href": "/blog/automatisation-service-client-ia-suisse",
+      "label": "Kundendienst mit KI automatisieren"
+    },
+    {
+      "href": "/blog/automatisation-ventes-prospection-suisse",
+      "label": "Vertrieb und B2B-Kundengewinnung automatisieren"
+    },
+    {
+      "href": "/blog/automatiser-comptabilite-ia",
+      "label": "Buchhaltung mit KI automatisieren"
+    },
+    {
+      "href": "/blog/chatbot-ia-service-client-pme-suisse",
+      "label": "KI-Chatbot für mehrsprachigen Kundendienst"
+    },
+    {
+      "href": "/blog/assistant-vocal-ia-pme-guide-complet",
+      "label": "KI-Sprachassistent für KMU: umfassender Ratgeber"
+    },
+    {
+      "href": "/blog/roi-intelligence-artificielle-pme-suisse",
+      "label": "Umfassende Methode zur Berechnung des KI-ROI für KMU"
+    },
+    {
+      "href": "/blog/nlpd-ia-obligations-pme",
+      "label": "nDSG und KI: konkrete Pflichten für KMU"
+    },
+    {
+      "href": "/blog/ai-act-eu-pme-suisse-conformite-2026",
+      "label": "EU AI Act: Konformität für Schweizer KMU 2026"
+    },
+    {
+      "href": "/chatbot-ia-entreprise-suisse",
+      "label": "KI-Chatbot für Schweizer Unternehmen: umfassender Ratgeber 2026"
+    },
+    {
+      "href": "/agence-ia-suisse",
+      "label": "KI-Agentur für Schweizer KMU: den passenden Partner wählen"
+    },
+    {
+      "href": "/ki-beratung-kmu-schweiz",
+      "label": "KI-Beratung für Schweizer KMU: umfassender Ratgeber 2026"
+    },
+    {
+      "href": "/blog/ki-beratung-kmu-schweiz-guide-2026",
+      "label": "Die passende KI-Beratung für ein Schweizer KMU wählen"
+    },
+    {
+      "href": "/blog/ia-generative-pme-suisses-guide-2026",
+      "label": "Generative KI für Schweizer KMU: praktischer Ratgeber 2026"
+    },
+    {
+      "href": "/blog/cloud-migration-pme-suisse-guide-2026",
+      "label": "Cloud-Migration und Marketingautomatisierung für Schweizer KMU"
+    },
+    {
+      "href": "/formation-ia-pme",
+      "label": "KI-Schulung für Führungskräfte und Mitarbeitende von KMU"
+    },
+    {
+      "href": "/consulting",
+      "label": "KI-Beratung für KMU – unsere Begleitangebote"
+    },
+    {
+      "href": "/services",
+      "label": "KI-Dienstleistungen für Schweizer KMU"
+    },
+    {
+      "href": "/cantons",
+      "label": "KI nach Kanton: Genf, Waadt, Wallis, Zürich und weitere Kantone"
+    },
+    {
+      "href": "/contact",
+      "label": "Kostenlose KI-Analyse (30 Min.)"
+    }
+  ]
+}

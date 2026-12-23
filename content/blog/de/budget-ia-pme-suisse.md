@@ -1,5 +1,5 @@
 ---
-title: "Budget KI für Schweizer KMU: von 500 bis 50'000 CHF"
+title: "Budget KI für Schweizer KMU: so planen Sie Schritt für Schritt"
 date: "2026-03-26"
 excerpt: "Wie viel sollte Ihre Schweizer KMU in KI investieren? Ein umfassender Budgetleitfaden mit CHF-Bandbreiten, erwartetem ROI und Investitionsplänen nach Unternehmensgröße."
 slug: "budget-ia-pme-suisse"

@@ -223,6 +223,8 @@ Dans un marché suisse où la concurrence s'intensifie et où les attentes des c
 
 ---
 
+Une fois le diagnostic établi, transformez les constats en décisions : un usage prioritaire, un responsable et des critères de poursuite. Le guide pour [construire la stratégie IA de votre PME suisse](/fr/blog/strategie-ia-pme-suisse-2026) explique comment passer de cet audit à un pilote vérifiable.
+
 ### Articles connexes
 
 - [Intelligence artificielle pour PME suisses : guide complet 2026](/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026) — Article pilier

@@ -5,6 +5,7 @@ excerpt: "KI-Workshops und Schulungen für Schweizer KMU: HES-SO, EPFL, ZHAW, Pr
 author: "Laurent Duplat"
 slug: "ki-workshop-schulung-unternehmen-schweiz-2026"
 image: "/images/blog/iapme-autocontrol-20260620/de-ki-workshop-schulung-unternehmen-schweiz-2026.webp"
+keepPriceWords: true
 ---
 
 # KI-Workshop und KI-Schulung für Unternehmen in der Schweiz
@@ -112,8 +113,8 @@ Das Ziel ist die tatsächliche Anwendung im Tagesgeschäft:
 
 Anerkannte Zertifizierungen für den Schweizer Markt:
 
-- **CAS ZHAW KI für Unternehmen**: ~15 ECTS, ~4 Monate, CHF 4 500–7 500. Im deutschschweizer Unternehmensumfeld gut anerkannt.
-- **EPFL Certificate in AI**: modulares Programm, Intensivsessions, CHF 3 000–8 000 je nach Modul.
+- **CAS ZHAW KI für Unternehmen**: ~15 ECTS, ~4 Monate. Im deutschschweizer Unternehmensumfeld gut anerkannt.
+- **EPFL Certificate in AI**: modulares Programm mit Intensivsessions, Umfang je nach Modul.
 - **CAS BFH Data Science & KI**: praxisnah, Unterrichtssprache Deutsch.
 - **Google Cloud Professional AI** / **Microsoft Azure AI**: internationale Zertifizierungen, relevant für technische Profile.
 
@@ -155,3 +156,7 @@ Diese Abfolge liefert in 6 bis 8 Wochen sichtbare Ergebnisse — ohne langfristi
 - [KI-Beratung für KMU Schweiz : vollständiger Leitfaden 2026](/de/ki-beratung-kmu-schweiz)
 - [KI-Agentur für Schweizer KMU : Vergleich und Kriterien 2026](/de/agence-ia-suisse)
 - [KI-Chatbot für Schweizer Unternehmen : Lösungen und ROI 2026](/de/chatbot-ia-entreprise-suisse)
+
+## Weiterführender Leitfaden
+
+Lernziele, Formate und Erfolgsmessung für Führungskräfte und Teams beschreibt der [Leitfaden zur KI-Weiterbildung für KMU](/de/blog/ki-weiterbildung-kmu-fuehrungskraefte-leitfaden-2026).

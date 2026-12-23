@@ -6,6 +6,7 @@ slug: "evenements-ia-suisse-2026"
 category: "Transformation Digitale"
 pillar: "transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026"
 image: "/images/blog/iapme-autocontrol-20260620/en-evenements-ia-suisse-2026.webp"
+keepPriceWords: true
 ---
 
 # AI Events in Switzerland: 2026 Agenda
@@ -32,7 +33,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 - **Location**: Hallenstadion, Zürich
 - **Format**: Conference + exhibition (2 days)
 - **Themes**: AI applied to industry, healthcare, finance, and SMEs
-- **Price**: 490 – 1,290 CHF depending on the pass
+- **Price**: paid, varies by pass
 - **Target audience**: Decision-makers, entrepreneurs, CTOs
 - **Why attend**: The largest AI event in German-speaking Switzerland, featuring a dedicated SME track since 2025. Excellent networking opportunities with the Swiss tech ecosystem.
 
@@ -42,7 +43,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 - **Location**: SwissTech Convention Center, EPFL
 - **Format**: Academic and industrial conference (2 days)
 - **Themes**: AI research, industrial applications, ethics, regulation
-- **Price**: 350 – 850 CHF (discounted rate for SMEs)
+- **Price**: paid (discounted rate for SMEs)
 - **Target audience**: Researchers, industry professionals, leaders
 - **Why attend**: A meeting point between Swiss academia (EPFL, IDIAP) and industry. The practical workshops on day two are particularly useful for SMEs.
 
@@ -62,7 +63,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 - **Location**: CICG and Palais des Nations, Geneva
 - **Format**: Full week (conferences, workshops, networking)
 - **Themes**: AI governance, AI and sustainable development, humanitarian applications
-- **Price**: 200 – 1,500 CHF depending on the events
+- **Price**: paid, varies by event
 - **Target audience**: International organizations, businesses, civil society
 - **Why attend**: Geneva is a global hub for AI governance. This week offers a unique international perspective and high-level discussions on regulation and ethics.
 
@@ -72,7 +73,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 - **Location**: Beaulieu, Lausanne
 - **Format**: Business forum (1 day)
 - **Themes**: Economy in French-speaking Switzerland, innovation, AI and SMEs
-- **Price**: 180 – 450 CHF
+- **Price**: paid ticket
 - **Target audience**: Leaders of SMEs in French-speaking Switzerland
 - **Why attend**: A flagship event for the regional economy. The "AI and SMEs" panel features leaders who have successfully integrated AI into their businesses.
 
@@ -84,7 +85,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 - **Location**: Kursaal, Bern
 - **Format**: Technology conference (2 days)
 - **Themes**: Digital infrastructure, cloud, AI, cybersecurity
-- **Price**: 200 – 600 CHF
+- **Price**: paid ticket
 - **Target audience**: IT managers, technology decision-makers
 - **Why attend**: A reference technical event, particularly relevant for infrastructure and security issues related to AI.
 
@@ -94,7 +95,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 - **Location**: Kongresshaus, Zürich
 - **Format**: Conference + networking (1 day)
 - **Themes**: Digital economy, AI, fintech, e-commerce
-- **Price**: 390 – 890 CHF
+- **Price**: paid ticket
 - **Target audience**: Entrepreneurs, investors, leaders
 - **Why attend**: Focus on the tangible economic impact of digitalization. Keynotes highlight inspiring Swiss success stories.
 
@@ -104,7 +105,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 - **Location**: Palexpo, Geneva
 - **Format**: Conference + exhibition (2 days)
 - **Themes**: AI applied to businesses, automation, digital transformation
-- **Price**: 450 – 1,200 CHF
+- **Price**: paid ticket
 - **Target audience**: Decision-makers, operational managers
 - **Why attend**: 100% business-oriented, featuring concrete use cases and an exhibition space to test solutions. Dedicated SME track with practical workshops.
 
@@ -138,16 +139,16 @@ For an SME leader, attending AI events offers several tangible benefits:
 | Geneva Machine Learning Group | Monthly | Geneva | Free |
 | Swiss AI Entrepreneurs | Bi-monthly | Zürich/Geneva | Free |
 | Data & AI Community Romandie | Monthly | Online + in-person | Free |
-| CTO Lunch Suisse romande | Monthly | Rotating | 45 CHF |
+| CTO Lunch Suisse romande | Monthly | Rotating | Paid |
 
 ### Support Programs
 
-| Program | Organization | Duration | Price (CHF) |
+| Program | Organization | Duration | Price |
 |---|---|---|---|
-| Boost PME Digital | Digitalswitzerland | 6 months | 2,000 – 5,000 |
+| Boost PME Digital | Digitalswitzerland | 6 months | Paid |
 | Innosuisse Coaching | Innosuisse | 12 months | Subsidized |
 | Scale-Up Vaud | Innovaud | 6 months | Variable |
-| AI Readiness Program | EPFL Innovation Park | 3 months | 3,500 |
+| AI Readiness Program | EPFL Innovation Park | 3 months | Paid |
 
 ## How to Maximize an AI Event
 
@@ -174,13 +175,13 @@ For an SME leader, attending AI events offers several tangible benefits:
 
 ## AI Event Budget for an SME
 
-| Item | Recommended Annual Budget (CHF) |
+| Item | Weight in the Annual Budget |
 |---|---|
-| 2-3 major conferences (registration fees) | 1,500 – 3,500 |
-| Travel and accommodation | 1,000 – 2,500 |
-| 1 support program | 2,000 – 5,000 |
-| Meetups and free events | 0 (time only) |
-| **Total Annual** | **4,500 – 11,000** |
+| 2-3 major conferences (registration fees) | High |
+| Travel and accommodation | Moderate to high |
+| 1 support program | High |
+| Meetups and free events | Time only |
+| **Total Annual** | **Depends on the programme chosen** |
 
 This budget represents a modest investment compared to the value of acquired knowledge, developed networks, and identified opportunities. Some [cantonal subsidies](/fr/blog/subventions-digitalisation-suisse) may cover part of these continuing education costs.
 

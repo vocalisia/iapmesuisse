@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { useTranslations } from 'next-intl';
 
 export default function NewsletterForm() {
-  const t = useTranslations('newsletter');
+  const t = useTranslations('newsletter.form');
 
   const [email, setEmail] = useState('');
   const [submitted, setSubmitted] = useState(false);
@@ -67,7 +67,7 @@ export default function NewsletterForm() {
           htmlFor="newsletter-email"
           className="mb-1 block text-sm font-medium text-[#1B2A4A]"
         >
-          {t('email_label')}
+          {t('email')}
         </label>
         <input
           type="email"
@@ -94,7 +94,7 @@ export default function NewsletterForm() {
         disabled={loading}
         className="w-full rounded-lg bg-[#FF0000] px-8 py-3.5 text-base font-semibold text-white shadow-sm transition-all duration-200 hover:bg-red-700 hover:shadow-md disabled:opacity-50 disabled:cursor-not-allowed"
       >
-        {loading ? '...' : t('subscribe')}
+        {loading ? '...' : t('submit')}
       </button>
 
       {/* Consent text */}

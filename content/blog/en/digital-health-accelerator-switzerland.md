@@ -1,161 +1,285 @@
 ---
 title: "Digital Health Accelerator Switzerland 2026: Programs, AI & Funding for Healthtech SMEs"
 date: "2026-05-26"
-excerpt: "Switzerland's top digital health accelerators: DayOne Basel, MassChallenge healthtech track, Innosuisse health innovation programs. How AI is transforming Swiss digital health startups in 2026."
+excerpt: "Digital health accelerators and support programmes in Switzerland: DayOne Basel, MassChallenge, Innosuisse, innovation parks. What they offer, how to choose, and the Swissmedic, MDR and FADP rules AI health products must meet."
 slug: "digital-health-accelerator-switzerland"
 category: "Innovation & Funding"
 author: "Laurent Duplat"
 locale: "en"
 image: "/images/blog/iapme-autocontrol-20260620/en-digital-health-accelerator-switzerland.webp"
+keepPriceWords: true
 ---
 
 # Digital Health Accelerator Switzerland 2026
 
-Switzerland is one of the world's premier hubs for **digital health innovation**. The intersection of a world-class life sciences industry (Novartis, Roche, Lonza, Johnson & Johnson), leading academic medical centers (CHUV, HUG, UniBas hospital), and a mature digital infrastructure has created a unique ecosystem for healthtech and digital health startups. This guide covers the leading **digital health accelerators in Switzerland**, the programs available, funding pathways, and how AI is reshaping what's possible in Swiss digital health.
+**Short answer:** the main entry points for a digital health or healthtech startup in Switzerland are **DayOne** (the health innovation initiative of the Basel Area), **MassChallenge Switzerland**, **Innosuisse** (innovation cheques, innovation projects, coaching and the Swiss Accelerator), the **Switzerland Innovation Parks**, and cantonal and university programmes. Choose according to your stage, whether you need clinical partners or capital, and how much regulatory support your product needs. If your product uses AI to support diagnosis or treatment, plan the medical device route (Swissmedic, MedDO and EU MDR) from day one.
 
-## Why Switzerland for Digital Health?
+Programme formats, dates, partners and conditions change from year to year. This guide explains what each type of programme is good for and what to check; always confirm current details on the organiser's website before applying.
 
-Switzerland's digital health advantages are unmatched in Europe:
+> For AI basics in a regulated SME context, see our [AI automation guide for Swiss SMEs](/en/automatisation-ia-pme-suisse).
 
-- **Pharma cluster**: Basel is home to the world's largest pharma cluster by R&D investment
-- **Hospital data access**: Swiss university hospitals have structured data partnerships for innovation
-- **FINMA + Swissmedic clarity**: regulatory bodies provide relatively clear guidance for digital health tools
-- **Interoperability push**: EPD (Electronic Patient Record) national rollout creates data infrastructure opportunities
-- **EU market access**: Switzerland's bilateral agreements maintain strong access to EU healthcare markets
-- **Payer partnerships**: Swiss health insurers (Helsana, CSS, SWICA, Sanitas) actively co-develop digital health solutions
+## Why Switzerland for digital health?
 
-## Top Digital Health Accelerators in Switzerland
+Switzerland combines several assets that matter for healthtech:
 
-### 1. DayOne — Basel (Flagship Program)
+- **Life sciences cluster.** The Basel region hosts major pharmaceutical companies such as Roche and Novartis, and Switzerland has a dense medtech industry across the country.
+- **University hospitals and research.** Five university hospitals (Basel, Bern, Geneva, Lausanne, Zurich), ETH Zurich, EPFL and the universities of applied sciences provide clinical and technical research partners.
+- **Innovation funding.** Innosuisse, the Swiss Innovation Agency, funds science-based innovation and supports startups through coaching and other instruments.
+- **A multilingual market.** Products must work in German, French and Italian – a hard test that prepares startups for other European markets.
+- **Health insurers and providers interested in pilots.** Insurers, hospitals and care networks run innovation programmes and pilots, although access and conditions vary.
 
-[DayOne](https://www.dayone.swiss) is Switzerland's premier digital health accelerator, positioned at the intersection of digital health, medical devices, and biotech.
+There are also real obstacles: a fragmented, cantonal health system; complex reimbursement; slow adoption of the electronic patient record (EPR); and, since 2021, more complicated access to the EU market for medical devices (see the regulatory section below).
 
-**Program structure:**
-- **Duration**: 6 months (two cohorts per year)
-- **Format**: intensive residency at the BaselArea campus
-- **Funding**: no direct equity investment, but grants and pilot access
-- **Corporate partners**: Novartis, Roche, Lonza, Bayer, University Hospital Basel
+## Types of support for digital health startups
 
-**What makes DayOne unique:**
-- **Clinical data access**: anonymized clinical data from the University Hospital Basel for product validation
-- **Medical expert network**: 200+ physicians and researchers as mentors and pilot partners
-- **Regulatory guidance**: dedicated support on Swissmedic MDR and EU MDR pathways
-- **Payer access**: connections to Swiss health insurers for reimbursement strategy
-
-**Sectors**: digital therapeutics (DTx), AI diagnostics, remote patient monitoring, hospital efficiency, mental health, preventive care
-
-**Application**: October–January for the spring cohort; May–August for the fall cohort
-
-### 2. MassChallenge Switzerland — HealthTech Track
-
-[MassChallenge Switzerland](/fr/blog/masschallenge-suisse-guide-2026) includes a dedicated healthtech track with a strong corporate partner network in pharma and insurance.
-
-- **Focus**: digital health tools with pharmaceutical or insurance applications
-- **Corporate partners on healthtech**: Lonza, Bayer, CSS (insurance), SWICA
-- **Prizes**: up to CHF 100,000 for the top healthtech startup per cohort
-- **Advantage**: global MassChallenge network (Boston, UK, Israel) opens US and EU markets simultaneously
-
-### 3. Innosuisse — Digital Health Innovation Path
-
-InnoSuisse funds digital health R&D through multiple instruments:
-
-- **Innovationscheck**: CHF 7,500–15,000 for feasibility studies with Swiss medical schools or hospitals
-- **R&D projects**: up to 50% of research costs with ETH/EPFL/HES + hospital partner
-- **Key partners**: EPFL CIS (health data), Swiss AI Center HES-SO (AI diagnostics), IDIAP (medical NLP)
-
-Dedicated health tracks are available at HES-SO Valais (AI medical imaging) and ZHAW Life Sciences (digital biomarkers).
-
-### 4. Switzerland Innovation Park Basel Area
-
-The [Switzerland Innovation Park Basel Area](https://www.sipbb.ch) provides laboratory space, regulatory expertise, and corporate introductions for healthtech startups in the Basel cluster.
-
-- **Lab access**: GMP-compliant spaces, medical device prototyping labs
-- **Regulatory**: dedicated Swissmedic/EU MDR guidance team
-- **Partners**: Novartis, Roche, Sanofi, BASF pharma division
-
-### 5. HealthHack Switzerland (Event-Based)
-
-HealthHack Switzerland is an annual healthcare hackathon that has launched several successful digital health startups. Teams work with real anonymized clinical data from Swiss hospitals to solve acute healthcare challenges.
-
-- **Duration**: 48 hours
-- **Location**: rotating (Basel, Zurich, Geneva)
-- **Data**: real anonymized clinical datasets provided by partner hospitals
-- **Outcome**: best teams often transition directly into DayOne or Innosuisse programs
-
-## AI in Swiss Digital Health: The Transformation
-
-### Current AI applications gaining traction
-
-**Diagnostic AI**: 
-Swiss startups are building AI diagnostic tools validated on Swiss clinical data. Key areas: radiology (AI-assisted image reading), pathology (digital slides analysis), cardiology (ECG interpretation), ophthalmology (retinal screening).
-
-**Clinical NLP**:
-Processing Swiss German, French, and Italian clinical notes — a unique multilingual challenge that Swiss AI startups are solving with specialized models trained on hospital data.
-
-**Predictive care**:
-Using structured EHR data and wearable inputs to predict hospital readmissions, medication non-adherence, and disease progression.
-
-**Remote patient monitoring**:
-AI-powered analysis of continuous monitoring data (continuous glucose monitors, heart rhythm devices, sleep trackers) with automated clinical alerts.
-
-**Administrative AI**:
-Automating medical billing, prior authorization, patient scheduling, and documentation — a CHF 2B+ market in Switzerland's highly regulated healthcare system.
-
-### AI regulations for digital health in Switzerland
-
-Digital health AI tools in Switzerland fall under:
-- **Swissmedic**: for AI as a medical device (AI-MDx), following EU MDR/IVDR alignment
-- **FADP (nLPD)**: Swiss data protection law for patient data processing
-- **EPD Act**: requirements for Electronic Patient Record integration
-- **cantonal hospital regulations**: vary by canton for clinical data use
-
-DayOne and Switzerland Innovation Park provide regulatory guidance specific to each of these frameworks.
-
-## Funding Stack for Digital Health Startups
-
-Swiss digital health startups can combine multiple funding sources:
-
-| Source | Amount | Stage |
+| Type | What it gives you | Best for |
 |---|---|---|
-| Innosuisse Innovationscheck | CHF 7,500–15,000 | Feasibility |
-| Cantonal grant (VD, GE, BS) | CHF 20,000–50,000 | Prototype |
-| Innosuisse R&D project | Up to CHF 500,000 | Development |
-| DayOne grants/prizes | Variable | Acceleration |
-| MassChallenge prize | Up to CHF 100,000 | Acceleration |
-| SIFEM / Swiss VC | CHF 500K+ | Scale |
+| Accelerator programmes | Coaching, network, partner introductions, visibility | Early-stage startups with a prototype |
+| Innovation agency instruments | Funding for research with academic partners, coaching | Science-based products needing R&D |
+| Innovation parks | Space, labs, cluster access | Medtech and biotech teams needing infrastructure |
+| Hospital and insurer innovation programmes | Pilots, clinical feedback, data access under strict conditions | Products ready for real-world testing |
+| Competitions and prizes | Visibility, non-dilutive funds, jury feedback | Startups building credibility |
+| Venture capital and business angels | Equity financing | Products with validated traction |
 
-**Additional EU programs** (partial access):
-- Innovative Health Initiative (IHI) — public-private partnership
-- EU4Health — for health system improvement tools
-- Horizon Europe health cluster — partial association for Swiss companies
+Most successful teams combine several of these over time rather than relying on one programme.
 
-## How IAP ME Suisse Supports Digital Health Companies
+## The main programmes in detail
 
-We help Swiss digital health SMEs and startups integrate AI into their clinical and operational workflows:
+### DayOne – Basel Area
 
-- **AI feasibility assessment**: identifying the highest-ROI AI use cases for your specific digital health application
-- **Model integration**: connecting LLMs and specialized medical AI APIs to your product
-- **Data pipeline setup**: structuring Swiss clinical data for AI training compliance with FADP/Swissmedic
-- **Regulatory documentation**: AI model cards and transparency documentation for Swissmedic submissions
-- **Team training**: upskilling clinical and technical teams on AI tools
+[DayOne](https://www.dayone.swiss) is the health innovation initiative of Basel Area Business & Innovation, the agency that promotes innovation and business location in the Basel region. It connects startups with the local health ecosystem – pharma, hospitals, insurers and research – and runs programmes and events for health innovators, including an accelerator format.
 
-[Get a free 30-minute AI consultation for your digital health project](/fr/contact)
+**What to look for:**
+
+- the current programme format, duration and cohort timing;
+- what support is offered: coaching, expert network, partner introductions, pilot opportunities;
+- conditions such as company location or incorporation, and whether equity is taken;
+- which partners are involved in the current edition.
+
+**Good fit if:** you want access to the Basel life sciences cluster and to people who can open doors to pilots and partnerships.
+
+### MassChallenge Switzerland
+
+MassChallenge is an international, non-profit accelerator network with a programme in Switzerland. It works with corporate partners and does not take equity in participating startups. Health and life sciences startups are a regular part of its cohorts. Read our [guide to MassChallenge Switzerland](/fr/blog/masschallenge-suisse-guide-2026) (in French) for the application process.
+
+**Good fit if:** you want a structured programme, corporate partner contacts and visibility, including links to the wider international MassChallenge network.
+
+### Innosuisse – the Swiss Innovation Agency
+
+[Innosuisse](https://www.innosuisse.admin.ch/en) is the federal agency for innovation promotion. Several of its instruments are relevant for digital health:
+
+- **Innovation cheque:** for SMEs, a grant for a preliminary study carried out by a research partner, to test the feasibility of an innovation idea (check the current ceiling with Innosuisse).
+- **Innovation projects with an implementation partner:** Innosuisse funds the research partner's work, while the company contributes to the project. Typical research partners are universities, ETH domain institutions and universities of applied sciences.
+- **Innovation projects without an implementation partner and the Swiss Accelerator:** instruments for startups and SMEs to finance innovation projects themselves; check eligibility and current calls.
+- **Startup coaching and training:** support for founders on business model, market and financing.
+- **Innovation mentoring:** innovation mentors help SMEs find research partners and prepare applications.
+
+**Good fit if:** your product needs real R&D – algorithm development, clinical validation design, data infrastructure – with a research partner.
+
+### Switzerland Innovation Park Basel Area and other innovation parks
+
+[Switzerland Innovation Park Basel Area](https://www.sipbb.ch) offers space and infrastructure for life sciences and medtech companies and access to the Basel cluster. Other parks in the Switzerland Innovation network – for example in Zurich, Bern, Biel, western Switzerland and eastern Switzerland – have their own focus areas, some of them in health and medtech.
+
+**Good fit if:** you need labs, prototyping space or proximity to established life sciences companies.
+
+### University, hospital and cantonal programmes
+
+- **University and ETH domain entrepreneurship programmes** support spin-offs from research groups, with coaching, prototyping funds and networks.
+- **University hospitals** run innovation offices, clinical research units and sometimes calls for digital solutions. Data access is governed by strict rules (see below).
+- **Cantonal economic promotion** offers coaching, contacts and in some cantons financial support for startups.
+- **Foundations and competitions** – such as Venture Kick for early-stage startups – provide non-dilutive funding and jury feedback.
+
+Check each organiser for current conditions; amounts and formats change.
+
+## How to choose the right programme
+
+Ask these questions before applying:
+
+1. **What is your biggest bottleneck right now?** Clinical validation, regulatory strategy, first customers, technology or capital.
+2. **What stage are you at?** Idea, prototype, clinical study, first paying customers.
+3. **Do you need a research partner?** If yes, Innosuisse instruments and university collaborations come first.
+4. **Do you need pilots with hospitals or insurers?** Look for programmes with active provider and payer partners.
+5. **What does the programme ask in return?** Equity, exclusivity, location, time commitment.
+6. **Who are the mentors and partners this year?** A strong network in your therapeutic area matters more than a famous brand.
+7. **What do alumni say?** Speak to two or three founders from recent cohorts.
+
+## AI in Swiss digital health: where it is used
+
+### Diagnostic support
+
+AI tools that help read images (radiology, pathology slides, dermatology photos, retinal images) or signals (ECG) are among the most developed applications. In Switzerland and the EU, software intended to support diagnosis is usually a medical device and must go through the corresponding conformity assessment.
+
+### Clinical language processing
+
+Clinical notes in Switzerland are written in German, French and Italian, with abbreviations and local terms. Language models that structure, summarise or code these notes must be tested on real multilingual documents and validated carefully.
+
+### Monitoring and prediction
+
+AI on wearable or remote monitoring data – heart rhythm, glucose, sleep, activity – can produce alerts or risk scores. Clinical responsibility, alert fatigue and validation are the main issues.
+
+### Administrative AI
+
+Documentation, scheduling, coding and billing support are less regulated than diagnostic AI but still process health data. Since 1 January 2026, outpatient medical services are billed under TARDOC instead of TARMED; billing assistants must reflect the new tariff structure.
+
+### Patient-facing assistants
+
+Chatbots for triage, appointment booking or patient information must make clear that they are AI systems, escalate to professionals, and avoid giving individual medical advice unless they are designed and certified for it.
+
+## Regulatory framework for AI health products in Switzerland
+
+### Medical devices: Swissmedic, MedDO and the EU MDR
+
+Software that is intended for a medical purpose – diagnosis, prevention, monitoring, prediction, treatment of disease – can qualify as a medical device. Switzerland's Medical Devices Ordinance (MedDO) is aligned with the EU Medical Device Regulation (MDR), and in vitro diagnostics follow the IvDO, aligned with the EU IVDR. Swissmedic is the competent authority.
+
+Important practical point: since the EU MDR applied in May 2021, the mutual recognition agreement between Switzerland and the EU has not been updated for medical devices. Swiss manufacturers placing devices on the EU market therefore need, among other things, an authorised representative in the EU, and foreign manufacturers need a Swiss authorised representative for the Swiss market. Plan this early with regulatory specialists.
+
+### Data protection: FADP and health data
+
+Health data is sensitive personal data under the revised Federal Act on Data Protection (FADP), in force since 1 September 2023. For AI products this usually means:
+
+- a data protection impact assessment for high-risk processing;
+- clear information to patients and users;
+- contracts with processors and safeguards for transfers abroad;
+- strict access control and security measures;
+- care with automated individual decisions, which require information and the possibility of human review.
+
+### Research with patient data
+
+Research involving health-related personal data or biological material falls under the Human Research Act (HRA) and requires approval by the competent cantonal ethics committee, unless an exception applies. Using hospital data to train or validate AI models generally needs either consent, an approved research project or properly anonymised data – and anonymisation of clinical data is harder than it looks.
+
+### Electronic patient record (EPR)
+
+The Federal Act on the Electronic Patient Record (EPRA) governs the EPR. Integration with certified EPR communities follows technical and legal requirements; the federal government is revising the framework, so check the current status before planning an integration.
+
+### EU AI Act
+
+If you sell into the EU, the EU AI Act (Regulation 2024/1689) adds requirements. AI systems that are safety components of medical devices, or are themselves medical devices subject to third-party conformity assessment, are treated as high-risk, with obligations phased in after the general provisions.
+
+## Reimbursement and market access
+
+A product that works clinically does not automatically get paid for. In Switzerland, reimbursement through compulsory health insurance depends on effectiveness, appropriateness and cost-effectiveness criteria, and on the relevant tariff structures. Many digital health startups therefore start with:
+
+- **business-to-business models** – selling to hospitals, practices, pharma or insurers;
+- **supplementary insurance or prevention programmes** run by insurers;
+- **direct-to-consumer offers** for non-medical wellness use, with clear limits on claims.
+
+Clarify your reimbursement path early: it shapes your clinical evidence plan.
+
+## Preparing a strong application
+
+Selection committees for health programmes look for the same few things. Prepare them before the call opens:
+
+- **A clear clinical or operational problem**, described from the point of view of patients, clinicians or payers, with evidence that it matters.
+- **The intended purpose of your product** in one sentence, and your view on whether it is a medical device.
+- **Evidence so far**: prototype, user tests, letters of interest from hospitals or practices, first pilot results.
+- **A team that covers clinical, technical and regulatory knowledge**, or a plan to bring in what is missing.
+- **A realistic route to revenue**, including who pays and why.
+- **What you want from the programme**: specific partners, expertise or pilots, not just "visibility".
+
+## AI questions juries and partners will ask
+
+If your product uses AI, expect these questions – and prepare written answers:
+
+1. **What data was the model trained and validated on?** Source, size, population, languages, consent or legal basis.
+2. **How does it perform on patients like ours?** Results on Swiss or comparable populations, not only on public benchmark datasets.
+3. **What happens when the model is wrong?** Error types, safeguards, human oversight and how errors are detected.
+4. **How do clinicians understand the output?** Explanations, confidence indicators, training material.
+5. **How do you monitor performance after launch?** Drift detection, update process, change management under the medical device rules.
+6. **Where is data processed?** Hosting, sub-processors, transfers abroad, security certifications.
+7. **Which foundation models or third-party AI services do you depend on?** And what happens if their terms or availability change.
+
+Clear answers to these questions are also the backbone of your technical documentation later on.
+
+## Typical mistakes healthtech founders make
+
+- **Treating regulation as a final step** instead of designing the product and evidence around it.
+- **Underestimating data access**: ethics approval, hospital agreements and anonymisation take time.
+- **Building only for one language** in a three-language market.
+- **Ignoring clinical workflow**: a tool that adds clicks for doctors or nurses will not be used.
+- **Choosing a programme for its brand** rather than for the partners relevant to your therapeutic area.
+- **No reimbursement hypothesis** until after the pilot.
+
+## A realistic roadmap
+
+1. **Problem and intended purpose:** define the clinical or operational problem and the intended purpose of your product, which determines whether it is a medical device.
+2. **Feasibility:** use an Innosuisse innovation cheque or a university collaboration to test technical feasibility.
+3. **Regulatory and data strategy:** classify the product, plan the quality management system, data protection and ethics approvals.
+4. **Programme and partners:** join an accelerator or programme that brings the clinical and commercial partners you need.
+5. **Pilot:** run a pilot with a hospital, practice network or insurer, with predefined metrics.
+6. **Evidence and scale:** build clinical and economic evidence, then address reimbursement and international markets.
+
+Durations vary widely with the product class, the evidence needed and partner availability.
+
+## How IA PME Suisse supports digital health companies
+
+We help Swiss digital health SMEs and startups integrate AI into clinical and operational workflows:
+
+- **AI use-case assessment**: identifying where AI brings measurable value in your product or operations;
+- **Data and privacy design**: structuring data flows in line with the FADP and your hospital partners' requirements;
+- **Documentation support**: preparing AI-related documentation that your regulatory specialists can use;
+- **Team training**: upskilling clinical and technical teams on AI tools and their limits.
+
+Regulatory submissions themselves should be handled with specialised regulatory consultants and notified bodies.
+
+[Get a free 30-minute AI consultation for your digital health project](/en/contact)
 
 ---
 
-## FAQ — Digital Health Accelerators Switzerland
+## FAQ – Digital health accelerators in Switzerland
 
-**Does my digital health startup need to be based in Switzerland to join DayOne?**
-Yes, DayOne requires Swiss incorporation (or commitment to incorporate) before the program starts. However, founders can be international. The Basel location provides strategic access to the Swiss pharma cluster.
+**What is the best digital health accelerator in Switzerland?**
 
-**What data privacy regulations apply to AI diagnostic tools in Switzerland?**
-AI diagnostic tools processing patient data must comply with the revised FADP (nLPD), hospital-specific data protection policies, and — if the tool classifies as a medical device — Swissmedic's AI guidance aligned with EU MDR. DayOne provides regulatory support on all these fronts.
+There is no single best one. DayOne is the natural entry point for the Basel life sciences cluster, MassChallenge offers a structured international programme without equity, and Innosuisse is essential when you need R&D with a research partner. The right choice depends on your stage and bottleneck.
 
-**Can a Swiss digital health startup combine Innosuisse funding with DayOne?**
-Yes. Many DayOne alumni have simultaneously received Innosuisse R&D project funding, with the hospital partner serving as the academic counterpart required by Innosuisse. These programs are complementary, not exclusive.
+**Does my startup need to be based in Switzerland to join a Swiss programme?**
 
-**How important is AI for digital health accelerator selection in Switzerland?**
-Very important. Both DayOne and MassChallenge's healthtech track explicitly evaluate AI components. Key questions juries ask: What training data do you use? How does your AI model perform vs. clinical benchmark? How do you handle AI explainability for clinical users?
+Requirements differ. Some programmes require Swiss incorporation or a commitment to set up in Switzerland; others accept international teams. Innosuisse funding generally requires an implementation partner or company based in Switzerland. Check each programme's current rules.
 
-**What is the typical timeline from Swiss digital health accelerator to first clinical pilot?**
-Based on DayOne alumni data, approximately: 6 months (DayOne program) + 3–6 months (pilot negotiation) + 6–12 months (pilot implementation) = 15–24 months from accelerator start to validated clinical pilot. AI integration can compress the prototype and validation phases by 30–40%.
+**Is my AI software a medical device?**
+
+It depends on its intended purpose. Software intended to diagnose, prevent, monitor, predict, treat or alleviate disease is usually a medical device under MedDO and the EU MDR. Administrative and wellness software typically is not, but claims matter.
+
+**Can a startup combine Innosuisse funding with an accelerator?**
+
+Yes, in principle. Innosuisse instruments fund innovation work, while accelerators provide coaching and networks. Check the conditions of each to avoid double funding of the same costs.
+
+**Can we train AI models on Swiss hospital data?**
+
+Only within the legal framework: consent, an approved research project under the Human Research Act, or properly anonymised data, plus agreements with the hospital. Plan several months for approvals.
+
+**How long does it take from accelerator to first clinical pilot?**
+
+It varies with product class, data access, ethics approval and partner availability. Plan regulatory and data steps in parallel with the programme rather than after it.
+
+**Does the EU AI Act apply to Swiss digital health startups?**
+
+If you place AI systems on the EU market or their output is used in the EU, yes. AI medical devices requiring third-party conformity assessment are high-risk under the AI Act.
+
+**How do digital health products get reimbursed in Switzerland?**
+
+Through compulsory health insurance only if criteria for effectiveness, appropriateness and cost-effectiveness are met and a tariff position exists; otherwise through B2B sales, supplementary insurance or prevention programmes.
+
+**Do accelerators take equity?**
+
+It depends on the programme. MassChallenge does not take equity; other accelerators and investor-led programmes may. Read the participation agreement before applying and compare it with what the programme actually offers you.
+
+**Which documents should be ready before applying?**
+
+A short pitch deck, a one-page description of the problem and intended purpose, evidence of user or clinical interest, a team overview, and a first view on regulation, data protection and business model. A demo or prototype video helps reviewers understand the product quickly.
+
+## Sources
+
+- [DayOne](https://www.dayone.swiss) and Basel Area Business & Innovation
+- [Innosuisse](https://www.innosuisse.admin.ch/en): innovation cheque, innovation projects, Swiss Accelerator, startup coaching
+- [Switzerland Innovation Park Basel Area](https://www.sipbb.ch)
+- Swissmedic: medical devices, MedDO and IvDO
+- Federal Act on Data Protection (FADP), [Fedlex](https://www.fedlex.admin.ch/eli/cc/2022/491/en)
+- Human Research Act (HRA) and swissethics
+- Federal Act on the Electronic Patient Record (EPRA)
+- Regulation (EU) 2017/745 (MDR) and Regulation (EU) 2024/1689 (AI Act)
+
+## Related articles
+
+- [MassChallenge Switzerland guide](/fr/blog/masschallenge-suisse-guide-2026) (in French)
+- [Medtech accelerators in Switzerland](/en/blog/medtech-accelerator-switzerland-guide)
+- [AI for medical practices in Switzerland](/fr/blog/ia-sante-cabinet-medical-suisse-2026) (in French)

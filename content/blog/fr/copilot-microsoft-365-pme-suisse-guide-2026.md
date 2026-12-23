@@ -5,6 +5,7 @@ excerpt: "Déployer Microsoft Copilot et Copilot pour Microsoft 365 dans une PME
 author: "Laurent Duplat"
 slug: "copilot-microsoft-365-pme-suisse-guide-2026"
 image: "/images/blog/iapme-autocontrol-20260620/fr-copilot-microsoft-365-pme-suisse-guide-2026.webp"
+keepPriceWords: true
 ---
 
 # Microsoft Copilot pour PME suisses : guide complet et conformité nLPD (2026)
@@ -28,13 +29,13 @@ L'écosystème Microsoft Copilot peut prêter à confusion. Voici la clarificati
 
 ### Copilot Pro (individuel)
 
-- Version payante par utilisateur (CHF 22/mois environ).
+- Version payante par utilisateur, en abonnement mensuel.
 - Intégration limitée à Word/Excel/Outlook personnel.
 - Données : politique Microsoft standard, pas de garantie B2B.
 
 ### Copilot pour Microsoft 365 (Business)
 
-- Version professionnelle, vendue par utilisateur (CHF 30 par mois environ via tenant business).
+- Version professionnelle, vendue par utilisateur en abonnement mensuel via un tenant business.
 - Intégration **complète** dans Word, Excel, Outlook, Teams, PowerPoint, OneNote, SharePoint.
 - Données : **respect du tenant**, pas utilisées pour entraîner les modèles publics.
 - C'est **cette version** qu'une PME suisse doit envisager pour un déploiement professionnel.
@@ -96,7 +97,7 @@ Pour une fiduciaire ou un cabinet de services : « Génère un tableau de presta
 | Intégration Office native | Excellente | Limitée (via plugins) | Limitée |
 | Datacenter EU/CH | Oui | Oui (France) | Non (USA principalement) |
 | Conformité nLPD | Élevée si tenant EU | Maximale | Acceptable (politique anti-training) |
-| Tarif PME | CHF 30/utilisateur/mois | Variable | Variable |
+| Tarif PME | Par utilisateur et par mois | Variable | Variable |
 | Multilinguisme FR/DE/IT | Oui | Oui (excellence FR) | Oui |
 | Souveraineté maximale | Limitée (US holding) | Maximale (UE) | Limitée |
 
@@ -145,7 +146,7 @@ Pour la méthode complète de calcul ROI, voir [ROI de l'intelligence artificiel
 1. **Activer Copilot sans audit SharePoint préalable** : Copilot peut surfacer des documents que les utilisateurs ne devaient pas voir. Auditez les permissions avant.
 2. **Sous-estimer la formation** : sans formation, 60 % des utilisateurs n'utilisent jamais Copilot après 3 mois.
 3. **Pas de gouvernance des prompts** : chacun fait sa cuisine, perte d'efficacité collective.
-4. **Ignorer la facture mensuelle** : CHF 30/utilisateur/mois × 30 utilisateurs = CHF 10 800/an. Vérifiez le ROI réel régulièrement.
+4. **Ignorer la facture mensuelle** : la licence se paie par utilisateur et par mois, et le total annuel pèse vite à 30 utilisateurs. Vérifiez le ROI réel régulièrement.
 5. **Oublier l'AIPD pour les cas sensibles** : si Copilot traite des données RH, médicales ou juridiques, une AIPD est probablement requise.
 
 ## 8. Compléments pour aller plus loin

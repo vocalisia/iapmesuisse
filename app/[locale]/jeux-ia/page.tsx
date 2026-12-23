@@ -12,7 +12,7 @@ export async function generateMetadata({
     fr: {
       title: 'Jeux IA - Testez vos connaissances',
       description:
-        'Jouez a nos mini-jeux interactifs sur l\'intelligence artificielle. Devinez si un texte est ecrit par une IA et devenez un Prompt Master !',
+        'Jouez à nos mini-jeux interactifs sur l\'intelligence artificielle. Devinez si un texte est écrit par une IA et devenez un Prompt Master !',
     },
     de: {
       title: 'KI-Spiele - Testen Sie Ihr Wissen',
@@ -57,7 +57,7 @@ const content: Record<
   fr: {
     title: 'Jeux IA',
     subtitle:
-      'Testez vos connaissances en intelligence artificielle avec nos mini-jeux interactifs. Amusant, educatif et accessible.',
+      'Testez vos connaissances en intelligence artificielle avec nos mini-jeux interactifs. Amusant, éducatif et accessible.',
     breadcrumbHome: 'Accueil',
     breadcrumbTitle: 'Jeux IA',
     games: [
@@ -65,7 +65,7 @@ const content: Record<
         title: 'Devine l\'IA',
         emoji: '\u{1F916}',
         description:
-          'Saurez-vous distinguer un texte ecrit par une IA d\'un texte humain ? 10 textes, 10 devinettes. Faites confiance a votre instinct !',
+          'Saurez-vous distinguer un texte écrit par une IA d\'un texte humain ? 10 textes, 10 devinettes. Faites confiance à votre instinct !',
         href: '/jeux-ia/devine-ia',
         tag: '~3 min',
       },
@@ -73,7 +73,7 @@ const content: Record<
         title: 'Prompt Master',
         emoji: '\u{1F3AF}',
         description:
-          'Ecrivez le meilleur prompt possible et testez vos competences ! 5 defis pour prouver que vous maitrisez l\'art du prompting.',
+          'Écrivez le meilleur prompt possible et testez vos compétences ! 5 défis pour prouver que vous maîtrisez l\'art du prompting.',
         href: '/jeux-ia/prompt-master',
         tag: '~5 min',
       },

@@ -1,7 +1,9 @@
 ---
+seoTitle: "Innochèque Innosuisse 2026 : le guide pour les PME"
+seoDescription: "Innochèque Innosuisse expliqué aux PME : conditions, démarches, choix du partenaire de recherche et utilisation du chèque pour un projet d'IA."
 title: "Chèque Innovation InnoSuisse 2026 : guide complet pour PME suisses"
 date: "2026-05-26"
-excerpt: "Tout sur l'Innovationscheck (chèque innovation) d'InnoSuisse : montants CHF 7 500 et 15 000, conditions d'éligibilité, démarches, hautes écoles partenaires, et comment financer votre projet IA."
+excerpt: "Le chèque d'innovation d'Innosuisse expliqué aux PME : étude préliminaire avec un partenaire de recherche, montant plafonné, conditions, démarches, partenaires possibles et utilisation pour un projet IA."
 slug: "innovation-cheque-innosuisse-guide"
 category: "Innovation & Financement"
 author: "Laurent Duplat"
@@ -11,172 +13,277 @@ image: "/images/blog/iapme-autocontrol-20260620/fr-innovation-cheque-innosuisse-
 
 # Chèque Innovation InnoSuisse 2026 : guide complet
 
-Le **chèque innovation** (Innovationscheck en allemand) est l'outil d'entrée le plus accessible du système suisse de soutien à l'innovation. En quelques semaines, une PME peut obtenir **CHF 7 500 à CHF 15 000** pour financer une étude de faisabilité avec une haute école suisse — sans lien académique préalable, sans processus complexe, avec un taux d'acceptation supérieur à 85 %. Ce guide détaille tout ce que vous devez savoir pour l'obtenir.
+**Réponse courte :** le chèque d'innovation d'Innosuisse permet à une PME suisse de faire réaliser une **étude préliminaire** par un **partenaire de recherche suisse** (haute école, institut de recherche), pour un montant **plafonné, fixé par Innosuisse**. Innosuisse paie directement le partenaire de recherche ; la PME apporte son temps, ses connaissances du terrain et ses données. C'est le moyen le plus simple de tester la faisabilité d'une idée innovante – par exemple un projet d'intelligence artificielle – avant d'investir davantage.
 
-## Qu'est-ce que l'Innovationscheck ?
+Les conditions détaillées, les formulaires et les délais peuvent évoluer. Vérifiez toujours la version en vigueur sur le site d'[Innosuisse](https://www.innosuisse.admin.ch/fr) avant de déposer votre demande.
 
-L'Innovationscheck (chèque innovation) est un instrument d'InnoSuisse — l'Agence suisse pour l'encouragement de l'innovation — qui permet aux PME suisses de financer une première collaboration avec une haute école suisse.
+## Qu'est-ce que le chèque d'innovation ?
 
-**Objectif** : abaisser la barrière d'entrée entre les PME et la recherche appliquée. Beaucoup de PME ne savent pas comment travailler avec une haute école ; l'Innovationscheck finance cette première prise de contact concrète.
+Innosuisse est l'Agence suisse pour l'encouragement de l'innovation. Parmi ses instruments, le chèque d'innovation (*Innovationsscheck* en allemand) s'adresse aux PME qui veulent clarifier le potentiel d'une idée d'innovation avec l'appui de la recherche, mais qui n'ont pas encore de collaboration établie avec une haute école.
 
-**Ce que vous pouvez financer :**
-- Une **étude de faisabilité** sur un problème technique
-- Un **proof-of-concept** (prototype minimal testé en laboratoire)
-- Une **analyse de données** pour valider une hypothèse
-- Un **atelier de conception** co-animé par des chercheurs
-- Une **évaluation technologique** de votre solution actuelle
+**Objectif :** abaisser la barrière d'entrée entre les PME et la recherche appliquée. Beaucoup d'entreprises ne savent pas comment travailler avec une haute école ; le chèque finance une première étape concrète et limitée.
 
-**Ce que vous ne pouvez PAS financer :**
-- Du conseil en stratégie ou en marketing
-- Des activités de vente ou de développement commercial
-- Des projets déjà financés par d'autres sources publiques pour les mêmes travaux
+**Ce que l'étude préliminaire peut couvrir :**
 
-## Les deux types de chèques innovation
+- une **étude de faisabilité** technique ;
+- une **analyse de l'état de la technique** et des solutions existantes ;
+- une première **analyse de données** pour vérifier une hypothèse ;
+- des **essais** ou un premier prototype très simple pour tester un principe ;
+- une évaluation des **options technologiques** possibles pour un problème donné.
 
-### Chèque standard — CHF 7 500
+**Ce qui n'entre généralement pas dans le cadre :**
 
-Le chèque standard finance une étude de faisabilité courte (4–8 semaines) avec une haute école suisse.
+- du conseil en stratégie, en marketing ou en vente ;
+- des prestations de routine ou de développement de produit que l'entreprise pourrait acheter sur le marché ;
+- des travaux déjà financés par d'autres fonds publics.
 
-- **Montant** : CHF 7 500
-- **Durée** : 4–8 semaines de travaux à la haute école
-- **Format** : l'équipe de la haute école réalise les travaux, la PME fournit le contexte et les données
-- **Livrable attendu** : rapport de faisabilité, recommandations, synthèse
+## Montant et fonctionnement
 
-### Chèque étendu — CHF 15 000
+- **Montant :** plafonné par chèque et adapté au budget de l'étude préliminaire.
+- **Bénéficiaire du paiement :** Innosuisse verse le montant directement au partenaire de recherche, sur la base du travail réalisé.
+- **Contribution de la PME :** pas de paiement au partenaire pour les prestations couvertes par le chèque ; la PME contribue par son temps, ses informations et ses données.
+- **Résultat :** un rapport de l'étude préliminaire, remis à la PME, qui sert de base pour décider de la suite.
 
-Le chèque étendu finance un proof-of-concept plus approfondi ou une étude nécessitant davantage d'heures de recherche.
-
-- **Montant** : CHF 15 000
-- **Durée** : 8–16 semaines
-- **Format** : collaboration plus intensive avec prototype ou jeu de données analysé
-- **Livrable attendu** : rapport d'étude + prototype fonctionnel ou modèle validé
-
-> **Note :** La PME ne verse rien — InnoSuisse paie directement la haute école. La PME consacre du temps pour briefer les chercheurs et suivre les travaux, mais aucun cash ne sort de sa trésorerie.
+Le chèque ne finance pas un projet complet. Il sert à répondre à une question précise : l'idée est-elle techniquement faisable, et quelle voie suivre ensuite ?
 
 ## Conditions d'éligibilité
 
-Pour obtenir un chèque innovation InnoSuisse, votre PME doit remplir **tous** ces critères :
+Les principales conditions, à vérifier dans le règlement en vigueur :
 
-1. **Siège en Suisse** : la PME doit avoir un siège et un numéro IDE (identifiant d'entreprise) suisse actif
-2. **Moins de 250 employés** : définition standard des PME
-3. **Projet innovant** : le problème à résoudre doit avoir un caractère technologique (pas un projet purement commercial)
-4. **Partenaire académique identifié** : il faut avoir trouvé une haute école suisse partenaire avant de déposer la demande
+1. **Être une PME** au sens d'Innosuisse, en principe moins de 250 équivalents plein temps.
+2. **Avoir son siège en Suisse** et être inscrite au registre du commerce.
+3. **Avoir une idée d'innovation** fondée sur la science ou la technologie, et non un simple projet commercial.
+4. **Travailler avec un partenaire de recherche suisse** reconnu par Innosuisse, par exemple une université, une institution du domaine des EPF ou une haute école spécialisée.
+5. **Respecter les règles de cumul** : un même travail ne peut pas être financé deux fois par des fonds publics.
 
-## Quelles hautes écoles acceptent les chèques innovation ?
+Innosuisse peut aussi prévoir des limites sur le nombre de chèques par entreprise ou exclure certaines situations. Lisez les conditions complètes avant de commencer.
 
-Toutes les hautes écoles suisses accréditées peuvent être partenaires. Voici les plus actives avec les PME :
+## Quels partenaires de recherche choisir ?
 
-### En Suisse romande
-- **HES-SO Swiss AI Center** (Sierre) — IA, machine learning, data science
-- **HEG Genève** — gestion, fintech, data analytics
-- **HEIG-VD** (Yverdon) — ingénierie, électronique, IoT
-- **HE Arc** (Neuchâtel/La Chaux-de-Fonds) — microtechnique, santé, design industriel
-- **EPFL** (Lausanne) — deeptech, photonique, materials, IA (via EPFL Extension School)
-- **IDIAP** (Martigny) — traitement du signal, NLP, computer vision
+Toutes les hautes écoles et institutions de recherche suisses reconnues peuvent être partenaires. Pour une PME, les hautes écoles spécialisées sont souvent les plus proches des besoins pratiques. Quelques exemples par région :
 
-### En Suisse alémanique
-- **FHNW** (Aarau/Brugg/Bâle) — engineering, IT, business
-- **ZHAW** (Winterthur/Zurich) — sciences de la vie, engineering, linguistique
-- **OST** (Saint-Gall/Rapperswil) — informatique, engineering
-- **Hochschule Luzern (HSLU)** — engineering, informatique, design
+### Suisse romande
 
-### Pour les projets IA spécifiquement
-Le **Swiss AI Center de la HES-SO** (Sierre) est le partenaire de référence pour les projets IA PME. Il dispose d'une équipe dédiée aux transferts de technologie IA avec l'industrie et de GPU disponibles pour les projets machine learning.
+- **HES-SO**, avec ses écoles d'ingénierie, de gestion et de santé (par exemple HEIG-VD à Yverdon, HE-Arc à Neuchâtel, HEPIA et HEG à Genève, HES-SO Valais-Wallis) ;
+- **EPFL** à Lausanne, pour les sujets plus fondamentaux ou très techniques ;
+- **Idiap Research Institute** à Martigny, spécialisé dans l'intelligence artificielle, le traitement du signal et de la parole ;
+- les **universités** de Genève, Lausanne, Neuchâtel et Fribourg.
 
-## Étapes pour obtenir votre chèque innovation
+### Suisse alémanique et Tessin
 
-### Étape 1 — Définir votre question de recherche (1 semaine)
+- **ZHAW**, **FHNW**, **HSLU**, **OST**, **BFH** et d'autres hautes écoles spécialisées ;
+- **ETH Zurich** et les universités cantonales ;
+- au Tessin, **SUPSI** et l'**USI**, qui gèrent ensemble l'institut IDSIA spécialisé en intelligence artificielle.
 
-Avant de contacter une haute école, formalisez votre problème :
-- Quelle est la question technique à laquelle vous ne pouvez pas répondre seul ?
-- Quelle donnée ou résultat attendez-vous de l'étude ?
-- Quel impact sur votre business si la réponse est positive ?
+### Comment choisir
 
-### Étape 2 — Trouver la haute école partenaire (1–2 semaines)
+- Cherchez un groupe de recherche qui a **déjà travaillé sur votre type de problème** (vision par ordinateur, langage, prévision, optimisation, capteurs…).
+- Passez par le **service de transfert de technologie** de la haute école : il connaît les instruments d'Innosuisse.
+- Demandez un **premier échange** pour vérifier que le groupe comprend votre contexte et peut travailler dans votre langue.
+- Les **mentors en innovation** d'Innosuisse peuvent aussi vous aider à trouver un partenaire adapté.
 
-Contactez 2 à 3 hautes écoles pertinentes. La plupart ont une cellule de transfert de technologie (CTT) qui répond aux demandes PME en 48h.
+## Étapes pour obtenir le chèque
 
-**Astuce** : mentionnez dès le premier contact que vous souhaitez utiliser un Innovationscheck — les hautes écoles connaissent le processus et sont incitées à répondre vite.
+### 1. Formuler votre question
 
-### Étape 3 — Préparer le dossier (1–2 semaines)
+Avant de contacter une haute école, mettez par écrit :
 
-Sur le portail InnoSuisse, remplissez le formulaire de demande. Il comprend :
-- Description du projet (500–800 mots)
-- Objectifs de l'étude
-- Nom et coordonnées de la haute école partenaire
-- Budget prévisionnel et plan de travail
-- Informations entreprise (IDE, taille, secteur)
+- le problème technique que vous ne pouvez pas résoudre seul ;
+- ce que vous attendez de l'étude préliminaire (réponse, recommandation, premier résultat) ;
+- l'impact pour votre entreprise si la réponse est positive.
 
-Le coach de la haute école partenaire peut vous aider à compléter ce dossier.
+Une page suffit. Plus la question est précise, plus l'étude sera utile.
 
-### Étape 4 — Décision InnoSuisse (4–6 semaines)
+### 2. Trouver le partenaire de recherche
 
-InnoSuisse évalue le dossier. Les critères principaux :
-- Caractère innovant du projet (pas une amélioration incrémentale standard)
-- Faisabilité de la collaboration PME/haute école
-- Pertinence du partenaire académique
+Contactez deux ou trois groupes pertinents. Présentez votre question, demandez s'ils peuvent réaliser l'étude préliminaire avec un chèque d'innovation, et comparez leurs propositions.
 
-### Étape 5 — Démarrage des travaux
+### 3. Préparer la demande avec le partenaire
 
-Une fois la convention signée, la haute école peut démarrer les travaux. La PME participe activement (réunions de suivi, fourniture de données, tests).
+La demande se dépose en ligne auprès d'Innosuisse. Elle décrit en général :
 
-### Étape 6 — Rapport final et paiement
+- l'entreprise et son marché ;
+- l'idée d'innovation et la question de l'étude ;
+- les travaux prévus par le partenaire de recherche, le calendrier et le budget ;
+- les résultats attendus et la suite envisagée.
 
-À l'issue des travaux, la haute école remet un rapport à InnoSuisse. InnoSuisse paie directement la haute école. La PME reçoit les livrables.
+Le partenaire de recherche connaît souvent bien le formulaire et peut vous aider à le remplir.
 
-## Utiliser le chèque innovation pour un projet IA
+### 4. Décision d'Innosuisse
 
-Le chèque innovation est particulièrement adapté pour financer des premiers projets IA dans une PME :
+Innosuisse examine la demande selon ses critères, notamment le caractère innovant de l'idée et la pertinence de l'étude. Les délais de traitement dépendent du volume de demandes ; consultez les indications actuelles.
 
-### Cas d'usage IA typiques pour un Innovationscheck
+### 5. Réalisation de l'étude
 
-**Analyse de données** : faire analyser vos données clients, productions ou financières par le Swiss AI Center pour identifier des patterns inexploités.
+Après l'accord, le partenaire réalise les travaux. La PME participe : réunions de suivi, fourniture d'informations et de données, tests et retours.
 
-**Proof-of-concept NLP** : tester si un modèle de traitement du langage peut automatiser la classification de vos emails entrants, commandes ou réclamations clients.
+### 6. Rapport et décision
 
-**Computer vision** : valider si l'analyse d'images par IA peut remplacer des contrôles qualité manuels dans votre processus de production.
+À la fin, le partenaire remet ses résultats. Innosuisse paie le partenaire selon les règles prévues. Vous décidez ensuite : arrêter, approfondir ou lancer un projet plus important.
 
-**Prévision de demande** : modéliser vos prévisions de ventes avec du machine learning pour optimiser vos stocks.
+## Utiliser le chèque pour un projet d'intelligence artificielle
 
-**Chatbot de service client** : évaluer la faisabilité d'un chatbot IA adapté à votre domaine spécifique.
+Le chèque convient bien aux premiers projets d'IA, à condition que la question soit vraiment technique et innovante pour l'entreprise. Exemples de questions :
 
-Chaque cas peut faire l'objet d'une étude de faisabilité financée par un chèque de CHF 7 500–15 000.
+- **Analyse de données :** nos données de production ou de ventes permettent-elles de prévoir la demande avec une précision utile ?
+- **Traitement du langage :** un modèle peut-il classer de manière fiable nos e-mails, commandes ou réclamations en français et en allemand ?
+- **Vision par ordinateur :** peut-on détecter automatiquement certains défauts visibles sur nos pièces, avec quel taux d'erreur ?
+- **Optimisation :** un algorithme peut-il améliorer nos tournées, nos plannings ou notre utilisation des machines ?
+- **Assistant conversationnel spécialisé :** un assistant basé sur nos documents techniques peut-il répondre correctement aux questions des clients, et dans quelles limites ?
+
+### Préparer vos données
+
+Pour un projet d'IA, la qualité des données décide souvent du résultat. Avant l'étude :
+
+- rassemblez des **exemples représentatifs** (et pas seulement les cas faciles) ;
+- vérifiez quelles données contiennent des **données personnelles** et comment les anonymiser ou les pseudonymiser ;
+- concluez avec le partenaire un **accord sur la confidentialité et l'utilisation des données** ;
+- notez les **cas particuliers** que l'outil devra gérer.
+
+La loi fédérale sur la protection des données (nLPD) s'applique aussi lorsque des données personnelles sont transmises à un partenaire de recherche. Limitez les données au strict nécessaire.
+
+### Propriété intellectuelle
+
+Clarifiez dès le départ qui détient les droits sur les résultats de l'étude préliminaire et sur d'éventuels développements ultérieurs. Les hautes écoles ont des règles et des modèles de contrat ; lisez-les avant de commencer.
 
 ## Après le chèque : les suites possibles
 
-L'Innovationscheck n'est qu'une première étape. Les suites naturelles :
+1. **Projet d'innovation avec partenaire de mise en œuvre :** si la faisabilité est confirmée, Innosuisse peut financer les travaux du partenaire de recherche dans un projet plus important, l'entreprise apportant une contribution propre selon les règles en vigueur.
+2. **Projet d'innovation sans partenaire de mise en œuvre et Swiss Accelerator :** des instruments pour start-up et PME ; vérifiez les conditions et les appels en cours.
+3. **Mentoring en innovation :** un mentor d'Innosuisse aide à structurer le projet et à préparer la demande suivante.
+4. **Aides cantonales :** certaines promotions économiques cantonales soutiennent l'innovation et la digitalisation.
+5. **Programmes pour start-up :** si une nouvelle entreprise ou un nouveau produit émerge, des programmes comme Venture Kick peuvent prendre le relais.
 
-1. **Projet InnoSuisse R&D** : si la faisabilité est confirmée, financer le développement complet (jusqu'à CHF 1 million)
-2. **Aide cantonale** : compléter le financement avec des aides de votre canton
-3. **Coaching Innovation** : structurer la stratégie globale d'innovation de votre PME
-4. **Venture Kick / MassChallenge** : si un nouveau produit émerge de l'étude
+## Chèque d'innovation ou autre instrument ?
 
-## Notre accompagnement pour l'Innovationscheck
+| Votre situation | Instrument adapté | Pourquoi |
+|---|---|---|
+| Idée encore floue, faisabilité incertaine | Chèque d'innovation | Étude préliminaire limitée, sans paiement de la PME au partenaire |
+| Faisabilité confirmée, développement à mener avec une haute école | Projet d'innovation avec partenaire de mise en œuvre | Financement des travaux du partenaire de recherche dans un projet plus large |
+| Start-up ou PME qui veut mener elle-même un projet innovant | Projet d'innovation sans partenaire de mise en œuvre, Swiss Accelerator | Instruments dédiés, conditions spécifiques |
+| Besoin d'aide pour structurer l'idée et trouver un partenaire | Mentoring en innovation | Un mentor accompagne la PME |
+| Déploiement d'un outil existant (Copilot, ChatGPT, logiciel métier) | Ni chèque ni projet Innosuisse ; éventuellement aides cantonales à la digitalisation | Ce n'est pas de la recherche, mais un achat et une mise en place |
 
-IAP ME Suisse accompagne les PME suisses dans l'utilisation de l'Innovationscheck pour des projets IA :
+## Exemples de questions par secteur
 
-- Définition précise de la question de recherche IA pertinente pour votre PME
-- Identification et mise en contact avec la haute école la mieux adaptée
-- Aide à la rédaction du dossier de candidature InnoSuisse
-- Suivi des travaux et interprétation des résultats
+- **Industrie et mécanique :** détection automatique de défauts, prévision de l'usure des outils, optimisation des paramètres de production.
+- **Commerce et logistique :** prévision des ventes par article et par saison, optimisation des tournées, reconnaissance automatique des documents de livraison.
+- **Fiduciaires et services :** classification fiable de pièces justificatives variées, extraction d'informations dans des contrats, détection d'anomalies dans des écritures.
+- **Construction :** analyse de photos de chantier, estimation de quantités à partir de plans, prévision des délais selon la météo et les ressources.
+- **Santé et bien-être :** analyse de signaux de capteurs, aide à la planification ; attention aux règles sur les dispositifs médicaux et aux données sensibles.
+- **Tourisme :** prévision de la demande, tarification dynamique interne, analyse des avis clients en plusieurs langues.
 
-[Demandez un audit IA gratuit de 30 min pour préparer votre Innovationscheck](/fr/contact)
+Dans chaque cas, la question doit porter sur une **incertitude technique réelle** que l'entreprise ne peut pas lever seule.
+
+## Checklist avant de déposer la demande
+
+- [ ] La question de l'étude tient en une ou deux phrases.
+- [ ] L'idée présente une nouveauté pour l'entreprise ou son marché, et pas seulement l'achat d'un outil existant.
+- [ ] Un partenaire de recherche suisse a accepté de réaliser l'étude.
+- [ ] Le plan de travail, le calendrier et le budget sont définis avec le partenaire.
+- [ ] Les données nécessaires sont identifiées, disponibles et préparées.
+- [ ] La confidentialité, la protection des données et la propriété intellectuelle sont réglées par écrit.
+- [ ] Une personne de l'entreprise est désignée pour suivre l'étude.
+- [ ] Vous savez ce que vous ferez d'un résultat positif ou négatif.
+
+## Bien travailler avec une haute école
+
+- **Désignez un interlocuteur** dans l'entreprise, disponible pour répondre rapidement.
+- **Fixez des points de suivi** réguliers, même courts.
+- **Partagez le contexte métier** : contraintes de production, attentes des clients, cas difficiles.
+- **Acceptez les résultats nuancés** : une étude préliminaire donne des pistes, rarement une solution clé en main.
+- **Pensez à la suite** dès le milieu de l'étude, pour ne pas perdre l'élan.
+
+## Erreurs fréquentes
+
+- **Question trop vague :** « faire de l'IA » n'est pas une question de recherche. Formulez un problème précis et mesurable.
+- **Projet sans nouveauté :** si la solution existe déjà sur le marché, le chèque n'est pas le bon instrument ; achetez la solution.
+- **Partenaire mal choisi :** un groupe excellent mais éloigné de votre sujet produira un rapport peu utile.
+- **Données indisponibles :** l'étude ne peut pas avancer si les données arrivent tard ou sont inutilisables.
+- **Pas de suite prévue :** pensez dès le départ à ce que vous ferez d'un résultat positif.
+- **Commencer avant l'accord :** les travaux commencés avant la décision ne sont en principe pas couverts.
+
+## Exemple de déroulement (illustratif)
+
+**Exemple fictif, pour illustrer la méthode :** une PME de mécanique de précision de 40 personnes contrôle visuellement des pièces usinées. Elle se demande si une caméra et un modèle d'IA pourraient repérer les rayures et les bavures. Elle contacte une haute école spécialisée qui a déjà travaillé sur la vision industrielle. L'étude préliminaire, financée par un chèque d'innovation, teste plusieurs approches sur un échantillon d'images fourni par la PME et conclut sur la faisabilité, les conditions d'éclairage nécessaires et les limites. La PME décide ensuite, sur cette base, de lancer ou non un projet plus important.
+
+## Notre accompagnement
+
+IA PME Suisse aide les PME à préparer un premier projet d'IA :
+
+- formulation d'une question précise et utile pour l'entreprise ;
+- identification de partenaires de recherche pertinents ;
+- préparation des données et des règles de protection des données ;
+- interprétation des résultats et choix de la suite.
+
+[Demandez un audit IA gratuit de 30 minutes pour préparer votre projet](/fr/contact)
 
 ---
 
-## FAQ — Chèque Innovation InnoSuisse
+## FAQ – Chèque d'innovation Innosuisse
 
-**Combien de chèques innovation peut-on obtenir ?**
-En théorie, une PME peut obtenir plusieurs chèques pour des projets différents. Cependant, InnoSuisse vérifie que les projets sont distincts et que vous n'avez pas déjà une relation établie avec la haute école sur ce sujet.
+**Quel est le montant du chèque d'innovation ?**
 
-**Faut-il contribuer financièrement pour le chèque innovation ?**
-Non. Le chèque standard de CHF 7 500 et le chèque étendu de CHF 15 000 sont intégralement pris en charge par InnoSuisse. La PME n'apporte aucun cash. Elle contribue uniquement en temps (briefing, réunions de suivi, fourniture de données).
+Le montant est plafonné et fixé par Innosuisse, pour une étude préliminaire réalisée par un partenaire de recherche suisse. Le montant est versé directement au partenaire.
 
-**Peut-on utiliser le chèque avec une université étrangère ?**
-Non. Le chèque innovation finance exclusivement des travaux avec des hautes écoles suisses accréditées. C'est une condition absolue.
+**La PME doit-elle payer quelque chose ?**
 
-**Le chèque innovation est-il imposable ?**
-La subvention Innovationscheck est généralement imposable comme revenu (produit d'exploitation). Mais comme elle correspond à une dépense de recherche intégralement déductible, l'impact fiscal net est neutre ou positif. Consultez votre fiduciaire pour le traitement exact dans votre situation.
+Elle ne paie pas le partenaire pour les prestations couvertes par le chèque. Elle contribue par son temps, ses informations et ses données. Si l'étude dépasse le montant du chèque, la différence doit être réglée selon l'accord avec le partenaire.
 
-**Que se passe-t-il si la haute école partenaire conclut que le projet n'est pas faisable ?**
-C'est un résultat tout aussi valide. Vous recevez quand même les CHF 7 500–15 000 de financement (payés à la haute école pour le travail réalisé), et vous évitez d'investir dans une direction sans avenir. Un résultat négatif vous fait économiser du temps et de l'argent.
+**Peut-on travailler avec une université étrangère ?**
+
+Non. Le partenaire de recherche doit être une institution de recherche suisse reconnue par Innosuisse.
+
+**Combien de temps dure l'étude ?**
+
+En général quelques semaines à quelques mois, selon la question. Le calendrier est défini dans la demande avec le partenaire.
+
+**Que se passe-t-il si l'étude conclut que l'idée n'est pas faisable ?**
+
+C'est un résultat utile : vous évitez d'investir dans une mauvaise direction, et vous savez souvent quelles alternatives explorer.
+
+**Peut-on obtenir plusieurs chèques ?**
+
+Innosuisse fixe des règles à ce sujet ; consultez les conditions en vigueur. Dans tous les cas, deux chèques ne peuvent pas financer le même travail.
+
+**Le chèque convient-il à un projet d'IA ?**
+
+Oui, si la question est technique et innovante pour l'entreprise : faisabilité d'un modèle, qualité des données, choix d'une approche. Pour simplement déployer un outil existant comme Copilot ou ChatGPT, ce n'est pas le bon instrument.
+
+**Faut-il déjà connaître une haute école ?**
+
+Non. Le chèque s'adresse justement aux PME qui débutent avec la recherche. Les services de transfert de technologie des hautes écoles et les mentors en innovation d'Innosuisse aident à trouver le bon groupe.
+
+**Qui rédige la demande ?**
+
+La PME et le partenaire de recherche la préparent ensemble. Le partenaire décrit les travaux et le budget ; la PME explique l'idée, le marché et l'intérêt pour l'entreprise.
+
+**Les résultats appartiennent-ils à la PME ?**
+
+Cela dépend du contrat avec le partenaire de recherche. Clarifiez la propriété des résultats et l'utilisation des données avant le début des travaux.
+
+**Une start-up peut-elle utiliser le chèque ?**
+
+Si elle remplit les conditions de PME et a son siège en Suisse, oui en principe. Les start-up disposent aussi d'instruments spécifiques d'Innosuisse, comme le coaching et le Swiss Accelerator.
+
+**Le chèque peut-il servir à tester un chatbot ?**
+
+Oui, si la question est vraiment technique : par exemple savoir si un assistant basé sur vos documents techniques répond de manière fiable, avec quelles limites et quelles données. Pour simplement installer un chatbot du commerce, un achat classique suffit.
+
+**Peut-on combiner le chèque avec une aide cantonale ?**
+
+C'est possible si les deux financements couvrent des travaux différents. Un même travail ne peut pas être financé deux fois par des fonds publics ; vérifiez les règles de chaque organisme.
+
+**Comment est traité fiscalement le chèque ?**
+
+Le traitement dépend de votre situation ; demandez conseil à votre fiduciaire.
+
+## Sources
+
+- [Innosuisse](https://www.innosuisse.admin.ch/fr) : chèque d'innovation, projets d'innovation, mentoring, Swiss Accelerator
+- Loi fédérale sur la protection des données (nLPD), [Fedlex](https://www.fedlex.admin.ch/eli/cc/2022/491/fr)
+- Sites des hautes écoles et de leurs services de transfert de technologie
+
+## Guide pilier associé
+
+Pour articuler aides fédérales, aides cantonales et partenaire de recherche, consultez le [guide pour financer un projet d'IA en Suisse](/fr/blog/financer-projet-ia-pme-suisse-aides-guide-pilier-2026).

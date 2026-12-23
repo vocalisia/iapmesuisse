@@ -128,3 +128,7 @@ Beobachtete Beispiele:
 - [KI-Beratung für KMU Schweiz : vollständiger Leitfaden 2026](/de/ki-beratung-kmu-schweiz)
 - [KI-Agentur für Schweizer KMU : Vergleich und Kriterien 2026](/de/agence-ia-suisse)
 - [KI-Chatbot für Schweizer Unternehmen : Lösungen und ROI 2026](/de/chatbot-ia-entreprise-suisse)
+
+## Weiterführender Leitfaden
+
+Wie Sie einen KI-Beratungsauftrag von der Standortbestimmung bis zur Abnahme planen, zeigt der [Entscheidungsleitfaden zur KI-Beratung für KMU](/de/blog/ki-beratung-kmu-schweiz-leitfaden-2026).

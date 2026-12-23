@@ -103,6 +103,8 @@ Oui pour des données publiques ou non sensibles, si les conditions d'utilisatio
 
 La direction doit arbitrer, mais les métiers doivent participer. La gouvernance ne fonctionne pas si elle reste uniquement technique ou juridique.
 
+Les règles de gouvernance doivent aussi orienter le choix des projets. Pour relier les usages autorisés, les responsabilités et la décision de déploiement, consultez notre [méthode de stratégie IA pour PME suisse](/fr/blog/strategie-ia-pme-suisse-2026).
+
 ## Pour aller plus loin
 
 Commencez par l'[audit de maturité IA](/fr/blog/audit-ia-maturite-pme), puis reliez cette checklist au [guide complet IA pour PME suisses](/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026).

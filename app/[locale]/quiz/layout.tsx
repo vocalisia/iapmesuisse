@@ -1,4 +1,4 @@
-import { getAlternates } from '@/lib/metadata';
+import { getAlternates, getPageTitle } from '@/lib/metadata';
 
 const quizMeta: Record<string, { title: string; description: string }> = {
   fr: {
@@ -27,7 +27,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const meta = quizMeta[locale] ?? quizMeta.fr;
   return {
-    title: meta.title,
+    title: getPageTitle(meta.title),
     description: meta.description,
     alternates: getAlternates(locale, '/quiz/maturite-ia'),
     openGraph: {
@@ -35,6 +35,14 @@ export async function generateMetadata({
       description: meta.description,
       locale,
       type: 'website',
+      images: [
+        {
+          url: 'https://iapmesuisse.ch/images/iapmesuisse-home-consultation-20260908.png',
+          width: 1200,
+          height: 630,
+          alt: 'IAPME Suisse – IA pour PME suisses',
+        },
+      ],
     },
     robots: { index: true, follow: true },
   };

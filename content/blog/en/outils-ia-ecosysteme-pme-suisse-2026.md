@@ -99,7 +99,7 @@ AI voice technology is arguably the AI component that surprises SME leaders the 
 
 Several platforms now allow businesses to create and deploy AI voice solutions without requiring advanced technical skills. The interface is accessible to SMEs without dedicated developers.
 
-For SMEs looking to understand the full range of possibilities offered by AI voice in a business context, specialized resources provide comprehensive documentation on technical architectures, sector-specific use cases, and best implementation practices. The [Swiss Confederation's official AI guide](https://www.bakom.admin.ch/bakom/en/homepage/digital-and-internet/swiss-digital-strategy/artificial-intelligence.html) outlines ethical principles applicable to Swiss businesses.
+For SMEs looking to understand the full range of possibilities offered by AI voice in a business context, specialized resources provide comprehensive documentation on technical architectures, sector-specific use cases, and best implementation practices. The [Swiss Confederation's official AI guide](https://www.bakom.admin.ch/en/artificial-intelligence) outlines ethical principles applicable to Swiss businesses.
 
 ---
 
@@ -180,7 +180,7 @@ These questions are not optional. A data breach can trigger remediation work, in
 
 Here are the platforms we recommend for Swiss SMEs building their AI stack in 2026:
 
-- [Federal Office of Communications (BAKOM)](https://www.bakom.admin.ch/bakom/en/homepage/digital-and-internet/swiss-digital-strategy/artificial-intelligence.html) — Swiss AI strategy and ethical framework.
+- [Federal Office of Communications (BAKOM)](https://www.bakom.admin.ch/en/artificial-intelligence) — Swiss AI strategy and ethical framework.
 - [SEO-True](https://seo-true.com) — AI SEO platform for marketing teams.
 - [Federal Data Protection and Information Commissioner (FDPIC)](https://www.edoeb.admin.ch/edoeb/en/home.html) — nLPD and AI guide for Swiss businesses.
 

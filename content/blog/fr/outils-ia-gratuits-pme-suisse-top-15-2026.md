@@ -5,6 +5,7 @@ excerpt: "Les 15 meilleurs outils d'IA gratuits ou freemium pour PME romandes, a
 author: "Laurent Duplat"
 slug: "outils-ia-gratuits-pme-suisse-top-15-2026"
 image: "/images/blog/iapme-autocontrol-20260620/fr-outils-ia-gratuits-pme-suisse-top-15-2026.webp"
+keepPriceWords: true
 ---
 
 # Outils IA gratuits pour PME suisses : top 15 (2026)
@@ -146,27 +147,27 @@ La règle simple en 4 questions :
 ### Combo « démarrage en douceur »
 
 - Mistral Le Chat (assistance) + Make Free (workflows) + Microsoft Designer (visuels).
-- **Coût : 0 CHF.** Permet de tester l'IA dans 80 % des cas PME courants.
+- **Coût : gratuit.** Permet de tester l'IA dans 80 % des cas PME courants.
 
 ### Combo « souveraineté maximale »
 
 - n8n auto-hébergé (Infomaniak) + Mistral via API + Whisper local.
-- **Coût : ~CHF 30 à 50/mois pour le serveur.** Pour les secteurs sensibles.
+- **Coût : hébergement du serveur uniquement.** Pour les secteurs sensibles.
 
 ### Combo « productivité commerciale »
 
 - Claude Free (rédaction) + Make Free (workflows commerciaux) + HubSpot CRM Free.
-- **Coût : 0 CHF.** Idéal pour une équipe commerciale 3-10 personnes.
+- **Coût : gratuit.** Idéal pour une équipe commerciale 3-10 personnes.
 
 ### Combo « marketing digital »
 
 - ChatGPT Free (idéation) + Canva avec Magic (visuels) + Microsoft Designer (alternatives).
-- **Coût : 0 CHF.** Production de contenu social media accélérée.
+- **Coût : gratuit.** Production de contenu social media accélérée.
 
 ### Combo « support client »
 
 - WhatsApp Business App (gratuite jusqu'à un certain volume) + Mistral + un connecteur Make Free.
-- **Coût : 0 CHF + frais WhatsApp.** Avant d'investir dans la WhatsApp Business Platform.
+- **Coût : gratuit, hors frais WhatsApp.** Avant d'investir dans la WhatsApp Business Platform.
 
 Voir aussi [Automatisation WhatsApp Business avec IA pour PME suisses](/fr/blog/automatisation-whatsapp-business-ia-pme-suisse).
 

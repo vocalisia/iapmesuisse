@@ -1,6 +1,8 @@
 import { getTranslations } from 'next-intl/server';
 import { getAlternates } from '@/lib/metadata';
 import { getBlogPost, getBlogPosts } from '@/lib/markdown';
+import { getEditorialRefreshDate } from '@/lib/editorial-refreshes';
+import { isNoindexArticle } from '@/lib/news-noindex';
 import { normalizeHtmlBlogAnchors } from '@/lib/normalize-blog-href';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ContactForm from '@/components/ContactForm';
@@ -50,15 +52,29 @@ export async function generateMetadata({
   );
 
   return {
-    title: { absolute: post.title },
-    description: post.excerpt,
+    title: { absolute: post.seoTitle || post.title },
+    description: post.seoDescription || post.excerpt,
+    ...(isNoindexArticle(locale, slug) ? { robots: { index: false, follow: true } } : {}),
     alternates: getAlternates(locale, `/blog/${slug}`, availableLocales.length > 0 ? availableLocales : [locale]),
     openGraph: {
-      title: post.title,
-      description: post.excerpt,
+      title: post.seoTitle || post.title,
+      description: post.seoDescription || post.excerpt,
       type: 'article',
       locale,
       siteName: 'IAPME Suisse',
+      images: [
+        post.image && post.image !== '/images/iapmesuisse-blog-default-20260620.jpg'
+          ? {
+              url: /^https?:\/\//.test(post.image) ? post.image : `https://iapmesuisse.ch${post.image}`,
+              alt: post.title,
+            }
+          : {
+              url: 'https://iapmesuisse.ch/images/iapmesuisse-home-consultation-20260908.png',
+              width: 1200,
+              height: 630,
+              alt: 'IAPME Suisse – IA pour PME suisses',
+            },
+      ],
     },
   };
 }
@@ -126,7 +142,7 @@ export default async function BlogPostPage({
       eyebrow: 'Contact',
       title: 'Parlez-nous de votre projet IA',
       description:
-        'Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.',
+        'Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.',
     },
     de: {
       eyebrow: 'Kontakt',
@@ -182,7 +198,9 @@ export default async function BlogPostPage({
   const baseUrl = getSiteUrl();
   const articleUrl = `${baseUrl}/${locale}/blog/${slug}`;
   const imageUrl = post.image.startsWith('http') ? post.image : `${baseUrl}${post.image}`;
-  const contentHtml = sanitizePublicHtml(normalizeContentHeadings(post.content), locale);
+  const contentHtml = sanitizePublicHtml(normalizeContentHeadings(post.content), locale, {
+    keepBareTerms: post.keepPriceWords,
+  });
   const articleText = stripHtml(contentHtml);
   const relatedPosts = getRelatedPosts(post, locale);
   const pillarLinks = getPillarLinks(post, locale);
@@ -192,6 +210,9 @@ export default async function BlogPostPage({
   const coconLinks = getArticleCocoonLinks(post, locale);
   const articleKeywords = getArticleKeywords(post);
 
+  const editorialRefreshDate = getEditorialRefreshDate(locale, slug);
+  const refreshedEditorialArticle = editorialRefreshDate !== undefined;
+
   const blogPostingSchema = {
     '@context': 'https://schema.org',
     '@type': ['BlogPosting', 'Article'],
@@ -200,7 +221,7 @@ export default async function BlogPostPage({
     description: post.excerpt,
     image: imageUrl,
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: editorialRefreshDate ?? post.date,
     author: {
       '@type': 'Person',
       '@id': `${baseUrl}/#founder`,
@@ -257,7 +278,7 @@ export default async function BlogPostPage({
     isAccessibleForFree: true,
     wordCount: articleText ? articleText.split(/\s+/).length : undefined,
   };
-  const howToSchema = buildHowToFromHtml({
+  const howToSchema = refreshedEditorialArticle ? null : buildHowToFromHtml({
     title: post.title,
     description: post.excerpt,
     html: contentHtml,

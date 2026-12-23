@@ -27,7 +27,7 @@ const PILLAR_LINKS: Record<string, PillarLink[]> = {
   fr: [
     { href: '/agence-ia-suisse', label: 'Agence IA Suisse pour PME', tokens: ['agence', 'consultant', 'conseil', 'strategie'] },
     { href: '/automatisation-ia-pme-suisse', label: 'Automatisation IA pour PME suisses', tokens: ['automatisation', 'processus', 'workflow', 'outil'] },
-    { href: '/formation-ia-pme', label: 'Formation IA pour equipes PME', tokens: ['formation', 'atelier', 'equipes', 'chatgpt'] },
+    { href: '/formation-ia-pme', label: 'Formation IA pour équipes PME', tokens: ['formation', 'atelier', 'equipes', 'chatgpt'] },
     { href: '/ki-beratung-kmu-schweiz', label: 'KI Beratung KMU Schweiz', tokens: ['ki', 'beratung', 'kmu', 'deutschschweiz'] },
     { href: '/chatbot-ia-entreprise-suisse', label: 'Chatbot IA entreprise Suisse', tokens: ['chatbot', 'service', 'client', 'support'] },
   ],

@@ -1,6 +1,7 @@
 ---
 title: "Subventions PME Suisse : Accédez aux Meilleures Aides en 2026"
 description: "Découvrez toutes les subventions PME suisse disponibles en 2026 : Innosuisse, SECO, fonds cantonaux. Critères, démarches et secteurs prioritaires. Agissez maintenant !"
+excerpt: "Découvrez toutes les subventions PME suisse disponibles en 2026 : Innosuisse, SECO, fonds cantonaux. Critères, démarches et secteurs prioritaires. Agissez maintenant !"
 date: "2026-04-14"
 tags: ["subventions", "PME suisse", "Innosuisse", "aides publiques"]
 slug: "subventions-pme-suisse-2026-04-14"

@@ -189,7 +189,7 @@ Les PME genevoises qui souhaitent adopter l'IA ne partent pas les mains vides.
 
 **Geneva Enterprise** propose un accompagnement personnalisé à la digitalisation et à l'innovation, avec des chèques innovation couvrant une partie des frais de conseil. Les conseillers sont disponibles gratuitement pour un premier diagnostic.
 
-**Innosuisse**, l'agence suisse pour l'encouragement de l'innovation, finance jusqu'à CHF 75 000 de projets d'innovation pour les PME — notamment les projets impliquant une collaboration avec une haute école (UNIGE, HES-SO Genève). Les délais d'instruction ont été réduits depuis 2025.
+**Innosuisse**, l'agence suisse pour l'encouragement de l'innovation, finance des projets d'innovation menés avec un partenaire de recherche (UNIGE, HES-SO Genève). Pour une étude préalable, les PME peuvent demander un chèque innovation. Les délais d'instruction ont été réduits depuis 2025.
 
 **Le crédit d'impôt R&D cantonal genevois** permet aux entreprises qui développent ou adaptent des outils IA en interne de déduire une partie de leurs dépenses de R&D de leur assiette fiscale cantonale. Ce mécanisme, actif depuis la réforme fiscale de 2020, reste sous-utilisé par les PME.
 
@@ -209,7 +209,7 @@ Les gains les plus rapides sont observés dans les services financiers (automati
 
 **Une PME genevoise peut-elle obtenir des financements pour l'IA ?**
 
-Oui, via plusieurs canaux cumulables : Geneva Enterprise (chèque innovation), Innosuisse (jusqu'à CHF 75 000 avec partenaire académique) et le crédit d'impôt R&D cantonal. La combinaison de ces dispositifs peut couvrir 30 à 50 % des coûts d'un projet IA pour une PME genevoise. Un audit préalable permet d'identifier les aides applicables à votre situation.
+Oui, via plusieurs canaux cumulables : Geneva Enterprise (chèque innovation), Innosuisse (projets avec un partenaire de recherche) et le crédit d'impôt R&D cantonal. La combinaison de ces dispositifs peut couvrir 30 à 50 % des coûts d'un projet IA pour une PME genevoise. Un audit préalable permet d'identifier les aides applicables à votre situation.
 
 **Comment respecter la nLPD suisse en utilisant l'IA à Genève ?**
 

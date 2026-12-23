@@ -7,6 +7,7 @@ slug: "evenements-ia-suisse-2026"
 category: "Transformation Digitale"
 pillar: "transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026"
 image: "/images/blog/iapme-autocontrol-20260620/fr-evenements-ia-suisse-2026.webp"
+keepPriceWords: true
 ---
 
 # Événements IA en Suisse : agenda 2026
@@ -33,7 +34,7 @@ Pour un dirigeant de PME, la participation à des événements IA présente plus
 - **Lieu** : Hallenstadion, Zürich
 - **Format** : conférence + exposition (2 jours)
 - **Thèmes** : IA appliquée à l'industrie, la santé, la finance et les PME
-- **Prix** : 490 – 1'290 CHF selon le pass
+- **Billets** : payants, plusieurs pass au choix (voir le site de l'organisateur)
 - **Public cible** : décideurs, entrepreneurs, CTO
 - **Pourquoi y aller** : le plus grand événement IA de Suisse alémanique, avec un track dédié aux PME depuis 2025. Excellentes opportunités de networking avec l'écosystème technologique suisse.
 
@@ -43,7 +44,7 @@ Pour un dirigeant de PME, la participation à des événements IA présente plus
 - **Lieu** : SwissTech Convention Center, EPFL
 - **Format** : conférence académique et industrielle (2 jours)
 - **Thèmes** : recherche IA, applications industrielles, éthique, réglementation
-- **Prix** : 350 – 850 CHF (tarif réduit pour PME)
+- **Billets** : payants, avec tarif réduit pour les PME
 - **Public cible** : chercheurs, industriels, dirigeants
 - **Pourquoi y aller** : la rencontre entre le monde académique suisse (EPFL, IDIAP) et l'industrie. Les workshops pratiques du jour 2 sont particulièrement utiles pour les PME.
 
@@ -63,7 +64,7 @@ Pour un dirigeant de PME, la participation à des événements IA présente plus
 - **Lieu** : CICG et Palais des Nations, Genève
 - **Format** : semaine complète (conférences, ateliers, networking)
 - **Thèmes** : gouvernance de l'IA, IA et développement durable, applications humanitaires
-- **Prix** : 200 – 1'500 CHF selon les événements
+- **Billets** : payants, variables selon les événements
 - **Public cible** : organisations internationales, entreprises, société civile
 - **Pourquoi y aller** : Genève est un hub mondial de la gouvernance de l'IA. Cette semaine offre une perspective internationale unique et des discussions de haut niveau sur la réglementation et l'éthique.
 
@@ -73,7 +74,7 @@ Pour un dirigeant de PME, la participation à des événements IA présente plus
 - **Lieu** : Beaulieu, Lausanne
 - **Format** : forum d'affaires (1 jour)
 - **Thèmes** : économie romande, innovation, IA et PME
-- **Prix** : 180 – 450 CHF
+- **Billets** : payants
 - **Public cible** : dirigeants de PME romandes
 - **Pourquoi y aller** : événement de référence pour le tissu économique romand. Le panel "IA et PME" réunit des dirigeants ayant concrètement intégré l'IA dans leur entreprise.
 
@@ -85,7 +86,7 @@ Pour un dirigeant de PME, la participation à des événements IA présente plus
 - **Lieu** : Kursaal, Berne
 - **Format** : conférence technologique (2 jours)
 - **Thèmes** : infrastructure numérique, cloud, IA, cybersécurité
-- **Prix** : 200 – 600 CHF
+- **Billets** : payants
 - **Public cible** : responsables IT, décideurs technologiques
 - **Pourquoi y aller** : événement technique de référence, particulièrement pertinent pour les questions d'infrastructure et de sécurité liées à l'IA.
 
@@ -95,7 +96,7 @@ Pour un dirigeant de PME, la participation à des événements IA présente plus
 - **Lieu** : Kongresshaus, Zürich
 - **Format** : conférence + networking (1 jour)
 - **Thèmes** : économie numérique, IA, fintech, e-commerce
-- **Prix** : 390 – 890 CHF
+- **Billets** : payants
 - **Public cible** : entrepreneurs, investisseurs, dirigeants
 - **Pourquoi y aller** : focus sur l'impact économique concret du numérique. Les keynotes mettent en avant des success stories suisses inspirantes.
 
@@ -105,7 +106,7 @@ Pour un dirigeant de PME, la participation à des événements IA présente plus
 - **Lieu** : Palexpo, Genève
 - **Format** : conférence + exposition (2 jours)
 - **Thèmes** : IA appliquée aux entreprises, automatisation, transformation digitale
-- **Prix** : 450 – 1'200 CHF
+- **Billets** : payants
 - **Public cible** : décideurs, responsables opérationnels
 - **Pourquoi y aller** : orienté 100 % business, avec des cas d'usage concrets et un espace exposition où tester les solutions. Track PME dédié avec workshops pratiques.
 
@@ -139,7 +140,7 @@ Pour un dirigeant de PME, la participation à des événements IA présente plus
 | Geneva Machine Learning Group | Mensuel | Genève | Gratuit |
 | Swiss AI Entrepreneurs | Bimestriel | Zürich/Genève | Gratuit |
 | Data & AI Community Romandie | Mensuel | En ligne + présentiel | Gratuit |
-| CTO Lunch Suisse romande | Mensuel | Rotations | 45 CHF |
+| CTO Lunch Suisse romande | Mensuel | Rotations | Payant |
 
 ### Programmes d'accompagnement
 

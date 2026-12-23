@@ -1,0 +1,319 @@
+{
+  "breadcrumbLabel": "AI automation for SMEs",
+  "hero_title": "AI automation for Swiss SMEs",
+  "hero_subtitle": "Useful, controlled and measurable agents",
+  "hero_desc": "Turn mounting enquiries, messages and documents into tracked workflows. This page presents the AI agents we can deploy for a Swiss SME, with human validation and a Swiss nFADP framework from the outset.",
+  "cta_audit": "Request a free audit",
+  "cta_consulting": "View our consulting services",
+  "s1_title": "What is AI automation for a Swiss SME?",
+  "s1_p1": "AI automation combines a clear process, connected tools and human oversight. It can prepare a reply, categorise an enquiry, follow up with a prospect, extract information from a document or flag an action requiring attention. It does not replace management judgement or the customer relationship when a decision commits the business.",
+  "s1_p2": "For an SME, the right starting point is a specific workflow, a named owner, an escalation rule and an outcome metric. Raiffeisen’s 2024 Swiss SME study, cited below, identifies automation and efficiency gains among the main perceived benefits, while highlighting risks relating to data security and traceability.",
+  "s2_title": "AI automation tools suited to Swiss SMEs",
+  "s2_tools": [
+    {
+      "name": "Make (formerly Integromat)",
+      "use": "Orchestrating workflows with multiple steps",
+      "deployment": "SaaS; check data region and contract",
+      "star": false
+    },
+    {
+      "name": "n8n (self-hosted)",
+      "use": "Connected workflows and control over hosting",
+      "deployment": "Can be self-hosted",
+      "star": false
+    },
+    {
+      "name": "ChatGPT / Claude",
+      "use": "Writing, analysis, customer replies and summaries",
+      "deployment": "Data policy required",
+      "star": false
+    },
+    {
+      "name": "Bexio + AI",
+      "use": "Automated accounting, invoicing and reminders",
+      "deployment": "Swiss ecosystem",
+      "star": false
+    },
+    {
+      "name": "HubSpot CRM",
+      "use": "Lead qualification and automated nurturing",
+      "deployment": "CRM connectors",
+      "star": false
+    },
+    {
+      "name": "Vocalis",
+      "use": "Handling incoming calls and qualifying enquiries",
+      "deployment": "Multilingual routing",
+      "star": false
+    }
+  ],
+  "s2_star": "To be assessed according to the data, access permissions and process involved",
+  "s3_title": "Measure an AI agent before expanding its scope",
+  "s3_desc": "We establish a baseline, then measure the actual workflow. No gains are promised before we have assessed your volumes, tools and business rules.",
+  "s3_stats": [
+    {
+      "label": "Time to first response",
+      "value": "Responsiveness",
+      "detail": "Time between the enquiry and the start of handling"
+    },
+    {
+      "label": "Qualified enquiries",
+      "value": "Quality",
+      "detail": "Complete information before handover to the team"
+    },
+    {
+      "label": "Useful follow-ups",
+      "value": "Follow-up",
+      "detail": "Prospects contacted again under defined rules and consent requirements"
+    },
+    {
+      "label": "Human escalations",
+      "value": "Control",
+      "detail": "Sensitive cases handed to the right person at the right time"
+    }
+  ],
+  "s3_calc_title": "A clear scope makes results verifiable",
+  "s3_calc_desc": "Every pilot starts with an explicit scope, baseline and stopping criteria.",
+  "s4_title": "Swiss requirements: nFADP, multilingual operations and local hosting",
+  "s4_nlpd_title": "Compliance with the Swiss nFADP (Federal Act on Data Protection)",
+  "s4_nlpd": "The Swiss nFADP governs the processing of personal data in Switzerland. An automation project must, among other things, define its purpose, limit data and access, document processing, protect information and inform people appropriately. The precise requirements depend on the process and the level of risk.",
+  "s4_nlpd_tips": [
+    "Map data, processors, access permissions and destinations before deployment",
+    "Define an approved knowledge base and a human escalation rule for each agent",
+    "Minimise data and retain it only as required for the business purpose",
+    "Have high-risk processing assessed with the appropriate data protection specialist"
+  ],
+  "s4_multi_title": "Multilingual operations: a Swiss advantage",
+  "s4_multi": "Depending on its customers, a Swiss SME may need to communicate in French, German, Italian and English. Languages, reference content and handover rules must be tested against your actual cases before production deployment.",
+  "s5_title": "The 5 AI agents your SME can prioritise",
+  "s5_cases": [
+    {
+      "sector": "Qualification and follow-up agent",
+      "icon": "①",
+      "uses": [
+        "Reads incoming enquiries, identifies needs and transfers them to your CRM",
+        "Requests missing information using an approved script",
+        "Follows up only with authorised contacts and flags priorities to a sales representative"
+      ],
+      "roi": "Track: response time, completeness of enquiries and appointments secured"
+    },
+    {
+      "sector": "WhatsApp sales assistant",
+      "icon": "②",
+      "uses": [
+        "Answers recurring questions using approved content",
+        "Collects context before suggesting an appointment or callback",
+        "Hands over to a person when an enquiry is sensitive, complex or outside its scope"
+      ],
+      "roi": "Track: response time, conversations handled and quality of handovers"
+    },
+    {
+      "sector": "Appointment scheduling agent",
+      "icon": "③",
+      "uses": [
+        "Suggests appointments based on availability that has actually been shared",
+        "Confirms appointments, sends reminders and prepares the reason for the meeting",
+        "Makes no commercial, medical, financial or insurance decisions on your behalf"
+      ],
+      "roi": "Track: confirmed appointments, cancellations and administrative time saved"
+    },
+    {
+      "sector": "Case file and document agent",
+      "icon": "④",
+      "uses": [
+        "Checks that expected documents are present without deciding on their validity for the business process",
+        "Files documents in the correct case file and requests missing items",
+        "Keeps a record of the source, action and person responsible for validation"
+      ],
+      "roi": "Track: complete case files, processing times and errors detected before handover"
+    },
+    {
+      "sector": "Sales intelligence agent",
+      "icon": "⑤",
+      "uses": [
+        "Monitors public sources agreed with you: tenders, industry developments or market signals",
+        "Summarises relevant information and links it to your target sectors or accounts",
+        "Leaves verification, decisions and all outreach to your team"
+      ],
+      "roi": "Track: relevant alerts, opportunities reviewed and documented decisions"
+    }
+  ],
+  "s6_title": "Illustrative 90-day roadmap: automate your SME step by step, adapted to your needs",
+  "s6_phases": [
+    {
+      "phase": "Phase 1 — Days 1-30",
+      "title": "Audit and assessment",
+      "steps": [
+        "Map repetitive processes (≥ 5 hours/week = candidate for automation)",
+        "Select 2-3 priority processes (impact-to-effort ratio)",
+        "Choose tools suited to your sector and Swiss nFADP requirements",
+        "Basic configuration and testing in an isolated environment"
+      ],
+      "deliverable": "Expected deliverable, subject to scope, results and validation: documented automation strategy + costed action plan"
+    },
+    {
+      "phase": "Phase 2 — Days 31-60",
+      "title": "Pilot deployment",
+      "steps": [
+        "Deploy initial automations to production within a limited scope",
+        "Train the employees involved (half a day as an indicative duration, to be adapted to their needs)",
+        "Integrate with existing systems (ERP, CRM, email)",
+        "Measure initial KPIs: time saved, fewer errors and satisfaction"
+      ],
+      "deliverable": "Expected deliverable, subject to scope, results and validation: 2-3 operational automations and trained teams"
+    },
+    {
+      "phase": "Phase 3 — Days 61-90",
+      "title": "Optimisation and expansion",
+      "steps": [
+        "Analyse actual versus estimated ROI",
+        "Adjust and optimise workflows",
+        "Identify the next processes to automate",
+        "ROI report for management + 6-month expansion plan"
+      ],
+      "deliverable": "Expected deliverable, subject to scope, results and validation: measured ROI, validated expansion plan and continuous improvement process"
+    }
+  ],
+  "faq_title": "Frequently asked questions about AI automation for Swiss SMEs",
+  "faqs": [
+    {
+      "q": "How should AI automation be scoped for a Swiss SME?",
+      "a": "A pilot project is scoped around your tools, data and expected level of integration. The initial audit defines a measurable quick win, Swiss nFADP risks and deployment stages suited to your SME."
+    },
+    {
+      "q": "Are technical skills needed to automate processes?",
+      "a": "Not necessarily. Modern tools such as Make, Zapier and n8n offer no-code operation with visual interfaces. For complex integrations, a specialist partner such as IAPME Suisse supports you and handles the deployment."
+    },
+    {
+      "q": "Does AI automation comply with the Swiss nFADP?",
+      "a": "Compliance depends on the specific processing: the data used, purpose, people affected, processors, access and security measures. The project must be scoped from the design stage and, where necessary, reviewed with the appropriate data protection specialist."
+    },
+    {
+      "q": "When can you tell whether an AI agent works?",
+      "a": "After a pilot phase agreed with you: the process, escalation cases and indicators are compared against a baseline. An agent is expanded only once its results and safeguards have been validated."
+    },
+    {
+      "q": "Can automation support several languages for the Swiss market?",
+      "a": "Yes. Modern automation solutions natively support French, German, Italian and English. This is a decisive advantage for Swiss SMEs operating across several language regions."
+    }
+  ],
+  "internal_links_title": "Related guides and tools",
+  "internal_links": [
+    {
+      "href": "/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026",
+      "label": "Make vs n8n vs Zapier: comparing automation tools for Swiss SMEs"
+    },
+    {
+      "href": "/blog/n8n-auto-heberge-pme-suisse-nlpd",
+      "label": "Self-hosted n8n: sovereign automation and Swiss nFADP compliance"
+    },
+    {
+      "href": "/blog/agents-ia-autonomes-pme-suisse-2026",
+      "label": "Autonomous AI agents for Swiss SMEs (2026)"
+    },
+    {
+      "href": "/blog/automatisation-whatsapp-business-ia-pme-suisse",
+      "label": "WhatsApp Business automation with AI in French, German and Italian"
+    },
+    {
+      "href": "/blog/automatisation-emails-ia-pme-suisse-guide-2026",
+      "label": "AI email automation: complete 2026 guide"
+    },
+    {
+      "href": "/blog/outils-ia-gratuits-pme-suisse-top-15-2026",
+      "label": "Top 15 free AI tools for Swiss SMEs"
+    },
+    {
+      "href": "/blog/integration-bexio-ia-pme-suisse-guide-2026",
+      "label": "Integrating Bexio with AI: complete 2026 guide"
+    },
+    {
+      "href": "/blog/copilot-microsoft-365-pme-suisse-guide-2026",
+      "label": "Microsoft Copilot for Swiss SMEs: guide and compliance"
+    },
+    {
+      "href": "/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse",
+      "label": "DPOs, the Swiss nFADP and AI: practical obligations"
+    },
+    {
+      "href": "/blog/automatisation-processus-ia-guide-pratique-pme-suisses",
+      "label": "AI process automation: practical guide"
+    },
+    {
+      "href": "/blog/automatisation-service-client-ia-suisse",
+      "label": "AI customer service automation"
+    },
+    {
+      "href": "/blog/automatisation-ventes-prospection-suisse",
+      "label": "Sales automation and B2B prospecting"
+    },
+    {
+      "href": "/blog/automatiser-comptabilite-ia",
+      "label": "Automating accounting with AI"
+    },
+    {
+      "href": "/blog/chatbot-ia-service-client-pme-suisse",
+      "label": "AI chatbot for multilingual customer service"
+    },
+    {
+      "href": "/blog/assistant-vocal-ia-pme-guide-complet",
+      "label": "AI voice assistant for SMEs: complete guide"
+    },
+    {
+      "href": "/blog/roi-intelligence-artificielle-pme-suisse",
+      "label": "Complete method for calculating AI ROI for SMEs"
+    },
+    {
+      "href": "/blog/nlpd-ia-obligations-pme",
+      "label": "The Swiss nFADP and AI: practical obligations for SMEs"
+    },
+    {
+      "href": "/blog/ai-act-eu-pme-suisse-conformite-2026",
+      "label": "EU AI Act: compliance for Swiss SMEs in 2026"
+    },
+    {
+      "href": "/chatbot-ia-entreprise-suisse",
+      "label": "AI chatbot for Swiss businesses: complete 2026 guide"
+    },
+    {
+      "href": "/agence-ia-suisse",
+      "label": "AI agency for Swiss SMEs: choosing the right partner"
+    },
+    {
+      "href": "/ki-beratung-kmu-schweiz",
+      "label": "AI consulting for Swiss SMEs: complete 2026 guide"
+    },
+    {
+      "href": "/blog/ki-beratung-kmu-schweiz-guide-2026",
+      "label": "How to choose an AI consultant for a Swiss SME"
+    },
+    {
+      "href": "/blog/ia-generative-pme-suisses-guide-2026",
+      "label": "Generative AI for Swiss SMEs: practical 2026 guide"
+    },
+    {
+      "href": "/blog/cloud-migration-pme-suisse-guide-2026",
+      "label": "Cloud migration and marketing automation for Swiss SMEs"
+    },
+    {
+      "href": "/formation-ia-pme",
+      "label": "AI training for SME managers and employees"
+    },
+    {
+      "href": "/consulting",
+      "label": "AI consulting for SMEs — our support services"
+    },
+    {
+      "href": "/services",
+      "label": "AI services for Swiss SMEs"
+    },
+    {
+      "href": "/cantons",
+      "label": "AI by canton: dedicated pages for Geneva, Vaud, Valais, Zurich…"
+    },
+    {
+      "href": "/contact",
+      "label": "Free AI audit (30 min)"
+    }
+  ]
+}

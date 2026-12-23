@@ -1,6 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
-import { getAlternates } from '@/lib/metadata';
+import { getAlternates, getPageTitle } from '@/lib/metadata';
 import { VILLES, getVilleBySlug } from '@/lib/villes';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTA from '@/components/CTA';
@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: Props) {
   };
 
   return {
-    title: titles[locale] ?? titles.fr,
+    title: getPageTitle(titles[locale] ?? titles.fr),
     description: descs[locale] ?? descs.fr,
     alternates: getAlternates(locale, `/villes/${slug}`),
   };
@@ -125,7 +125,7 @@ const COPY: Record<string, LocaleCopy> = {
       },
       {
         q: `Comment cadrer un projet IA pour une PME de ${name} ?`,
-        a: `L'audit initial fournit un rapport de cadrage. Les missions d'accompagnement demarrent par un quick-win priorise, puis un plan d'action personnalise selon le canton, le secteur et le niveau de maturite.`,
+        a: `L'audit initial fournit un rapport de cadrage. Les missions d'accompagnement démarrent par un quick-win priorisé, puis un plan d'action personnalisé selon le canton, le secteur et le niveau de maturité.`,
       },
       {
         q: `Travaillez-vous avec l'écosystème innovation de ${name} ?`,
@@ -133,7 +133,7 @@ const COPY: Record<string, LocaleCopy> = {
       },
       {
         q: `Quelles aides cantonales pour un projet IA à ${name} (canton de ${cantonName}) ?`,
-        a: `Des programmes cantonaux et nationaux peuvent soutenir certains projets d'innovation. Nous aidons a identifier les pistes pertinentes selon le canton, le secteur et le niveau de maturite.`,
+        a: `Des programmes cantonaux et nationaux peuvent soutenir certains projets d'innovation. Nous aidons à identifier les pistes pertinentes selon le canton, le secteur et le niveau de maturité.`,
       },
     ],
   },

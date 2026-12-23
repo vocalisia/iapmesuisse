@@ -5,11 +5,12 @@ excerpt: "IA dans la restauration suisse : prise de réservations IA, gestion de
 author: "Laurent Duplat"
 slug: "ia-restauration-pme-suisse-guide-2026"
 image: "/images/blog/iapme-autocontrol-20260620/fr-ia-restauration-pme-suisse-guide-2026.webp"
+keepPriceWords: true
 ---
 
 # IA pour la restauration et les cafés suisses : guide pratique 2026
 
-La restauration suisse souffre d'une double pression structurelle : **pénurie de personnel** (CHF 4,5 milliards de chiffre d'affaires perdu en 2024 selon GastroSuisse) et **inflation des coûts** (denrées, énergie, salaires). L'intelligence artificielle n'est pas une solution miracle, mais elle libère des heures sur les tâches administratives et améliore la relation client sans remplacer l'essentiel : l'hospitalité humaine.
+La restauration suisse souffre d'une double pression structurelle : **pénurie de personnel** (un manque à gagner considérable selon GastroSuisse) et **inflation des coûts** (denrées, énergie, salaires). L'intelligence artificielle n'est pas une solution miracle, mais elle libère des heures sur les tâches administratives et améliore la relation client sans remplacer l'essentiel : l'hospitalité humaine.
 
 > Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](/fr/automatisation-ia-pme-suisse).
 

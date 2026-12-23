@@ -45,7 +45,7 @@ export default function ContactForm() {
     if (name === 'phone') {
       const formatted = formatPhone(value);
       setFormData((prev) => ({ ...prev, phone: formatted }));
-      setPhoneError(formatted.length > 3 && !isValidPhone(formatted) ? 'Format invalide — ex: +41 79 123 45 67' : '');
+      setPhoneError(formatted.length > 3 && !isValidPhone(formatted) ? t('form.phone_invalid') : '');
     } else {
       setFormData((prev) => ({ ...prev, [name]: value }));
     }
@@ -55,7 +55,7 @@ export default function ContactForm() {
     e.preventDefault();
     if (sending.current) return;
     if (!isValidPhone(formData.phone)) {
-      setPhoneError('Numéro requis — ex: +41 79 123 45 67');
+      setPhoneError(t('form.phone_required'));
       return;
     }
     setError('');
@@ -160,7 +160,7 @@ export default function ContactForm() {
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
           <label htmlFor="phone" className="mb-1 block text-sm font-medium text-[#1B2A4A]">
-            Téléphone <span className="text-[#FF0000]">*</span>
+            {t('form.phone')} <span className="text-[#FF0000]">*</span>
           </label>
           <input
             type="tel"
@@ -193,7 +193,7 @@ export default function ContactForm() {
       {/* Website */}
       <div>
         <label htmlFor="website" className="mb-1 block text-sm font-medium text-[#1B2A4A]">
-          Site web de votre entreprise
+          {t('form.website')}
         </label>
         <input
           type="url"
@@ -201,7 +201,7 @@ export default function ContactForm() {
           name="website"
           value={formData.website}
           onChange={handleChange}
-          placeholder="https://votre-entreprise.ch"
+          placeholder={t('form.website_placeholder')}
           className="w-full rounded-lg border border-gray-300 px-4 py-3 text-sm text-gray-900 transition-colors focus:border-[#FF0000] focus:outline-none focus:ring-2 focus:ring-[#FF0000]/20"
         />
       </div>

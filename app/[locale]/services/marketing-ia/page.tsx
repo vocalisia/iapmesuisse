@@ -1,9 +1,11 @@
 import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
-import { getAlternates } from '@/lib/metadata';
+import { getAlternates, getPageTitle } from '@/lib/metadata';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTA from '@/components/CTA';
 import { buildHowToSchema, getSiteUrl } from '@/lib/structured-data';
+import LocalGuide, { buildGuideFaqEntities } from '@/components/LocalGuide';
+import { getLocalGuide } from '@/lib/local-guides';
 
 export async function generateMetadata({
   params,
@@ -13,7 +15,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'metadata.marketingIa' });
   return {
-    title: t('title'),
+    title: getPageTitle(t('title')),
     description: t('description'),
     alternates: getAlternates(locale, '/services/marketing-ia'),
   };
@@ -36,6 +38,7 @@ export default async function MarketingIaPage({
 
   const pillars = ['content', 'email', 'social', 'seo', 'ads', 'analytics'] as const;
   const usecases = ['ecommerce', 'services', 'b2b', 'local'] as const;
+  const guide = getLocalGuide(`${locale}/services/marketing-ia`);
   const baseUrl = getSiteUrl();
   const pageUrl = `${baseUrl}/${locale}/services/marketing-ia`;
 
@@ -63,6 +66,12 @@ export default async function MarketingIaPage({
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
+      {guide && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: buildGuideFaqEntities(guide) }) }}
+        />
+      )}
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Breadcrumbs items={[
@@ -112,18 +121,6 @@ export default async function MarketingIaPage({
         </div>
       </section>
 
-      <section className="bg-[#0F172A] px-4 py-12 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-7xl">
-          <div className="grid gap-8 text-center sm:grid-cols-3">
-            {(['time', 'engagement', 'cost'] as const).map((s) => (
-              <div key={s}>
-                <div className="text-4xl font-bold text-white">{t(`results.${s}.value`)}</div>
-                <div className="mt-2 text-gray-400">{t(`results.${s}.label`)}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       <section className="bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
         <div className="mx-auto max-w-7xl">
@@ -145,6 +142,8 @@ export default async function MarketingIaPage({
           </div>
         </div>
       </section>
+
+      {guide && <LocalGuide guide={guide} />}
 
       <CTA title={t('cta.title')} description={t('cta.description')} buttonText={t('cta.button')} href="/contact" />
     </>

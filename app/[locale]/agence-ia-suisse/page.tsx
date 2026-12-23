@@ -1,6 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
-import { getAlternates } from '@/lib/metadata';
+import { getAlternates, getPageTitle } from '@/lib/metadata';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTA from '@/components/CTA';
 
@@ -12,18 +12,18 @@ export async function generateMetadata({ params }: Props) {
   const titles: Record<string, string> = {
     fr: 'Agence IA pour PME suisses : choisir le bon partenaire 2026 | IAPME Suisse',
     de: 'KI-Agentur für Schweizer KMU: den richtigen Partner wählen 2026 | IAPME Suisse',
-    en: 'AI agency for Swiss SMEs: choosing the right partner in 2026 | IAPME Suisse',
+    en: 'Choosing an AI agency in Switzerland: implementation-partner checklist for SMEs | IAPME Suisse',
     it: 'Agenzia IA per PMI svizzere: scegliere il partner giusto nel 2026 | IAPME Suisse',
   };
   const descs: Record<string, string> = {
     fr: 'Agence IA pour PME suisses : critères de sélection, focus Lausanne/Genève, secteurs couverts, différence agence vs consultant. Guide expert pour choisir votre partenaire IA en Suisse en 2026.',
     de: 'KI-Agentur für Schweizer KMU: Auswahlkriterien, Fokus Lausanne/Genf, abgedeckte Branchen, Unterschied Agentur vs. Berater. Expertenratgeber zur Wahl Ihres KI-Partners in der Schweiz 2026.',
-    en: 'AI agency for Swiss SMEs: selection criteria, Lausanne/Geneva focus, sectors covered, agency vs. consultant difference. Expert guide to choosing your AI partner in Switzerland in 2026.',
+    en: 'How Swiss SMEs choose and hire an AI agency: eight checks before signing, agency vs consultant, delivery steps, data protection (FADP) and warning signs. Sources checked December 2026.',
     it: 'Agenzia IA per PMI svizzere: criteri di selezione, focus Losanna/Ginevra, settori coperti, differenza agenzia vs consulente. Guida esperta per scegliere il vostro partner IA in Svizzera nel 2026.',
   };
 
   return {
-    title: titles[locale] ?? titles.fr,
+    title: getPageTitle(titles[locale] ?? titles.fr),
     description: descs[locale] ?? descs.fr,
     alternates: getAlternates(locale, '/agence-ia-suisse'),
     openGraph: {
@@ -31,6 +31,14 @@ export async function generateMetadata({ params }: Props) {
       description: descs[locale] ?? descs.fr,
       type: 'article',
       locale,
+      images: [
+        {
+          url: 'https://iapmesuisse.ch/images/iapmesuisse-home-consultation-20260908.png',
+          width: 1200,
+          height: 630,
+          alt: 'IAPME Suisse – IA pour PME suisses',
+        },
+      ],
     },
   };
 }
@@ -348,157 +356,243 @@ const T = {
   },
   en: {
     breadcrumbLabel: 'AI Agency Switzerland',
-    hero_title: 'AI agency for Swiss SMEs',
-    hero_subtitle: 'Choosing the right partner in 2026',
-    hero_desc: 'The Swiss AI agency market exploded in 2024–2026. This guide gives you the 5 decisive criteria, an agency vs. consultant comparison, and a focus on the Lausanne and Geneva markets.',
+    hero_title: 'Choosing an AI agency in Switzerland',
+    hero_subtitle: 'An implementation-partner checklist for SMEs',
+    hero_desc: 'This page is for Swiss SMEs that already know which process they want to improve and now need someone to build, integrate and hand over the solution. It explains how AI agencies differ from consultants and software vendors, the eight points to check before signing, how a sound delivery mandate runs, and what Swiss data protection law already requires. Sources checked on 9 December 2026.',
     cta_audit: 'Request a free 30-min audit',
     cta_services: 'View our AI services',
-    s1_title: 'What is an AI agency for SMEs?',
-    s1_p1: 'An AI agency for SMEs is a firm that combines strategic consulting, technical integration, and production of AI-based content or automations. Unlike an independent consultant, an agency has multidisciplinary teams: consultants, developers, data analysts, compliance experts.',
-    s1_p2: 'In Switzerland, three categories of AI agencies for SMEs coexist: full-service agencies (strategy + deployment + training), sector-specialised agencies (fintech, healthtech, tourism, accounting), and AI marketing agencies (AI-assisted content, advertising, SEO). Each meets different needs.',
-    s1_p3: 'A key figure: 67% of French-speaking Swiss SMEs that worked with an AI agency report having met their automation targets in less than 6 months (Digitalswitzerland survey, 2025), compared to 31% for self-deploying SMEs.',
-    s2_title: '5 criteria for choosing your AI agency in Switzerland',
+    s1_title: 'What does an AI agency actually deliver?',
+    s1_p1: 'In short: an AI agency turns a defined business need into a working system. Typical deliverables are a configured tool or automation, the connections to your existing software (CRM, accounting, e-mail, telephony), prompt and rule sets tested on your real documents, a documented handover and training for the people who will run it. A consultant mainly helps you decide what to do; an agency is hired to do it. Many firms offer both, so the useful question is which role a provider will take in your project and what you will own at the end.',
+    s1_p2: 'Demand is growing but uneven. In AXA’s SME labour-market study, about 34% of 300 SMEs from German- and French-speaking Switzerland said in 2025 that they deliberately integrate AI into work processes, 37% were testing it and 29% were not using it; in 2026 the shares were 35%, 39% and 26%. In the canton of Zurich, the 2026 KMU ZH Monitor by Zürcher Kantonalbank (survey by ZHAW, 1,287 companies) found that missing know-how is the most frequently cited obstacle, named by 40% of firms. These are self-reported survey results: they show direction, not the size of the market.',
+    s1_p3: 'For an SME this means two things. First, the bottleneck is rarely the technology itself but the time and skills needed to adapt processes around it, which is why handover and training matter as much as the build. Second, an agency is most useful once the problem is clear. If you are still deciding where AI could help, start with our guide to AI consulting for Swiss SMEs, linked below, and come back to this checklist when you are ready to commission work. Before contacting agencies, it helps to write down three numbers for the process you want to improve: how often it occurs per week or month, how long it takes today, and what a mistake costs in time, money or customer trust. These figures let you judge whether a proposal is proportionate, give the agency a baseline to measure against, and make it easier to compare offers that describe similar work in very different ways.',
+    s2_title: 'Eight points to check before hiring an AI agency',
     s2_criteria: [
       {
         num: '01',
-        title: 'Verifiable references in your sector',
-        desc: 'Ask for case studies with quantified results (savings achieved, hours gained, leads generated). A serious AI agency has no hesitation in putting you in touch with its current clients. Beware of portfolios with only logos and no results.',
+        title: 'A written problem statement before any proposal',
+        desc: 'A serious agency restates your process, volumes and constraints in writing before it quotes. If the first meeting ends with a ready-made product demo and no questions about how work flows today, you are being sold a solution in search of a problem. Ask for the problem statement and check that it matches reality.',
         icon: '📋',
       },
       {
         num: '02',
-        title: 'Native mastery of the Swiss market',
-        desc: 'The Swiss market imposes specific constraints: FR/DE/IT/EN multilingualism, nFADP compliance, Swiss corporate culture (German-speaking vs. French-speaking). An agency that does not operate natively in Switzerland cannot deliver the same results.',
-        icon: '🇨🇭',
+        title: 'References you can verify',
+        desc: 'Ask for two or three comparable projects, ideally with Swiss SMEs, and for the contact details of at least one client. Look for the starting situation, the metric that was measured and what did not work. Portfolios made of logos and percentages without context are not evidence.',
+        icon: '🔎',
       },
       {
         num: '03',
-        title: 'Transparency on tools and vendors',
-        desc: 'Does the agency use third-party SaaS tools (OpenAI, Make, HubSpot) or develop proprietary solutions? Does it host data in Switzerland? Both approaches are valid depending on needs, but transparency is non-negotiable.',
-        icon: '🔍',
+        title: 'Data protection designed in, not bolted on',
+        desc: 'The Federal Data Protection and Information Commissioner (FDPIC) has stated that the Data Protection Act in force since 1 September 2023 applies directly to AI-supported data processing. The agency should map which personal data go into which system, where they are processed, which processor agreements are needed and how people are informed.',
+        icon: '🛡',
       },
       {
         num: '04',
-        title: 'Training and skills transfer plan',
-        desc: 'A good AI agency does not create dependency — it transfers skills to your teams. Verify that the mandate includes training sessions and documentation so that your employees can manage and evolve AI tools independently.',
-        icon: '🎓',
+        title: 'Disclosed vendor relationships',
+        desc: 'Agencies are often partners of platforms they recommend. That is acceptable if it is transparent. Ask about commissions, partner status and in-house products, and ask to see at least one alternative approach with its trade-offs, for example a built-in feature of your existing software versus a separate automation platform.',
+        icon: '🔍',
       },
       {
         num: '05',
-        title: 'Engagement model aligned with your results',
-        desc: 'Monthly retainer, hourly rate, or success fee on results? All three models coexist. For an SME, a fixed monthly retainer over 6–12 months with defined deliverables is generally the safest. Avoid annual commitments without an exit clause.',
-        icon: '📊',
+        title: 'Acceptance criteria and a stop point',
+        desc: 'The contract should define what “done” means: the baseline, the target, how it is measured and on which test cases. Equally important is an agreed point at which the project is stopped or redesigned if the target is not met. Without it, pilots tend to drift on without delivering value.',
+        icon: '📏',
+      },
+      {
+        num: '06',
+        title: 'You own the accounts and configurations',
+        desc: 'All tool accounts, API keys, workflows, prompts and documentation should belong to your company, not to the agency. Ask how you would continue if the relationship ended tomorrow. A system that only the agency can operate becomes expensive to change and risky to leave.',
+        icon: '🔑',
+      },
+      {
+        num: '07',
+        title: 'Training and handover are deliverables',
+        desc: 'Handover should be a line item with a date: documented processes, a named internal owner, training on your own cases and a short guide on what may and may not be entered into each tool. The 2026 Zurich survey points to know-how as the main obstacle, so this is where many projects succeed or fail.',
+        icon: '🎓',
+      },
+      {
+        num: '08',
+        title: 'Swiss context and languages tested on real material',
+        desc: 'If you serve customers in several language regions, ask the agency to test the solution on your own German, French or Italian e-mails, quotes and forms, including Swiss German phrasing and Swiss specifics such as QR-bills or VAT. Generic demos in English say little about performance on your documents.',
+        icon: '🇨🇭',
       },
     ],
-    s3_title: 'AI agency vs independent AI consultant: which to choose for your SME?',
-    s3_p1: "The question is not \"who is better?\" but \"which model fits your project?\"",
+    s3_title: 'AI agency, AI consultant or software vendor: which partner fits?',
+    s3_p1: 'The question is not who is better, but which role your project needs. The table below is an editorial guide, not a ranking; the actual offer is what counts. Many providers cover several roles, so ask which one they will take for you.',
     s3_comparison: [
-      { aspect: 'Project scope', agence: 'Complex multi-process projects', consultant: 'Targeted 2–5 process projects' },
-      { aspect: 'Point of contact', agence: 'Dedicated team (PM + experts)', consultant: 'Single contact, highly available' },
-      { aspect: 'Ramp-up time', agence: '4–8 weeks (onboarding, briefing)', consultant: '1–2 weeks (fast start)' },
-      { aspect: 'Technical depth', agence: 'Custom development possible', consultant: 'Integration of existing tools' },
-      { aspect: 'Team training', agence: 'Structured, documented', consultant: 'Informal, ongoing' },
-      { aspect: 'Ideal for', agence: 'SME 25–200 employees, full digital transformation', consultant: 'SME 5–40 employees, quick wins' },
+      { aspect: 'Main focus', agence: 'Building and integrating solutions', consultant: 'Analysis, prioritisation, steering a pilot' },
+      { aspect: 'Best when', agence: 'The process to improve is already clear', consultant: 'You do not yet know where AI fits' },
+      { aspect: 'Typical team', agence: 'Project lead plus specialists', consultant: 'Usually one fixed contact' },
+      { aspect: 'Main risk', agence: 'Scope grows, solution becomes complex', consultant: 'Recommendations are never implemented' },
+      { aspect: 'Independence on tools', agence: 'Often oriented to preferred platforms', consultant: 'High if no vendor partnerships' },
+      { aspect: 'What to demand', agence: 'Acceptance criteria, documentation, handover', consultant: 'Written decision paper with options' },
     ],
-    s3_p2: 'For a French-speaking or Zurich-based SME of 10–30 employees looking to automate 3–5 processes and train its teams, IAPME Suisse offers a hybrid model: the expertise of an AI agency with the responsiveness and proximity of a dedicated consultant.',
-    s4_title: 'Focus Lausanne and Geneva: the AI agency market in French-speaking Switzerland',
-    s4_lausanne: 'Lausanne has become a leading AI hub in the French-speaking world, thanks to EPFL, its deeptech startup ecosystem, and the presence of multinationals. Lausanne SMEs operate in a highly competitive market — luxury hospitality, medtech, private finance, logistics.',
-    s4_geneve: 'Geneva concentrates the headquarters of major international organisations (UN, WHO, ICRC), which creates a knock-on effect on the local SME ecosystem. Geneva SMEs operate in a very international context with high confidentiality requirements (private finance, legal, diplomatic).',
-    s4_romande: 'Beyond Lausanne and Geneva, SMEs in Valais, Fribourg, Neuchâtel, and Jura represent an often underestimated market with strong potential. Most active sectors: tourism (Valais, Jura), agri-food (Fribourg), precision industry (Neuchâtel, Jura Arc).',
-    s5_title: 'Sectors covered by AI agencies for Swiss SMEs',
+    s3_p2: 'A third option is the software vendor that adds AI features to a product you already use, such as accounting, CRM or helpdesk software. For many SMEs this is the simplest start because data and workflows are already in place; an agency then adds value mainly by configuring, connecting and training. A sound delivery mandate usually runs in five steps: discovery with the people who do the work, a written scope with acceptance criteria, a limited pilot measured against a baseline, a go/no-go decision that also looks at the cases where the AI was wrong, and a handover with documentation and an internal owner. If a proposal skips one of these steps, ask why. Two further points are often overlooked. First, the pilot group should include people who will actually use the system daily, not only managers, because their feedback reveals edge cases that test data miss. Second, the go/no-go decision should be taken on the measured results and an honest review of errors, not on how impressive the demo looked. Agencies that welcome this discipline tend to be the ones whose projects are still running a year later.',
+    s4_title: 'Working with an AI agency in French-speaking Switzerland',
+    s4_lausanne: 'The Lausanne area combines a strong research base around EPFL with many service, medtech, hospitality and logistics SMEs. For these firms, typical first projects are request triage, drafting standard replies, summarising documents and preparing quotes from templates. When a project has a genuine research component, for example developing a new inspection or analysis method with a university, Innosuisse’s innovation cheque can fund a preliminary study by a Swiss research partner with up to CHF 15,000 for organisations with fewer than 250 full-time employees. Rolling out existing software, by contrast, is usually not research and is not covered. Before a larger agency mandate, it is worth checking whether a shorter diagnostic, internal training or a built-in feature of software you already pay for would solve most of the problem: a good agency will tell you when that is the case.',
+    s4_geneve: 'In Geneva, many SMEs work in international, confidential environments such as wealth management, legal services, trading and services to international organisations. Agencies working here should be explicit about where data are processed, which subcontractors are involved and how client confidentiality obligations are met. Expect to discuss data flows abroad early: the Data Protection Act requires an adequate level of protection in the destination country or appropriate safeguards. For firms bound by professional secrecy, such as lawyers, fiduciaries or medical practices, the agency should also explain how access by its own staff and subcontractors is limited and logged, and whether a fully local or Swiss-hosted setup is possible for the most sensitive data. Asking for a simple data-flow diagram at proposal stage is a quick way to see whether these questions have been thought through.',
+    s4_romande: 'In Valais, Fribourg, Neuchâtel and the Jura arc, tourism, food production and precision industry dominate. Many firms have no IT department, so simplicity, clear ownership and compatibility with existing sector software matter more than technical sophistication. Ask the agency to show how the solution will be maintained by your own staff after handover, and keep the first project small enough to measure within a few weeks. In practice, the most robust first projects in these regions share three features: the process happens many times a week, the information already exists in digital form, and one person in the company has the time and authority to review outputs during the pilot. When one of these is missing, the right first step is often to fix the underlying process or data rather than to add AI on top of it.',
+    s5_title: 'Typical agency projects by sector',
     s5_sectors: [
       {
         sector: 'Retail & commerce',
         icon: '🛍',
         services: [
-          'AI personalisation of offers and product recommendations',
-          'Multilingual e-commerce chatbot (FR/DE/IT/EN)',
-          'Sales forecasting and stock optimisation',
-          'Marketing automation and AI email',
+          'Product information and description drafting',
+          'Multilingual customer-service assistant with human escalation',
+          'Order and stock exception alerts',
+          'Segmented e-mail campaigns with review before sending',
         ],
       },
       {
         sector: 'Hospitality & tourism',
         icon: '🏔',
         services: [
-          'Multilingual booking chatbot 24/7',
-          'Automated revenue management',
-          'AI customer review management',
-          'Stay personalisation',
+          'Multilingual answers to booking questions',
+          'Review monitoring and reply drafts',
+          'Guest information summaries for staff',
+          'Seasonal content preparation',
         ],
       },
       {
         sector: 'Accounting & professional services',
         icon: '📊',
         services: [
-          'OCR and automated accounting entry',
-          'Automatic report generation',
-          'AI regulatory monitoring',
-          'Document classification and archiving',
+          'Document capture and classification',
+          'Draft reports and client letters for review',
+          'Regulatory change monitoring',
+          'Searchable internal knowledge base',
         ],
       },
       {
         sector: 'Trades & construction',
         icon: '🏗',
         services: [
-          'Automatic quote generation',
-          'AI chatbot for prospect qualification',
-          'AI-assisted construction planning',
-          'Automatic response to public tenders',
+          'Quote drafts from templates and site notes',
+          'Lead qualification before a call-back',
+          'Job and site planning support',
+          'Tender document summaries',
         ],
       },
       {
-        sector: 'Healthcare & medicine',
+        sector: 'Healthcare practices',
         icon: '🏥',
         services: [
-          'AI voice agent for appointment booking',
-          'Automated patient reminders',
-          'Automatic medical transcription',
-          'AI-powered records management',
+          'Appointment requests and reminders',
+          'Administrative correspondence drafts',
+          'Transcription support with professional review',
+          'Strict separation of sensitive health data',
         ],
       },
       {
         sector: 'Marketing & communications',
         icon: '📢',
         services: [
-          'Multilingual AI content generation',
-          'Automated SEO and continuous optimisation',
-          'AI advertising (Google, Meta, LinkedIn)',
-          'Automated competitor analysis',
+          'Multilingual content drafts with editorial review',
+          'Search and content performance analysis',
+          'Campaign variant preparation',
+          'Competitor content monitoring',
         ],
       },
     ],
-    faq_title: 'Frequently asked questions — AI agency for Swiss SMEs',
+    faq_title: 'Frequently asked questions — choosing an AI agency in Switzerland',
     faqs: [
       {
-        q: 'What is the difference between an AI agency and a traditional digital marketing agency?',
-        a: 'A traditional digital marketing agency uses standardised tools (Google Ads, SEO, social media). An AI agency natively integrates artificial intelligence into its processes: campaign automation, LLM content generation, predictive audience analysis, real-time personalisation.',
+        q: 'What is an AI agency?',
+        a: 'A provider that builds, integrates and hands over AI-based solutions for a defined business need: configured tools, automations, connections to existing software, tested prompts and training. It differs from a consultant, whose main output is a decision on what to do.',
       },
       {
-        q: 'Why work with a Swiss AI agency instead of an offshore provider?',
-        a: 'Local agencies deliver more reliable results on the Swiss market: native multilingual execution, local business context, integrated nFADP compliance and tighter alignment with SME processes. To scope your situation, request our free audit.',
+        q: 'When should an SME hire an agency rather than a consultant?',
+        a: 'When the process to improve is clear and what is missing is capacity to build and integrate. If you are still unsure where AI could help, start with an analysis; our guide to AI consulting for Swiss SMEs explains that step.',
       },
       {
-        q: 'How long does an AI agency mandate last for a Swiss SME?',
-        a: 'A typical SME mandate spans 6 to 18 months: 1–2 months of diagnosis and configuration, 2–4 months of deployment and training, then a phase of ongoing maintenance and optimisation. First measurable results generally appear within the first 30 to 60 days.',
+        q: 'How do I compare proposals from several AI agencies?',
+        a: 'Compare how precisely each one understood your process, which options it considered, how success will be measured, what you will own at the end and how handover is organised. A short, precise proposal with clear deliverables often says more than a long one with general promises.',
       },
       {
-        q: 'Does the AI agency ensure nFADP compliance of its deployments?',
-        a: 'This is a critical selection criterion. Insist that nFADP compliance is integrated from the design stage (privacy by design), not added at the end of the project. IAPME Suisse systematically integrates: Swiss/EU hosting, processing register, nFADP-compatible subcontracting clause.',
+        q: 'Does Swiss data protection law apply to AI projects?',
+        a: 'Yes. The FDPIC states that the Data Protection Act applies directly to AI-supported processing. Transparency, purpose limitation, data minimisation, security, processor agreements and rules on transfers abroad all apply as soon as personal data are involved.',
       },
       {
-        q: 'Can I work with a French-speaking Swiss AI agency if my SME is in Zurich?',
-        a: 'Yes. IAPME Suisse operates across all 4 language regions. Our mandates are conducted in French, German, or Italian according to client preference. All our solutions are tested and validated across the three Swiss language markets.',
+        q: 'Does Switzerland have an AI law?',
+        a: 'Not yet. The Federal Council decided in 2025 to adopt the Council of Europe convention on AI with targeted, largely sector-specific amendments; according to its October 2026 update, the consultation is planned for 2027. Firms serving EU customers should also check whether the EU AI Act applies to them.',
+      },
+      {
+        q: 'How long does a first agency project take?',
+        a: 'A narrowly scoped pilot on one process, such as drafting replies to standard requests, can often be set up and tested within a few weeks. Projects with many integrations, sensitive data or changes to sector software take longer.',
+      },
+      {
+        q: 'Who should own the accounts and configurations?',
+        a: 'Your company. Tool accounts, API keys, workflows, prompts and documentation should be registered to you, so that you can continue with another provider or in-house if needed.',
+      },
+      {
+        q: 'Can customer data be entered into AI tools?',
+        a: 'Only if the purpose is clear, the people concerned are informed, the provider is bound by a processor agreement and any transfer abroad is permitted. Business versions of tools usually offer commitments on data use; free consumer versions are generally unsuitable for customer data.',
+      },
+      {
+        q: 'What are warning signs in an AI agency offer?',
+        a: 'Guaranteed results without analysis, percentages without sources, no information on data processing, accounts registered to the agency, no acceptance criteria and pressure to sign a long contract quickly.',
+      },
+      {
+        q: 'Is there public funding for AI projects?',
+        a: 'For projects with a research component, Innosuisse’s innovation cheque can fund a preliminary study with a Swiss research partner with up to CHF 15,000. Rolling out standard software is usually not research. Check current conditions directly with Innosuisse.',
+      },
+      {
+        q: 'How do we measure whether the project worked?',
+        a: 'Pick a metric you can already measure, such as minutes per quote or response time to requests, measure it before and after with the same method, count the time spent checking and correcting outputs, and record how often the AI was wrong.',
+      },
+      {
+        q: 'What if the pilot shows no benefit?',
+        a: 'That is a valid outcome. A good agency documents why, for example incomplete data, too many exceptions or low adoption, and recommends a different process, a different tool or no AI at all, instead of extending an unmeasured project.',
+      },
+      {
+        q: 'Can an agency based in French-speaking Switzerland serve a company in Zurich?',
+        a: 'Yes, most analysis, delivery and training can be done remotely, with on-site sessions where processes are complex. Check that the team works in the languages of your staff and customers. IAPME Suisse works with SMEs in all language regions.',
+      },
+      {
+        q: 'Which processes are best suited to a first agency project?',
+        a: 'Processes with many similar cases, clear rules and limited harm if an error occurs: sorting incoming e-mails, drafting standard replies, summarising notes, capturing documents or preparing quotes from templates. Decisions about people, credit or contracts, where a mistake directly affects someone, are better left for later and always need human review.',
+      },
+      {
+        q: 'What should be in the contract with an AI agency?',
+        a: 'Scope and deliverables, acceptance criteria and test cases, responsibilities on both sides, handling of personal and confidential data, a processor agreement where needed, ownership of accounts, configurations and texts, documentation and training obligations, support after go-live and the conditions for ending or extending the mandate.',
+      },
+      {
+        q: 'How much of our time will the project need?',
+        a: 'More than many SMEs expect. Plan for the people who do the work to join discovery sessions, provide example documents, test outputs during the pilot and attend training. A named internal owner with a few hours a week for the duration of the pilot is usually the difference between a tool that is used and one that is quietly abandoned.',
+      },
+      {
+        q: 'Should we build a custom AI solution or use standard software?',
+        a: 'For most SMEs, configuring standard software and connecting existing tools covers the need at lower risk. Custom development makes sense mainly when the process is a genuine competitive advantage, when no standard tool handles your data or language mix, or when integration requirements are unusual. Ask the agency to justify any custom build against a standard alternative.',
+      },
+      {
+        q: 'How do we keep the solution working after handover?',
+        a: 'Assign an internal owner, keep the documentation current, review a sample of outputs regularly, record errors and changes to the underlying process, and agree with the agency how updates to models or connected software will be handled. AI tools change frequently, so a short quarterly review is a sensible minimum.',
+      },
+      {
+        q: 'Is this page the same as your AI consulting guide?',
+        a: 'No. This page is a checklist for choosing and hiring an implementation partner. Our guide to AI consulting for Swiss SMEs covers the earlier step of deciding where AI can help. Both link to each other so you can move between them.',
+      },
+      {
+        q: 'How should we prepare before the first meeting with an AI agency?',
+        a: 'Write a one-page brief: the process you want to improve, how often it occurs, how long it takes today, which software and documents are involved, who will own the result internally and what a good outcome would look like in numbers. Add two or three anonymised example documents. You do not need to share personal data at this stage. A clear brief shortens discovery, makes proposals comparable and quickly shows which agencies listen carefully and which simply present their standard offer.',
+      },
+      {
+        q: 'Do AI agencies use our data to train their models?',
+        a: 'They should not without your explicit agreement. Ask which models and services the solution relies on, whether your inputs may be used to improve those models, how long data are retained and where. Get the answers in writing and check that they match the provider terms of the tools used.',
+      },
+      {
+        q: 'Do our employees need training?',
+        a: 'Yes, and early. Practical training on your own cases covers what may be entered into which tool, how to check outputs and when to escalate. Generic demonstrations rarely change day-to-day work.',
       },
     ],
-    internal_links_title: 'Further resources — AI agency & AI marketing in Switzerland',
+    internal_links_title: 'Further resources — AI consulting and delivery in Switzerland',
     internal_links: [
-      { href: '/automatisation-ia-pme-suisse', label: 'AI automation for Swiss SMEs: complete guide 2026' },
-      { href: '/consulting', label: 'AI consulting for SMEs — our support packages' },
+      { href: '/blog/ai-consulting-sme-switzerland-guide-2026', label: 'AI consulting for Swiss SMEs: the complete guide' },
+      { href: '/automatisation-ia-pme-suisse', label: 'AI automation for Swiss SMEs: workflows and controls' },
+      { href: '/blog/agence-ia-pme-suisse-comparatif', label: 'AI agencies for Swiss SMEs: comparison' },
+      { href: '/consulting', label: 'Our support packages for SMEs' },
       { href: '/services', label: 'AI services for Swiss SMEs' },
-      { href: '/blog/agence-ia-pme-suisse-comparatif', label: 'AI agencies for Swiss SMEs comparison 2026' },
-      { href: '/blog/agence-ia-pme-suisse-comparatif', label: 'AI agency for Swiss SMEs: complete selection guide' },
-      { href: '/contact', label: 'Free audit 30 min — book an appointment' },
+      { href: '/contact', label: 'Free 30-min audit — book an appointment' },
     ],
   },
   it: {
@@ -661,6 +755,13 @@ const T = {
 export default async function AgenceIASuissePillarPage({ params }: Props) {
   const { locale } = await params;
   const tData = T[locale as keyof typeof T] ?? T.fr;
+  const labelsByLocale: Record<string, Record<'criterion' | 'agency' | 'consultant' | 'lausanne' | 'geneva', string>> = {
+    fr: { criterion: 'Critère', agency: 'Agence IA', consultant: 'Consultant IA', lausanne: 'Lausanne', geneva: 'Genève' },
+    de: { criterion: 'Kriterium', agency: 'KI-Agentur', consultant: 'KI-Berater', lausanne: 'Lausanne', geneva: 'Genf' },
+    en: { criterion: 'Criterion', agency: 'AI agency', consultant: 'AI consultant', lausanne: 'Lausanne', geneva: 'Geneva' },
+    it: { criterion: 'Criterio', agency: 'Agenzia IA', consultant: 'Consulente IA', lausanne: 'Losanna', geneva: 'Ginevra' },
+  };
+  const labels = labelsByLocale[locale] ?? labelsByLocale.fr;
   const t = await getTranslations({ locale, namespace: 'nav' });
   const tHome = await getTranslations({ locale, namespace: 'home' });
 
@@ -684,7 +785,7 @@ export default async function AgenceIASuissePillarPage({ params }: Props) {
       url: 'https://iapmesuisse.ch',
     },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-29',
+    dateModified: locale === 'en' ? '2026-12-09' : '2026-05-29',
     mainEntityOfPage: `https://iapmesuisse.ch/${locale}/agence-ia-suisse`,
     url: `https://iapmesuisse.ch/${locale}/agence-ia-suisse`,
   };
@@ -796,9 +897,9 @@ export default async function AgenceIASuissePillarPage({ params }: Props) {
             <table className="w-full text-sm">
               <thead>
                 <tr className="border-b border-gray-200 bg-white text-left">
-                  <th className="px-4 py-3 font-semibold text-[#1B2A4A]">Critère</th>
-                  <th className="px-4 py-3 font-semibold text-[#FF0000]">Agence IA</th>
-                  <th className="px-4 py-3 font-semibold text-[#1B2A4A]">Consultant IA</th>
+                  <th className="px-4 py-3 font-semibold text-[#1B2A4A]">{labels.criterion}</th>
+                  <th className="px-4 py-3 font-semibold text-[#FF0000]">{labels.agency}</th>
+                  <th className="px-4 py-3 font-semibold text-[#1B2A4A]">{labels.consultant}</th>
                 </tr>
               </thead>
               <tbody>
@@ -822,11 +923,11 @@ export default async function AgenceIASuissePillarPage({ params }: Props) {
           <h2 className="text-2xl font-bold text-[#1B2A4A] sm:text-3xl">{tData.s4_title}</h2>
           <div className="mt-6 space-y-4">
             <div className="rounded-xl border border-gray-200 bg-gray-50 p-6">
-              <h3 className="text-base font-bold text-[#1B2A4A]">Lausanne / Losanna</h3>
+              <h3 className="text-base font-bold text-[#1B2A4A]">{labels.lausanne}</h3>
               <p className="mt-2 text-sm leading-relaxed text-gray-700">{tData.s4_lausanne}</p>
             </div>
             <div className="rounded-xl border border-gray-200 bg-gray-50 p-6">
-              <h3 className="text-base font-bold text-[#1B2A4A]">Genève / Ginevra / Geneva</h3>
+              <h3 className="text-base font-bold text-[#1B2A4A]">{labels.geneva}</h3>
               <p className="mt-2 text-sm leading-relaxed text-gray-700">{tData.s4_geneve}</p>
             </div>
             <div className="rounded-xl border border-gray-200 bg-gray-50 p-6">

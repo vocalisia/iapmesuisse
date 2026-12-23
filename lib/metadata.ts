@@ -18,7 +18,9 @@ export function getAlternates(
       ...Object.fromEntries(
         availableLocales.map((l) => [l, `${baseUrl}/${l}${path}`])
       ),
-      'x-default': `${baseUrl}/fr${path}`,
+      ...(availableLocales.includes('fr')
+        ? { 'x-default': `${baseUrl}/fr${path}` }
+        : {}),
     },
   };
 }
@@ -39,4 +41,9 @@ export function getOpenGraph(
     type,
     siteName: 'IAPME Suisse',
   };
+}
+
+/** Keep already branded child titles independent from the locale suffix. */
+export function getPageTitle(title: string): string | { absolute: string } {
+  return title.includes('IAPME Suisse') ? { absolute: title } : title;
 }

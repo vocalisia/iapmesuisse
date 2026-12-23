@@ -5,6 +5,7 @@ excerpt: "Multilingual AI SEO strategy for Swiss SMEs: FR/DE/IT/EN content, href
 author: "Laurent Duplat"
 slug: "ia-seo-contenu-multilingue-suisse-pme-2026"
 image: "/images/blog/iapme-autocontrol-20260620/en-ia-seo-contenu-multilingue-suisse-pme-2026.webp"
+keepPriceWords: true
 ---
 
 # AI and Multilingual SEO for Swiss SMEs: Dominating Google in FR/DE/IT/EN
@@ -74,8 +75,8 @@ For a B2B services SME targeting all 4 linguistic regions:
 - Addressable volume × 4 vs. monolingual strategy.
 - Production cost per article ÷ 4 thanks to AI.
 - Payback period: 4 to 8 months depending on competition.
-- **Value of an organic lead in CH**: CHF 50 to CHF 500 depending on sector.
-- For 50 additional organic leads per month: **CHF 30,000 to CHF 300,000/year**.
+- **Value of an organic lead in CH**: varies widely by sector, by as much as a factor of ten.
+- For 50 additional organic leads per month: **600 extra leads a year**, to multiply by your own lead value.
 
 ---
 

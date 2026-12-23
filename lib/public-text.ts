@@ -78,22 +78,44 @@ export function normalizeMojibake(value: string) {
   return mojibakeFixes.reduce((text, [pattern, replacement]) => text.replace(pattern, replacement), value);
 }
 
-export function sanitizePublicText(value: string, locale?: Locale) {
+type SanitizeOptions = { keepBareTerms?: boolean };
+
+const perUnitRate =
+  /^\D*\d[\d'’.,]*\s*(?:\/\s*\p{L}|(?:per|par|pro)\s+(?:month|mois|Monat|mese|user|utilisateur|utente|employee|Mitarbeit|channel|Kanal))/iu;
+
+// A cell that opens with "From 25 (Starter plan)" or "Da 6 per canale" is a price too; "from 2025" is not.
+const priceCell = /^(?:from|starts at|ab|da|a partir de)\s+(?!(?:19|20)\d\d\b)[\d'’.,]+\s*(?:\(|per\b|par\b|pro\b|$)/i;
+
+export function sanitizePublicText(value: string, locale?: Locale, options: SanitizeOptions = {}) {
   const scoped = scope(locale);
+  const keep = options.keepBareTerms === true;
+  const startingAmount = new RegExp('\\b(?:à partir de|a partir de|from|starts at|ab|da)\\s+(?=(?:' + scoped + '|\\d))(?:[^.,;\\n)]|[.,](?=\\d))+', 'gi');
+  const amount = String.raw`\d(?:[\d'’.,]|[ \u00a0\u202f](?=\d{3}(?:\D|$)))*`;
+  const magnitude = String.raw`(?:\s*(?:milliards?|millions?|mio|Mia|bn|k|M)\b)?`;
+  const period = String.raw`(?:\s*\/\s*(?:mois|month|jour|day|an|year|anno|mese))?`;
 
   return normalizeMojibake(value)
     .replace(/\bROI\s+(?:CHF|EUR|USD|GBP)\b/gi, 'ROI')
-    .replace(/\bbudget\s+(?:CHF|EUR|USD|GBP)\b/gi, scoped)
-    .replace(/\b(?:CHF|EUR|USD|GBP)\s*[\d'’.,]+(?:\s*(?:k|K|M|mio|Mia|million|millions|milliard|milliards|bn))?(?:\s*\/\s*(?:mois|month|jour|day|an|year|anno|mese))?/gi, scoped)
-    .replace(/\b[\d'’.,]+(?:\s*(?:k|K|M|mio|Mia|million|millions|milliard|milliards|bn))?\s*(?:CHF|EUR|USD|GBP|francs?|euros?|dollars?|pounds?)(?:\s*\/\s*(?:mois|month|jour|day|an|year|anno|mese))?/gi, scoped)
-    .replace(/[€$£]\s*[\d'’.,]+(?:\s*(?:k|K|M|mio|Mia|million|millions|milliard|milliards|bn))?/g, scoped)
-    .replace(/\b[\d'’.,]+(?:\s*(?:k|K|M|mio|Mia|million|millions|milliard|milliards|bn))?\s*[€$£]/g, scoped)
-    .replace(/\b(?:CHF|EUR|USD|GBP)\b/gi, scoped)
+    .replace(/\bbudget\s+(?:CHF|EUR|USD|GBP)\b/gi, (match) => (keep ? match : scoped))
+    .replace(new RegExp(String.raw`\b(?:CHF|EUR|USD|GBP)\s*${amount}${magnitude}${period}`, 'gi'), scoped)
+    .replace(new RegExp(String.raw`\b${amount}${magnitude}\s*(?:CHF|EUR|USD|GBP|francs?|euros?|dollars?|pounds?)\b${period}`, 'gi'), scoped)
+    .replace(new RegExp(String.raw`[€$£]\s*${amount}${magnitude}`, 'g'), scoped)
+    .replace(new RegExp(String.raw`\b${amount}${magnitude}\s*[€$£]`, 'g'), scoped)
+    .replace(/\b(?:CHF|EUR|USD|GBP)\b/gi, (match) => (keep ? match : scoped))
     .replace(/[€$£]/g, '')
-    .replace(/\b(?:à partir de|a partir de|from|starts at|ab|da)\s+[^.,;\n)]+/gi, scoped)
-    .replace(/\b(?:tarifs?|prix|pricing|prices?|preise|kosten|costi|tariffe)\b/gi, scoped)
+    // "from/ab/da + number" is only a price with a removed amount or a per-unit rate; "from 2025" is a date.
+    .replace(startingAmount, (match: string, offset: number, text: string) =>
+      match.includes(scoped) ||
+      perUnitRate.test(text.slice(offset, offset + 60)) ||
+      (offset === 0 && priceCell.test(text))
+        ? scoped
+        : match
+    )
+    .replace(/\b(?:tarifs?|prix|pricing|prices?|preise|kosten|costi|tariffe)\b/gi, (match) => (keep ? match : scoped))
     .replace(/\bfreemium\b/gi, mixedAccess(locale))
-    .replace(/\b(?:combien coûte|combien coute|how much does|what does .* cost|was kostet|quanto costa)\b/gi, 'comment cadrer')
+    .replace(/\b(?:combien coûte|combien coute|how much does|what does .* cost|was kostet|quanto costa)\b/gi, (match) =>
+      keep ? match : 'comment cadrer'
+    )
     .replace(/\b(?:sur devis|quote within 24h|custom quote|offerte in 24h|preventivo in 24h)\b/gi, scoped)
     .replace(/\bplusieurs\s+milliers\s+de\s+francs?\b/gi, scoped)
     .replace(/\bquelques\s+francs?\b/gi, scoped)
@@ -104,9 +126,31 @@ export function sanitizePublicText(value: string, locale?: Locale) {
     .trim();
 }
 
-export function sanitizePublicHtml(html: string, locale?: Locale) {
+/** Titles and summaries: amounts stay hidden, but a lone "CHF" or words like "prix" or "Kosten" are kept. */
+export function sanitizePublicMetaText(value: string, locale?: Locale) {
+  return sanitizePublicText(value, locale, { keepBareTerms: true });
+}
+
+/** Cleans one piece of text but keeps the spaces around it, so words do not stick to bold text or links. */
+function sanitizeKeepingSpaces(value: string, locale?: Locale, options: SanitizeOptions = {}) {
+  const [, lead = '', core = '', tail = ''] = value.match(/^(\s*)([\s\S]*?)(\s*)$/) || [];
+  return core ? lead + sanitizePublicText(core, locale, options) + tail : value;
+}
+
+export function sanitizePublicHtml(html: string, locale?: Locale, options: SanitizeOptions = {}) {
+  let inPre = false;
+
   return html
     .split(/(<[^>]+>)/g)
-    .map((part) => (part.startsWith('<') ? part : sanitizePublicText(part, locale)))
+    .map((part) => {
+      if (part.startsWith('<')) {
+        if (/^<pre\b/i.test(part)) inPre = true;
+        else if (/^<\/pre/i.test(part)) inPre = false;
+        return part;
+      }
+      // Code blocks are cleaned line by line so their line breaks and indentation survive.
+      if (inPre) return part.split('\n').map((line) => sanitizeKeepingSpaces(line, locale, options)).join('\n');
+      return sanitizeKeepingSpaces(part, locale, options);
+    })
     .join('');
 }

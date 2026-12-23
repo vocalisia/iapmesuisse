@@ -1,6 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
-import { getAlternates } from '@/lib/metadata';
+import { getAlternates, getPageTitle } from '@/lib/metadata';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTA from '@/components/CTA';
 import { buildHowToSchema, getSiteUrl } from '@/lib/structured-data';
@@ -13,7 +13,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'metadata.priseDeRdv' });
   return {
-    title: t('title'),
+    title: getPageTitle(t('title')),
     description: t('description'),
     alternates: getAlternates(locale, '/services/prise-de-rdv'),
   };
