@@ -1,15 +1,49 @@
 ---
-title: "Automatisation fiduciaire en Suisse : choisir et contrôler un premier processus"
+title: "Automatisation fiduciaire en Suisse : outils et méthode"
 date: "2026-05-18"
-excerpt: "Choisir une tâche, séparer préparation et validation, contrôler les accès et mesurer les reprises avant de déployer une automatisation fiduciaire."
+excerpt: "Quels outils pour automatiser une fiduciaire en Suisse ? bexio, DeepO, Accounto et KLARA comparés, puis une méthode pour tester un premier processus."
 author: "Laurent Duplat"
 slug: "ia-fiduciaire-comptable-suisse-guide-2026"
 image: "/images/blog/iapme-autocontrol-20260620/fr-ia-fiduciaire-comptable-suisse-guide-2026.webp"
 ---
 
-L'automatisation d'une fiduciaire peut commencer par la préparation des pièces, le classement et la détection des informations manquantes. Le premier objectif est de remettre au comptable un dossier contrôlable. Une donnée extraite ou une proposition de compte ne doit pas être confondue avec une écriture validée. Pour choisir un premier processus, partez des documents réellement reçus, définissez les exceptions et mesurez le travail de vérification qui demeure.
+**Réponse courte :** pour automatiser une fiduciaire en Suisse, commencez par la saisie des justificatifs et le rapprochement bancaire. Ce sont des tâches répétitives, faciles à vérifier. bexio, DeepO (Abacus), Accounto et KLARA proposent ces fonctions. Le bon choix dépend surtout du logiciel déjà utilisé par vos mandats. Dans tous les cas, le comptable garde la validation des écritures et des questions de TVA.
+
+Une donnée extraite ou une proposition de compte n'est pas une écriture validée. Le premier objectif est donc de remettre au comptable un dossier contrôlable, puis de mesurer le travail de vérification qui demeure.
 
 Ce guide propose une méthode de cadrage et de réception. Les tableaux et les calculs sont des outils de travail, pas des performances observées chez un client. Aucun taux de reconnaissance, gain de temps ou résultat fiscal n'est garanti. Pour situer ce chantier dans un projet plus large, consultez notre [guide de l'automatisation IA pour les PME suisses](/fr/automatisation-ia-pme-suisse).
+
+## Quels outils d'automatisation pour une fiduciaire suisse ?
+
+Ce tableau reprend ce que les éditeurs annoncent sur leur propre site, consulté le 23 décembre 2026. Nous n'avons pas testé ces outils entre eux. Vérifiez chaque point pendant une démonstration, avec vos propres pièces.
+
+| Outil | Ce que l'éditeur annonce | Cas où le regarder en premier | Point à vérifier |
+|---|---|---|---|
+| [bexio](https://www.bexio.com/fr-CH/ia-de-bexio) | Lecture des justificatifs (montant, devise, TVA) et proposition du compte, que vous validez | Vos mandats sont des PME déjà sur bexio | Les fonctions incluses dans la formule de chaque client ; l'assistant IA est en version bêta |
+| [DeepO](https://www.deepo.swiss/en/) avec Abacus | Extraction des données de factures, reçus et notes de crédit, avec des étapes de contrôle manuel à définir | Votre fiduciaire travaille sur Abacus | Les étapes où une revue humaine reste obligatoire |
+| [Accounto](https://accounto.ch/fr/) | Saisie comptable et rapprochement bancaire automatisés, avec des règles de ventilation | Vous tenez les comptes de très petites entreprises | L'éditeur vise surtout les entreprises de 1 à 9 personnes |
+| [KLARA](https://www.klara.ch/fr-ch/) | Comptabilité assistée par IA, salaires, caisse et connexion bancaire | Le client gère lui-même une partie de son administration | L'accès de la fiduciaire et la répartition des tâches avec le client |
+
+bexio et KLARA indiquent héberger les données en Suisse, et Accounto parle d'un cloud suisse. Pour DeepO, demandez le lieu d'hébergement par écrit.
+
+### Comment choisir entre ces outils
+
+1. **Partez du logiciel de vos mandats.** Changer de logiciel comptable pour gagner une fonction d'IA demande souvent beaucoup de travail.
+2. **Comptez vos pièces par type.** Des factures fournisseurs régulières se prêtent mieux à un premier essai que des notes de frais manuscrites.
+3. **Testez avec vos cas difficiles.** Prenez des factures à plusieurs taux de TVA, en devise étrangère ou mal scannées.
+4. **Regardez la correction, pas seulement la lecture.** L'écran doit montrer la pièce, la proposition et la personne qui a validé.
+5. **Prévoyez la sortie.** Demandez comment récupérer les pièces et les écritures si vous changez d'outil.
+
+### Quelles tâches automatiser en premier
+
+| Tâche | Bon premier essai ? | Pourquoi |
+|---|---|---|
+| Réception et classement des pièces | Oui | L'erreur se voit vite et se corrige facilement |
+| Lecture des factures fournisseurs | Oui | Les champs sont répétitifs et comparables à la pièce |
+| Rapprochement bancaire | Oui | Chaque écart ressort dans le solde |
+| Relance des pièces manquantes | Oui, avec relecture | Le message part chez le client |
+| Choix du traitement TVA | Non, proposition seulement | La décision engage le mandat |
+| Bouclement et conseil fiscal | Non | Le jugement du professionnel est nécessaire |
 
 ## Choisir une tâche avant de choisir un logiciel
 
@@ -155,5 +189,27 @@ Demandez enfin comment une correction métier sera réutilisée. Une décision v
 ## Décider de poursuivre, corriger ou arrêter
 
 La décision repose sur trois questions : les contrôles critiques sont-ils satisfaits, le travail total est-il acceptable et l'équipe peut-elle reprendre le processus ? Si une réponse reste inconnue, notez le test manquant avant de généraliser. Une extension à un autre mandat doit être motivée par ses documents et ses règles, pas seulement par la réussite du premier.
+
+## Questions fréquentes sur l'automatisation d'une fiduciaire
+
+### Quel est le meilleur outil d'automatisation pour une fiduciaire en Suisse ?
+
+Il n'y a pas de meilleur outil pour toutes les fiduciaires. Si vos mandats sont sur bexio, testez d'abord ses fonctions intégrées. Si vous travaillez sur Abacus, regardez DeepO. Pour de très petites entreprises, comparez aussi Accounto. Faites l'essai sur les mêmes pièces pour chaque outil.
+
+### L'IA peut-elle comptabiliser sans contrôle ?
+
+Certains éditeurs annoncent un traitement entièrement automatique pour des factures simples. Gardez tout de même une règle de contrôle : un montant inhabituel, un nouveau fournisseur ou un taux de TVA inattendu doit revenir à une personne.
+
+### L'automatisation remplace-t-elle le comptable ?
+
+Non. Elle réduit la saisie et le classement. Le contrôle, le bouclement, les questions fiscales et le conseil au client restent un travail de professionnel.
+
+### Peut-on utiliser ChatGPT avec des documents de clients ?
+
+Pas sans vérification. Une pièce comptable contient souvent des données personnelles. Selon le [PFPDT](https://www.edoeb.admin.ch/fr/externalisation-sous-traitance), vous restez responsable de leur protection quand vous confiez le traitement à un prestataire. Contrôlez le contrat, le lieu de traitement et l'usage des données avant tout envoi.
+
+### Par où commencer dans une petite fiduciaire ?
+
+Choisissez un seul mandat et un seul type de pièce, par exemple les factures fournisseurs. Comparez le temps total avant et après, contrôle compris. N'étendez l'essai que si les erreurs sont repérées avant la validation.
 
 Pour approfondir le périmètre métier, lisez le [guide de l'automatisation comptable pour les PME suisses](/fr/blog/automatisation-comptabilite-ia-pme-suisse-2026). Pour cadrer un premier essai avec vos outils et vos contraintes, vous pouvez [réserver un diagnostic IA sur notre site](/fr/rendez-vous/audit-ia). Préparez une description de la tâche et vos questions ; aucun justificatif confidentiel n'est nécessaire pour ce premier échange.

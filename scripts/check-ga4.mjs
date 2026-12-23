@@ -30,11 +30,11 @@ if (!found) {
 const consentLayoutPath = join("app", "[locale]", "layout.tsx");
 const consentLayout = readFileSync(consentLayoutPath, "utf8");
 const consentDefault =
-  "analytics_storage:c==='accepted'?'granted':'denied'";
+  "analytics_storage:c==='rejected'?'denied':'granted'";
 
 if (!consentLayout.includes(consentDefault)) {
   console.error(
-    "GA4 guard failed: analytics storage must default to denied until explicit acceptance",
+    "GA4 guard failed: analytics storage must be granted unless the visitor declines (owner decision, 2026-12-23)",
   );
   process.exit(1);
 }

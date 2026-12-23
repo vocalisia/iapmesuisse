@@ -51,15 +51,16 @@ const RULES = [
     mode: "forbid",
     pattern: /rejected\s*\?\s*['"`]granted['"`]\s*:\s*['"`]denied['"`]/,
     msg: "Logique GA4 consent INVERSÉE détectée (`rejected ? granted : denied`) — tracking activé sur refus EU.",
-    fix: "Inverser le ternaire : utiliser `accepted ? 'granted' : 'denied'`.",
+    fix: "Inverser le ternaire : utiliser `rejected ? 'denied' : 'granted'`.",
   },
   {
-    code: "no_optout_ga4_consent",
+    // Décision du propriétaire (2026-12-23) : mesure d'audience active sauf refus.
+    code: "ga4_analytics_opt_out",
     severity: "critical",
-    mode: "forbid",
-    pattern: /rejected\s*\?\s*['"`]denied['"`]\s*:\s*['"`]granted['"`]/,
-    msg: "Logique GA4 consent OPT-OUT détectée (`rejected ? denied : granted`) — tracking activé par défaut, viole RGPD opt-in EU.",
-    fix: "Utiliser `accepted ? 'granted' : 'denied'` — denied par défaut, granted uniquement si user accepte explicitement.",
+    mode: "require",
+    pattern: /analytics_storage\s*:\s*c\s*===\s*['"`]rejected['"`]\s*\?\s*['"`]denied['"`]\s*:\s*['"`]granted['"`]/,
+    msg: "analytics_storage n'est plus en mode « actif sauf refus » : GA4 ne compterait que les visiteurs qui acceptent.",
+    fix: "Utiliser `analytics_storage:c==='rejected'?'denied':'granted'` (accord du propriétaire requis pour changer) et garder la politique de confidentialité cohérente.",
   },
   {
     code: "no_raw_gtag_script_src",

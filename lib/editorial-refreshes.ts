@@ -22,7 +22,7 @@ const editorialRefreshDates: Readonly<Record<string, string>> = {
   'en/outils-ia-pme-suisses': '2026-12-09',
   'en/digital-health-accelerator-switzerland': '2026-12-09',
   'en/medtech-accelerator-switzerland-guide': '2026-12-09',
-  'fr/ia-fiduciaire-comptable-suisse-guide-2026': '2026-11-15',
+  'fr/ia-fiduciaire-comptable-suisse-guide-2026': '2026-12-23',
   'de/ia-subventions-aides-digitalisation-pme-suisse-2026': '2026-11-23',
   'fr/ia-subventions-aides-digitalisation-pme-suisse-2026': '2026-11-15',
   'fr/agence-seo-suisse-romande-ia': '2026-11-15',

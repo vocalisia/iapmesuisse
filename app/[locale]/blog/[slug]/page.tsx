@@ -13,7 +13,6 @@ import { VILLES } from '@/lib/villes';
 import BlogSeoSections from '@/components/BlogSeoSections';
 import ArticleActions from '@/components/ArticleActions';
 import {
-  buildArticleFaqFromHtml,
   buildHowToFromHtml,
   getSchemaLanguage,
   getSiteUrl,
@@ -286,11 +285,6 @@ export default async function BlogPostPage({
     url: articleUrl,
     locale,
   });
-  const faqSchema = buildArticleFaqFromHtml({
-    html: contentHtml,
-    url: articleUrl,
-    locale,
-  });
   return (
     <section className="min-h-screen bg-gray-light">
       <script
@@ -301,12 +295,6 @@ export default async function BlogPostPage({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
-        />
-      )}
-      {faqSchema && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
       )}
       {/* Breadcrumbs */}

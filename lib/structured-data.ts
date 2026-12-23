@@ -114,57 +114,6 @@ export function buildHowToFromHtml(params: {
   });
 }
 
-export function buildArticleFaqFromHtml(params: {
-  html: string;
-  url: string;
-  locale: string;
-}) {
-  const sectionStart = params.html.search(
-    /<h[23][^>]*>\s*(?:FAQ|Questions?\s+fr[eé]quentes?|H[aä]ufige\s+Fragen|Domande\s+frequenti|Frequently\s+asked)/i
-  );
-
-  if (sectionStart < 0) return null;
-
-  const afterHeading = params.html.slice(sectionStart);
-  const headingEnd = afterHeading.search(/<\/h[23]>/i);
-  if (headingEnd < 0) return null;
-
-  const body = afterHeading.slice(headingEnd);
-  const nextSection = body.slice(1).search(/<h2[^>]*>/i);
-  const faqHtml = nextSection < 0 ? body : body.slice(0, nextSection + 1);
-
-  const questionMatches = [...faqHtml.matchAll(/<h[34][^>]*>(.*?)<\/h[34]>/gi)];
-  const entries = questionMatches
-    .map((match, index) => {
-      const start = match.index !== undefined ? match.index + match[0].length : 0;
-      const end = questionMatches[index + 1]?.index ?? faqHtml.length;
-      const answerHtml = faqHtml.slice(start, end);
-      return {
-        question: sanitizePublicPricingText(stripHtml(match[1]), params.locale),
-        answer: sanitizePublicPricingText(stripHtml(answerHtml), params.locale).slice(0, 1200),
-      };
-    })
-    .filter((entry) => entry.question.length > 0 && entry.answer.length > 20)
-    .slice(0, 10);
-
-  if (entries.length < 2) return null;
-
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    '@id': `${params.url}#faq`,
-    inLanguage: getSchemaLanguage(params.locale),
-    mainEntity: entries.map((entry) => ({
-      '@type': 'Question',
-      name: entry.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: entry.answer,
-      },
-    })),
-  };
-}
-
 export function buildHomeFaqSchema(locale: string) {
   const faqsByLocale: Record<string, { question: string; answer: string }[]> = {
     fr: [

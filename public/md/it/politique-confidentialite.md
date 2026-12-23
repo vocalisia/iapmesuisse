@@ -33,7 +33,7 @@ Conformemente alla nLPD, avete diritto di accesso, rettifica, cancellazione, por
 
 ## Cookie
 
-Questo sito utilizza esclusivamente cookie tecnici necessari al funzionamento. Non vengono utilizzati cookie di tracciamento o pubblicitari.
+Questo sito utilizza cookie tecnici necessari al funzionamento e Google Analytics per misurare il pubblico. Questa misurazione è attiva per impostazione predefinita; può rifiutarla nel banner mostrato alla prima visita. Per cambiare idea in seguito, cancelli i dati del sito nel browser: il banner apparirà di nuovo. Non vengono utilizzati cookie pubblicitari.
 
 ## Trasferimento dei dati
 
