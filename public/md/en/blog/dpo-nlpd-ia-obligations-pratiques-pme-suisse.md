@@ -8,13 +8,13 @@ Source: https://iapmesuisse.ch/en/blog/dpo-nlpd-ia-obligations-pratiques-pme-sui
 
 ## DPO and Swiss FADP in the face of AI: practical obligations for Swiss SMEs (2026)
 
-The**Data Protection Officer (DPO)**, sometimes called a Data Protection Advisor in Switzerland, has become an indispensable actor in AI projects at Swiss SMEs since the**Swiss FADP (nFADP)**entered into force on 1 September 2023. This practical guide is aimed at DPOs, SME executives and AI project managers who want to integrate compliance from the outset — not as a legal afterthought once systems are already live.
+The **Data Protection Officer (DPO)**, sometimes called a Data Protection Advisor in Switzerland, has become an indispensable actor in AI projects at Swiss SMEs since the **Swiss FADP (nFADP)** entered into force on 1 September 2023. This practical guide is aimed at DPOs, SME executives and AI project managers who want to integrate compliance from the outset — not as a legal afterthought once systems are already live.
 
-> For the general context:[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For the general context: [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. DPO in Switzerland: when is one mandatory?
 
-The Swiss FADP does not make a DPO**mandatory**for most Swiss SMEs. However, one is**strongly recommended**when:
+The Swiss FADP does not make a DPO **mandatory** for most Swiss SMEs. However, one is **strongly recommended** when:
 
 - Regular processing of sensitive data (health, religious opinions, genetic data).
 
@@ -54,7 +54,7 @@ Every AI vendor handling personal data is a sub-processor requiring a signed Dat
 
 ### Obligation 7 — Breach notification (Art. 24 Swiss FADP)
 
-Notify the FDPIC as soon as possible in case of a breach involving high risk to data subjects. The recommended timeframe is**72 hours**, aligned with GDPR practice. Internal breach detection procedures, an incident response plan, and pre-drafted notification templates should exist before an AI system goes live — not be assembled under pressure after an incident.
+Notify the FDPIC as soon as possible in case of a breach involving high risk to data subjects. The recommended timeframe is **72 hours**, aligned with GDPR practice. Internal breach detection procedures, an incident response plan, and pre-drafted notification templates should exist before an AI system goes live — not be assembled under pressure after an incident.
 
 ## 3. Internal DPO vs. external DPO for a Swiss SME
 
@@ -97,7 +97,7 @@ The FDPIC's audit focus for AI in SMEs centres on four areas: (1) whether a proc
 
 [See also: Secure Mobile Device Management for Swiss SMEs](https://iapmesuisse.ch/en/blog/gestion-securisee-appareils-mobiles-pme-suisse)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Method and reliability
 
@@ -111,11 +111,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

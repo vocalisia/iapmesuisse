@@ -1,6 +1,6 @@
 # Formazione IA per dirigenti: da dove iniziare
 
-> Guida completa alle formazioni IA per dirigenti di PMI svizzere: programmi disponibili, perimetro personalizzato in perimetro personalizzato, formati, durate e consigli per scegliere la formazione adatta alle vostre esigenze.
+> Guida completa alle formazioni IA per dirigenti di PMI svizzere: programmi disponibili, costi in CHF, formati, durate e consigli per scegliere la formazione adatta alle vostre esigenze.
 
 Source: https://iapmesuisse.ch/it/blog/formation-ia-dirigeants
 
@@ -20,7 +20,7 @@ Nel 2026, il 45% delle PMI svizzere prevede di aumentare i propri investimenti i
 
 ### Una questione di governance
 
-La[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)impone ai dirigenti una responsabilità personale nella gestione dei dati. Con l'IA, questa responsabilità si estende alle decisioni algoritmiche, ai potenziali bias e alle implicazioni etiche. Un dirigente non formato si espone a rischi legali e reputazionali.
+La [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme) impone ai dirigenti una responsabilità personale nella gestione dei dati. Con l'IA, questa responsabilità si estende alle decisioni algoritmiche, ai potenziali bias e alle implicazioni etiche. Un dirigente non formato si espone a rischi legali e reputazionali.
 
 ### Una questione di leadership
 
@@ -157,7 +157,7 @@ Se rispondete "no" alla maggior parte: iniziate dal livello 1. Se rispondete "s�
 
 - **Disponibilità**: un CAS di 12 settimane implica circa 8-10 ore settimanali. Assicuratevi di poter dedicare questo tempo.
 
-- **Budget**: oltre al costo diretto, integrate il costo opportunità (tempo speso in formazione anziché in gestione). Alcune formazioni sono eleggibili per le[sovvenzioni cantonali](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse).
+- **Budget**: oltre al costo diretto, integrate il costo opportunità (tempo speso in formazione anziché in gestione). Alcune formazioni sono eleggibili per le [sovvenzioni cantonali](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse).
 
 - **Formato**: il presenziale favorisce il networking e l'apprendimento pratico; il formato online offre maggiore flessibilità.
 
@@ -251,11 +251,11 @@ Se dovessimo concepire il programma di formazione perfetto per un dirigente di P
 
 La formazione del dirigente è solo il punto di partenza. Perché l'IA produca risultati tangibili, l'intero team deve essere coinvolto:
 
-- **Sensibilizzazione generale**(2 ore): per tutti i collaboratori
+- **Sensibilizzazione generale** (2 ore): per tutti i collaboratori
 
-- **Formazione specifica per ruolo**(1-2 giorni): adattata a ogni dipartimento (vendite, marketing, HR, finanza)
+- **Formazione specifica per ruolo** (1-2 giorni): adattata a ogni dipartimento (vendite, marketing, HR, finanza)
 
-- **Formazione avanzata**(3-5 giorni): per i referenti IA e gli utenti esperti
+- **Formazione avanzata** (3-5 giorni): per i referenti IA e gli utenti esperti
 
 - **Comunità di pratica**: sessioni mensili di condivisione delle esperienze
 
@@ -279,11 +279,11 @@ La formazione IA per dirigenti non è un lusso, ma un investimento strategico il
 
 L'importante non è mirare alla perfezione fin dall'inizio, ma iniziare, sperimentare e apprendere continuamente. I dirigenti che oggi si impegnano in questo percorso di apprendimento sono quelli che guideranno le loro aziende con fiducia nel prossimo decennio.
 
-**Desiderate un programma di formazione su misura per il vostro team dirigenziale?**[Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact)e ricevete una proposta di programma adattata al vostro livello e ai vostri obiettivi.
+**Desiderate un programma di formazione su misura per il vostro team dirigenziale?** [Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact) e ricevete una proposta di programma adattata al vostro livello e ai vostri obiettivi.
 
 ### Articoli correlati
 
-- [Intelligenza artificiale per PMI svizzere: guida completa 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026)— Articolo pilastro
+- [Intelligenza artificiale per PMI svizzere: guida completa 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026) — Articolo pilastro
 
 - [Gli strumenti IA testati e approvati per PMI svizzere](https://iapmesuisse.ch/fr/blog/outils-ia-pme-suisses)
 
@@ -305,11 +305,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

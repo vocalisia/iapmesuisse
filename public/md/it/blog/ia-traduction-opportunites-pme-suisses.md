@@ -40,13 +40,13 @@ Questo potrebbe includere la gestione delle comunicazioni con i clienti in più 
 
 ## Consigli pratici per le PMI svizzere
 
-- **Valutazione delle necessità**: Analizzate i vostri processi di traduzione per identificare i volumi, le lingue, i tipi di documento e le tempistiche richieste. Questo audit iniziale permette di scegliere lo strumento giusto e di stimare il ROI potenziale.
+**Valutazione delle necessità**: Analizzate i vostri processi di traduzione per identificare i volumi, le lingue, i tipi di documento e le tempistiche richieste. Questo audit iniziale permette di scegliere lo strumento giusto e di stimare il ROI potenziale.
 
-- **Scelta della soluzione**: Optate per soluzioni che rispettano le normative svizzere in materia di protezione dei dati. Per dati sensibili, preferite hosting svizzero o europeo con DPA esplicito. Per volumi alti di testi tecnici standardizzati, DeepL Pro con glossario è la scelta più efficiente.
+**Scelta della soluzione**: Optate per soluzioni che rispettano le normative svizzere in materia di protezione dei dati. Per dati sensibili, preferite hosting svizzero o europeo con DPA esplicito. Per volumi alti di testi tecnici standardizzati, DeepL Pro con glossario è la scelta più efficiente.
 
-- **Formazione continua**: Investite nella formazione delle vostre squadre per assicurare una transizione fluida. Un'ora di formazione per collaboratore permette di triplicare la qualità degli output IA rispetto all'uso non guidato degli strumenti.
+**Formazione continua**: Investite nella formazione delle vostre squadre per assicurare una transizione fluida. Un'ora di formazione per collaboratore permette di triplicare la qualità degli output IA rispetto all'uso non guidato degli strumenti.
 
-- **Monitoraggio e valutazione**: Implementate indicatori di performance semplici — tempo medio per traduzione, costo per parola, tasso di revisione necessaria — per valutare l'impatto dell'IA sui vostri processi e adattare la strategia nel tempo.
+**Monitoraggio e valutazione**: Implementate indicatori di performance semplici — tempo medio per traduzione, costo per parola, tasso di revisione necessaria — per valutare l'impatto dell'IA sui vostri processi e adattare la strategia nel tempo.
 
 ## Tre esempi concreti di PMI svizzere
 
@@ -56,7 +56,7 @@ Uno studio fiduciario bilingue DE/IT con 12 collaboratori comunicava con clienti
 
 ### Azienda agro-alimentare nel Canton Vallese
 
-Un produttore di specialità vallesane che esportava in Germania e Francia traduceva etichette, schede tecniche e materiali di marketing con un'agenzia esterna. Costo annuo: perimetro personalizzato Con DeepL Pro (glossario prodotti personalizzato) + revisione interna al 10%: costo ridotto a perimetro personalizzato annui. Tempo di aggiornamento etichette in nuove lingue: perimetro personalizzato. L'azienda ha potuto lanciare 3 nuovi mercati europei in un solo anno grazie alla velocità acquisita.
+Un produttore di specialità vallesane che esportava in Germania e Francia traduceva etichette, schede tecniche e materiali di marketing con un'agenzia esterna. Costo annuo: perimetro personalizzato Con DeepL Pro (glossario prodotti personalizzato) + revisione interna al 10%: costo ridotto a perimetro personalizzato annui. Tempo di aggiornamento etichette in nuove lingue: da 3 settimane a 48 ore. L'azienda ha potuto lanciare 3 nuovi mercati europei in un solo anno grazie alla velocità acquisita.
 
 ### Startup tecnologica a Lugano
 
@@ -64,15 +64,18 @@ Una startup edtech con prodotto in italiano ha voluto espandere in Germania e Fr
 
 ## Domande frequenti (FAQ)
 
-**Apertus è disponibile anche per le PMI private o solo per il settore pubblico?**Apertus è stata sviluppata prioritariamente per le esigenze del settore pubblico svizzero, con un'infrastruttura ottimizzata per la conformità alle normative cantonali e federali. Al momento, l'accesso diretto per le PMI private è limitato. Tuttavia, esistono alternative commerciali con caratteristiche simili — hosting svizzero, conformità nLPD, qualità di livello professionale — come DeepL Pro (datacenter EU), Microsoft Azure Translator (regione Svizzera disponibile) e soluzioni self-hosted basate su Opus-MT o LibreTranslate. Per le PMI ticinesi, vale la pena monitorare l'evoluzione del progetto Apertus, che potrebbe aprirsi al settore privato in futuro.
+**Apertus è disponibile anche per le PMI private o solo per il settore pubblico?**
+Apertus è stata sviluppata prioritariamente per le esigenze del settore pubblico svizzero, con un'infrastruttura ottimizzata per la conformità alle normative cantonali e federali. Al momento, l'accesso diretto per le PMI private è limitato. Tuttavia, esistono alternative commerciali con caratteristiche simili — hosting svizzero, conformità nLPD, qualità di livello professionale — come DeepL Pro (datacenter EU), Microsoft Azure Translator (regione Svizzera disponibile) e soluzioni self-hosted basate su Opus-MT o LibreTranslate. Per le PMI ticinesi, vale la pena monitorare l'evoluzione del progetto Apertus, che potrebbe aprirsi al settore privato in futuro.
 
-**comment cadrer implementare una soluzione di traduzione IA per una PMI svizzera?**I perimetro personalizzato variano enormemente in base al volume e alla complessità. DeepL Pro parte da piani mensili accessibili per PMI con volumi moderati. Le API di Claude o GPT-4 si pagano a consumo per token elaborati. Un workflow n8n self-hosted richiede un costo iniziale di configurazione (tipicamente 10-20 ore di un tecnico) ma poi ha perimetro personalizzato marginali bassissimi. In ogni scenario, il confronto con i perimetro personalizzato della traduzione professionale tradizionale mostra un risparmio netto significativo già dal primo mese per PMI con volumi superiori a 10.000 parole mensili.
+**comment cadrer implementare una soluzione di traduzione IA per una PMI svizzera?**
+I perimetro personalizzato variano enormemente in base al volume e alla complessità. DeepL Pro parte da piani mensili accessibili per PMI con volumi moderati. Le API di Claude o GPT-4 si pagano a consumo per token elaborati. Un workflow n8n self-hosted richiede un costo iniziale di configurazione (tipicamente 10-20 ore di un tecnico) ma poi ha perimetro personalizzato marginali bassissimi. In ogni scenario, il confronto con i perimetro personalizzato della traduzione professionale tradizionale mostra un risparmio netto significativo già dal primo mese per PMI con volumi superiori a 10.000 parole mensili.
 
-**Come gestire la qualità delle traduzioni IA per documenti legali o contrattuali?**Per documenti con implicazioni legali, la traduzione IA deve essere trattata come una bozza di lavoro, non come prodotto finale. Il flusso raccomandato: traduzione IA (DeepL o Claude) come base, revisione da parte di un traduttore giurato o di un legale madrelingua per la validazione finale. Questo approccio ibrido riduce i perimetro personalizzato del 60-70% rispetto alla traduzione legale integrale, mantenendo la responsabilità professionale necessaria per documenti vincolanti. Non firmate mai un contratto basandovi su una traduzione IA non revisionata da un professionista qualificato.
+**Come gestire la qualità delle traduzioni IA per documenti legali o contrattuali?**
+Per documenti con implicazioni legali, la traduzione IA deve essere trattata come una bozza di lavoro, non come prodotto finale. Il flusso raccomandato: traduzione IA (DeepL o Claude) come base, revisione da parte di un traduttore giurato o di un legale madrelingua per la validazione finale. Questo approccio ibrido riduce i perimetro personalizzato del 60-70% rispetto alla traduzione legale integrale, mantenendo la responsabilità professionale necessaria per documenti vincolanti. Non firmate mai un contratto basandovi su una traduzione IA non revisionata da un professionista qualificato.
 
 [Vedi anche: IA e traduzione automatica per PMI svizzere: guida al multilinguismo 2026](https://iapmesuisse.ch/it/blog/ia-traduction-interpretation-suisse-2026)
 
-Pronto a trasformare la tua PMI con l'IA?[Contatta i nostri esperti per un audit gratuito di 30 minuti](https://iapmesuisse.ch/it/contact).
+Pronto a trasformare la tua PMI con l'IA? [Contatta i nostri esperti per un audit gratuito di 30 minuti](https://iapmesuisse.ch/it/contact).
 
 ## Metodo e affidabilità
 
@@ -86,11 +89,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

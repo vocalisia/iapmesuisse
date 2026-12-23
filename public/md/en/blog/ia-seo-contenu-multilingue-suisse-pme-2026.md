@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/en/blog/ia-seo-contenu-multilingue-suisse-pme-202
 
 ## AI and Multilingual SEO for Swiss SMEs: Dominating Google in FR/DE/IT/EN
 
-The Swiss market is unique in the world: four linguistic regions, two main cultures (Latin and Germanic), and radically different search behaviours depending on the language. A Vaud-based SME targeting only French misses**75% of its potential Swiss market**. AI finally makes multilingual SEO accessible to SMEs.
+The Swiss market is unique in the world: four linguistic regions, two main cultures (Latin and Germanic), and radically different search behaviours depending on the language. A Vaud-based SME targeting only French misses **75% of its potential Swiss market**. AI finally makes multilingual SEO accessible to SMEs.
 
-> For the general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/en/automatisation-ia-pme-suisse).
+> For the general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/en/automatisation-ia-pme-suisse).
 
 ## 1. The Specifics of Multilingual SEO in Switzerland
 
@@ -20,7 +20,7 @@ A German-speaking Swiss user searches for "KMU KI Automatisierung" where a Frenc
 
 ### .ch vs. Regional ccTLDs
 
-The`.ch`domain covers the whole of Switzerland, but Google adapts results by language. The structure`domain.ch/fr/`,`domain.ch/de/`,`domain.ch/it/`with correctly configured hreflang is the best architecture for Swiss SMEs.
+The `.ch` domain covers the whole of Switzerland, but Google adapts results by language. The structure `domain.ch/fr/`, `domain.ch/de/`, `domain.ch/it/` with correctly configured hreflang is the best architecture for Swiss SMEs.
 
 ### Asymmetric Competition
 
@@ -40,9 +40,15 @@ AI search engines (ChatGPT, Perplexity, Claude, Gemini) cite sources in their re
 
 ## 3. AI Workflow for Multilingual Content Creation
 
-**Step 1**— Keyword research per language (Semrush, Ahrefs or GSC by region).**Step 2**— Structured brief in French (topic, angle, length, target KW, FAQ).**Step 3**— FR generation with Claude or Mistral (first draft + semantic optimisation).**Step 4**— DE/IT/EN translation with naturalness preserved by LLM (not mechanical translation).**Step 5**— Quick human review per language (max. 20 min).**Step 6**— Publication with correct hreflang + JSON-LD schema (Article, FAQPage).**Step 7**— IndexNow ping Bing + GSC submission.
+**Step 1** — Keyword research per language (Semrush, Ahrefs or GSC by region).
+**Step 2** — Structured brief in French (topic, angle, length, target KW, FAQ).
+**Step 3** — FR generation with Claude or Mistral (first draft + semantic optimisation).
+**Step 4** — DE/IT/EN translation with naturalness preserved by LLM (not mechanical translation).
+**Step 5** — Quick human review per language (max. 20 min).
+**Step 6** — Publication with correct hreflang + JSON-LD schema (Article, FAQPage).
+**Step 7** — IndexNow ping Bing + GSC submission.
 
-This workflow produces**4 language-optimised articles**for the same effort as 1 manually written article.
+This workflow produces **4 language-optimised articles** for the same effort as 1 manually written article.
 
 ## 4. Hreflang: The Critical Configuration
 
@@ -72,9 +78,9 @@ For a B2B services SME targeting all 4 linguistic regions:
 
 - Payback period: 4 to 8 months depending on competition.
 
-- **Value of an organic lead in CH**: custom project scope to custom project scope depending on sector.
+- **Value of an organic lead in CH**: varies widely by sector, by as much as a factor of ten.
 
-- For 50 additional organic leads per month:**custom project scope to custom project scope**.
+- For 50 additional organic leads per month: **600 extra leads a year**, to multiply by your own lead value.
 
 ## Further Reading
 
@@ -100,11 +106,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

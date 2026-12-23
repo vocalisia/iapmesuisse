@@ -1,6 +1,6 @@
 # Make vs n8n vs Zapier: welches Automatisierungstool für Schweizer KMU 2026?
 
-> Vergleich Make, n8n und Zapier für Schweizer KMU: individueller Projektumfang in individueller Projektumfang, nDSG-Konformität, souveränes Hosting, Bexio-Integrationen, reale Performance. Das Fazit für 2026.
+> Vergleich Make, n8n und Zapier für Schweizer KMU: Preise in CHF, nDSG-Konformität, souveränes Hosting, Bexio-Integrationen, reale Performance. Das Fazit für 2026.
 
 Source: https://iapmesuisse.ch/de/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026
 
@@ -8,11 +8,11 @@ Source: https://iapmesuisse.ch/de/blog/make-vs-n8n-vs-zapier-pme-suisse-comparat
 
 ## Make vs n8n vs Zapier: welches Automatisierungstool für Schweizer KMU 2026?
 
-Für ein Schweizer KMU, das seine Prozesse 2026 automatisieren möchte, tauchen drei Namen immer wieder auf:**Make**(ehemals Integromat),**n8n**und**Zapier**. Alle drei versprechen dasselbe — Ihre Tools (CRM, Buchhaltung, Messaging) ohne Code zu verbinden — doch ihre Philosophien, individueller Projektumfang und vor allem ihre Kompatibilität mit dem**Schweizer Datenschutzgesetz (nDSG)**unterscheiden sich grundlegend.
+Für ein Schweizer KMU, das seine Prozesse 2026 automatisieren möchte, tauchen drei Namen immer wieder auf: **Make** (ehemals Integromat), **n8n** und **Zapier**. Alle drei versprechen dasselbe — Ihre Tools (CRM, Buchhaltung, Messaging) ohne Code zu verbinden — doch ihre Philosophien, individueller Projektumfang und vor allem ihre Kompatibilität mit dem **Schweizer Datenschutzgesetz (nDSG)** unterscheiden sich grundlegend.
 
-Dieser Vergleich richtet sich an Geschäftsführerinnen und IT-Verantwortliche von Deutschschweizer, Westschweizer und Tessiner KMU. Wir haben alle drei Plattformen auf typisch schweizerische Anwendungsfälle getestet:**Bexio**-Integration, mehrsprachiger Empfang FR/DE/IT, souveränes Hosting und Konformität mit dem Datenschutzgesetz.
+Dieser Vergleich richtet sich an Geschäftsführerinnen und IT-Verantwortliche von Deutschschweizer, Westschweizer und Tessiner KMU. Wir haben alle drei Plattformen auf typisch schweizerische Anwendungsfälle getestet: **Bexio**-Integration, mehrsprachiger Empfang FR/DE/IT, souveränes Hosting und Konformität mit dem Datenschutzgesetz.
 
-> Für den allgemeinen Kontext der KI-Automatisierung in der Schweiz, konsultieren Sie den[Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext der KI-Automatisierung in der Schweiz, konsultieren Sie den [Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Die drei Plattformen auf einen Blick
 
@@ -31,7 +31,7 @@ Dieser Vergleich richtet sich an Geschäftsführerinnen und IT-Verantwortliche v
 
 ## 2. Make: der beste Kompromiss für ein KMU in der Deutschschweiz
 
-**Make**ist wahrscheinlich die zugänglichste Plattform für ein Schweizer KMU, das mit der Automatisierung beginnt. Die visuelle Benutzeroberfläche im «Szenario»-Modus erlaubt es, Datenflüsse wie ein Organigramm zu kartieren. Für eine Treuhandkanzlei in Zürich oder ein Handelsunternehmen in Basel ist das oft der erste Schritt zur KI-Automatisierung.
+**Make** ist wahrscheinlich die zugänglichste Plattform für ein Schweizer KMU, das mit der Automatisierung beginnt. Die visuelle Benutzeroberfläche im «Szenario»-Modus erlaubt es, Datenflüsse wie ein Organigramm zu kartieren. Für eine Treuhandkanzlei in Zürich oder ein Handelsunternehmen in Basel ist das oft der erste Schritt zur KI-Automatisierung.
 
 ### Stärken für die Schweiz
 
@@ -55,7 +55,7 @@ Eine Treuhandkanzlei in Zürich, die ihre Lieferantenrechnungsscans (OCR) mit Be
 
 ## 3. n8n: Datensouveränität für anspruchsvolle KMU
 
-Wenn Make «Swiss-friendly» ist, dann ist**n8n «Swiss-sovereign»**. Diese deutsche Open-Source-Plattform kann**bei Infomaniak oder Exoscale self-gehostet**werden, was bedeutet, dass Ihre Daten das Schweizer Territorium nie verlassen. Für eine Arztpraxis, eine Anwaltskanzlei oder eine Privatbank ist dies die Referenzlösung.
+Wenn Make «Swiss-friendly» ist, dann ist **n8n «Swiss-sovereign»**. Diese deutsche Open-Source-Plattform kann **bei Infomaniak oder Exoscale self-gehostet** werden, was bedeutet, dass Ihre Daten das Schweizer Territorium nie verlassen. Für eine Arztpraxis, eine Anwaltskanzlei oder eine Privatbank ist dies die Referenzlösung.
 
 ### Warum n8n Schweizer KMU 2026 überzeugt
 
@@ -75,22 +75,22 @@ Wenn Make «Swiss-friendly» ist, dann ist**n8n «Swiss-sovereign»**. Diese deu
 
 Eine Zürcher Arztpraxis, die Patiententermine verwaltet, Dossiers mit einer Praxisverwaltungssoftware synchronisiert und SMS-Erinnerungen versendet. Die Sensibilität der Patientendaten macht ausländisches Cloud-Hosting unmöglich — n8n self-hosted bei Infomaniak löst dieses Problem.
 
-Für weitere Details:[n8n self-hosted für Schweizer KMU](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+Für weitere Details: [n8n self-hosted für Schweizer KMU](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ## 4. Zapier: König der Konnektoren, aber Achtung vor dem Cloud Act
 
-**Zapier**ist der Pionier der No-Code-Automatisierung. Mit**mehr als 6000 Integrationen**schlägt es Make und n8n bei der Abdeckung deutlich. Wenn Sie Nischen-US-Tools verwenden (Notion, Airtable, Linear, ClickUp), ist Zapier oft die schnellste Lösung.
+**Zapier** ist der Pionier der No-Code-Automatisierung. Mit **mehr als 6000 Integrationen** schlägt es Make und n8n bei der Abdeckung deutlich. Wenn Sie Nischen-US-Tools verwenden (Notion, Airtable, Linear, ClickUp), ist Zapier oft die schnellste Lösung.
 
 ### Das grundlegende Problem für die Schweiz
 
-Zapier ist ein US-amerikanisches Unternehmen, das hauptsächlich in den USA gehostet wird. Gemäss dem**US Cloud Act (2018)**können US-Bundesbehörden Zapier zwingen, Daten herauszugeben, auch wenn diese Schweizer Bürgerinnen und Bürger betreffen. Dieses Risiko ist nicht theoretisch — es blockiert die Verwendung von Zapier für die Verarbeitung sensibler Personendaten.
+Zapier ist ein US-amerikanisches Unternehmen, das hauptsächlich in den USA gehostet wird. Gemäss dem **US Cloud Act (2018)** können US-Bundesbehörden Zapier zwingen, Daten herauszugeben, auch wenn diese Schweizer Bürgerinnen und Bürger betreffen. Dieses Risiko ist nicht theoretisch — es blockiert die Verwendung von Zapier für die Verarbeitung sensibler Personendaten.
 
 ## 5. Entscheidungsmatrix für Schweizer KMU
 
 | KMU-Profil | Empfehlung | Warum |
 | --- | --- | --- |
 | KMU 1–10 MA, allgemeine Dienstleistungen | Make | Einfachheit, linearer Preis, EU-Konformität ausreichend |
-| KMU 10–50, Treuhand oder Buchhaltung | Make(dann Migration n8n) | Bexio nativ, schneller ROI |
+| KMU 10–50, Treuhand oder Buchhaltung | Make (dann Migration n8n) | Bexio nativ, schneller ROI |
 | Medizinisch, juristisch, Bankwesen | n8n self-hosted | Maximale Souveränität |
 | Tech-Startup B2B Export USA | Zapier | Konnektoren-Abdeckung |
 | ETI 50–250 mit IT-Team | n8n Cloud Infomaniak | Skalierbarkeit, Kontrolle |
@@ -99,21 +99,21 @@ Zapier ist ein US-amerikanisches Unternehmen, das hauptsächlich in den USA geho
 
 Für ein KMU mit 25 Mitarbeitenden und 50'000 Vorgängen/Monat:
 
-- **Make Pro**: ca. individueller Projektumfang/Monat × 24 =**individueller Projektumfang**
+- **Make Pro**: ca. individueller Projektumfang/Monat × 24 = **individueller Projektumfang**
 
-- **n8n self-hosted**: individueller Projektumfang/Monat Hosting × 24 + individueller Projektumfang Setup =**individueller Projektumfang**
+- **n8n self-hosted**: individueller Projektumfang/Monat Hosting × 24 + individueller Projektumfang Setup = **individueller Projektumfang**
 
-- **Zapier Team**: ca. individueller Projektumfang/Monat × 24 =**individueller Projektumfang**
+- **Zapier Team**: ca. individueller Projektumfang/Monat × 24 = **individueller Projektumfang**
 
-Im zweiten Jahr ist**n8n das günstigste**. Make dominiert im ersten Jahr dank fehlender Einrichtungskosten.
+Im zweiten Jahr ist **n8n das günstigste**. Make dominiert im ersten Jahr dank fehlender Einrichtungskosten.
 
 ## 7. Fazit: Die Empfehlung von IAPME Suisse
 
-Für die Mehrheit der Schweizer KMU, die 2026 beginnen, ist**Make der beste Einstiegspunkt**. Die Lernkurve ist flach, die EU-Konformität reicht für 80 % der Anwendungsfälle aus, und der ROI ist in 30 bis 60 Tagen messbar.
+Für die Mehrheit der Schweizer KMU, die 2026 beginnen, ist **Make der beste Einstiegspunkt**. Die Lernkurve ist flach, die EU-Konformität reicht für 80 % der Anwendungsfälle aus, und der ROI ist in 30 bis 60 Tagen messbar.
 
-Für KMU, die sensible Daten verarbeiten oder ihre Technologie langfristig vollständig kontrollieren möchten, ist**n8n self-hosted die strategische Investition 2026**.
+Für KMU, die sensible Daten verarbeiten oder ihre Technologie langfristig vollständig kontrollieren möchten, ist **n8n self-hosted die strategische Investition 2026**.
 
-**Zapier**bleibt ein ausgezeichnetes Tool für spezifische Fälle (US-Export, Nischen-Konnektoren), sollte aber niemals sensible Schweizer Personendaten verarbeiten, solange die Cloud-Act-Frage nicht durch ein CH-USA-Regierungsabkommen geklärt ist.
+**Zapier** bleibt ein ausgezeichnetes Tool für spezifische Fälle (US-Export, Nischen-Konnektoren), sollte aber niemals sensible Schweizer Personendaten verarbeiten, solange die Cloud-Act-Frage nicht durch ein CH-USA-Regierungsabkommen geklärt ist.
 
 ## Weiterführende Links
 
@@ -139,7 +139,7 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 

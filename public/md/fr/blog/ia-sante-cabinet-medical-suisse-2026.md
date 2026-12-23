@@ -8,27 +8,27 @@ Source: https://iapmesuisse.ch/fr/blog/ia-sante-cabinet-medical-suisse-2026
 
 ## IA pour les cabinets médicaux suisses: guide pratique 2026
 
-Un cabinet médical suisse gère en moyenne**80 à 120 appels téléphoniques par semaine**pour des prises de rendez-vous, des demandes d'ordonnances ou des questions administratives. En parallèle, les contraintes réglementaires (LPMéd, nLPD, assurances) alourdissent la charge administrative. L'intelligence artificielle apporte une réponse concrète à ces défis sans compromettre la qualité des soins.
+Un cabinet médical suisse gère en moyenne **80 à 120 appels téléphoniques par semaine** pour des prises de rendez-vous, des demandes d'ordonnances ou des questions administratives. En parallèle, les contraintes réglementaires (LPMéd, nLPD, assurances) alourdissent la charge administrative. L'intelligence artificielle apporte une réponse concrète à ces défis sans compromettre la qualité des soins.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Trois applications prioritaires dans un cabinet suisse
 
 ### Prise de rendez-vous IA 24/7
 
-Un agent vocal IA en français, allemand et italien gère les appels entrants: qualification de la demande (urgence, consultation, renouvellement), proposition d'un créneau, confirmation par SMS, mise à jour du planning du médecin. Taux d'appels résolus sans intervention humaine:**55 à 70 %**. Disponibilité**24/7**y compris week-ends et jours fériés.
+Un agent vocal IA en français, allemand et italien gère les appels entrants: qualification de la demande (urgence, consultation, renouvellement), proposition d'un créneau, confirmation par SMS, mise à jour du planning du médecin. Taux d'appels résolus sans intervention humaine: **55 à 70 %**. Disponibilité **24/7** y compris week-ends et jours fériés.
 
-Pour un cabinet de 2 médecins, cela libère**8 à 12 heures par semaine**pour l'assistante médicale, qui peut se concentrer sur l'accueil physique et les tâches complexes.
+Pour un cabinet de 2 médecins, cela libère **8 à 12 heures par semaine** pour l'assistante médicale, qui peut se concentrer sur l'accueil physique et les tâches complexes.
 
-Voir[Assistant vocal IA pour PME: guide complet](https://iapmesuisse.ch/fr/blog/assistant-vocal-ia-pme-guide-complet).
+Voir [Assistant vocal IA pour PME: guide complet](https://iapmesuisse.ch/fr/blog/assistant-vocal-ia-pme-guide-complet).
 
 ### Rappels et réduction des no-shows
 
-L'IA envoie automatiquement un rappel par SMS et/ou WhatsApp 48h et 24h avant chaque rendez-vous, en incluant les instructions de préparation spécifiques (jeûne, arrêt de certains médicaments). Le taux de no-show dans les cabinets utilisant ces rappels IA tombe de**12 % à moins de 3 %**.
+L'IA envoie automatiquement un rappel par SMS et/ou WhatsApp 48h et 24h avant chaque rendez-vous, en incluant les instructions de préparation spécifiques (jeûne, arrêt de certains médicaments). Le taux de no-show dans les cabinets utilisant ces rappels IA tombe de **12 % à moins de 3 %**.
 
 ### Gestion des prescriptions et renouvellements
 
-L'agent IA reçoit les demandes de renouvellement d'ordonnance, vérifie les critères (délai depuis dernière consultation, type de médicament, absence de contre-indication notée au dossier), génère un projet d'ordonnance pour validation rapide du médecin et notifie le patient. Gain:**-60 % du temps médical consacré aux renouvellements simples**.
+L'agent IA reçoit les demandes de renouvellement d'ordonnance, vérifie les critères (délai depuis dernière consultation, type de médicament, absence de contre-indication notée au dossier), génère un projet d'ordonnance pour validation rapide du médecin et notifie le patient. Gain: **-60 % du temps médical consacré aux renouvellements simples**.
 
 ## 2. Conformité nLPD et LPMéd
 
@@ -36,7 +36,7 @@ Le cabinet médical est soumis à deux couches réglementaires majeures.
 
 ### nLPD (données personnelles)
 
-Les données médicales sont des**données sensibles**au sens de l'art. 5 nLPD. Obligations spécifiques:
+Les données médicales sont des **données sensibles** au sens de l'art. 5 nLPD. Obligations spécifiques:
 
 - Hébergement en Suisse obligatoire (Infomaniak, HIN).
 
@@ -48,11 +48,11 @@ Les données médicales sont des**données sensibles**au sens de l'art. 5 nLPD. 
 
 ### LPMéd (loi sur les professions médicales)
 
-La responsabilité médicale reste intégralement chez le médecin. L'IA ne peut qu'**assister**: préparer, proposer, notifier. Toute décision médicale reste humaine.
+La responsabilité médicale reste intégralement chez le médecin. L'IA ne peut qu'**assister** : préparer, proposer, notifier. Toute décision médicale reste humaine.
 
 ### Hébergement recommandé
 
-**HIN (Health Info Net AG)**propose des solutions d'hébergement spécifiques au secteur médical suisse, certifiées selon les exigences Swissmedic et ODAS. C'est la référence pour tout cabinet souhaitant une conformité maximale.
+**HIN (Health Info Net AG)** propose des solutions d'hébergement spécifiques au secteur médical suisse, certifiées selon les exigences Swissmedic et ODAS. C'est la référence pour tout cabinet souhaitant une conformité maximale.
 
 ## 3. Outils IA recommandés pour les cabinets suisses
 
@@ -66,13 +66,13 @@ La responsabilité médicale reste intégralement chez le médecin. L'IA ne peut
 
 ## 4. ROI pour un cabinet de 2 médecins
 
-- Réception téléphonique IA: -8h/semaine assistante × cadrage personnalisé/h × 50 semaines =**cadrage personnalisé**.
+- Réception téléphonique IA: -8h/semaine assistante × 50 semaines = **400 heures par an**.
 
-- Réduction no-shows (-9 %) × 20 consultations/semaine × cadrage personnalisé/consultation × 50 semaines =**+cadrage personnalisé**.
+- Réduction no-shows (-9 %) × 20 consultations/semaine × 50 semaines = **environ 90 consultations récupérées par an**.
 
-- Renouvellements automatisés: -2h/semaine médecin × cadrage personnalisé/h × 50 semaines =**+cadrage personnalisé de temps médical libéré**.
+- Renouvellements automatisés: -2h/semaine médecin × 50 semaines = **100 heures de temps médical libéré par an**.
 
-- **ROI total: +cadrage personnalisé**.
+- **Bilan: environ 500 heures et 90 consultations par an**.
 
 ## Pour aller plus loin
 
@@ -98,11 +98,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -168,7 +168,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

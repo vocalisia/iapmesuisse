@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/de/blog/automatisation-emails-ia-pme-suisse-guide
 
 ## E-Mail-Automatisierung mit KI für Schweizer KMU: vollständiger Leitfaden 2026
 
-E-Mail bleibt 2026 der**wichtigste digitale Kommunikationskanal**im Schweizer Geschäftsleben. Ein KMU mit 25 Mitarbeitenden empfängt täglich durchschnittlich**180 bis 350 eingehende E-Mails**, von denen 30 bis 50 % eine Antwort erfordern. Genau hier kann künstliche Intelligenz die schnellsten und sichtbarsten Produktivitätsgewinne erzielen.
+E-Mail bleibt 2026 der **wichtigste digitale Kommunikationskanal** im Schweizer Geschäftsleben. Ein KMU mit 25 Mitarbeitenden empfängt täglich durchschnittlich **180 bis 350 eingehende E-Mails**, von denen 30 bis 50 % eine Antwort erfordern. Genau hier kann künstliche Intelligenz die schnellsten und sichtbarsten Produktivitätsgewinne erzielen.
 
-> Für den allgemeinen Kontext:[Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext: [Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Die 4 Automatisierungsstufen für E-Mails
 
@@ -30,23 +30,23 @@ Die KI antwortet selbständig auf einfache, klar definierte Fälle (Terminbestä
 
 Die KI übernimmt einen vollständigen Austausch mit mehreren E-Mails ohne menschliches Eingreifen. Vorbehalten für KI-erfahrene KMU.
 
-Für Einsteiger:**Stufe 1 oder 2**ist fast immer der richtige Einstieg.
+Für Einsteiger: **Stufe 1 oder 2** ist fast immer der richtige Einstieg.
 
 ## 2. Empfohlene Architektur für ein Schweizer KMU
 
-- **Professionelle Messaging**(Microsoft 365 oder Google Workspace).
+- **Professionelle Messaging** (Microsoft 365 oder Google Workspace).
 
-- **Konnektor**(Microsoft Graph API oder Gmail API via n8n, Make).
+- **Konnektor** (Microsoft Graph API oder Gmail API via n8n, Make).
 
-- **Orchestrator**(n8n self-hosted bei Infomaniak oder Make EU).
+- **Orchestrator** (n8n self-hosted bei Infomaniak oder Make EU).
 
-- **LLM**(Mistral, Claude, GPT-4 je nach Datensensibilität).
+- **LLM** (Mistral, Claude, GPT-4 je nach Datensensibilität).
 
-- **CRM oder Wissensdatenbank**(HubSpot, Bexio, interne Basis).
+- **CRM oder Wissensdatenbank** (HubSpot, Bexio, interne Basis).
 
 ## 3. Sieben bewährte Anwendungsfälle in der Westschweiz
 
-- **Spontanbewerbungen**(HR): -80 % administrativer HR-Zeit.
+- **Spontanbewerbungen** (HR): -80 % administrativer HR-Zeit.
 
 - **Angebotsanfragen**: +30 % konvertierte Leads, weil kein Lead mehr verloren geht.
 
@@ -58,7 +58,7 @@ Für Einsteiger:**Stufe 1 oder 2**ist fast immer der richtige Einstieg.
 
 - **Wettbewerbsbeobachtung**: 3 Stunden/Woche Marketing eingespart.
 
-- **Abwesenheitsverwaltung**(HR): weniger Hin-und-Her bei Urlaubsanträgen.
+- **Abwesenheitsverwaltung** (HR): weniger Hin-und-Her bei Urlaubsanträgen.
 
 ## 4. nDSG-Konformität für E-Mail-Automatisierung
 
@@ -84,7 +84,7 @@ Für Einsteiger:**Stufe 1 oder 2**ist fast immer der richtige Einstieg.
 
 - Gmail + n8n self-hosted + Mistral Le Chat.
 
-Siehe auch:[Kostenlose KI-Tools für Schweizer KMU: Top 15](https://iapmesuisse.ch/fr/blog/outils-ia-gratuits-pme-suisse-top-15-2026).
+Siehe auch: [Kostenlose KI-Tools für Schweizer KMU: Top 15](https://iapmesuisse.ch/fr/blog/outils-ia-gratuits-pme-suisse-top-15-2026).
 
 ## Weiterführende Links
 
@@ -96,11 +96,13 @@ Siehe auch:[Kostenlose KI-Tools für Schweizer KMU: Top 15](https://iapmesuisse.
 
 - [Autonome KI-Agenten für Schweizer KMU](https://iapmesuisse.ch/fr/blog/agents-ia-autonomes-pme-suisse-2026)
 
-- [Kostenloser KI-Audit](https://iapmesuisse.ch/fr/contact){/* cocon-links:start */}
+- [Kostenloser KI-Audit](https://iapmesuisse.ch/fr/contact)
+{/* cocon-links:start */}
 
 ## Pour aller plus loin
 
-- [KI-Tools für KMU der Schweiz Vergleich 2026](https://iapmesuisse.ch/de/blog/ai-tools-fuer-kmu-schweiz-vergleich-2026){/* cocon-links:end */}
+- [KI-Tools für KMU der Schweiz Vergleich 2026](https://iapmesuisse.ch/de/blog/ai-tools-fuer-kmu-schweiz-vergleich-2026)
+{/* cocon-links:end */}
 
 ## Methode und Verlässlichkeit
 
@@ -114,11 +116,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

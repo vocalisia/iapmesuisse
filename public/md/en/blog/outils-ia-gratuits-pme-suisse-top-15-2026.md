@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/en/blog/outils-ia-gratuits-pme-suisse-top-15-2026
 
 ## Free AI tools for Swiss SMEs: top 15 (2026)
 
-Getting started with AI in an SME should never begin with a large investment. In 2026,**more than 15 free or mixed access tools**allow a Swiss SME — whether in the Romandy, Valais, German-speaking or Ticino region — to rapidly prototype AI automations, evaluate their ROI and build competence with no financial commitment.
+Getting started with AI in an SME should never begin with a large investment. In 2026, **more than 15 free or mixed access tools** allow a Swiss SME — whether in the Romandy, Valais, German-speaking or Ticino region — to rapidly prototype AI automations, evaluate their ROI and build competence with no financial commitment.
 
-> For the general context:[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For the general context: [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Conversational AI models
 
@@ -30,7 +30,7 @@ Getting started with AI in an SME should never begin with a large investment. In
 
 - **Use cases**: serious European alternative, natively multilingual in FR/DE/IT.
 
-- **Swiss FADP compliance**: EU data centre (France, Germany).**Recommended for sovereignty-aware Swiss SMEs.**
+- **Swiss FADP compliance**: EU data centre (France, Germany). **Recommended for sovereignty-aware Swiss SMEs.**
 
 ### Microsoft Copilot Free
 
@@ -62,7 +62,7 @@ Getting started with AI in an SME should never begin with a large investment. In
 
 - **Swiss FADP compliance**: maximum when hosted at Infomaniak or Exoscale.
 
-- **Recommended**for any SME with a long-term investment perspective. Full guide:[n8n self-hosted for Swiss SMEs](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+- **Recommended** for any SME with a long-term investment perspective. Full guide: [n8n self-hosted for Swiss SMEs](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ### Make (formerly Integromat)
 
@@ -106,13 +106,13 @@ Getting started with AI in an SME should never begin with a large investment. In
 
 4 questions to guide your choice:
 
-- **Are the data processed sensitive?**Yes → avoid US tools, prefer Mistral or n8n self-hosted.
+- **Are the data processed sensitive?** Yes → avoid US tools, prefer Mistral or n8n self-hosted.
 
-- **How many internal users?**More than 5 → budget for a paid plan.
+- **How many internal users?** More than 5 → budget for a paid plan.
 
-- **Temporary (test) or permanent?**Permanent → prefer tools with transparent licences.
+- **Temporary (test) or permanent?** Permanent → prefer tools with transparent licences.
 
-- **What integrations does your stack need?**Bexio, Microsoft 365 → check Make or n8n connector availability.
+- **What integrations does your stack need?** Bexio, Microsoft 365 → check Make or n8n connector availability.
 
 ## 7. Top 3 free combos for Swiss SMEs
 
@@ -120,19 +120,19 @@ Getting started with AI in an SME should never begin with a large investment. In
 
 - Mistral Le Chat + Make Free + Microsoft Designer.
 
-- **Cost: custom project scope**Lets you test AI on 80% of common SME use cases.
+- **Cost: free.** Lets you test AI on 80% of common SME use cases.
 
 ### Combo "maximum sovereignty"
 
 - n8n self-hosted (Infomaniak) + Mistral via API + Whisper local.
 
-- **Cost: ~custom project scope–50/month**for the server.
+- **Cost: server hosting only.**
 
 ### Combo "commercial productivity"
 
 - Claude Free + Make Free + HubSpot CRM Free.
 
-- **Cost: custom project scope**
+- **Cost: free.**
 
 ## Further reading
 
@@ -158,11 +158,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

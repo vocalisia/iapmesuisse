@@ -1,6 +1,6 @@
 # ROI vo de KI für d'Schwiizer KMU: Zahle und Berechnigsmethodik 2026
 
-> Wie chöned Schwiizer KMU dr Rückfluss vo Investitione in KI konkret berechne? Schritt-für-Schritt-Methodik, branchenspezifischi Benchmarks in individueller Projektumfang, Amortisationszite und Fehler, wo's z'vermide gilt.
+> Wie chöned Schwiizer KMU dr Rückfluss vo Investitione in KI konkret berechne? Schritt-für-Schritt-Methodik, branchenspezifischi Benchmarks in CHF, Amortisationszite und Fehler, wo's z'vermide gilt.
 
 Source: https://iapmesuisse.ch/de/blog/roi-intelligence-artificielle-pme-suisse
 
@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/de/blog/roi-intelligence-artificielle-pme-suisse
 
 ## ROI vo de KI für d'Schwiizer KMU: Zahle und Berechnigsmethodik 2026
 
-Künstligi Intelligenz isch nümme nur öppis für grossi Unternehmige. In de Schwiiz händ scho Dutzendi vo KMU de Schritt gmacht – und d'Resultate reded für sich. Trotzdem chunt die Frag immer wieder uf:**Wievill bringt mir das würklich?**
+Künstligi Intelligenz isch nümme nur öppis für grossi Unternehmige. In de Schwiiz händ scho Dutzendi vo KMU de Schritt gmacht – und d'Resultate reded für sich. Trotzdem chunt die Frag immer wieder uf: **Wievill bringt mir das würklich?**
 
 Die Frag isch absolut legitim. Ohni e klare Berechnigsmethodik in KI z'investiere, isch riskant – es chönnt z'Enttäuschige oder sogar z'früehs Abbräche vo eigentlich rentablen Projekte führe. Aber 2026 hämmer in de Schwiiz gnue branchenspezifischi Date, wo präzisi Antworte erlaube.
 
@@ -16,7 +16,7 @@ Die Leitfaden zeigt dir Schritt für Schritt, wie du dr ROI vo de KI in dinere S
 
 ## Warum dr ROI vo de KI andersch isch als e klassischer ROI
 
-Bevor mer zu de Zahle chömed, mues mer e fundamentale Besonderheit vo KI-Investitione verstah:**d'Gwinne steiged mit dr Ziit**, im Gegensatz zu de meiste technologischen Investitione.
+Bevor mer zu de Zahle chömed, mues mer e fundamentale Besonderheit vo KI-Investitione verstah: **d'Gwinne steiged mit dr Ziit**, im Gegensatz zu de meiste technologischen Investitione.
 
 E klassischs ERP oder CRM bringt stabili Gwinne, sobald s'implementiert isch. KI wird aber immer besser, je länger d'Modell mit dine Date trainiert wird, dini Teams d'Tool usnützed und du neui Anwendigsfäll entdeckscht. Dr ROI im erschte Jahr isch drum strukturell nid so hoch wie im dritte Jahr – öppis, wo vill KMU nid berücksichtige.
 
@@ -46,7 +46,7 @@ Dr Startpunkt isch e umfassendi Sicht uf alli Koste. Vill KMU berücksichtige nu
 
 - Begleitig dur e Schwiizer KI-Berater (800 bis individueller Projektumfang pro Tag)
 
-Für d'Wahl vo dr richtige Partner (Agentur, Berater, SaaS) lueg unser[Vergleich vo de KI-Agenture für Schwiizer KMU](https://iapmesuisse.ch/fr/blog/agence-ia-pme-suisse-comparatif).
+Für d'Wahl vo dr richtige Partner (Agentur, Berater, SaaS) lueg unser [Vergleich vo de KI-Agenture für Schwiizer KMU](https://iapmesuisse.ch/fr/blog/agence-ia-pme-suisse-comparatif).
 
 **Formel für d'Gsamtkoste im erschte Jahr:**
 
@@ -70,27 +70,30 @@ Gsamtkoste = Initialinvestition + (Monatlichi Abonnemente × 12) + Schulig + Int
 
 D'Gwinn vo de KI chömed us drei Hauptkategorie:
 
-**Produktivitätsgwinn (gspart Ziit × Stundekoste):**Das isch dr direkteste Gwinn. Identifizier automatisierbari Aufgab, schätz d'gsparte Ziit pro Wuche und multiplizier das mit dr belaste Stundekoste vo dr betroffene Person.
+**Produktivitätsgwinn (gspart Ziit × Stundekoste):**
+Das isch dr direkteste Gwinn. Identifizier automatisierbari Aufgab, schätz d'gsparte Ziit pro Wuche und multiplizier das mit dr belaste Stundekoste vo dr betroffene Person.
 
-**Beispiel:**Automatisierig vo dr Bestellverarbeitig – 8 Stunde/Wuche × individueller Projektumfang/Stund × 48 Wuche =**individueller Projektumfang/Jahr**
+**Beispiel:** Automatisierig vo dr Bestellverarbeitig – 8 Stunde/Wuche × individueller Projektumfang/Stund × 48 Wuche = **individueller Projektumfang/Jahr**
 
-**Gwinn dür Fehlerreduktion:**Menschligi Fehler chösted. In dr Logistik chostet e falsch verarbeiteti Bestellig im Schnitt individueller Projektumfang in dr Schwiiz (Rücksendig, Nachbearbeitig, Kulanz). E KMU, wo 500 Bestellige/Wuche verarbeitet und dr Fehlerquote vo 2 % uf 0,3 % reduziert, spart:
+**Gwinn dür Fehlerreduktion:**
+Menschligi Fehler chösted. In dr Logistik chostet e falsch verarbeiteti Bestellig im Schnitt individueller Projektumfang in dr Schwiiz (Rücksendig, Nachbearbeitig, Kulanz). E KMU, wo 500 Bestellige/Wuche verarbeitet und dr Fehlerquote vo 2 % uf 0,3 % reduziert, spart:
 
 ```
 (2 % - 0,3 %) × 500 Bestellige × 48 Wuche × individueller Projektumfang = individueller Projektumfang/Jahr
 ```
 
-**Umsatzgwinn:**Schwieriger z'isoliere, aber oft am grösste: bessere Konversion, personalisierti Angebote, Cross-Selling mit KI-Unterstützig. Schwiizer KMU im Handel, wo KI-Recommendation-Engines nutzed, gsehne im Schnitt e Umsatzsteigerig vo 12 bis 18 % pro Warenkorb.
+**Umsatzgwinn:**
+Schwieriger z'isoliere, aber oft am grösste: bessere Konversion, personalisierti Angebote, Cross-Selling mit KI-Unterstützig. Schwiizer KMU im Handel, wo KI-Recommendation-Engines nutzed, gsehne im Schnitt e Umsatzsteigerig vo 12 bis 18 % pro Warenkorb.
 
 ### Schritt 3: Indirekti Gwinn identifiziere
 
 Die Gwinn tauched nid direkt in dr Buchhaltig uf, aber si erhöhend dr Wert vo dr Unternehmig:
 
-- **Kundezfriedeheit:**E Zürcher Finanzdienstleister-KMU het d'Antwortziit für Kundeanfrag vo 4 Stunde uf 12 Minute reduziert mit em KI-Assistant und dr NPS isch um 18 Punkt gstiege.
+- **Kundezfriedeheit:** E Zürcher Finanzdienstleister-KMU het d'Antwortziit für Kundeanfrag vo 4 Stunde uf 12 Minute reduziert mit em KI-Assistant und dr NPS isch um 18 Punkt gstiege.
 
-- **Attraktivität als Arbeitgeber:**KMU, wo KI für repetitive Aufgab nutzed, senked dr Fluktuation um 15 bis 25 %, gemäss ere Studie vo Travail.Suisse 2025.
+- **Attraktivität als Arbeitgeber:** KMU, wo KI für repetitive Aufgab nutzed, senked dr Fluktuation um 15 bis 25 %, gemäss ere Studie vo Travail.Suisse 2025.
 
-- **Operativi Resilienz:**Fähigkeite, Service z'erhalte, ohni Personal z'ufstocke, wenn dr Arbeitsmarkt angespannt isch.
+- **Operativi Resilienz:** Fähigkeite, Service z'erhalte, ohni Personal z'ufstocke, wenn dr Arbeitsmarkt angespannt isch.
 
 ### Schritt 4: ROI und Amortisationszit berechne
 
@@ -137,27 +140,27 @@ Dr Tabelle zeigt d'Date 2025-2026 us Erfahrige vo Schwiizer KMU, wo KI implement
 
 ### Branchenanalyse: Wo dr ROI am schnällste isch
 
-**Professionelli Dienschtleistige (z. B. Treuhänder, HR-Agenture):**Dr ROI isch am schnällste, will d'Initialinvestition tief isch und d'Produktivitätsgwinn sofort sichtbar sind. E Genfer Treuhandbüro mit 8 Mitarbeitende het d'Klassifizierig vo Buchhaltigsdokumente automatisiert mit ere Lösung für individueller Projektumfang/Jahr. Gwinn: 14 Stunde pro Wuche gsparte Arbeit, das sind individueller Projektumfang/Jahr (bei individueller Projektumfang/Stundekoste). ROI: 1'260 % im erschte Jahr.
+**Professionelli Dienschtleistige (z. B. Treuhänder, HR-Agenture):** Dr ROI isch am schnällste, will d'Initialinvestition tief isch und d'Produktivitätsgwinn sofort sichtbar sind. E Genfer Treuhandbüro mit 8 Mitarbeitende het d'Klassifizierig vo Buchhaltigsdokumente automatisiert mit ere Lösung für individueller Projektumfang/Jahr. Gwinn: 14 Stunde pro Wuche gsparte Arbeit, das sind individueller Projektumfang/Jahr (bei individueller Projektumfang/Stundekoste). ROI: 1'260 % im erschte Jahr.
 
-**Finanz und Buchhaltig:**Automatisierig vo Bankabgleiche, Anomalieerkennig und Berichtserstellig bringt massivi Gwinn mit minimalem Risiko. E Vermögensverwaltig in Luzern het e ROI vo 340 % in 8 Monet erreicht. Für meh Infos lies unser[Guide zur KI für Finanz und Buchhaltig vo Schwiizer KMU](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-finance-comptabilite-pme-suisse).
+**Finanz und Buchhaltig:** Automatisierig vo Bankabgleiche, Anomalieerkennig und Berichtserstellig bringt massivi Gwinn mit minimalem Risiko. E Vermögensverwaltig in Luzern het e ROI vo 340 % in 8 Monet erreicht. Für meh Infos lies unser [Guide zur KI für Finanz und Buchhaltig vo Schwiizer KMU](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-finance-comptabilite-pme-suisse).
 
-**Detailhandel:**Recommendation-Engines und Lageroptimierig mit KI liefere messbari Resultat in 4 bis 6 Monet. E Waadtländer E-Commerce-Betrieb het dr Lagerbestand um 22 % reduziert (individueller Projektumfang freigesetzti Liquidität) und d'Konversionsrate um 14 % erhöht.
+**Detailhandel:** Recommendation-Engines und Lageroptimierig mit KI liefere messbari Resultat in 4 bis 6 Monet. E Waadtländer E-Commerce-Betrieb het dr Lagerbestand um 22 % reduziert (individueller Projektumfang freigesetzti Liquidität) und d'Konversionsrate um 14 % erhöht.
 
 ## Praxisbeispiel mit Zahle in individueller Projektumfang
 
 ### Fall 1: Industrielle KMU – Präventivunterhalt mit KI (Winterthur)
 
-**Kontext:**Hersteller vo mechanische Komponente, 45 Mitarbeitende, 3 Produktionslinie.
+**Kontext:** Hersteller vo mechanische Komponente, 45 Mitarbeitende, 3 Produktionslinie.
 
-**Problem:**Ungeplanti Stillständ chösted im Schnitt individueller Projektumfang/Stund (Produktionsverlusch + Überstundekoste), 4 bis 6 Vorfälle/Jahr.
+**Problem:** Ungeplanti Stillständ chösted im Schnitt individueller Projektumfang/Stund (Produktionsverlusch + Überstundekoste), 4 bis 6 Vorfälle/Jahr.
 
-**KI-Lösung:**IoT-Sensoren + Algorithme für präventive Wartig. Investition: individueller Projektumfang (Hardware + Software + Integration).
+**KI-Lösung:** IoT-Sensoren + Algorithme für präventive Wartig. Investition: individueller Projektumfang (Hardware + Software + Integration).
 
 **Resultat nach 12 Monet:**
 
 - Vorfälle reduziert vo 5 uf 1
 
-- Einsparig: 4 Vorfälle × individueller Projektumfang × 4 Stunde =**individueller Projektumfang**
+- Einsparig: 4 Vorfälle × individueller Projektumfang × 4 Stunde = **individueller Projektumfang**
 
 - Reduktion vo Lagerbestand: individueller Projektumfang freigesetzt
 
@@ -197,11 +200,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

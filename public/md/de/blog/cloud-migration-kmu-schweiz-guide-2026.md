@@ -12,7 +12,7 @@ Die Cloud-Migration wird oft als rein technisches Projekt dargestellt. Für Schw
 
 Dieser Leitfaden begleitet Sie von Anfang bis Ende: souveräne Cloud-Infrastruktur, DSG-Konformität, Marketing-Automatisierung nach der Migration und ein konkretes Fallbeispiel eines Westschweizer KMU.
 
-> Für breitere KI-Automatisierungsaspekte, siehe unseren[Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse)und unsere Tool-Vergleiche:[Selbst gehostetes n8n für Schweizer KMU](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd)und[Make vs. n8n vs. Zapier für Schweizer KMU](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
+> Für breitere KI-Automatisierungsaspekte, siehe unseren [Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse) und unsere Tool-Vergleiche: [Selbst gehostetes n8n für Schweizer KMU](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd) und [Make vs. n8n vs. Zapier für Schweizer KMU](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
 
 ## Warum 2026 in die Cloud migrieren?
 
@@ -144,7 +144,8 @@ Für KMU, die Marketing-Automatisierung ohne Datensendung an ausländische SaaS-
 
 ## Praxisbeispiel: Westschweizer KMU — von null Cloud zu 40 % automatisierten Leads
 
-**Ausgangslage (März 2025)**Ein Waadtländer HR-Beratungs-KMU, 18 Mitarbeitende, generierte 80 % seiner Leads durch Empfehlungen und Fachmessen. Kein CRM, Excel für die Kundenverfolgung, lokaler Windows 2016-Server am Ende seiner Lebensdauer.
+**Ausgangslage (März 2025)**
+Ein Waadtländer HR-Beratungs-KMU, 18 Mitarbeitende, generierte 80 % seiner Leads durch Empfehlungen und Fachmessen. Kein CRM, Excel für die Kundenverfolgung, lokaler Windows 2016-Server am Ende seiner Lebensdauer.
 
 **Die Migration (März bis Juni 2025)**
 
@@ -158,11 +159,11 @@ Für KMU, die Marketing-Automatisierung ohne Datensendung an ausländische SaaS-
 
 **Die Ergebnisse (Dezember 2025)**
 
-- **+40 % qualifizierte Leads**durch Digital (vs. 0 % 9 Monate zuvor)
+- **+40 % qualifizierte Leads** durch Digital (vs. 0 % 9 Monate zuvor)
 
-- **-65 % Erfassungszeit**im Vertrieb (HubSpot synchronisiert alles automatisch)
+- **-65 % Erfassungszeit** im Vertrieb (HubSpot synchronisiert alles automatisch)
 
-- **+28 % Konversionsrate**Leads → Kunden (personalisierte Nurturing-Sequenzen)
+- **+28 % Konversionsrate** Leads → Kunden (personalisierte Nurturing-Sequenzen)
 
 - **Migrations-ROI**: positiv ab dem 7. Monat nach dem Deployment
 
@@ -212,11 +213,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

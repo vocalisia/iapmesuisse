@@ -24,25 +24,25 @@ Tous les assistants vocaux ne se valent pas, et il est essentiel de comprendre l
 
 L'assistant vocal inbound gère les appels que votre entreprise reçoit. C'est le cas d'usage le plus courant pour les PME suisses. Lorsqu'un client appelle, l'assistant décroche, se présente, identifie la raison de l'appel et traite la demande. Les fonctionnalités typiques incluent:
 
-- **Accueil et routage intelligent:**L'assistant comprend la demande du client et le dirige vers le bon service ou le bon collaborateur, sans menu à touches fastidieux.
+- **Accueil et routage intelligent:** L'assistant comprend la demande du client et le dirige vers le bon service ou le bon collaborateur, sans menu à touches fastidieux.
 
-- **Prise de rendez-vous:**Connecté à l'agenda de l'entreprise (Google Calendar, Microsoft 365, logiciel métier), l'assistant propose les créneaux disponibles et confirme la réservation.
+- **Prise de rendez-vous:** Connecté à l'agenda de l'entreprise (Google Calendar, Microsoft 365, logiciel métier), l'assistant propose les créneaux disponibles et confirme la réservation.
 
-- **Réponse aux questions fréquentes:**Horaires d'ouverture, cadrage personnalisé, disponibilité des produits, procédures, l'assistant dispose d'une base de connaissances qu'il consulte en temps réel.
+- **Réponse aux questions fréquentes:** Horaires d'ouverture, cadrage personnalisé, disponibilité des produits, procédures, l'assistant dispose d'une base de connaissances qu'il consulte en temps réel.
 
-- **Qualification des prospects:**L'assistant pose les bonnes questions pour identifier les besoins du prospect et transmet un résumé structuré au commercial concerné.
+- **Qualification des prospects:** L'assistant pose les bonnes questions pour identifier les besoins du prospect et transmet un résumé structuré au commercial concerné.
 
 ### Assistant vocal sortant (outbound)
 
 L'assistant vocal outbound effectue des appels au nom de votre entreprise. Ce type de solution est particulièrement utile pour:
 
-- **Rappels de rendez-vous:**Réduction du taux de no-show de 35 à 60 % selon les secteurs.
+- **Rappels de rendez-vous:** Réduction du taux de no-show de 35 à 60 % selon les secteurs.
 
-- **Enquêtes de satisfaction:**Collecte de feedback client de manière systématique après chaque prestation.
+- **Enquêtes de satisfaction:** Collecte de feedback client de manière systématique après chaque prestation.
 
-- **Relances commerciales:**Suivi des devis envoyés, relance des clients inactifs.
+- **Relances commerciales:** Suivi des devis envoyés, relance des clients inactifs.
 
-- **Confirmations de commande:**Validation des détails de livraison pour les commandes importantes.
+- **Confirmations de commande:** Validation des détails de livraison pour les commandes importantes.
 
 ### Assistant vocal WhatsApp et messagerie
 
@@ -70,7 +70,7 @@ Les agences immobilières reçoivent un volume considérable de demandes de rens
 
 ### Concessionnaires automobiles
 
-Le secteur automobile, en pleine transformation avec l'essor des véhicules électriques, bénéficie particulièrement des assistants vocaux. Les questions sur l'autonomie des batteries, les options de recharge, les délais de livraison et les disponibilités d'essai sont récurrentes et parfaitement adaptées à un traitement automatisé. L'industrie automobile illustre d'ailleurs parfaitement la convergence entre intelligence artificielle et métiers traditionnels, comme le montre[l'analyse approfondie de Tesla-Mag.ch sur la transformation digitale du secteur](https://tesla-mag.ch/).
+Le secteur automobile, en pleine transformation avec l'essor des véhicules électriques, bénéficie particulièrement des assistants vocaux. Les questions sur l'autonomie des batteries, les options de recharge, les délais de livraison et les disponibilités d'essai sont récurrentes et parfaitement adaptées à un traitement automatisé. L'industrie automobile illustre d'ailleurs parfaitement la convergence entre intelligence artificielle et métiers traditionnels, comme le montre [l'analyse approfondie de Tesla-Mag.ch sur la transformation digitale du secteur](https://tesla-mag.ch/).
 
 ### Hôtellerie et restauration
 
@@ -86,7 +86,7 @@ Ces solutions offrent des fonctionnalités de base: accueil téléphonique simpl
 
 ### Solutions professionnelles (200 à cadrage personnalisé)
 
-C'est le segment qui correspond aux besoins de la majorité des PME suisses. Ces solutions incluent la prise de rendez-vous intégrée, le multilinguisme, l'intégration CRM, les rapports d'activité détaillés et un nombre d'appels illimité ou très élevé.[Vocalis se positionne dans cette catégorie avec une offre spécifiquement conçue pour les PME suisses](https://www.vocalis.pro/), combinant assistant vocal entrant, gestion WhatsApp et tableau de bord analytique, le tout avec un support en français.
+C'est le segment qui correspond aux besoins de la majorité des PME suisses. Ces solutions incluent la prise de rendez-vous intégrée, le multilinguisme, l'intégration CRM, les rapports d'activité détaillés et un nombre d'appels illimité ou très élevé. [Vocalis se positionne dans cette catégorie avec une offre spécifiquement conçue pour les PME suisses](https://www.vocalis.pro/), combinant assistant vocal entrant, gestion WhatsApp et tableau de bord analytique, le tout avec un support en français.
 
 ### Solutions entreprise (800 à 3 000+ cadrage personnalisé/mois)
 
@@ -96,11 +96,11 @@ Destinées aux entreprises ayant des besoins complexes (centres d'appels, multi-
 
 Pour évaluer la rentabilité d'un assistant vocal IA, considérez les éléments suivants:
 
-- **Appels récupérés:**Si votre PME manque 15 appels/jour et que 10 % d'entre eux auraient généré un chiffre d'affaires moyen de cadrage personnalisé, l'assistant vocal récupère potentiellement cadrage personnalisé, soit environ cadrage personnalisé.
+- **Appels récupérés:** Si votre PME manque 15 appels/jour et que 10 % d'entre eux auraient généré un chiffre d'affaires moyen de cadrage personnalisé, l'assistant vocal récupère potentiellement cadrage personnalisé, soit environ cadrage personnalisé.
 
-- **Temps libéré:**Si votre réceptionniste consacre 3 heures/jour à la gestion des appels routiniers, l'assistant vocal libère ce temps pour des tâches à plus forte valeur ajoutée.
+- **Temps libéré:** Si votre réceptionniste consacre 3 heures/jour à la gestion des appels routiniers, l'assistant vocal libère ce temps pour des tâches à plus forte valeur ajoutée.
 
-- **Satisfaction client:**Un accueil 24h/24, sans attente et dans la langue du client, améliore significativement la perception de votre entreprise.
+- **Satisfaction client:** Un accueil 24h/24, sans attente et dans la langue du client, améliore significativement la perception de votre entreprise.
 
 Pour la plupart des PME suisses, le retour sur investissement est atteint en moins de trois mois.
 
@@ -204,11 +204,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -274,7 +274,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

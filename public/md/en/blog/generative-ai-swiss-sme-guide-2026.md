@@ -12,11 +12,11 @@ Generative AI is the revolution touching every Swiss SME, regardless of size or 
 
 This guide is for executives and managers who want to move from curiosity to concrete action.
 
-> For the broader context, see our[guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse)and our[AI tools page](https://iapmesuisse.ch/fr/outils-ia).
+> For the broader context, see our [guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse) and our [AI tools page](https://iapmesuisse.ch/fr/outils-ia).
 
 ## Generative AI vs. Classic AI: The Fundamental Distinction
 
-**Classic AI**(predictive AI): models trained for a specific and closed task. Examples: a bank fraud detection system that classifies transactions, a sales forecasting algorithm, an e-commerce recommendation engine. These systems excel in their domain but cannot do anything else.
+**Classic AI** (predictive AI): models trained for a specific and closed task. Examples: a bank fraud detection system that classifies transactions, a sales forecasting algorithm, an e-commerce recommendation engine. These systems excel in their domain but cannot do anything else.
 
 **Generative AI**: models capable of creating new content — text, images, code, audio, video — in response to natural language instructions. Claude, GPT-4, Mistral, Gemini fall into this category. A single model can draft an email, analyse a contract, generate code, translate a document and explain a complex procedure.
 
@@ -46,7 +46,7 @@ For a Swiss SME, the practical distinction:
 
 **Strengths**: open-source model available, can be hosted in Switzerland on sovereign infrastructure, excellent value for money, very strong in French and German.
 
-**For Swiss SMEs**: Mistral is the strategic choice for SMEs with data sovereignty requirements. Via**Infomaniak**(Swiss cloud provider based in Geneva) or**Exoscale**(Swiss-Austrian cloud infrastructure), you can host Mistral on Swiss servers with native nFADP compliance guarantees.
+**For Swiss SMEs**: Mistral is the strategic choice for SMEs with data sovereignty requirements. Via **Infomaniak** (Swiss cloud provider based in Geneva) or **Exoscale** (Swiss-Austrian cloud infrastructure), you can host Mistral on Swiss servers with native nFADP compliance guarantees.
 
 ### Gemini (Google DeepMind)
 
@@ -58,7 +58,7 @@ For a Swiss SME, the practical distinction:
 
 ### Accounting and Finance
 
-**Supplier invoice processing**: a generative AI model (Claude or GPT-4 Vision) automatically extracts invoice data from PDFs — amount, VAT, VAT number, IBAN, due date — and integrates them into your accounting software (Abacus, Sage, bexio). Saving:**85% of manual entry time**.
+**Supplier invoice processing**: a generative AI model (Claude or GPT-4 Vision) automatically extracts invoice data from PDFs — amount, VAT, VAT number, IBAN, due date — and integrates them into your accounting software (Abacus, Sage, bexio). Saving: **85% of manual entry time**.
 
 **Narrative financial analysis**: AI automatically generates the commentary for the monthly report (revenue trends, margin analysis, key indicator alerts) from your ERP data. A 3-page report in 10 minutes instead of 3 hours.
 
@@ -68,13 +68,13 @@ For a Swiss SME, the practical distinction:
 
 **Multilingual content creation**: a brief in English → content in EN/FR/DE/IT in 20 minutes. For a Swiss SME that must cover all four linguistic regions, this is the most immediate transformation.
 
-**SEO blog article generation**: AI generates articles optimised for target keywords with meta tags, schema markup and internal link structure. Typical result:**+60% organic traffic in 6 months**for an SME publishing 2 AI articles/week.
+**SEO blog article generation**: AI generates articles optimised for target keywords with meta tags, schema markup and internal link structure. Typical result: **+60% organic traffic in 6 months** for an SME publishing 2 AI articles/week.
 
 **Customer review responses**: AI generates personalised responses to Google My Business or Trustpilot reviews in the language of the comment.
 
 ### Human Resources
 
-**CV screening and scoring**: AI analyses applications against your criteria (skills, experience, cultural fit) and produces a commented ranking. Saving:**70% of pre-selection time**.
+**CV screening and scoring**: AI analyses applications against your criteria (skills, experience, cultural fit) and produces a commented ranking. Saving: **70% of pre-selection time**.
 
 **Job offer generation**: AI creates offers adapted to the Swiss labour market (FSO format, required multilingualism, mention of the applicable collective agreement).
 
@@ -82,7 +82,7 @@ For a Swiss SME, the practical distinction:
 
 ### Customer Service
 
-**First-line chatbot**: an AI chatbot (Claude or GPT-4 via Voiceflow, Botpress) answers 60-80% of frequent questions in EN/FR/DE/IT, 24/7. Reduction of support tickets by**50-70%**.
+**First-line chatbot**: an AI chatbot (Claude or GPT-4 via Voiceflow, Botpress) answers 60-80% of frequent questions in EN/FR/DE/IT, 24/7. Reduction of support tickets by **50-70%**.
 
 **Call synthesis**: AI transcribes and summarises customer calls (via Whisper + Claude), extracts commitments made and inserts them automatically into the CRM.
 
@@ -114,11 +114,11 @@ For a Swiss SME, the practical distinction:
 
 ### Swiss Sovereign Hosting Solutions
 
-**Infomaniak AI**(Geneva): offers Mistral models hosted in Switzerland, natively GDPR and nFADP-compliant, servers in Geneva and Winterthur. Recommended solution for SMEs with sensitive data.
+**Infomaniak AI** (Geneva): offers Mistral models hosted in Switzerland, natively GDPR and nFADP-compliant, servers in Geneva and Winterthur. Recommended solution for SMEs with sensitive data.
 
-**Exoscale**(Lausanne/Vienna): Swiss-Austrian cloud infrastructure, ISO 27001, hosting of open-source models (Mistral, LLaMA).
+**Exoscale** (Lausanne/Vienna): Swiss-Austrian cloud infrastructure, ISO 27001, hosting of open-source models (Mistral, LLaMA).
 
-**SWITCH**(Swiss university network): academic cloud infrastructure accessible to SMEs via partners, servers exclusively in Switzerland.
+**SWITCH** (Swiss university network): academic cloud infrastructure accessible to SMEs via partners, servers exclusively in Switzerland.
 
 ## Consumer vs. Business Generative AI
 
@@ -167,7 +167,8 @@ For a Swiss SME, the practical distinction:
 
 - [Chatbot for Swiss SMEs The Implementation Guide](https://iapmesuisse.ch/en/blog/chatbot-ia-service-client-pme-suisse)
 
-- [Consulting for Swiss SMEs The Complete Guide](https://iapmesuisse.ch/en/blog/ai-consulting-sme-switzerland-guide-2026){/* cocon-links:end */}
+- [Consulting for Swiss SMEs The Complete Guide](https://iapmesuisse.ch/en/blog/ai-consulting-sme-switzerland-guide-2026)
+{/* cocon-links:end */}
 
 ## Method and reliability
 
@@ -181,11 +182,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

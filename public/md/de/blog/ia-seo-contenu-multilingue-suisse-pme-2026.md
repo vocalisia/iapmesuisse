@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/de/blog/ia-seo-contenu-multilingue-suisse-pme-202
 
 ## KI und mehrsprachiges SEO für Schweizer KMU: Google in FR/DE/IT/EN dominieren
 
-Der Schweizer Markt ist weltweit einzigartig: vier Sprachregionen, zwei Hauptkulturen (romanisch und germanisch) und je nach Sprache grundlegend unterschiedliche Suchverhalten. Ein Waadtländer KMU, das nur auf Französisch ausgerichtet ist, verpasst**75 % seines potenziellen Schweizer Marktes**. KI macht mehrsprachiges SEO für KMU endlich zugänglich.
+Der Schweizer Markt ist weltweit einzigartig: vier Sprachregionen, zwei Hauptkulturen (romanisch und germanisch) und je nach Sprache grundlegend unterschiedliche Suchverhalten. Ein Waadtländer KMU, das nur auf Französisch ausgerichtet ist, verpasst **75 % seines potenziellen Schweizer Marktes**. KI macht mehrsprachiges SEO für KMU endlich zugänglich.
 
-> Für den allgemeinen Kontext, siehe den[Pileitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/de/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext, siehe den [Pileitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/de/automatisation-ia-pme-suisse).
 
 ## 1. Die Besonderheiten des mehrsprachigen SEO in der Schweiz
 
@@ -20,7 +20,7 @@ Ein Deutschschweizer sucht nach „KMU KI Automatisierung", während ein Romand 
 
 ### .ch vs. regionale ccTLDs
 
-Die Domain`.ch`deckt die gesamte Schweiz ab, aber Google passt die Ergebnisse nach Sprache an. Die Struktur`domain.ch/fr/`,`domain.ch/de/`,`domain.ch/it/`mit korrekt konfiguriertem hreflang ist die beste Architektur für Schweizer KMU.
+Die Domain `.ch` deckt die gesamte Schweiz ab, aber Google passt die Ergebnisse nach Sprache an. Die Struktur `domain.ch/fr/`, `domain.ch/de/`, `domain.ch/it/` mit korrekt konfiguriertem hreflang ist die beste Architektur für Schweizer KMU.
 
 ### Asymmetrischer Wettbewerb
 
@@ -40,9 +40,15 @@ KI-Suchmaschinen (ChatGPT, Perplexity, Claude, Gemini) zitieren in ihren Antwort
 
 ## 3. KI-Workflow für die Erstellung mehrsprachiger Inhalte
 
-**Schritt 1**— Keyword-Recherche pro Sprache (Semrush, Ahrefs oder GSC nach Region).**Schritt 2**— Strukturiertes Briefing auf Französisch (Thema, Blickwinkel, Länge, Ziel-KW, FAQ).**Schritt 3**— FR-Generierung mit Claude oder Mistral (Erstentwurf + semantische Optimierung).**Schritt 4**— Übersetzung DE/IT/EN mit LLM unter Wahrung der sprachlichen Natürlichkeit (keine maschinelle Übersetzung).**Schritt 5**— Schnelle menschliche Überprüfung pro Sprache (max. 20 Min.).**Schritt 6**— Veröffentlichung mit korrektem hreflang + JSON-LD-Schema (Article, FAQPage).**Schritt 7**— IndexNow-Ping Bing + GSC-Einreichung.
+**Schritt 1** — Keyword-Recherche pro Sprache (Semrush, Ahrefs oder GSC nach Region).
+**Schritt 2** — Strukturiertes Briefing auf Französisch (Thema, Blickwinkel, Länge, Ziel-KW, FAQ).
+**Schritt 3** — FR-Generierung mit Claude oder Mistral (Erstentwurf + semantische Optimierung).
+**Schritt 4** — Übersetzung DE/IT/EN mit LLM unter Wahrung der sprachlichen Natürlichkeit (keine maschinelle Übersetzung).
+**Schritt 5** — Schnelle menschliche Überprüfung pro Sprache (max. 20 Min.).
+**Schritt 6** — Veröffentlichung mit korrektem hreflang + JSON-LD-Schema (Article, FAQPage).
+**Schritt 7** — IndexNow-Ping Bing + GSC-Einreichung.
 
-Dieser Workflow produziert**4 sprachlich optimierte Artikel**für denselben Aufwand wie 1 manuell erstellter Artikel.
+Dieser Workflow produziert **4 sprachlich optimierte Artikel** für denselben Aufwand wie 1 manuell erstellter Artikel.
 
 ## 4. Hreflang: die kritische Konfiguration
 
@@ -74,7 +80,7 @@ Für ein B2B-Dienstleistungs-KMU, das auf alle 4 Sprachregionen abzielt:
 
 - **Wert eines organischen Leads in der CH**: individueller Projektumfang bis individueller Projektumfang je nach Branche.
 
-- Bei 50 zusätzlichen organischen Leads pro Monat:**individueller Projektumfang bis individueller Projektumfang/Jahr**.
+- Bei 50 zusätzlichen organischen Leads pro Monat: **individueller Projektumfang bis individueller Projektumfang/Jahr**.
 
 ## Weiterführende Ressourcen
 
@@ -100,11 +106,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

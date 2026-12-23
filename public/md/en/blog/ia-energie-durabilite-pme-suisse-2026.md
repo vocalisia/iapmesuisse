@@ -8,31 +8,31 @@ Source: https://iapmesuisse.ch/en/blog/ia-energie-durabilite-pme-suisse-2026
 
 ## AI for Energy and Sustainability in Swiss SMEs: 2026 Guide
 
-Switzerland has committed to achieving**carbon neutrality by 2050**(Climate Protection Act, 2023). For SMEs, this translates into ESG reporting obligations, incentives to reduce energy consumption, and growing pressure from large clients who require sustainability data from their suppliers.
+Switzerland has committed to achieving **carbon neutrality by 2050** (Climate Protection Act, 2023). For SMEs, this translates into ESG reporting obligations, incentives to reduce energy consumption, and growing pressure from large clients who require sustainability data from their suppliers.
 
 This pressure is no longer theoretical. Swiss federal procurement rules since 2024 require suppliers above certain thresholds to document their environmental footprint. Large Swiss corporations — ABB, Nestlé, Swiss Re, Novartis — have embedded supplier ESG requirements in their sourcing criteria. An SME without credible sustainability data is increasingly excluded from tender shortlists before the commercial evaluation even begins. AI makes ESG compliance achievable for organisations without a dedicated sustainability team.
 
-> For general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Four AI Applications for the Sustainability of Swiss SMEs
 
 ### Intelligent Energy Management (BEMS)
 
-AI-augmented Building Energy Management Systems analyse consumption in real time (heating, air conditioning, lighting, machinery), detect waste and automatically adjust parameters. Typical savings:**15 to 30% of the energy bill**with an ROI of 2 to 4 years.
+AI-augmented Building Energy Management Systems analyse consumption in real time (heating, air conditioning, lighting, machinery), detect waste and automatically adjust parameters. Typical savings: **15 to 30% of the energy bill** with an ROI of 2 to 4 years.
 
-For an industrial SME spending custom project scope on electricity, the potential saving is**custom project scope to custom project scope**.
+For an industrial SME spending custom project scope on electricity, the potential saving is **custom project scope to custom project scope**.
 
 Modern BEMS go beyond simple scheduling. Machine learning models trained on a building's specific usage patterns learn that the meeting rooms on the west side need pre-heating 40 minutes before Monday morning all-hands meetings but only 15 minutes before ad-hoc bookings. They detect that the compressor on production line 3 is drawing 8% more power than baseline — an early signal of bearing wear, not yet causing alarms but trending toward failure. Predictive maintenance triggered by energy anomaly detection avoids unplanned downtime that costs far more than the repair itself.
 
 ### Solar Panel and Storage Optimisation
 
-AI predicts solar production (weather data), anticipates consumption and optimises battery storage use: maximise self-consumption, sell at the most favourable tariff, reduce peak demand. Increase in self-consumption rate:**20 to 35%**.
+AI predicts solar production (weather data), anticipates consumption and optimises battery storage use: maximise self-consumption, sell at the most favourable tariff, reduce peak demand. Increase in self-consumption rate: **20 to 35%**.
 
 Switzerland's net metering framework and feed-in tariff structure reward self-consumption maximisation over grid export. AI optimisation ensures that energy-intensive processes — production runs, charging cycles, HVAC peaks — are scheduled to coincide with peak solar production rather than peak tariff periods. For a Valais manufacturing SME with 150kWp of rooftop solar, AI optimisation of consumption scheduling can increase the financial value of the installation by custom project scope–15,000 per year versus unmanaged self-consumption.
 
 ### Automated ESG Reporting
 
-AI collects sustainability data (energy consumption, GHG emissions, waste, water, employee commuting) from the various sources within the SME and automatically generates ESG reports in accordance with GRI, TCFD standards or the requirements of your clients. What used to take**3 weeks**is now done in**2 days**.
+AI collects sustainability data (energy consumption, GHG emissions, waste, water, employee commuting) from the various sources within the SME and automatically generates ESG reports in accordance with GRI, TCFD standards or the requirements of your clients. What used to take **3 weeks** is now done in **2 days**.
 
 The Swiss CSRD transposition and growing large-client requirements mean that ESG reporting is shifting from an optional exercise to a commercial necessity. AI aggregates data from utility bills (via OCR), fuel receipts, travel expense claims, waste contractor invoices and HR systems to build a comprehensive emissions inventory. The Scope 3 emissions calculation — the hardest part for SMEs — is automated using industry emission factors from the ecoinvent database, the Swiss reference for lifecycle assessment data.
 
@@ -66,7 +66,7 @@ Navigating the Swiss subsidy landscape requires tracking federal programmes, can
 
 - **EcoVadis**: ESG assessment platform required by large corporations.
 
-- **CSRD**: EU directive, applicable to Swiss companies exporting to the EU custom project scope.
+- **CSRD**: EU directive, applicable to Swiss companies exporting to the EU from 2025.
 
 ## 4. Swiss FADP Compliance for Energy Data
 
@@ -74,27 +74,27 @@ Consumption sensors may collect data on habits and presence in premises. If this
 
 ## 5. Three Swiss SME Sustainability Success Stories
 
-**Lausanne logistics SME (40 staff, mixed EV/diesel fleet):**Deployed AI fleet and charging management across 18 vehicles (12 EVs, 6 diesel). Route optimisation reduced annual mileage by 14%, saving custom project scope in fuel costs. Intelligent EV charging scheduling reduced electricity costs for charging by 31% by shifting 78% of charging to off-peak tariff hours. EcoVadis score rose custom project scope), unlocking preferred-supplier status with two new cantonal clients.
+**Lausanne logistics SME (40 staff, mixed EV/diesel fleet):** Deployed AI fleet and charging management across 18 vehicles (12 EVs, 6 diesel). Route optimisation reduced annual mileage by 14%, saving custom project scope in fuel costs. Intelligent EV charging scheduling reduced electricity costs for charging by 31% by shifting 78% of charging to off-peak tariff hours. EcoVadis score rose from 38 to 61 (Silver level), unlocking preferred-supplier status with two new cantonal clients.
 
-**Bern precision manufacturing SME (55 staff, own premises):**Installed AI BEMS across 2,400m² of production and office space. Annual electricity consumption fell custom project scope. The predictive maintenance component of the BEMS identified compressor degradation 6 weeks before estimated failure, allowing a planned replacement during a scheduled shutdown rather than an emergency repair estimated at custom project scope in lost production and overtime. CECB subsidy covered custom project scope of the installation cost.
+**Bern precision manufacturing SME (55 staff, own premises):** Installed AI BEMS across 2,400m² of production and office space. Annual electricity consumption fell custom project scope. The predictive maintenance component of the BEMS identified compressor degradation 6 weeks before estimated failure, allowing a planned replacement during a scheduled shutdown rather than an emergency repair estimated at custom project scope in lost production and overtime. CECB subsidy covered custom project scope of the installation cost.
 
-**Zurich professional services firm (28 staff, leased offices):**Implemented automated ESG reporting using AI data aggregation. Previous annual ESG report had taken 4.5 weeks of a part-time sustainability coordinator's time. Post-implementation: 3 days of review and sign-off on an AI-generated draft. The firm used the resulting GRI-compliant report to qualify for the ESG supplier assessment of a major Swiss bank client, winning a custom project scope annual contract that required verified sustainability credentials as a precondition of the RFP.
+**Zurich professional services firm (28 staff, leased offices):** Implemented automated ESG reporting using AI data aggregation. Previous annual ESG report had taken 4.5 weeks of a part-time sustainability coordinator's time. Post-implementation: 3 days of review and sign-off on an AI-generated draft. The firm used the resulting GRI-compliant report to qualify for the ESG supplier assessment of a major Swiss bank client, winning a custom project scope annual contract that required verified sustainability credentials as a precondition of the RFP.
 
 ## 6. ROI for a 40-Person SME with Its Own Premises
 
-- AI BEMS (-20% energy × custom project scope):**custom project scope**.
+- AI BEMS (-20% energy × custom project scope): **custom project scope**.
 
-- Automated ESG reporting:**-3 weeks/year**of work.
+- Automated ESG reporting: **-3 weeks/year** of work.
 
 - Access to large-client markets through ESG reporting: unquantifiable but real business potential.
 
-- CECB subsidies (30% of custom project scope installation):**custom project scope direct subsidy**.
+- CECB subsidies (30% of custom project scope installation): **custom project scope direct subsidy**.
 
 ## FAQ: AI for Energy and Sustainability in Swiss SMEs
 
 **Q: Is ESG reporting already mandatory for Swiss SMEs in 2026?**
 
-Full mandatory ESG reporting under the Swiss Ordinance on Climate Reporting (in force custom project scope) applies to large Swiss companies — those meeting two of three thresholds: over 500 employees, balance sheet above custom project scope, or revenue above custom project scope. Most SMEs are below these thresholds. However, the EU CSRD (Corporate Sustainability Reporting Directive) creates indirect obligations: Swiss SMEs that supply EU companies above the CSRD threshold will face contractual ESG data requests from those clients. Additionally, Swiss federal and cantonal procurement increasingly requires basic sustainability documentation for contracts above custom project scope Voluntary ESG reporting — even a simple GRI-aligned report — is rapidly becoming a commercial prerequisite rather than a regulatory obligation for SMEs.
+Full mandatory ESG reporting under the Swiss Ordinance on Climate Reporting (in force from 2024) applies to large Swiss companies — those meeting two of three thresholds: over 500 employees, balance sheet above custom project scope, or revenue above custom project scope. Most SMEs are below these thresholds. However, the EU CSRD (Corporate Sustainability Reporting Directive) creates indirect obligations: Swiss SMEs that supply EU companies above the CSRD threshold will face contractual ESG data requests from those clients. Additionally, Swiss federal and cantonal procurement increasingly requires basic sustainability documentation for contracts above custom project scope Voluntary ESG reporting — even a simple GRI-aligned report — is rapidly becoming a commercial prerequisite rather than a regulatory obligation for SMEs.
 
 **Q: Which AI tool is best for automated ESG data collection in a Swiss SME context?**
 
@@ -106,7 +106,7 @@ Scope 3 (supply chain and downstream emissions) is the hardest emissions categor
 
 [See also: AI for Construction and Real Estate in Switzerland](https://iapmesuisse.ch/en/blog/ia-construction-btp-suisse-guide-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further Reading
 
@@ -132,11 +132,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

@@ -8,15 +8,15 @@ Source: https://iapmesuisse.ch/it/blog/ia-gestion-documentaire-suisse-guide-2026
 
 ## IA e gestione documentale per PMI svizzere: zero carta nel 2026
 
-Una PMI svizzera di 30 persone genera in media**2 500 documenti al mese**: fatture, contratti, corrispondenza, schede tecniche, rapporti, moduli. Senza un sistema intelligente, trovare un documento specifico richiede in media**7-15 minuti**. Moltiplicato per 5 ricerche per persona al giorno: un'ora persa ogni giorno, ovvero 25 ore per dipendente al mese.
+Una PMI svizzera di 30 persone genera in media **2 500 documenti al mese**: fatture, contratti, corrispondenza, schede tecniche, rapporti, moduli. Senza un sistema intelligente, trovare un documento specifico richiede in media **7-15 minuti**. Moltiplicato per 5 ricerche per persona al giorno: un'ora persa ogni giorno, ovvero 25 ore per dipendente al mese.
 
-> Per il contesto generale, vedere la[guida pillar sull'automazione IA per PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale, vedere la [guida pillar sull'automazione IA per PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. La gestione documentale IA in quattro moduli
 
 ### OCR intelligente
 
-L'IA legge i documenti scansionati o fotografati (mobile), estrae le informazioni chiave in base al tipo di documento (fattura, contratto, rapporto), le struttura in dati utilizzabili e le indicizza automaticamente. Precisione su documenti svizzeri standard:**> 96 %**.
+L'IA legge i documenti scansionati o fotografati (mobile), estrae le informazioni chiave in base al tipo di documento (fattura, contratto, rapporto), le struttura in dati utilizzabili e le indicizza automaticamente. Precisione su documenti svizzeri standard: **> 96 %**.
 
 ### Classificazione automatica
 
@@ -34,13 +34,13 @@ L'IA orchestra il workflow di validazione: documento generato → invio per revi
 
 Il diritto svizzero riconosce tre livelli di firma elettronica (SCSE):
 
-- **SES**(Firma Elettronica Semplice): clic di conferma, e-mail di conferma. Sufficiente per la maggior parte dei documenti interni.
+- **SES** (Firma Elettronica Semplice): clic di conferma, e-mail di conferma. Sufficiente per la maggior parte dei documenti interni.
 
-- **FES**(Firma Elettronica Avanzata): identificazione rafforzata. Sufficiente per i contratti commerciali standard.
+- **FES** (Firma Elettronica Avanzata): identificazione rafforzata. Sufficiente per i contratti commerciali standard.
 
-- **QES**(Firma Elettronica Qualificata): identificata con certificazione SuisseID. Equivalente alla firma autografa, richiesta per atti notarili, testamenti, ecc.
+- **QES** (Firma Elettronica Qualificata): identificata con certificazione SuisseID. Equivalente alla firma autografa, richiesta per atti notarili, testamenti, ecc.
 
-Strumenti come**DocuSign**(datacenter EU),**PrivaSphere**(CH) o**SwissSign**(CH) coprono tutti e tre i livelli.
+Strumenti come **DocuSign** (datacenter EU), **PrivaSphere** (CH) o **SwissSign** (CH) coprono tutti e tre i livelli.
 
 ## 3. Sistemi di gestione documentale IA per PMI svizzere
 
@@ -62,15 +62,15 @@ Strumenti come**DocuSign**(datacenter EU),**PrivaSphere**(CH) o**SwissSign**(CH)
 
 - **Audit trail**: ogni accesso, modifica o cancellazione deve essere registrato.
 
-Vedere[IFPDT e nLPD di fronte all'IA](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+Vedere [IFPDT e nLPD di fronte all'IA](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 5. ROI per una PMI di 20 persone
 
-- Ricerca documentale: -30 min/persona/giorno × 20 × 250 giorni =**-2 500 h/anno**.
+- Ricerca documentale: -30 min/persona/giorno × 20 × 250 giorni = **-2 500 h/anno**.
 
-- A perimetro personalizzato/h medio:**perimetro personalizzatono**di tempo recuperato.
+- A perimetro personalizzato/h medio: **perimetro personalizzatono** di tempo recuperato.
 
-- Classificazione automatica: -1 h/persona/settimana × 20 × 50 =**-1 000 h/anno**aggiuntive.
+- Classificazione automatica: -1 h/persona/settimana × 20 × 50 = **-1 000 h/anno** aggiuntive.
 
 - **ROI eccezionale**, tra i più alti di tutti i progetti IA per PMI.
 
@@ -98,11 +98,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

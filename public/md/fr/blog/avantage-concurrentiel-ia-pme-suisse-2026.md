@@ -12,7 +12,7 @@ L'intelligence artificielle n'est plus une technologie d'avenir. C'est un avanta
 
 Selon les dernières données de l'Office fédéral de la statistique (OFS), 34 % des PME suisses de 10 à 249 collaborateurs utilisaient au moins un outil IA dans leurs opérations en 2025. Ce chiffre cache une réalité plus clivante: les 15 % de PME les plus avancées concentrent l'essentiel des gains de productivité, pendant que les 85 % restantes subissent des désavantages croissants.
 
-> Ce guide est destiné aux dirigeants et cadres. Pour les aspects techniques, voir notre[guide sur la stratégie IA pour PME suisses](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026)et notre[page consulting](https://iapmesuisse.ch/fr/consulting).
+> Ce guide est destiné aux dirigeants et cadres. Pour les aspects techniques, voir notre [guide sur la stratégie IA pour PME suisses](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026) et notre [page consulting](https://iapmesuisse.ch/fr/consulting).
 
 ## Pourquoi l'IA crée un avantage concurrentiel structurel
 
@@ -20,23 +20,26 @@ L'avantage de l'IA n'est pas linéaire — il est exponentiel. Une PME qui autom
 
 Trois mécanismes renforcent cet avantage structurel:
 
-**1. La courbe d'apprentissage des données**Plus une PME utilise l'IA, plus ses modèles s'améliorent avec ses propres données. Une PME genevoise de services financiers qui utilise un CRM IA depuis 18 mois dispose d'un modèle de prédiction des ventes infiniment plus précis qu'une concurrente qui démarre aujourd'hui.
+**1. La courbe d'apprentissage des données**
+Plus une PME utilise l'IA, plus ses modèles s'améliorent avec ses propres données. Une PME genevoise de services financiers qui utilise un CRM IA depuis 18 mois dispose d'un modèle de prédiction des ventes infiniment plus précis qu'une concurrente qui démarre aujourd'hui.
 
-**2. L'effet de réseau interne**L'IA adoptée par un département se diffuse naturellement aux autres. Le service marketing qui automatise sa création de contenu inspire le service RH à automatiser le tri des candidatures, qui inspire la comptabilité à automatiser le traitement des factures. Chaque adoption accélère la suivante.
+**2. L'effet de réseau interne**
+L'IA adoptée par un département se diffuse naturellement aux autres. Le service marketing qui automatise sa création de contenu inspire le service RH à automatiser le tri des candidatures, qui inspire la comptabilité à automatiser le traitement des factures. Chaque adoption accélère la suivante.
 
-**3. Le capital humain différencié**Les collaborateurs formés à l'IA deviennent des actifs stratégiques. Ils attirent d'autres talents similaires, repoussent les départs vers des concurrents moins avancés technologiquement, et créent une culture d'innovation difficile à répliquer.
+**3. Le capital humain différencié**
+Les collaborateurs formés à l'IA deviennent des actifs stratégiques. Ils attirent d'autres talents similaires, repoussent les départs vers des concurrents moins avancés technologiquement, et créent une culture d'innovation difficile à répliquer.
 
 ## Ce que disent les données suisses
 
 Les études disponibles sur le marché suisse convergent vers des résultats cohérents:
 
-- **+23 % de productivité**pour les PME ayant implémenté l'IA dans au moins 3 processus métier (source: étude Digitalswitzerland 2025)
+- **+23 % de productivité** pour les PME ayant implémenté l'IA dans au moins 3 processus métier (source: étude Digitalswitzerland 2025)
 
-- **-18 % de coûts opérationnels**pour les PME utilisant l'automatisation des processus (RPA + IA) sur les tâches administratives
+- **-18 % de coûts opérationnels** pour les PME utilisant l'automatisation des processus (RPA + IA) sur les tâches administratives
 
-- **+31 % de satisfaction client**dans les PME ayant déployé un chatbot IA de première ligne (études sectorielles retail et services B2B)
+- **+31 % de satisfaction client** dans les PME ayant déployé un chatbot IA de première ligne (études sectorielles retail et services B2B)
 
-- **Délai moyen avant résultats mesurables**: 4 à 6 mois après implémentation
+- **Délai moyen avant résultats mesurables** : 4 à 6 mois après implémentation
 
 Ces chiffres sont à mettre en perspective avec le contexte helvétique: les coûts salariaux suisses, parmi les plus élevés d'Europe, rendent le ROI de l'automatisation particulièrement élevé. Un collaborateur à cadrage personnalisé qui passe 30 % de son temps sur des tâches automatisables représente cadrage personnalisé de potentiel d'économies ou de redéploiement — par collaborateur, par an.
 
@@ -66,11 +69,11 @@ Avant de déployer quoi que ce soit, les dirigeants eux-mêmes doivent comprendr
 
 Formation recommandée pour les cadres suisses:
 
-- **Séminaires internes**(1 journée) avec un consultant IA pour démystifier les outils
+- **Séminaires internes** (1 journée) avec un consultant IA pour démystifier les outils
 
-- **Benchmark sectoriel**: analyser ce que vos 3 premiers concurrents font avec l'IA
+- **Benchmark sectoriel** : analyser ce que vos 3 premiers concurrents font avec l'IA
 
-- **Audit de maturité IA**: évaluer votre niveau de départ (voir notre[guide sur le digital audit PME suisse](https://iapmesuisse.ch/fr/blog/digital-audit-kmu-schweiz-guide-2026))
+- **Audit de maturité IA** : évaluer votre niveau de départ (voir notre [guide sur le digital audit PME suisse](https://iapmesuisse.ch/fr/blog/digital-audit-kmu-schweiz-guide-2026))
 
 ### Phase 2 — Mois 3 à 6: Pilote sur un processus à fort ROI
 
@@ -90,7 +93,7 @@ Critères de sélection du pilote:
 
 Sur la base des résultats du pilote, étendez à 2 ou 3 autres processus. Commencez à former vos collaborateurs non-techniques à l'utilisation des outils IA dans leur quotidien.
 
-**Point critique:**Ne cherchez pas la perfection technique avant de déployer. Un outil IA à 80 % d'efficacité déployé et utilisé vaut mieux qu'un outil à 100 % qui n'est jamais sorti du pilote.
+**Point critique:** Ne cherchez pas la perfection technique avant de déployer. Un outil IA à 80 % d'efficacité déployé et utilisé vaut mieux qu'un outil à 100 % qui n'est jamais sorti du pilote.
 
 ### Phase 4 — Mois 12 à 24: Avantage concurrentiel pérenne
 
@@ -102,27 +105,27 @@ L'erreur la plus courante des PME suisses: considérer l'IA comme un projet IT. 
 
 Les compétences clés à développer chez vos cadres intermédiaires:
 
-**Prompt engineering**: la capacité à formuler des instructions précises aux outils IA génère des résultats 3 à 5 fois meilleurs que l'utilisation basique. Un manager qui sait prompter Claude ou GPT-4 de manière experte est 40 % plus productif qu'un collègue qui utilise les mêmes outils sans formation.
+**Prompt engineering** : la capacité à formuler des instructions précises aux outils IA génère des résultats 3 à 5 fois meilleurs que l'utilisation basique. Un manager qui sait prompter Claude ou GPT-4 de manière experte est 40 % plus productif qu'un collègue qui utilise les mêmes outils sans formation.
 
-**Évaluation des outputs IA**: savoir quand faire confiance au résultat d'un outil IA et quand le vérifier ou le corriger. Compétence critique pour éviter les erreurs coûteuses.
+**Évaluation des outputs IA** : savoir quand faire confiance au résultat d'un outil IA et quand le vérifier ou le corriger. Compétence critique pour éviter les erreurs coûteuses.
 
-**Gestion de projet IA**: comment piloter un déploiement IA, définir les KPIs, mesurer le ROI, gérer le changement auprès des équipes.
+**Gestion de projet IA** : comment piloter un déploiement IA, définir les KPIs, mesurer le ROI, gérer le changement auprès des équipes.
 
-**Conformité nLPD appliquée**: quelles données peuvent être envoyées à des outils IA externes, lesquelles doivent rester en local ou sur des solutions souveraines suisses.
+**Conformité nLPD appliquée** : quelles données peuvent être envoyées à des outils IA externes, lesquelles doivent rester en local ou sur des solutions souveraines suisses.
 
-> Pour un programme de formation structuré, consultez notre[page formation IA pour PME](https://iapmesuisse.ch/fr/formation-ia-pme).
+> Pour un programme de formation structuré, consultez notre [page formation IA pour PME](https://iapmesuisse.ch/fr/formation-ia-pme).
 
 ## Les 5 erreurs à éviter pour les dirigeants suisses
 
-- **Attendre que la technologie soit parfaite**: elle ne le sera jamais. Les PME qui attendent perdent du temps compétitif non rattrapable.
+**Attendre que la technologie soit parfaite** : elle ne le sera jamais. Les PME qui attendent perdent du temps compétitif non rattrapable.
 
-- **Déléguer totalement à l'IT**: l'adoption IA est un projet stratégique, pas un projet informatique. Le dirigeant doit être sponsor actif.
+**Déléguer totalement à l'IT** : l'adoption IA est un projet stratégique, pas un projet informatique. Le dirigeant doit être sponsor actif.
 
-- **Copier les grands groupes**: les solutions enterprise (SAP AI, Salesforce Einstein) sont souvent surdimensionnées et sous-optimales pour les PME. Des outils ciblés et less chers donnent de meilleurs résultats.
+**Copier les grands groupes** : les solutions enterprise (SAP AI, Salesforce Einstein) sont souvent surdimensionnées et sous-optimales pour les PME. Des outils ciblés et less chers donnent de meilleurs résultats.
 
-- **Négliger la formation**: un outil IA non maîtrisé est inutile. Budgetez 20 à 30 % du coût d'implémentation pour la formation.
+**Négliger la formation** : un outil IA non maîtrisé est inutile. Budgetez 20 à 30 % du coût d'implémentation pour la formation.
 
-- **Ignorer la nLPD**: envoyer des données clients ou confidentielles à des outils IA sans analyse juridique préalable expose l'entreprise à des sanctions et à des risques de réputation majeurs.
+**Ignorer la nLPD** : envoyer des données clients ou confidentielles à des outils IA sans analyse juridique préalable expose l'entreprise à des sanctions et à des risques de réputation majeurs.
 
 ## Conclusion: le coût de l'inaction
 
@@ -160,11 +163,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -230,7 +233,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

@@ -10,6 +10,16 @@ Source: https://iapmesuisse.ch/en/blog
 
 News, tips and guides on AI for SMEs
 
+AI Consulting for Swiss SMEs: The Complete Guide to Choosing Your Partner in 2026
+
+9 December 2026|By Laurent Duplat
+
+### [AI Consulting for Swiss SMEs: The Complete Guide to Choosing Your Partner in 2026](https://iapmesuisse.ch/en/blog/ai-consulting-sme-switzerland-guide-2026)
+
+A practical pillar guide to AI consulting for Swiss SMEs: what a consultant delivers, how to pick a first use case, which legal checks come first, how to compare providers and how to accept the result.
+
+[Read more](https://iapmesuisse.ch/en/blog/ai-consulting-sme-switzerland-guide-2026)
+
 AI Competitive Advantage for Swiss SMEs
 
 27 May 2026|By Laurent Duplat
@@ -26,19 +36,9 @@ AI Consultant Lugano: Ticino SME Guide 2026
 
 ### [AI Consultant Lugano: Ticino SME Guide 2026](https://iapmesuisse.ch/en/blog/ai-consultant-lugano-ticino-guide-2026)
 
-AI consultants in Lugano: compare AI consultancy options for Ticino SMEs, multilingual workflows and Swiss data-protection requirements.
+AI consultants in Lugano: how Ticino SMEs choose an AI consultancy, which use cases come first, and what Swiss FADP, FINMA and EU AI Act rules mean in practice.
 
 [Read more](https://iapmesuisse.ch/en/blog/ai-consultant-lugano-ticino-guide-2026)
-
-AI Consulting for Swiss SMEs: The Complete Guide to Choosing Your Partner in 2026
-
-27 May 2026|By Laurent Duplat
-
-### [AI Consulting for Swiss SMEs: The Complete Guide to Choosing Your Partner in 2026](https://iapmesuisse.ch/en/blog/ai-consulting-sme-switzerland-guide-2026)
-
-How to choose the right AI consultant for your Swiss SME in 2026. Selection criteria, key cities (Zurich, Bern, Basel, Geneva, Lausanne), questions to ask, ROI expectations, nFADP compliance.
-
-[Read more](https://iapmesuisse.ch/en/blog/ai-consulting-sme-switzerland-guide-2026)
 
 AI Marketing Consulting for Swiss SMEs 2026: Complete Guide
 

@@ -10,11 +10,11 @@ Source: https://iapmesuisse.ch/it/blog/ia-analyse-donnees-pme-suisse-guide-2026
 
 I dati sono il carburante dell'IA. Ma per la maggior parte delle PMI svizzere, questi dati sono dispersi in tre o quattro strumenti (Bexio, CRM, fogli Excel, software di cassa) e sfruttati una volta al mese per un reporting manuale. L'IA cambia radicalmente questo paradigma nel 2026: consolida, analizza e fornisce in modo continuo insight azionabili, senza bisogno di un team dedicato ai dati.
 
-> Per il contesto generale, consulta la[guida pillar sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale, consulta la [guida pillar sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Da Excel alla BI IA: il salto quantistico per le PMI
 
-La Business Intelligence (BI) era riservata alle grandi aziende fino al 2022. Oggi,**Power BI**,**Metabase**,**Tableau**e soprattutto le interfacce IA conversazionali ("chat with your data") permettono a un dirigente di PMI di porre domande in linguaggio naturale e ottenere grafici istantanei.
+La Business Intelligence (BI) era riservata alle grandi aziende fino al 2022. Oggi, **Power BI**, **Metabase**, **Tableau** e soprattutto le interfacce IA conversazionali ("chat with your data") permettono a un dirigente di PMI di porre domande in linguaggio naturale e ottenere grafici istantanei.
 
 Esempi di domande:
 
@@ -44,30 +44,31 @@ L'IA segnala automaticamente qualsiasi registrazione insolita: importo insolitam
 
 ### Ottimizzazione dei prezzi
 
-Analisi dell'elasticità-prezzo per prodotto e per segmento. L'IA raccomanda i prezzi ottimali in base alla stagionalità, alla concorrenza e al valore percepito. Su un catalogo di 100 SKU, il guadagno di margine può raggiungere**3-8 punti percentuali**.
+Analisi dell'elasticità-prezzo per prodotto e per segmento. L'IA raccomanda i prezzi ottimali in base alla stagionalità, alla concorrenza e al valore percepito. Su un catalogo di 100 SKU, il guadagno di margine può raggiungere **3-8 punti percentuali**.
 
 ## 3. Stack BI IA per PMI svizzere (per budget)
 
 ### Budget minimo (
-- **Metabase**(self-hosted su Infomaniak) + connessione Bexio via API.
 
-- **Microsoft Copilot in Excel**(Microsoft 365 Business).
+- **Metabase** (self-hosted su Infomaniak) + connessione Bexio via API.
+
+- **Microsoft Copilot in Excel** (Microsoft 365 Business).
 
 ### Budget intermedio (perimetro personalizzato-500/mese)
 
-- **Power BI Pro**+ connettore Bexio/Sage.
+- **Power BI Pro** + connettore Bexio/Sage.
 
-- **Metabase Cloud**(EU) per un team perimetro personalizzato.
+- **Metabase Cloud** (EU) per un team da 5 a 20 utenti.
 
 ### Budget avanzato (> perimetro personalizzato)
 
-- **Tableau Cloud**(EU) + Salesforce CRM.
+- **Tableau Cloud** (EU) + Salesforce CRM.
 
-- **Azure Synapse**(tenant EU) per le PMI con grandi volumi di dati.
+- **Azure Synapse** (tenant EU) per le PMI con grandi volumi di dati.
 
 ## 4. Conformità nLPD per l'analisi dei dati
 
-- **Pseudonimizzazione**per le analisi statistiche.
+- **Pseudonimizzazione** per le analisi statistiche.
 
 - **Minimizzazione**: utilizzare solo i dati strettamente necessari.
 
@@ -103,7 +104,7 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 

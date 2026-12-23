@@ -1,6 +1,6 @@
 # Audit IA: évaluer la maturité numérique de votre PME
 
-> Comment évaluer la maturité IA de votre PME suisse? Méthodologie d'audit complète, grille d'évaluation, coûts en cadrage personnalisé et plan d'action concret pour progresser.
+> Comment évaluer la maturité IA de votre PME suisse? Méthodologie d'audit complète, grille d'évaluation, coûts en CHF et plan d'action concret pour progresser.
 
 Source: https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme
 
@@ -20,15 +20,15 @@ Selon les données de Digitalswitzerland, seules 28 % des PME suisses ont formal
 
 L'audit IA permet de:
 
-- **Objectiver**la situation réelle de l'entreprise, au-delà des perceptions
+- **Objectiver** la situation réelle de l'entreprise, au-delà des perceptions
 
-- **Prioriser**les investissements en fonction du retour sur investissement attendu
+- **Prioriser** les investissements en fonction du retour sur investissement attendu
 
-- **Identifier**les prérequis manquants (données, compétences, infrastructure)
+- **Identifier** les prérequis manquants (données, compétences, infrastructure)
 
-- **Anticiper**les risques juridiques, notamment liés à la[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
+- **Anticiper** les risques juridiques, notamment liés à la [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
 
-- **Mobiliser**la direction et les équipes autour d'une vision partagée
+- **Mobiliser** la direction et les équipes autour d'une vision partagée
 
 ### Les risques d'un déploiement sans audit
 
@@ -82,7 +82,7 @@ Le facteur humain est souvent le plus déterminant dans la réussite d'un projet
 
 - Existe-t-il des compétences internes en analyse de données?
 
-- La direction a-t-elle suivi une[formation IA](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants)?
+- La direction a-t-elle suivi une [formation IA](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants) ?
 
 ### 4. Processus et automatisation
 
@@ -120,7 +120,7 @@ Chaque dimension est évaluée sur une échelle de 1 à 5:
 | 4 | Optimisé | IA intégrée aux processus clés, mesure du ROI, compétences internes |
 | 5 | Innovant | IA au coeur de la stratégie, culture data-driven, innovation continue |
 
-**La majorité des PME suisses se situent entre les niveaux 1 et 2.**Atteindre le niveau 3 constitue un objectif réaliste à 12-18 mois pour la plupart des entreprises.
+**La majorité des PME suisses se situent entre les niveaux 1 et 2.** Atteindre le niveau 3 constitue un objectif réaliste à 12-18 mois pour la plupart des entreprises.
 
 ## Méthodologie d'audit en 4 phases
 
@@ -136,7 +136,7 @@ Le diagnostic initial permet de dresser un état des lieux rapide à travers:
 
 - Une analyse de l'écosystème technologique existant
 
-**Livrable**: rapport de diagnostic synthétique avec score de maturité global.
+**Livrable** : rapport de diagnostic synthétique avec score de maturité global.
 
 ### Phase 2: Analyse approfondie (3-5 jours)
 
@@ -150,7 +150,7 @@ Cette phase approfondit les constats du diagnostic:
 
 - Analyse comparative (benchmark) avec des PME du même secteur
 
-**Livrable**: rapport détaillé par dimension avec analyse SWOT.
+**Livrable** : rapport détaillé par dimension avec analyse SWOT.
 
 ### Phase 3: Identification des cas d'usage (2-3 jours)
 
@@ -164,7 +164,7 @@ Sur la base de l'analyse, cette phase identifie et priorise les cas d'usage IA:
 
 - Classement par matrice effort/impact
 
-**Livrable**: catalogue de cas d'usage priorisés avec estimations budgétaires en cadrage personnalisé.
+**Livrable** : catalogue de cas d'usage priorisés avec estimations budgétaires en cadrage personnalisé.
 
 ### Phase 4: Feuille de route (1-2 jours)
 
@@ -176,9 +176,9 @@ La dernière phase formalise le plan d'action:
 
 - Identification des investissements structurants (12-24 mois)
 
-- [Budgétisation détaillée](https://iapmesuisse.ch/fr/contact)par phase
+- [Budgétisation détaillée](https://iapmesuisse.ch/fr/contact) par phase
 
-**Livrable**: feuille de route IA sur 24 mois avec jalons, budgets et indicateurs de succès.
+**Livrable** : feuille de route IA sur 24 mois avec jalons, budgets et indicateurs de succès.
 
 ## Coûts d'un audit IA en Suisse
 
@@ -191,7 +191,7 @@ Les cadrage personnalisé varient selon la taille de l'entreprise et la profonde
 | Audit complet | 50-250 collaborateurs | 10-15 jours | 12'000 – 25'000 |
 | Audit sectoriel spécialisé | Toute taille | 7-10 jours | 8'000 – 18'000 |
 
-**À noter**: certaines[subventions cantonales et fédérales](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse)peuvent couvrir jusqu'à 50 % du coût d'un audit de maturité numérique. Renseignez-vous auprès de votre chambre de commerce cantonale.
+**À noter** : certaines [subventions cantonales et fédérales](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse) peuvent couvrir jusqu'à 50 % du coût d'un audit de maturité numérique. Renseignez-vous auprès de votre chambre de commerce cantonale.
 
 ## Les erreurs fréquentes à éviter
 
@@ -239,19 +239,19 @@ Pour obtenir un premier aperçu de votre maturité IA, répondez honnêtement à
 
 - Vos équipes sont-elles ouvertes à l'utilisation de nouveaux outils numériques?
 
-**Interprétation**: moins de 3 "oui" = niveau 1; 3-5 "oui" = niveau 2; 6-8 "oui" = niveau 3; 9-10 "oui" = niveau 4.
+**Interprétation** : moins de 3 "oui" = niveau 1; 3-5 "oui" = niveau 2; 6-8 "oui" = niveau 3; 9-10 "oui" = niveau 4.
 
 ## Les bénéfices concrets d'un audit IA
 
 Les PME ayant réalisé un audit IA structuré constatent en moyenne:
 
-- **30 % de réduction**du temps consacré aux tâches administratives dans les 12 mois
+- **30 % de réduction** du temps consacré aux tâches administratives dans les 12 mois
 
-- **25 % d'amélioration**du taux de conversion commerciale grâce à un CRM optimisé
+- **25 % d'amélioration** du taux de conversion commerciale grâce à un CRM optimisé
 
-- **40 % de diminution**des erreurs de saisie et de traitement
+- **40 % de diminution** des erreurs de saisie et de traitement
 
-- **ROI moyen de 3,2x**sur les projets IA lancés suite à l'audit
+- **ROI moyen de 3,2x** sur les projets IA lancés suite à l'audit
 
 Ces résultats, observés dans des PME romandes de 10 à 100 collaborateurs, démontrent que l'investissement dans un audit est rapidement amorti.
 
@@ -261,11 +261,13 @@ L'audit IA constitue la première étape indispensable de toute démarche d'int�
 
 Dans un marché suisse où la concurrence s'intensifie et où les attentes des clients évoluent rapidement, disposer d'un diagnostic clair de sa maturité numérique n'est plus un luxe, mais une nécessité stratégique.
 
-**Prêt à évaluer la maturité IA de votre PME?**[Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact)et recevez un diagnostic personnalisé avec des recommandations concrètes sous 48 heures.
+**Prêt à évaluer la maturité IA de votre PME?** [Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact) et recevez un diagnostic personnalisé avec des recommandations concrètes sous 48 heures.
+
+Une fois le diagnostic établi, transformez les constats en décisions: un usage prioritaire, un responsable et des critères de poursuite. Le guide pour [construire la stratégie IA de votre PME suisse](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026) explique comment passer de cet audit à un pilote vérifiable.
 
 ### Articles connexes
 
-- [Intelligence artificielle pour PME suisses: guide complet 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026)— Article pilier
+- [Intelligence artificielle pour PME suisses: guide complet 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026) — Article pilier
 
 - [Budget IA pour PME suisse: de 500 à cadrage personnalisé](https://iapmesuisse.ch/fr/contact)
 
@@ -287,11 +289,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -357,7 +359,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

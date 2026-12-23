@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/fr/blog/ia-fiduciaire-comptable-suisse-guide-2026
 
 L'automatisation d'une fiduciaire peut commencer par la préparation des pièces, le classement et la détection des informations manquantes. Le premier objectif est de remettre au comptable un dossier contrôlable. Une donnée extraite ou une proposition de compte ne doit pas être confondue avec une écriture validée. Pour choisir un premier processus, partez des documents réellement reçus, définissez les exceptions et mesurez le travail de vérification qui demeure.
 
-Ce guide propose une méthode de cadrage et de réception. Les tableaux et les calculs sont des outils de travail, pas des performances observées chez un client. Aucun taux de reconnaissance, gain de temps ou résultat fiscal n'est garanti. Pour situer ce chantier dans un projet plus large, consultez notre[guide de l'automatisation IA pour les PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+Ce guide propose une méthode de cadrage et de réception. Les tableaux et les calculs sont des outils de travail, pas des performances observées chez un client. Aucun taux de reconnaissance, gain de temps ou résultat fiscal n'est garanti. Pour situer ce chantier dans un projet plus large, consultez notre [guide de l'automatisation IA pour les PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## Choisir une tâche avant de choisir un logiciel
 
@@ -63,9 +63,9 @@ Pour chaque rôle, prévoyez un remplaçant et un canal de signalement. Une aler
 
 Le nom d'un logiciel dans une présentation commerciale ne prouve pas qu'un connecteur couvre votre besoin. Demandez la liste des opérations effectivement utilisées, les droits nécessaires, les objets lus et les objets modifiés. Une connexion qui lit des contacts ne démontre pas qu'elle sait préparer les pièces comptables attendues.
 
-La[documentation officielle de l'API bexio](https://docs.bexio.com/)décrit des échanges REST sur HTTPS, des données JSON et un mécanisme d'autorisation OAuth. Ces éléments permettent de cadrer une intégration; ils ne prouvent pas la disponibilité de chaque opération souhaitée. Faites identifier l'opération précise et ses autorisations dans la documentation actuelle avant de valider le périmètre.
+La [documentation officielle de l'API bexio](https://docs.bexio.com/) décrit des échanges REST sur HTTPS, des données JSON et un mécanisme d'autorisation OAuth. Ces éléments permettent de cadrer une intégration; ils ne prouvent pas la disponibilité de chaque opération souhaitée. Faites identifier l'opération précise et ses autorisations dans la documentation actuelle avant de valider le périmètre.
 
-Pour Abacus, Proffix ou un autre environnement, demandez la même preuve dans la documentation du fournisseur et dans votre configuration. Ce guide ne certifie aucun connecteur de ces produits. La version, les modules accessibles et les droits du cabinet doivent être vérifiés dans votre situation. Le[guide d'intégration bexio et IA](https://iapmesuisse.ch/fr/blog/integration-bexio-ia-pme-suisse-guide-2026)permet d'approfondir le cadrage d'un cas particulier.
+Pour Abacus, Proffix ou un autre environnement, demandez la même preuve dans la documentation du fournisseur et dans votre configuration. Ce guide ne certifie aucun connecteur de ces produits. La version, les modules accessibles et les droits du cabinet doivent être vérifiés dans votre situation. Le [guide d'intégration bexio et IA](https://iapmesuisse.ch/fr/blog/integration-bexio-ia-pme-suisse-guide-2026) permet d'approfondir le cadrage d'un cas particulier.
 
 ### Questions à poser au prestataire technique
 
@@ -75,7 +75,7 @@ Demandez ensuite un essai de lecture, un essai d'erreur et un essai de reprise s
 
 ## Cadrer les données avant l'essai
 
-Le[PFPDT rappelle que la responsabilité de la protection des données demeure auprès du responsable du traitement lors d'une externalisation](https://www.edoeb.admin.ch/fr/externalisation-sous-traitance). La présence d'un hébergeur ou d'un prestataire ne dispense donc pas le cabinet d'examiner le traitement, le contrat, la sécurité et les éventuelles communications à l'étranger. Ce rappel ne constitue pas une validation de conformité de votre installation.
+Le [PFPDT rappelle que la responsabilité de la protection des données demeure auprès du responsable du traitement lors d'une externalisation](https://www.edoeb.admin.ch/fr/externalisation-sous-traitance). La présence d'un hébergeur ou d'un prestataire ne dispense donc pas le cabinet d'examiner le traitement, le contrat, la sécurité et les éventuelles communications à l'étranger. Ce rappel ne constitue pas une validation de conformité de votre installation.
 
 Avant de transmettre des pièces, inventoriez les catégories d'informations, les accès et les destinations. Identifiez aussi les sous-traitants intervenant dans l'extraction, le stockage et la maintenance. Demandez ce qui est conservé dans les journaux, combien de temps, et comment une personne autorisée peut obtenir la suppression prévue. Une pièce comptable peut contenir davantage d'informations que les champs dont le pilote a besoin.
 
@@ -105,7 +105,7 @@ La décision d'arrêt doit être praticable. Désignez la personne qui peut dés
 
 Mesurez séparément la préparation, la vérification, les reprises et l'administration du dispositif. Le temps de lecture d'une machine ne représente pas le temps total du cabinet. Si l'équipe doit rechercher la pièce, corriger les champs et expliquer l'alerte, ces opérations appartiennent au bilan. Utilisez la même définition au début et à la fin du pilote.
 
-Voici un**exemple pédagogique calculé**, sans données de client et sans essai d'un logiciel. Supposons un lot de 40 pièces. La procédure habituelle demande 5 minutes par pièce, soit 200 minutes. Dans le scénario assisté, la préparation et la revue demandent ensemble 3 minutes par pièce, soit 120 minutes. Huit exceptions nécessitent chacune 6 minutes supplémentaires, soit 48 minutes. Le suivi du dispositif demande 20 minutes.
+Voici un **exemple pédagogique calculé**, sans données de client et sans essai d'un logiciel. Supposons un lot de 40 pièces. La procédure habituelle demande 5 minutes par pièce, soit 200 minutes. Dans le scénario assisté, la préparation et la revue demandent ensemble 3 minutes par pièce, soit 120 minutes. Huit exceptions nécessitent chacune 6 minutes supplémentaires, soit 48 minutes. Le suivi du dispositif demande 20 minutes.
 
 Le total assisté de cet exemple est donc 120 + 48 + 20 = 188 minutes. L'écart est de 12 minutes sur le lot, et non de 80 minutes. Le calcul montre pourquoi il faut inclure les reprises. Les valeurs sont des hypothèses choisies pour l'exercice: elles ne constituent ni une estimation pour votre cabinet, ni un gain obtenu par IAPME Suisse.
 
@@ -155,7 +155,7 @@ Demandez enfin comment une correction métier sera réutilisée. Une décision v
 
 La décision repose sur trois questions: les contrôles critiques sont-ils satisfaits, le travail total est-il acceptable et l'équipe peut-elle reprendre le processus? Si une réponse reste inconnue, notez le test manquant avant de généraliser. Une extension à un autre mandat doit être motivée par ses documents et ses règles, pas seulement par la réussite du premier.
 
-Pour approfondir le périmètre métier, lisez le[guide de l'automatisation comptable pour les PME suisses](https://iapmesuisse.ch/fr/blog/automatisation-comptabilite-ia-pme-suisse-2026). Pour cadrer un premier essai avec vos outils et vos contraintes, vous pouvez[réserver un diagnostic IA sur notre site](https://iapmesuisse.ch/fr/rendez-vous/audit-ia). Préparez une description de la tâche et vos questions; aucun justificatif confidentiel n'est nécessaire pour ce premier échange.
+Pour approfondir le périmètre métier, lisez le [guide de l'automatisation comptable pour les PME suisses](https://iapmesuisse.ch/fr/blog/automatisation-comptabilite-ia-pme-suisse-2026). Pour cadrer un premier essai avec vos outils et vos contraintes, vous pouvez [réserver un diagnostic IA sur notre site](https://iapmesuisse.ch/fr/rendez-vous/audit-ia). Préparez une description de la tâche et vos questions; aucun justificatif confidentiel n'est nécessaire pour ce premier échange.
 
 ## Méthode et fiabilité
 
@@ -169,11 +169,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -239,7 +239,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

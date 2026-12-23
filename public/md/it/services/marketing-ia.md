@@ -42,18 +42,6 @@ Creazione e ottimizzazione automatica di campagne Google Ads e Meta Ads.
 
 Anticipate le tendenze e prendete decisioni basate sui dati.
 
--70%
-
-tempo dedicato al marketing
-
-+180%
-
-engagement medio
-
--45%
-
-costo di acquisizione cliente
-
 ## Adatto al vostro settore
 
 ### E-Commerce

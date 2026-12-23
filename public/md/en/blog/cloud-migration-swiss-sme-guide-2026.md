@@ -12,7 +12,7 @@ Cloud migration is often presented as a purely technical project. For Swiss SMEs
 
 This guide takes you through the full journey: sovereign cloud infrastructure, nFADP compliance, post-migration marketing automation, and a concrete case study from a Romandy SME that successfully completed this transformation.
 
-> For broader AI automation aspects, see our[guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse)and our tool comparisons:[self-hosted n8n for Swiss SMEs](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd)and[Make vs n8n vs Zapier for Swiss SMEs](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
+> For broader AI automation aspects, see our [guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse) and our tool comparisons: [self-hosted n8n for Swiss SMEs](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd) and [Make vs n8n vs Zapier for Swiss SMEs](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
 
 ## Why Migrate to the Cloud in 2026?
 
@@ -152,7 +152,8 @@ For SMEs wanting marketing automation without sending data to foreign SaaS servi
 
 ## Case Study: Romandy SME — From Zero Cloud to 40% Automated Leads
 
-**Initial situation (March 2025)**A Vaud-based HR consulting SME, 18 employees, generated 80% of its leads through referrals and trade fairs. No CRM, Excel for client tracking, end-of-life Windows 2016 local server.
+**Initial situation (March 2025)**
+A Vaud-based HR consulting SME, 18 employees, generated 80% of its leads through referrals and trade fairs. No CRM, Excel for client tracking, end-of-life Windows 2016 local server.
 
 **The migration (March to June 2025)**
 
@@ -166,11 +167,11 @@ For SMEs wanting marketing automation without sending data to foreign SaaS servi
 
 **Results (December 2025)**
 
-- **+40% qualified leads**generated digitally (vs. 0% 9 months earlier)
+- **+40% qualified leads** generated digitally (vs. 0% 9 months earlier)
 
-- **-65% data entry time**in sales (HubSpot synchronises everything automatically)
+- **-65% data entry time** in sales (HubSpot synchronises everything automatically)
 
-- **+28% conversion rate**leads → clients (personalised nurturing sequences)
+- **+28% conversion rate** leads → clients (personalised nurturing sequences)
 
 - **Migration ROI**: positive from month 7 post-deployment
 
@@ -220,11 +221,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

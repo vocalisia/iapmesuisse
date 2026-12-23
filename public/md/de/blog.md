@@ -10,6 +10,46 @@ Source: https://iapmesuisse.ch/de/blog
 
 Aktuelles, Tipps und Leitfäden zu KI für KMU
 
+IT-Planung 2027 für Schweizer KMU: Termine und Checkliste
+
+23. Dezember 2026|Von Laurent Duplat
+
+### [IT-Planung 2027 für Schweizer KMU: Termine und Checkliste](https://iapmesuisse.ch/de/blog/it-planung-2027-kmu-schweiz)
+
+Welche IT-Termine 2027 für Schweizer KMU zählen: Support-Ende bei Microsoft, Cybersicherheit, E-ID und KI-Regeln, mit einer Checkliste pro Quartal.
+
+[Weiterlesen](https://iapmesuisse.ch/de/blog/it-planung-2027-kmu-schweiz)
+
+KI-Regulierung Schweiz 2027: Termine und Pflichten für KMU
+
+23. Dezember 2026|Von Laurent Duplat
+
+### [KI-Regulierung Schweiz 2027: Termine und Pflichten für KMU](https://iapmesuisse.ch/de/blog/ki-regulierung-schweiz-2027-kmu)
+
+Gibt es 2027 ein KI-Gesetz in der Schweiz? Was der Bundesrat plant, was das Datenschutzgesetz heute schon verlangt und welche EU-Fristen Schweizer KMU betreffen.
+
+[Weiterlesen](https://iapmesuisse.ch/de/blog/ki-regulierung-schweiz-2027-kmu)
+
+KI-Beratung für KMU in der Schweiz: Der vollständige Leitfaden 2026
+
+9. Dezember 2026|Von Laurent Duplat
+
+### [KI-Beratung für KMU in der Schweiz: Der vollständige Leitfaden 2026](https://iapmesuisse.ch/de/blog/ki-beratung-kmu-schweiz-leitfaden-2026)
+
+Pillar-Leitfaden für Zürcher und Deutschschweizer KMU: wann KI-Beratung sinnvoll ist, wie Sie einen ersten Anwendungsfall wählen, welche Datenschutz- und Branchenregeln zuerst zu klären sind und woran Sie ein gutes Angebot erkennen.
+
+[Weiterlesen](https://iapmesuisse.ch/de/blog/ki-beratung-kmu-schweiz-leitfaden-2026)
+
+KI-Weiterbildung für KMU in der Schweiz: Lernziele, Formate und Erfolgsmessung für Führungskräfte und Teams
+
+9. Dezember 2026|Von IAPME Suisse
+
+### [KI-Weiterbildung für KMU in der Schweiz: Lernziele, Formate und Erfolgsmessung für Führungskräfte und Teams](https://iapmesuisse.ch/de/blog/ki-weiterbildung-kmu-fuehrungskraefte-leitfaden-2026)
+
+Pillar-Leitfaden zur KI-Weiterbildung in Schweizer KMU: welche Kompetenzen Führungskräfte und Teams brauchen, wie man Lernziele festlegt, Formate vergleicht, Datenschutzregeln einübt und den Lernerfolg am Arbeitsergebnis misst.
+
+[Weiterlesen](https://iapmesuisse.ch/de/blog/ki-weiterbildung-kmu-fuehrungskraefte-leitfaden-2026)
+
 Cloud-Migration und Marketing-Automatisierung für Schweizer KMU: Leitfaden 2026
 
 27. Mai 2026|Von Laurent Duplat
@@ -46,7 +86,7 @@ IT-Trends für KMU in der Schweiz 2026: Markt, KI-Adoption und Roadmap
 
 ### [IT-Trends für KMU in der Schweiz 2026: Markt, KI-Adoption und Roadmap](https://iapmesuisse.ch/de/blog/it-trends-kmu-schweiz-2026)
 
-Überblick über die IT- und KI-Trends für Schweizer KMU 2026: Swiss AI-Marktgrösse, GenAI, KI-Agenten, souveräne Cloud, nDSG-Compliance. Strategischer Leitfaden für Unternehmerinnen und Unternehmer.
+Die IT- und KI-Trends 2026 für Schweizer KMU: generative KI im Betrieb, KI-Agenten, Cloud in der Schweiz, nDSG, EU AI Act und eine Roadmap in vier Phasen – ohne erfundene Zahlen.
 
 [Weiterlesen](https://iapmesuisse.ch/de/blog/it-trends-kmu-schweiz-2026)
 
@@ -59,16 +99,6 @@ AI Consultant Lugano: KI-Berater im Tessin 2026
 AI Consultant Lugano und KI-Berater im Tessin: lokale Kriterien, trilinguale Anforderungen, Datenschutz und digitale Transformation für KMU in der Südschweiz.
 
 [Weiterlesen](https://iapmesuisse.ch/de/blog/ki-berater-lugano-tessin-guide-2026)
-
-KI-Beratung für KMU in der Schweiz: Der vollständige Leitfaden 2026
-
-27. Mai 2026|Von Laurent Duplat
-
-### [KI-Beratung für KMU in der Schweiz: Der vollständige Leitfaden 2026](https://iapmesuisse.ch/de/blog/ki-beratung-kmu-schweiz-leitfaden-2026)
-
-Wie wählen Sie den richtigen KI-Berater für Ihr Schweizer KMU? Auswahlkriterien, Städte (Zürich, Bern, Basel, Genf, Lausanne), Fragen vor Vertragsabschluss, ROI-Erwartungen. Expertenleitfaden 2026.
-
-[Weiterlesen](https://iapmesuisse.ch/de/blog/ki-beratung-kmu-schweiz-leitfaden-2026)
 
 KI-Marketing-Beratung für Schweizer KMU 2026: vollständiger Leitfaden
 
@@ -99,35 +129,5 @@ KI-Workshop und KI-Schulung für Unternehmen in der Schweiz 2026
 KI-Workshops und Schulungen für Schweizer KMU: HES-SO, EPFL, ZHAW, Präsenz vs. Online, Programminhalt für Führungskräfte und Mitarbeitende, Zertifizierungen und ROI der KI-Ausbildung.
 
 [Weiterlesen](https://iapmesuisse.ch/de/blog/ki-workshop-schulung-unternehmen-schweiz-2026)
-
-Prozessautomatisierung für KMU in der Schweiz: Praxisleitfaden 2026
-
-27. Mai 2026|Von Laurent Duplat
-
-### [Prozessautomatisierung für KMU in der Schweiz: Praxisleitfaden 2026](https://iapmesuisse.ch/de/blog/prozessautomatisierung-kmu-schweiz-guide-2026)
-
-Praxisleitfaden Prozessautomatisierung für Schweizer KMU: RPA, n8n, Make, prioritäre Branchen, nDSG-Compliance, ROI je Prozess. Konkrete Workflows und bewährte Methoden aus dem Schweizer KMU-Alltag.
-
-[Weiterlesen](https://iapmesuisse.ch/de/blog/prozessautomatisierung-kmu-schweiz-guide-2026)
-
-ROI der KI und digitalen Transformation: Berechnungsleitfaden für Schweizer KMU 2026
-
-27. Mai 2026|Von Laurent Duplat
-
-### [ROI der KI und digitalen Transformation: Berechnungsleitfaden für Schweizer KMU 2026](https://iapmesuisse.ch/de/blog/roi-ki-digitale-transformation-kmu-2026)
-
-Wie berechnet ein Schweizer KMU den ROI von KI-Projekten? TCO-Methode, Branchenbenchmarks, buchhalterische Robotisierung und realistische Amortisationszeiten — ein praxisnaher Leitfaden.
-
-[Weiterlesen](https://iapmesuisse.ch/de/blog/roi-ki-digitale-transformation-kmu-2026)
-
-KI als nachhaltiger Wettbewerbsvorteil für Schweizer KMU: Führungskräfteleitfaden 2026
-
-27. Mai 2026|Von Laurent Duplat
-
-### [KI als nachhaltiger Wettbewerbsvorteil für Schweizer KMU: Führungskräfteleitfaden 2026](https://iapmesuisse.ch/de/blog/wettbewerbsvorteil-ki-kmu-schweiz-2026)
-
-Wie Schweizer KMU, die KI einsetzen, ihre Konkurrenz übertreffen: BFS-Daten, Praxisbeispiele, Führungskräfte-Roadmap. KI-Kompetenzentwicklung für Manager und Kader.
-
-[Weiterlesen](https://iapmesuisse.ch/de/blog/wettbewerbsvorteil-ki-kmu-schweiz-2026)
 
 <!-- geo-md-snapshot -->

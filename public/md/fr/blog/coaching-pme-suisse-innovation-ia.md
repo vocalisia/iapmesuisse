@@ -1,6 +1,6 @@
 # Coaching PME Suisse 2026: InnoSuisse, IA et transformation numérique — guide complet
 
-> Coaching PME en Suisse: Innosuisse Coaching Innovation (cadrage personnalisé), coachs certifiés, programmes cantonaux. Comment l'IA amplifie les résultats du coaching et transforme les PME suisses.
+> Coaching PME en Suisse: Innosuisse Coaching Innovation, coachs certifiés, programmes cantonaux. Comment l'IA amplifie les résultats du coaching et transforme les PME suisses.
 
 Source: https://iapmesuisse.ch/fr/blog/coaching-pme-suisse-innovation-ia
 
@@ -8,17 +8,17 @@ Source: https://iapmesuisse.ch/fr/blog/coaching-pme-suisse-innovation-ia
 
 ## Coaching PME Suisse 2026: guide complet
 
-Le**coaching PME en Suisse**a connu une transformation majeure ces trois dernières années. L'émergence de l'intelligence artificielle comme outil de productivité, combinée aux programmes de financement InnoSuisse, a créé un nouveau paradigme: le**coaching augmenté par l'IA**. Ce guide détaille tous les programmes de coaching disponibles pour les PME suisses, les conditions d'accès, et comment l'IA multiplie les résultats obtenus.
+Le **coaching PME en Suisse** a connu une transformation majeure ces trois dernières années. L'émergence de l'intelligence artificielle comme outil de productivité, combinée aux programmes de financement InnoSuisse, a créé un nouveau paradigme: le **coaching augmenté par l'IA**. Ce guide détaille tous les programmes de coaching disponibles pour les PME suisses, les conditions d'accès, et comment l'IA multiplie les résultats obtenus.
 
 ## Pourquoi les PME suisses ont besoin de coaching innovation?
 
-La Suisse compte environ**590 000 PME**(moins de 250 employés), qui représentent**99,7 %**des entreprises et**66 %**des emplois du secteur privé. Pourtant, selon l'Office fédéral de la statistique:
+La Suisse compte environ **590 000 PME** (moins de 250 employés), qui représentent **99,7 %** des entreprises et **66 %** des emplois du secteur privé. Pourtant, selon l'Office fédéral de la statistique:
 
-- **Seulement 28 %**des PME suisses ont une stratégie d'innovation formalisée
+- **Seulement 28 %** des PME suisses ont une stratégie d'innovation formalisée
 
-- **42 %**des PME souhaitent innover mais manquent de compétences internes
+- **42 %** des PME souhaitent innover mais manquent de compétences internes
 
-- **35 %**ont lancé un projet de digitalisation qui a échoué ou stagné
+- **35 %** ont lancé un projet de digitalisation qui a échoué ou stagné
 
 Le coaching PME comble ce gap entre la volonté d'innover et la capacité à le faire.
 
@@ -26,7 +26,7 @@ Le coaching PME comble ce gap entre la volonté d'innover et la capacité à le 
 
 ### Qu'est-ce que c'est?
 
-InnoSuisse (l'agence fédérale d'innovation) propose un programme de**Coaching Innovation**financé par la Confédération. Il est accessible aux PME et startups suisses qui souhaitent:
+InnoSuisse (l'agence fédérale d'innovation) propose un programme de **Coaching Innovation** financé par la Confédération. Il est accessible aux PME et startups suisses qui souhaitent:
 
 - Développer une stratégie d'innovation
 
@@ -38,13 +38,13 @@ InnoSuisse (l'agence fédérale d'innovation) propose un programme de**Coaching 
 
 ### Montant et format
 
-- **Financement**: jusqu'à**cadrage personnalisé**de coaching (partiellement subventionné)
+- **Financement** : jusqu'à **cadrage personnalisé** de coaching (partiellement subventionné)
 
-- **Durée**: 6 à 18 mois selon le programme choisi
+- **Durée** : 6 à 18 mois selon le programme choisi
 
-- **Format**: coaching individuel avec un expert certifié InnoSuisse
+- **Format** : coaching individuel avec un expert certifié InnoSuisse
 
-- **Fréquence**: généralement une session de 2h par semaine
+- **Fréquence** : généralement une session de 2h par semaine
 
 ### Les trois programmes de coaching InnoSuisse
 
@@ -80,49 +80,52 @@ Pour les PME en transformation digitale ou de business model.
 
 ### Comment candidater au Coaching InnoSuisse
 
-- **Trouver un coach certifié**: liste sur[innosuisse.admin.ch](https://www.innosuisse.admin.ch/innosuisse/fr/home/coaching/coachs-certifies.html)
+- **Trouver un coach certifié** : liste sur [innosuisse.admin.ch](https://www.innosuisse.admin.ch/fr/les-coachs-innosuisse)
 
-- **Premier entretien avec le coach**: alignement sur les besoins et définition des objectifs
+- **Premier entretien avec le coach** : alignement sur les besoins et définition des objectifs
 
-- **Soumission du dossier**: le coach aide à préparer la demande en ligne
+- **Soumission du dossier** : le coach aide à préparer la demande en ligne
 
-- **Décision**: généralement sous 4–6 semaines
+- **Décision** : généralement sous 4–6 semaines
 
-- **Démarrage du coaching**: après signature de la convention InnoSuisse
+- **Démarrage du coaching** : après signature de la convention InnoSuisse
 
 ## Autres programmes de coaching PME en Suisse
 
 ### Coaching cantonal — exemples
 
-**Vaud — Guichet PME**Programme de coaching digital pour les PME vaudoises. Sessions gratuites de 2h avec des conseillers en transformation numérique. Hasta 4 sessions gratuites.
+**Vaud — Guichet PME**
+Programme de coaching digital pour les PME vaudoises. Sessions gratuites de 2h avec des conseillers en transformation numérique. Hasta 4 sessions gratuites.
 
-**Genève — Genève Numérique Coaching**Accompagnement gratuit sur la transformation digitale, l'IA et la cybersécurité pour les PME genevoises. Programme co-financé par l'État de Genève.
+**Genève — Genève Numérique Coaching**
+Accompagnement gratuit sur la transformation digitale, l'IA et la cybersécurité pour les PME genevoises. Programme co-financé par l'État de Genève.
 
-**Zurich — Beratungsangebote KMU**Réseau de conseillers KMU subventionné par le canton de Zurich. Plusieurs programmes thématiques (digitalisierung, exportförderung, nachfolge).
+**Zurich — Beratungsangebote KMU**
+Réseau de conseillers KMU subventionné par le canton de Zurich. Plusieurs programmes thématiques (digitalisierung, exportförderung, nachfolge).
 
 ### CCI (Chambres de commerce et d'industrie)
 
 Les CCI cantonales proposent des programmes de coaching PME à cadrage personnalisé préférentiel:
 
-- **CCIG (Genève)**: coaching stratégique, international, digital
+- **CCIG (Genève)** : coaching stratégique, international, digital
 
-- **CVCI (Vaud)**: accompagnement innovation et export
+- **CVCI (Vaud)** : accompagnement innovation et export
 
-- **ZHK (Zurich)**: Beratung für KMU, digitalisation
+- **ZHK (Zurich)** : Beratung für KMU, digitalisation
 
-- **OSEC / Switzerland Global Enterprise**: coaching export et internationalisation
+- **OSEC / Switzerland Global Enterprise** : coaching export et internationalisation
 
 ### Coaching IA spécialisé — notre offre
 
 Chez IAP ME Suisse, nous proposons un coaching spécialisé en implémentation IA pour les PME suisses:
 
-- **Audit IA**: évaluation de votre maturité IA et identification des 3 cas d'usage les plus rentables
+- **Audit IA** : évaluation de votre maturité IA et identification des 3 cas d'usage les plus rentables
 
-- **Formation dirigeants**: comprendre les LLMs, le no-code IA, les risques et opportunités
+- **Formation dirigeants** : comprendre les LLMs, le no-code IA, les risques et opportunités
 
-- **Intégration technique**: mise en place d'agents IA, connexion aux données internes, automatisations
+- **Intégration technique** : mise en place d'agents IA, connexion aux données internes, automatisations
 
-- **Mesure des ROI**: définition des KPIs et suivi des gains de productivité
+- **Mesure des ROI** : définition des KPIs et suivi des gains de productivité
 
 [Découvrez nos services de coaching IA](https://iapmesuisse.ch/fr/services)
 
@@ -132,11 +135,11 @@ Chez IAP ME Suisse, nous proposons un coaching spécialisé en implémentation I
 
 Les coachs InnoSuisse certifiés utilisent de plus en plus l'IA dans leur pratique:
 
-**Analyse de données business**: un coach peut analyser votre P&L, vos données clients et vos métriques opérationnelles avec des LLMs en 30 minutes au lieu de 3 heures.
+**Analyse de données business** : un coach peut analyser votre P&L, vos données clients et vos métriques opérationnelles avec des LLMs en 30 minutes au lieu de 3 heures.
 
-**Benchmarking instantané**: comparaison de vos KPIs avec des benchmarks sectoriels générés en temps réel.
+**Benchmarking instantané** : comparaison de vos KPIs avec des benchmarks sectoriels générés en temps réel.
 
-**Simulation de scénarios**: modélisation financière de différentes stratégies d'innovation (build vs buy, make vs partner) en quelques minutes.
+**Simulation de scénarios** : modélisation financière de différentes stratégies d'innovation (build vs buy, make vs partner) en quelques minutes.
 
 ### IA comme résultat du coaching
 
@@ -193,25 +196,30 @@ Un coaching PME de qualité (InnoSuisse ou autre) doit produire:
 
 Le coaching PME s'articule avec d'autres dispositifs:
 
-- **[Innovationscheck](https://iapmesuisse.ch/fr/blog/innovation-cheque-innosuisse-guide)**: financer l'étude de faisabilité identifiée pendant le coaching
+- **[Innovationscheck](https://iapmesuisse.ch/fr/blog/innovation-cheque-innosuisse-guide)** : financer l'étude de faisabilité identifiée pendant le coaching
 
-- **[Projet InnoSuisse R&D](https://iapmesuisse.ch/fr/blog/aides-innovation-suisse-2026)**: financer le développement complet issu du coaching
+- **[Projet InnoSuisse R&D](https://iapmesuisse.ch/fr/blog/aides-innovation-suisse-2026)** : financer le développement complet issu du coaching
 
-- **[Accélérateurs](https://iapmesuisse.ch/fr/blog/accelerateur-startup-suisse-2026)**: pour les spin-offs ou nouvelles activités créées grâce au coaching
+- **[Accélérateurs](https://iapmesuisse.ch/fr/blog/accelerateur-startup-suisse-2026)** : pour les spin-offs ou nouvelles activités créées grâce au coaching
 
-- **[Financement innovation PME](https://iapmesuisse.ch/fr/blog/financement-innovation-pme-suisse-2026)**: toutes les sources de financement complémentaires
+- **[Financement innovation PME](https://iapmesuisse.ch/fr/blog/financement-innovation-pme-suisse-2026)** : toutes les sources de financement complémentaires
 
 ## FAQ — Coaching PME Suisse
 
-**Quelle est la différence entre un coach InnoSuisse et un consultant?**Un consultant réalise des livrables (rapports, audits, recommandations). Un coach InnoSuisse travaille en mode accompagnement: il aide les dirigeants à développer leurs propres capacités de décision et d'innovation, en s'appuyant sur leur connaissance de l'entreprise. Les deux sont utiles mais à des moments différents.
+**Quelle est la différence entre un coach InnoSuisse et un consultant?**
+Un consultant réalise des livrables (rapports, audits, recommandations). Un coach InnoSuisse travaille en mode accompagnement: il aide les dirigeants à développer leurs propres capacités de décision et d'innovation, en s'appuyant sur leur connaissance de l'entreprise. Les deux sont utiles mais à des moments différents.
 
-**Comment trouver un coach InnoSuisse certifié dans mon canton?**La liste officielle est disponible sur innosuisse.admin.ch. Filtrez par région et par spécialité (digital, export, financement, etc.). Nous pouvons également vous recommander des coachs spécialisés IA/innovation selon votre secteur.
+**Comment trouver un coach InnoSuisse certifié dans mon canton?**
+La liste officielle est disponible sur innosuisse.admin.ch. Filtrez par région et par spécialité (digital, export, financement, etc.). Nous pouvons également vous recommander des coachs spécialisés IA/innovation selon votre secteur.
 
-**Le Coaching InnoSuisse est-il compatible avec la formation IA de l'équipe?**Oui, et c'est même recommandé. Le coaching stratégique InnoSuisse et la formation IA opérationnelle se complètent: le coaching définit la vision et la feuille de route, la formation dote les équipes des compétences pour l'exécuter. Voir notre[offre de formation IA pour PME](https://iapmesuisse.ch/fr/formation-ia-pme).
+**Le Coaching InnoSuisse est-il compatible avec la formation IA de l'équipe?**
+Oui, et c'est même recommandé. Le coaching stratégique InnoSuisse et la formation IA opérationnelle se complètent: le coaching définit la vision et la feuille de route, la formation dote les équipes des compétences pour l'exécuter. Voir notre [offre de formation IA pour PME](https://iapmesuisse.ch/fr/formation-ia-pme).
 
-**Peut-on faire un coaching InnoSuisse si on a déjà reçu un Innovationscheck?**Oui. Les deux dispositifs sont cumulables. L'Innovationscheck finance une étude ponctuelle (4–6 semaines), le Coaching Innovation finance un accompagnement stratégique long terme. Ils peuvent même être consécutifs (chèque pour valider, coaching pour déployer).
+**Peut-on faire un coaching InnoSuisse si on a déjà reçu un Innovationscheck?**
+Oui. Les deux dispositifs sont cumulables. L'Innovationscheck finance une étude ponctuelle (4–6 semaines), le Coaching Innovation finance un accompagnement stratégique long terme. Ils peuvent même être consécutifs (chèque pour valider, coaching pour déployer).
 
-**Quel est le ROI moyen d'un coaching InnoSuisse?**InnoSuisse publie des études d'impact montrant un ROI moyen de 4× à 8× pour les PME ayant suivi un coaching complet. Les PME qui combinent coaching + financement R&D + implémentation IA atteignent généralement le haut de cette fourchette.
+**Quel est le ROI moyen d'un coaching InnoSuisse?**
+InnoSuisse publie des études d'impact montrant un ROI moyen de 4× à 8× pour les PME ayant suivi un coaching complet. Les PME qui combinent coaching + financement R&D + implémentation IA atteignent généralement le haut de cette fourchette.
 
 ## Méthode et fiabilité
 
@@ -225,11 +233,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -295,7 +303,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

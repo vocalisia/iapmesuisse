@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/de/blog/outils-ia-gratuits-pme-suisse-top-15-2026
 
 ## Kostenlose KI-Tools für Schweizer KMU: Top 15 (2026)
 
-Den Einstieg in die KI in einem KMU sollte nie mit einer grossen Investition beginnen. Im Jahr 2026 ermöglichen**mehr als 15 kostenlose oder gemischter Zugang-Tools**einem Westschweizer, Walliser, Deutschschweizer oder Tessiner KMU, KI-Automatisierungen schnell zu prototypen, ihren ROI zu bewerten und Kompetenz aufzubauen — ohne finanzielle Verpflichtung.
+Den Einstieg in die KI in einem KMU sollte nie mit einer grossen Investition beginnen. Im Jahr 2026 ermöglichen **mehr als 15 kostenlose oder gemischter Zugang-Tools** einem Westschweizer, Walliser, Deutschschweizer oder Tessiner KMU, KI-Automatisierungen schnell zu prototypen, ihren ROI zu bewerten und Kompetenz aufzubauen — ohne finanzielle Verpflichtung.
 
-> Für den allgemeinen Kontext:[Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext: [Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Konversationelle KI-Modelle
 
@@ -30,7 +30,7 @@ Den Einstieg in die KI in einem KMU sollte nie mit einer grossen Investition beg
 
 - **Anwendungsfälle**: Ernsthafte europäische Alternative, nativ mehrsprachig FR/DE/IT.
 
-- **nDSG-Konformität**: EU-Rechenzentrum (Frankreich, Deutschland).**Empfohlen für souveräne Schweizer KMU.**
+- **nDSG-Konformität**: EU-Rechenzentrum (Frankreich, Deutschland). **Empfohlen für souveräne Schweizer KMU.**
 
 ### Microsoft Copilot Free
 
@@ -62,7 +62,7 @@ Den Einstieg in die KI in einem KMU sollte nie mit einer grossen Investition beg
 
 - **nDSG-Konformität**: Maximal bei Hosting bei Infomaniak oder Exoscale.
 
-- **Empfohlen**für jedes KMU mit langfristiger Investitionsperspektive. Vollständiger Leitfaden:[n8n self-hosted für Schweizer KMU](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+- **Empfohlen** für jedes KMU mit langfristiger Investitionsperspektive. Vollständiger Leitfaden: [n8n self-hosted für Schweizer KMU](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ### Make (ehemals Integromat)
 
@@ -106,13 +106,13 @@ Den Einstieg in die KI in einem KMU sollte nie mit einer grossen Investition beg
 
 4 Fragen für Schweizer KMU:
 
-- **Sind die verarbeiteten Daten sensibel?**Ja → US-Tools meiden, Mistral oder n8n self-hosted bevorzugen.
+- **Sind die verarbeiteten Daten sensibel?** Ja → US-Tools meiden, Mistral oder n8n self-hosted bevorzugen.
 
-- **Wie viele interne Nutzer?**Mehr als 5 → bezahlten Plan einplanen.
+- **Wie viele interne Nutzer?** Mehr als 5 → bezahlten Plan einplanen.
 
-- **Temporär (Test) oder dauerhaft?**Dauerhaft → Lizenz mit klaren Bedingungen bevorzugen.
+- **Temporär (Test) oder dauerhaft?** Dauerhaft → Lizenz mit klaren Bedingungen bevorzugen.
 
-- **Welche Integrationen mit Ihrem Stack?**Bexio, Microsoft 365 → Make- oder n8n-Konnektor prüfen.
+- **Welche Integrationen mit Ihrem Stack?** Bexio, Microsoft 365 → Make- oder n8n-Konnektor prüfen.
 
 ## 7. Top 3 kostenlose Kombinationen für Schweizer KMU
 
@@ -120,19 +120,19 @@ Den Einstieg in die KI in einem KMU sollte nie mit einer grossen Investition beg
 
 - Mistral Le Chat + Make Free + Microsoft Designer.
 
-- **individueller Projektumfang: individueller Projektumfang**Ermöglicht das Testen von KI in 80 % der häufigen KMU-Anwendungsfälle.
+- **Kosten: kostenlos.** Ermöglicht das Testen von KI in 80 % der häufigen KMU-Anwendungsfälle.
 
 ### Kombination «maximale Souveränität»
 
 - n8n self-hosted (Infomaniak) + Mistral via API + Whisper lokal.
 
-- **individueller Projektumfang: ca. individueller Projektumfang–50/Monat**für den Server.
+- **Kosten: nur das Server-Hosting.**
 
 ### Kombination «kommerzielle Produktivität»
 
 - Claude Free + Make Free + HubSpot CRM Free.
 
-- **individueller Projektumfang: individueller Projektumfang**
+- **Kosten: kostenlos.**
 
 ## Weiterführende Links
 
@@ -158,11 +158,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

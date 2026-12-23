@@ -24,7 +24,7 @@ Most Swiss SMEs do not have the following skills:
 
 - **UX/UI for AI**: designing user interfaces for AI tools
 
-- **AI compliance**: legal expertise on the[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)and the AI Act
+- **AI compliance**: legal expertise on the [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme) and the AI Act
 
 - **Change management**: supporting teams through transformation
 
@@ -56,7 +56,7 @@ Always request:
 
 - Names of Swiss clients you can contact
 
-- [Documented case studies](https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia)with measurable results
+- [Documented case studies](https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia) with measurable results
 
 - The size of the companies supported (a provider accustomed to large enterprises may not be suitable for a 15-person SME)
 
@@ -64,7 +64,7 @@ Always request:
 
 A good AI partner follows a structured process:
 
-- Diagnosis and[preliminary audit](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)
+- Diagnosis and [preliminary audit](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)
 
 - Identification and prioritization of use cases
 
@@ -147,7 +147,7 @@ Your partner must:
 
 ### Universities and Research Labs
 
-Swiss universities are valuable partners for innovative AI projects, especially within the framework of[Innosuisse grants](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse):
+Swiss universities are valuable partners for innovative AI projects, especially within the framework of [Innosuisse grants](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse):
 
 | Institution | Lab/Center | Specialty |
 | --- | --- | --- |
@@ -276,11 +276,11 @@ Choosing an AI partner is a strategic decision that directly impacts the success
 
 Take the time to select rigorously, demand verifiable references, and structure the relationship with a clear contract. A good AI partner does not merely deliver a technical solution: they guide you through your company's transformation and progressively empower you.
 
-**Need help finding the right AI partner for your project?**[Request your free audit](https://iapmesuisse.ch/en/contact)and receive recommendations for partners tailored to your sector and budget.
+**Need help finding the right AI partner for your project?** [Request your free audit](https://iapmesuisse.ch/en/contact) and receive recommendations for partners tailored to your sector and budget.
 
 ### Related Articles
 
-- [Digital Transformation with AI for Swiss SMEs](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Pillar article
+- [Digital Transformation with AI for Swiss SMEs](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Pillar article
 
 - [Case Studies: Swiss SMEs Transformed by AI](https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia)
 
@@ -302,11 +302,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

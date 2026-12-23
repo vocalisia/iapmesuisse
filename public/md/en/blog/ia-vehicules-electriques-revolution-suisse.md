@@ -24,7 +24,7 @@ It’s impossible to discuss artificial intelligence in the electric vehicle sec
 
 Tesla's Autopilot system relies on a neural network trained on billions of kilometers of real-world driving data. Unlike competitors who use LiDAR-based approaches, Tesla exclusively employs cameras coupled with computer vision algorithms. By 2026, the FSD (Full Self-Driving) system has reached a remarkable level of maturity, offering supervised autonomous driving capabilities in nearly all urban and highway scenarios.
 
-In Switzerland, where alpine topography and winter conditions pose unique challenges, the performance of FSD is closely monitored. Mountain roads between Martigny and the Grand-Saint-Bernard Pass, or complex urban routes in downtown Zurich, serve as demanding test environments for these technologies. For detailed updates on Tesla's advancements in AI and autonomous driving,[Tesla-Mag.ch is an essential French-language resource](https://tesla-mag.ch/).
+In Switzerland, where alpine topography and winter conditions pose unique challenges, the performance of FSD is closely monitored. Mountain roads between Martigny and the Grand-Saint-Bernard Pass, or complex urban routes in downtown Zurich, serve as demanding test environments for these technologies. For detailed updates on Tesla's advancements in AI and autonomous driving, [Tesla-Mag.ch is an essential French-language resource](https://tesla-mag.ch/).
 
 ### AI in Manufacturing
 
@@ -46,7 +46,7 @@ Switzerland's most advanced dealerships use demand forecasting algorithms to opt
 
 One of the major challenges for dealerships is managing incoming requests: phone calls, test drive bookings, delivery inquiries, and maintenance appointments. In Switzerland, this complexity is amplified by multilingualism. A customer from Geneva expects impeccable service in French, while a prospect from Zurich communicates in Hochdeutsch or Schweizerdeutsch.
 
-AI-powered voice assistants like[Vocalis](https://www.vocalis.pro/)allow dealerships to handle these interactions 24/7 in all four national languages without additional staff. The voice assistant can qualify leads, schedule test drives, answer common questions about battery range or charging options, and escalate complex inquiries to a human advisor.
+AI-powered voice assistants like [Vocalis](https://www.vocalis.pro/) allow dealerships to handle these interactions 24/7 in all four national languages without additional staff. The voice assistant can qualify leads, schedule test drives, answer common questions about battery range or charging options, and escalate complex inquiries to a human advisor.
 
 ### Personalized Purchase Journeys
 
@@ -90,7 +90,7 @@ Switzerland's innovation ecosystem, supported by EPFL, ETH Zurich, and cantonal 
 
 Companies based in the Lake Geneva region are developing AI-enhanced high-definition mapping solutions essential for autonomous driving in complex urban environments. Others, located in the canton of Zug, are working on battery management algorithms using deep learning to extend lithium-ion cell lifespan by 20–30%.
 
-The Innosuisse program "AI and Sustainable Mobility" has funded collaborative research projects between SMEs, large companies, and Swiss academic institutions with custom project scope between 2024 and 2026. These investments position Switzerland as a major player in innovation at the intersection of AI and electric mobility. For in-depth coverage of these innovations and Tesla news in particular,[Tesla-Mag.ch regularly publishes detailed analyses](https://tesla-mag.ch/)accessible to both the public and professionals.
+The Innosuisse program "AI and Sustainable Mobility" has funded collaborative research projects between SMEs, large companies, and Swiss academic institutions with custom project scope between 2024 and 2026. These investments position Switzerland as a major player in innovation at the intersection of AI and electric mobility. For in-depth coverage of these innovations and Tesla news in particular, [Tesla-Mag.ch regularly publishes detailed analyses](https://tesla-mag.ch/) accessible to both the public and professionals.
 
 ## Regulatory and Ethical Challenges in Switzerland
 
@@ -134,11 +134,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

@@ -1,6 +1,6 @@
 # Marketing automatizzato con IA per PMI svizzere
 
-> Come automatizzare il tuo marketing con l'intelligenza artificiale: email, social media, SEO, pubblicità. Guida completa per PMI svizzere con strumenti e budget in perimetro personalizzato.
+> Come automatizzare il tuo marketing con l'intelligenza artificiale: email, social media, SEO, pubblicità. Guida completa per PMI svizzere con strumenti e budget in CHF.
 
 Source: https://iapmesuisse.ch/it/blog/marketing-automatise-ia-pme
 
@@ -183,7 +183,7 @@ L'IA trasforma i dati grezzi in insight utilizzabili:
 
 ## Budget marketing IA: piani per dimensione della PMI
 
-### PMI perimetro personalizzato
+### PMI da 1-10 collaboratori
 
 | Voce | Budget mensile (perimetro personalizzato) |
 | --- | --- |
@@ -192,7 +192,7 @@ L'IA trasforma i dati grezzi in insight utilizzabili:
 | Tempo interno (10h/mese) | 600 – 1'000 |
 | Totale mensile | 1'200 – 2'800 |
 
-### PMI perimetro personalizzato
+### PMI da 10-50 collaboratori
 
 | Voce | Budget mensile (perimetro personalizzato) |
 | --- | --- |
@@ -202,7 +202,7 @@ L'IA trasforma i dati grezzi in insight utilizzabili:
 | Agenzia / freelance | 1'000 – 3'000 |
 | Totale mensile | 5'300 – 12'800 |
 
-### PMI perimetro personalizzato
+### PMI da 50-250 collaboratori
 
 | Voce | Budget mensile (perimetro personalizzato) |
 | --- | --- |
@@ -234,7 +234,7 @@ L'IA trasforma i dati grezzi in insight utilizzabili:
 
 - Google Ads: campagne mirate per PMI romande
 
-- [CRM HubSpot](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)con scoring dei lead
+- [CRM HubSpot](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia) con scoring dei lead
 
 **Investimento mensile totale**: perimetro personalizzato (strumenti + pubblicità + 15h di tempo interno)
 
@@ -252,7 +252,7 @@ L'IA trasforma i dati grezzi in insight utilizzabili:
 
 Ecco un esempio di workflow marketing completamente automatizzato:
 
-- **Visitatore**arriva sul sito tramite Google (SEO ottimizzato da IA)
+- **Visitatore** arriva sul sito tramite Google (SEO ottimizzato da IA)
 
 - **Modulo**: scarica una guida gratuita in cambio della sua email
 
@@ -288,11 +288,11 @@ Il marketing automatizzato con IA democratizza l'accesso a strategie di marketin
 
 La chiave del successo risiede in un approccio progressivo e misurato: inizia con uno o due canali, automatizza ciò che è possibile, misura i risultati ed espandi in base ai dati. L'IA è il tuo moltiplicatore di forza, ma la strategia e l'autenticità rimangono responsabilità umane.
 
-**Pronto ad automatizzare il tuo marketing?**[Richiedi il tuo audit gratuito](https://iapmesuisse.ch/it/contact)e ricevi un piano marketing personalizzato per la tua PMI.
+**Pronto ad automatizzare il tuo marketing?** [Richiedi il tuo audit gratuito](https://iapmesuisse.ch/it/contact) e ricevi un piano marketing personalizzato per la tua PMI.
 
 ### Articoli correlati
 
-- [Automazione dei processi con IA: guida pratica per PMI svizzere](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Articolo pilastro
+- [Automazione dei processi con IA: guida pratica per PMI svizzere](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Articolo pilastro
 
 - [CRM intelligente: potenzia le tue vendite con l'IA](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
 
@@ -314,11 +314,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

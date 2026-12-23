@@ -1,6 +1,6 @@
 # Studi di caso: PMI romande trasformate dall'IA
 
-> 6 studi di caso dettagliati di PMI romande che hanno integrato con successo l'intelligenza artificiale: settori, soluzioni implementate, investimenti in perimetro personalizzato e risultati misurati.
+> 6 studi di caso dettagliati di PMI romande che hanno integrato con successo l'intelligenza artificiale: settori, soluzioni implementate, investimenti in CHF e risultati misurati.
 
 Source: https://iapmesuisse.ch/it/blog/etudes-cas-pme-romandes-ia
 
@@ -17,8 +17,11 @@ Questo articolo presenta sei studi di caso dettagliati di PMI romande che hanno 
 ### Contesto
 
 **Azienda**: fiduciaria indipendente, Losanna (VD)
+
 **Organico**: 12 collaboratori
+
 **Fatturato**: perimetro personalizzato
+
 **Problematica**: carico di lavoro eccessivo durante le chiusure, aumento del tasso di errori, difficoltà nel reclutare contabili qualificati
 
 ### Situazione prima dell'IA
@@ -35,7 +38,7 @@ Questo articolo presenta sei studi di caso dettagliati di PMI romande che hanno 
 
 ### Soluzione implementata
 
-- [Bexio Pro](https://iapmesuisse.ch/fr/blog/automatiser-comptabilite-ia)con moduli OCR avanzati
+- [Bexio Pro](https://iapmesuisse.ch/fr/blog/automatiser-comptabilite-ia) con moduli OCR avanzati
 
 - Yokoy per la gestione delle note spese dei clienti
 
@@ -76,8 +79,11 @@ La resistenza iniziale del team è stata la sfida principale. Il coinvolgimento 
 ### Contesto
 
 **Azienda**: agenzia immobiliare, Ginevra (GE)
+
 **Organico**: 8 collaboratori, di cui 5 agenti
+
 **Fatturato**: perimetro personalizzato
+
 **Problematica**: 40% delle chiamate telefoniche non risposte, perdita di mandati a favore di concorrenti più reattivi
 
 ### Situazione prima dell'IA
@@ -94,9 +100,9 @@ La resistenza iniziale del team è stata la sfida principale. Il coinvolgimento 
 
 ### Soluzione implementata
 
-- [IA vocale Vocalis AI](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique)per l'accoglienza telefonica 24/7
+- [IA vocale Vocalis AI](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique) per l'accoglienza telefonica 24/7
 
-- HubSpot CRM con[scoring IA](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
+- HubSpot CRM con [scoring IA](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
 
 - Automazione della pianificazione delle visite
 
@@ -138,8 +144,11 @@ Il fattore più impattante non è stata la tecnologia in sé, ma l'eliminazione 
 ### Contesto
 
 **Azienda**: produttore di componenti meccanici, Yverdon-les-Bains (VD)
+
 **Organico**: 65 collaboratori
+
 **Fatturato**: perimetro personalizzato
+
 **Problematica**: guasti imprevisti alle macchine che causano costosi fermi di produzione
 
 ### Situazione prima dell'IA
@@ -177,7 +186,7 @@ Il fattore più impattante non è stata la tecnologia in sé, ma l'eliminazione 
 
 ### Risultati dopo 18 mesi
 
-- Guasti imprevisti ridotti del 75% (perimetro personalizzato.8/mese)
+- Guasti imprevisti ridotti del 75% (perimetro personalizzato)
 
 - TRG migliorato dal 72% all'86%
 
@@ -198,8 +207,11 @@ Il progetto ha richiesto 6 mesi di raccolta dati prima che i modelli predittivi 
 ### Contesto
 
 **Azienda**: studio dentistico (2 professionisti), Neuchâtel (NE)
+
 **Organico**: 6 persone (2 dentisti, 3 assistenti, 1 segretaria)
+
 **Fatturato**: perimetro personalizzato
+
 **Problematica**: segretaria sopraffatta dalle chiamate, alto tasso di no-show, gestione amministrativa dispendiosa
 
 ### Situazione prima dell'IA
@@ -245,7 +257,7 @@ Il progetto ha richiesto 6 mesi di raccolta dati prima che i modelli predittivi 
 
 - 8 ore/settimana liberate dall'amministrativo
 
-- Soddisfazione dei pazienti significativamente aumentata (recensioni Google: perimetro personalizzato.2 a 4.7)
+- Soddisfazione dei pazienti significativamente aumentata (recensioni Google: da 4.2 a 4.7)
 
 - Fatturato aggiuntivo (slot recuperati): perimetro personalizzatono
 
@@ -260,8 +272,11 @@ I pazienti hanno accettato molto bene l'assistente vocale, contrariamente ai tim
 ### Contesto
 
 **Azienda**: negozio online di prodotti artigianali svizzeri, Friburgo (FR)
+
 **Organico**: 4 collaboratori
+
 **Fatturato**: perimetro personalizzato
+
 **Problematica**: stagnazione del fatturato, aumento del costo di acquisizione clienti, marketing poco strutturato
 
 ### Situazione prima dell'IA
@@ -321,8 +336,11 @@ Il SEO assistito da IA è stato il fattore più redditizio a medio termine. Gli 
 ### Contesto
 
 **Azienda**: studio di architettura, Sion (VS)
+
 **Organico**: 18 collaboratori
+
 **Fatturato**: perimetro personalizzato
+
 **Problematica**: frequenti ritardi nei progetti, amministrazione pesante, gestione degli appalti dispendiosa
 
 ### Situazione prima dell'IA
@@ -389,6 +407,7 @@ Microsoft Copilot è stato adottato rapidamente perché si integra negli strumen
 | Partire in piccolo prima di espandere | 5/6 |
 
 **ROI medio dei 6 casi**: 640%
+
 **Tempo medio di recupero dell'investimento**: 5.5 mesi
 
 ## Conclusione
@@ -397,11 +416,11 @@ Questi sei studi di caso dimostrano che l'IA non è riservata alle start-up tecn
 
 Il denominatore comune di questi successi non è né la tecnologia né il budget, ma l'approccio: partire da un problema reale, scegliere una soluzione adatta, accompagnare il team e misurare i risultati. La vostra PMI può seguire lo stesso percorso.
 
-**Pronti a scrivere il vostro studio di caso?**[Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact)e identificate le opportunità concrete di IA per la vostra azienda.
+**Pronti a scrivere il vostro studio di caso?** [Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact) e identificate le opportunità concrete di IA per la vostra azienda.
 
 ### Articoli correlati
 
-- [Trasformazione digitale IA delle PMI romande](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Articolo pilastro
+- [Trasformazione digitale IA delle PMI romande](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Articolo pilastro
 
 - [Budget IA per PMI svizzere: perimetro personalizzato](https://iapmesuisse.ch/fr/contact)
 
@@ -423,11 +442,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

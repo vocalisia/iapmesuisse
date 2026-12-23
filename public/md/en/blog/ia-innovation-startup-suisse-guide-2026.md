@@ -8,21 +8,21 @@ Source: https://iapmesuisse.ch/en/blog/ia-innovation-startup-suisse-guide-2026
 
 ## AI and Innovation in Swiss Startups: Accelerating with Artificial Intelligence
 
-Switzerland consistently ranks**1st worldwide in innovation**(GII, 2025). The EPFL-ETH-Innosuisse ecosystem has produced more than 500 deep tech startups in 10 years. In 2026, the top-performing Swiss startups use AI not only as a product but as an**operational process**to accelerate every stage of their development.
+Switzerland consistently ranks **1st worldwide in innovation** (GII, 2025). The EPFL-ETH-Innosuisse ecosystem has produced more than 500 deep tech startups in 10 years. In 2026, the top-performing Swiss startups use AI not only as a product but as an **operational process** to accelerate every stage of their development.
 
-> For general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. AI as an Acceleration Lever, Not Just a Product
 
-Many Swiss startups*build*AI. Few use AI to*build their startup faster*. The distinction is crucial.
+Many Swiss startups *build* AI. Few use AI to *build their startup faster*. The distinction is crucial.
 
 ### Accelerated Product Development
 
-GitHub Copilot, Claude Code, Cursor: development teams produce**2 to 4 times more code**at equivalent quality. A 3-engineer startup behaves like a team of 8. Sprint velocity increases dramatically, reducing time-to-market by weeks or even months for first-release products. Teams that previously relied on manual code review also benefit from AI-driven analysis that catches bugs before they reach production.
+GitHub Copilot, Claude Code, Cursor: development teams produce **2 to 4 times more code** at equivalent quality. A 3-engineer startup behaves like a team of 8. Sprint velocity increases dramatically, reducing time-to-market by weeks or even months for first-release products. Teams that previously relied on manual code review also benefit from AI-driven analysis that catches bugs before they reach production.
 
 ### AI-Driven GTM (Go-to-Market)
 
-AI generates marketing materials, sales scripts, market analyses, and pitches differentiated by buyer persona. An early-stage startup can test**5 different positionings in one week**instead of 3 months. This speed advantage is critical in competitive markets where the first mover captures network effects. AI-generated competitive analysis tools like Perplexity and Claude 4 allow founders to model custom project scope, channel strategy, and segment priority in hours rather than weeks.
+AI generates marketing materials, sales scripts, market analyses, and pitches differentiated by buyer persona. An early-stage startup can test **5 different positionings in one week** instead of 3 months. This speed advantage is critical in competitive markets where the first mover captures network effects. AI-generated competitive analysis tools like Perplexity and Claude 4 allow founders to model custom project scope, channel strategy, and segment priority in hours rather than weeks.
 
 ### AI-Assisted Fundraising
 
@@ -44,11 +44,11 @@ Federal initiative coordinating AI research between universities of applied scie
 
 ## 3. AI Act Compliance for Startups Exporting to the EU
 
-Swiss startups selling AI solutions in Europe must comply with the AI Act since August 2024. High-risk AI systems (medical, legal, HR, credit) must be CE-certified. This process takes**6 to 18 months**— it must be anticipated from the product design phase.
+Swiss startups selling AI solutions in Europe must comply with the AI Act since August 2024. High-risk AI systems (medical, legal, HR, credit) must be CE-certified. This process takes **6 to 18 months** — it must be anticipated from the product design phase.
 
 Building compliance into the product from day one is significantly cheaper than retrofitting it. Startups that treat EU AI Act compliance as a feature rather than a constraint gain a trust signal that accelerates enterprise sales cycles across the continent.
 
-See[EU AI Act and compliance for Swiss SMEs 2026](https://iapmesuisse.ch/fr/blog/ai-act-eu-pme-suisse-conformite-2026).
+See [EU AI Act and compliance for Swiss SMEs 2026](https://iapmesuisse.ch/fr/blog/ai-act-eu-pme-suisse-conformite-2026).
 
 ## 4. Recommended AI Stack for a Swiss Startup
 
@@ -101,7 +101,7 @@ Innosuisse is competitive but accessible for startups with genuine research part
 
 [See also: AI for HR and Automated Recruitment in Switzerland](https://iapmesuisse.ch/en/blog/ia-rh-recrutement-automatise-suisse-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further Reading
 
@@ -127,11 +127,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

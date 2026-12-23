@@ -1,6 +1,6 @@
 # Audit KI: Die digitale Reife Ihrer KMU bewerten
 
-> Wie können Schweizer KMU ihre KI-Reife bewerten? Umfassende Audit-Methodik, Bewertungsraster, individueller Projektumfang in individueller Projektumfang und konkreter Aktionsplan für Fortschritte.
+> Wie können Schweizer KMU ihre KI-Reife bewerten? Umfassende Audit-Methodik, Bewertungsraster, Kosten in CHF und konkreter Aktionsplan für Fortschritte.
 
 Source: https://iapmesuisse.ch/de/blog/audit-ia-maturite-pme
 
@@ -20,15 +20,15 @@ Laut Daten von Digitalswitzerland haben nur 28 % der Schweizer KMU im Jahr 2025 
 
 Ein KI-Audit ermöglicht:
 
-- **Objektivierung**der tatsächlichen Situation des Unternehmens, jenseits von Wahrnehmungen
+- **Objektivierung** der tatsächlichen Situation des Unternehmens, jenseits von Wahrnehmungen
 
-- **Priorisierung**von Investitionen basierend auf dem erwarteten ROI
+- **Priorisierung** von Investitionen basierend auf dem erwarteten ROI
 
-- **Identifikation**fehlender Voraussetzungen (Daten, Kompetenzen, Infrastruktur)
+- **Identifikation** fehlender Voraussetzungen (Daten, Kompetenzen, Infrastruktur)
 
-- **Antizipation**rechtlicher Risiken, insbesondere im Zusammenhang mit dem[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
+- **Antizipation** rechtlicher Risiken, insbesondere im Zusammenhang mit dem [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
 
-- **Mobilisierung**der Führung und Teams rund um eine gemeinsame Vision
+- **Mobilisierung** der Führung und Teams rund um eine gemeinsame Vision
 
 ### Risiken eines Einsatzes ohne Audit
 
@@ -82,7 +82,7 @@ Der menschliche Faktor ist oft entscheidend für den Erfolg eines KI-Projekts:
 
 - Gibt es interne Kompetenzen in der Datenanalyse?
 
-- Hat die Geschäftsleitung eine[KI-Schulung](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants)absolviert?
+- Hat die Geschäftsleitung eine [KI-Schulung](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants) absolviert?
 
 ### 4. Prozesse und Automatisierung
 
@@ -120,7 +120,7 @@ Jede Dimension wird auf einer Skala von 1 bis 5 bewertet:
 | 4 | Optimiert | KI in Schlüsselprozessen integriert, ROI-Messung, interne Kompetenzen |
 | 5 | Innovativ | KI im Zentrum der Strategie, datengetriebene Kultur, kontinuierliche Innovation |
 
-**Die Mehrheit der Schweizer KMU befindet sich zwischen den Stufen 1 und 2.**Das Erreichen von Stufe 3 ist für die meisten Unternehmen ein realistisches Ziel innerhalb von 12–18 Monaten.
+**Die Mehrheit der Schweizer KMU befindet sich zwischen den Stufen 1 und 2.** Das Erreichen von Stufe 3 ist für die meisten Unternehmen ein realistisches Ziel innerhalb von 12–18 Monaten.
 
 ## Audit-Methodik in 4 Phasen
 
@@ -176,7 +176,7 @@ Die letzte Phase formalisiert den Aktionsplan:
 
 - Identifikation von strukturellen Investitionen (12–24 Monate)
 
-- [Detaillierte Budgetierung](https://iapmesuisse.ch/fr/contact)pro Phase
+- [Detaillierte Budgetierung](https://iapmesuisse.ch/fr/contact) pro Phase
 
 **Liefergegenstand**: 24-Monats-Roadmap für KI mit Meilensteinen, Budgets und Erfolgskriterien.
 
@@ -191,7 +191,7 @@ Die individueller Projektumfang variieren je nach Unternehmensgröße und Tiefe 
 | Komplett-Audit | 50–250 Mitarbeitende | 10–15 Tage | 12'000–25'000 |
 | Branchen-spezifisches Audit | Jede Größe | 7–10 Tage | 8'000–18'000 |
 
-**Hinweis**: Einige[kantonale und bundesweite Förderungen](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse)können bis zu 50 % der individueller Projektumfang eines digitalen Reifeaudits abdecken. Informieren Sie sich bei Ihrer kantonalen Handelskammer.
+**Hinweis**: Einige [kantonale und bundesweite Förderungen](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse) können bis zu 50 % der individueller Projektumfang eines digitalen Reifeaudits abdecken. Informieren Sie sich bei Ihrer kantonalen Handelskammer.
 
 ## Häufige Fehler vermeiden
 
@@ -245,13 +245,13 @@ Um einen ersten Eindruck Ihrer KI-Reife zu erhalten, beantworten Sie diese Frage
 
 KMU, die ein strukturiertes KI-Audit durchgeführt haben, berichten durchschnittlich:
 
-- **30 % Zeitersparnis**bei administrativen Aufgaben innerhalb von 12 Monaten
+- **30 % Zeitersparnis** bei administrativen Aufgaben innerhalb von 12 Monaten
 
-- **25 % Verbesserung**der Conversion-Rate durch ein optimiertes CRM
+- **25 % Verbesserung** der Conversion-Rate durch ein optimiertes CRM
 
-- **40 % Reduktion**von Eingabe- und Verarbeitungsfehlern
+- **40 % Reduktion** von Eingabe- und Verarbeitungsfehlern
 
-- **Durchschnittlicher ROI von 3,2x**bei KI-Projekten nach dem Audit
+- **Durchschnittlicher ROI von 3,2x** bei KI-Projekten nach dem Audit
 
 Diese Ergebnisse, beobachtet bei KMU in der Romandie mit 10 bis 100 Mitarbeitenden, zeigen, dass sich die Investition in ein Audit schnell amortisiert.
 
@@ -261,11 +261,11 @@ Das KI-Audit ist der unverzichtbare erste Schritt jeder Initiative zur Integrati
 
 In einem Schweizer Markt, in dem der Wettbewerb intensiver wird und die Kundenerwartungen sich schnell ändern, ist eine klare Diagnose der digitalen Reife kein Luxus mehr, sondern eine strategische Notwendigkeit.
 
-**Bereit, die KI-Reife Ihrer KMU zu bewerten?**[Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact)und erhalten Sie innerhalb von 48 Stunden eine personalisierte Diagnose mit konkreten Empfehlungen.
+**Bereit, die KI-Reife Ihrer KMU zu bewerten?** [Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact) und erhalten Sie innerhalb von 48 Stunden eine personalisierte Diagnose mit konkreten Empfehlungen.
 
 ### Verwandte Artikel
 
-- [Künstliche Intelligenz für Schweizer KMU: umfassender Leitfaden 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026)— Pillar-Artikel
+- [Künstliche Intelligenz für Schweizer KMU: umfassender Leitfaden 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026) — Pillar-Artikel
 
 - [Budget für KI in Schweizer KMU: von 500 bis individueller Projektumfang](https://iapmesuisse.ch/fr/contact)
 
@@ -287,11 +287,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

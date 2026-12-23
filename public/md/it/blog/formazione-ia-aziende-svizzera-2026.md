@@ -16,15 +16,20 @@ La Svizzera si distingue dai Paesi vicini per l'orientamento pratico delle sue i
 
 ### Le principali istituzioni
 
-**HES-SO (Haute École Spécialisée de Suisse occidentale)**La HES-SO copre i cantoni francofoni e bilingui della Svizzera ed è particolarmente rilevante per le aziende ticinesi con rapporti commerciali in Svizzera romanda. Offre CAS (Certificate of Advanced Studies) in IA applicata con un forte orientamento pratico: casi reali, progetti aziendali, docenti provenienti dal mondo del lavoro.
+**HES-SO (Haute École Spécialisée de Suisse occidentale)**
+La HES-SO copre i cantoni francofoni e bilingui della Svizzera ed è particolarmente rilevante per le aziende ticinesi con rapporti commerciali in Svizzera romanda. Offre CAS (Certificate of Advanced Studies) in IA applicata con un forte orientamento pratico: casi reali, progetti aziendali, docenti provenienti dal mondo del lavoro.
 
-**EPFL Extension School (Losanna)**Il Politecnico Federale di Losanna propone programmi modulari online e in presenza su IA applicata, machine learning e data science. I contenuti spaziano dall'approfondimento tecnico alla strategia a livello dirigenziale. Principalmente in inglese, con alcune adattazioni in francese.
+**EPFL Extension School (Losanna)**
+Il Politecnico Federale di Losanna propone programmi modulari online e in presenza su IA applicata, machine learning e data science. I contenuti spaziano dall'approfondimento tecnico alla strategia a livello dirigenziale. Principalmente in inglese, con alcune adattazioni in francese.
 
-**ZHAW School of Management and Law (Winterthur)**La ZHAW offre CAS e MAS in Digital Business e IA per le imprese — in tedesco. Ben riconosciuta nel contesto imprenditoriale svizzero tedesco, è rilevante per le aziende ticinesi che operano nel mercato altosvizzero.
+**ZHAW School of Management and Law (Winterthur)**
+La ZHAW offre CAS e MAS in Digital Business e IA per le imprese — in tedesco. Ben riconosciuta nel contesto imprenditoriale svizzero tedesco, è rilevante per le aziende ticinesi che operano nel mercato altosvizzero.
 
-**Berner Fachhochschule (BFH)**Formazione continua pratica in data science e IA, con focus sul settore economico.
+**Berner Fachhochschule (BFH)**
+Formazione continua pratica in data science e IA, con focus sul settore economico.
 
-**USI – Università della Svizzera italiana (Lugano)**L'USI offre programmi e corsi legati all'innovazione digitale e all'impatto dell'IA sul business, con un'angolatura accessibile ai non tecnici. Particolarmente rilevante per le PMI ticinesi.
+**USI – Università della Svizzera italiana (Lugano)**
+L'USI offre programmi e corsi legati all'innovazione digitale e all'impatto dell'IA sul business, con un'angolatura accessibile ai non tecnici. Particolarmente rilevante per le PMI ticinesi.
 
 ## Formazione online vs workshop in presenza: cosa scegliere?
 
@@ -140,7 +145,7 @@ L'obiettivo è l'adozione reale nelle attività quotidiane:
 
 - Designazione di un "KI champion" interno che supporti i colleghi dopo la formazione.
 
-Per la nostra offerta dedicata, consultare il[programma di formazione IA per PMI](https://iapmesuisse.ch/fr/formation-ia-pme).
+Per la nostra offerta dedicata, consultare il [programma di formazione IA per PMI](https://iapmesuisse.ch/fr/formation-ia-pme).
 
 ## Certificazioni IA disponibili in Svizzera
 
@@ -150,7 +155,7 @@ Per la nostra offerta dedicata, consultare il[programma di formazione IA per PMI
 
 - **ZHAW CAS AI Management**: per il mercato tedescofono, ~perimetro personalizzato
 
-- **Google Cloud Professional AI**/**Microsoft Azure AI**: certificazioni internazionali, riconosciute per profili tecnici.
+- **Google Cloud Professional AI** / **Microsoft Azure AI**: certificazioni internazionali, riconosciute per profili tecnici.
 
 - **BFH CAS Data Science & AI**: approccio pratico, lingua di insegnamento tedesco.
 
@@ -160,11 +165,11 @@ Per la maggior parte delle PMI, una certificazione formale non è l'obiettivo pr
 
 Investire nella formazione IA porta risultati misurabili:
 
-- I collaboratori formati al prompt engineering risparmiano in media**1-3 ore al giorno**su redazione, analisi e comunicazione.
+- I collaboratori formati al prompt engineering risparmiano in media **1-3 ore al giorno** su redazione, analisi e comunicazione.
 
-- Un team di 10 persone formato recupera**10-30 ore a settimana**per attività ad alto valore aggiunto.
+- Un team di 10 persone formato recupera **10-30 ore a settimana** per attività ad alto valore aggiunto.
 
-- Il tasso di adozione degli strumenti IA è**3-5 volte più alto**nei team formati rispetto a quelli non formati.
+- Il tasso di adozione degli strumenti IA è **3-5 volte più alto** nei team formati rispetto a quelli non formati.
 
 - La resistenza al cambiamento — il principale ostacolo all'adozione dell'IA — si riduce del 60% con una formazione adeguata.
 
@@ -210,11 +215,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

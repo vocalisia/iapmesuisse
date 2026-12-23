@@ -38,7 +38,7 @@ Les grands modèles de langage (LLM) actuels sont nativement multilingues. Ils p
 
 L'assistant vocal multilingue est probablement l'application la plus immédiatement utile pour les PME suisses. Imaginez un cabinet d'avocats à Bienne, ville officiellement bilingue français-allemand. Chaque appel peut arriver dans l'une ou l'autre langue, voire en anglais pour les clients internationaux. Un assistant vocal IA détecte automatiquement la langue du client dès les premières secondes de conversation et poursuit l'échange dans cette langue, sans aucune intervention humaine.
 
-Les solutions comme[Vocalis, conçue spécifiquement pour le marché suisse multilingue](https://www.vocalis.pro/), permettent aux PME de déployer un accueil téléphonique capable de gérer les conversations en français, allemand, italien et anglais. L'assistant prend les rendez-vous, répond aux questions fréquentes, qualifie les prospects et transfère les demandes complexes vers le bon interlocuteur, tout cela dans la langue du client.
+Les solutions comme [Vocalis, conçue spécifiquement pour le marché suisse multilingue](https://www.vocalis.pro/), permettent aux PME de déployer un accueil téléphonique capable de gérer les conversations en français, allemand, italien et anglais. L'assistant prend les rendez-vous, répond aux questions fréquentes, qualifie les prospects et transfère les demandes complexes vers le bon interlocuteur, tout cela dans la langue du client.
 
 Les résultats sont tangibles. Une étude de marché conduite auprès de 200 PME suisses ayant déployé un assistant vocal multilingue révèle que:
 
@@ -46,7 +46,7 @@ Les résultats sont tangibles. Une étude de marché conduite auprès de 200 PME
 
 - **Le taux de satisfaction client a augmenté de 15 points en moyenne**, principalement grâce à la possibilité de s'exprimer dans sa langue maternelle.
 
-- **Le volume d'appels traités a augmenté de 40 %**sans recrutement supplémentaire.
+- **Le volume d'appels traités a augmenté de 40 %** sans recrutement supplémentaire.
 
 ### Création de contenu multilingue
 
@@ -54,15 +54,15 @@ La création de contenu, qu'il s'agisse de pages web, d'articles de blog, de des
 
 L'IA multilingue réduit considérablement ces coûts et ces délais. Le processus typique en 2026 est le suivant:
 
-- **Rédaction du contenu original**dans la langue principale de l'entreprise.
+- **Rédaction du contenu original** dans la langue principale de l'entreprise.
 
-- **Traduction automatique par IA**vers les autres langues, avec prise en compte du contexte, du ton et des spécificités culturelles.
+- **Traduction automatique par IA** vers les autres langues, avec prise en compte du contexte, du ton et des spécificités culturelles.
 
-- **Révision humaine légère**pour vérifier les termes techniques, les noms propres et les nuances culturelles.
+- **Révision humaine légère** pour vérifier les termes techniques, les noms propres et les nuances culturelles.
 
-- **Publication simultanée**dans toutes les langues.
+- **Publication simultanée** dans toutes les langues.
 
-Ce processus réduit le coût de la localisation de 60 à 80 % et le délai de publication de plusieurs semaines à quelques heures. Les entreprises suisses qui publient régulièrement du contenu, comme[Tesla-Mag.ch qui couvre l'actualité Tesla et IA pour un lectorat francophone](https://tesla-mag.ch/), illustrent l'importance d'un contenu de qualité adapté à son audience linguistique.
+Ce processus réduit le coût de la localisation de 60 à 80 % et le délai de publication de plusieurs semaines à quelques heures. Les entreprises suisses qui publient régulièrement du contenu, comme [Tesla-Mag.ch qui couvre l'actualité Tesla et IA pour un lectorat francophone](https://tesla-mag.ch/), illustrent l'importance d'un contenu de qualité adapté à son audience linguistique.
 
 ### Chatbots et service client multilingue
 
@@ -190,11 +190,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -260,7 +260,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

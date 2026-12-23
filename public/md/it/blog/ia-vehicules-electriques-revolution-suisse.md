@@ -24,7 +24,7 @@ Impossibile parlare di intelligenza artificiale nel settore dei veicoli elettric
 
 Il sistema Autopilot di Tesla si basa su una rete neurale addestrata su miliardi di chilometri di dati di guida reali. A differenza dell'approccio concorrente basato sul LiDAR, Tesla utilizza esclusivamente telecamere accoppiate ad algoritmi di visione artificiale. Nel 2026, il sistema FSD (Full Self-Driving) ha raggiunto un livello di maturità notevole, con una capacità di guida autonoma supervisionata nella quasi totalità delle situazioni urbane e autostradali.
 
-In Svizzera, dove la topografia alpina e le condizioni invernali rappresentano sfide particolari, le prestazioni del FSD sono attentamente monitorate. Le strade di montagna tra Martigny e il Colle del Gran San Bernardo, o i percorsi urbani complessi nel centro di Zurigo, fungono da banchi di prova esigenti per queste tecnologie. Per seguire gli aggiornamenti dettagliati sui progressi di Tesla in materia di IA e guida autonoma,[Tesla-Mag.ch è una risorsa francofona di riferimento](https://tesla-mag.ch/).
+In Svizzera, dove la topografia alpina e le condizioni invernali rappresentano sfide particolari, le prestazioni del FSD sono attentamente monitorate. Le strade di montagna tra Martigny e il Colle del Gran San Bernardo, o i percorsi urbani complessi nel centro di Zurigo, fungono da banchi di prova esigenti per queste tecnologie. Per seguire gli aggiornamenti dettagliati sui progressi di Tesla in materia di IA e guida autonoma, [Tesla-Mag.ch è una risorsa francofona di riferimento](https://tesla-mag.ch/).
 
 ### L'IA nella produzione
 
@@ -46,7 +46,7 @@ I concessionari svizzeri più avanzati utilizzano algoritmi di previsione della 
 
 Una delle principali sfide per i concessionari è la gestione delle richieste in entrata: chiamate telefoniche, richieste di prova, domande sui tempi di consegna, prenotazioni per la manutenzione. In Svizzera, questa complessità è amplificata dal multilinguismo. Un cliente di Ginevra si aspetta un servizio impeccabile in francese, mentre un potenziale cliente di Zurigo si esprime in Hochdeutsch o in Schweizerdeutsch.
 
-Le soluzioni di assistenti vocali IA come[Vocalis](https://www.vocalis.pro/)permettono ai concessionari di gestire queste interazioni 24 ore su 24, nelle quattro lingue nazionali, senza mobilitare personale aggiuntivo. L'assistente vocale può qualificare i potenziali clienti, pianificare le prove su strada, rispondere alle domande frequenti sull'autonomia delle batterie o sulle opzioni di ricarica, e trasferire le richieste complesse a un consulente umano.
+Le soluzioni di assistenti vocali IA come [Vocalis](https://www.vocalis.pro/) permettono ai concessionari di gestire queste interazioni 24 ore su 24, nelle quattro lingue nazionali, senza mobilitare personale aggiuntivo. L'assistente vocale può qualificare i potenziali clienti, pianificare le prove su strada, rispondere alle domande frequenti sull'autonomia delle batterie o sulle opzioni di ricarica, e trasferire le richieste complesse a un consulente umano.
 
 ### Personalizzazione del percorso d'acquisto
 
@@ -90,7 +90,7 @@ L'ecosistema di innovazione svizzero, sostenuto dall'EPFL, dall'ETH di Zurigo e 
 
 Aziende con sede nella regione del Lemano sviluppano soluzioni di mappatura ad alta definizione arricchite dall'IA, essenziali per la guida autonoma in ambienti urbani complessi. Altre, situate nel cantone di Zugo, lavorano su algoritmi di gestione delle batterie che utilizzano il deep learning per prolungare la durata delle celle agli ioni di litio del 20-30%.
 
-Il programma Innosuisse «IA e mobilità sostenibile» ha finanziato con 85 milioni di perimetro personalizzato progetti di ricerca collaborativa tra PMI, grandi aziende e istituzioni accademiche svizzere tra il 2024 e il 2026. Questi investimenti posizionano la Svizzera come un attore chiave nell'innovazione all'intersezione tra IA e mobilità elettrica. Per una copertura approfondita di queste innovazioni e delle novità su Tesla in particolare,[Tesla-Mag.ch pubblica regolarmente analisi dettagliate](https://tesla-mag.ch/)accessibili sia al grande pubblico che ai professionisti.
+Il programma Innosuisse «IA e mobilità sostenibile» ha finanziato con 85 milioni di perimetro personalizzato progetti di ricerca collaborativa tra PMI, grandi aziende e istituzioni accademiche svizzere tra il 2024 e il 2026. Questi investimenti posizionano la Svizzera come un attore chiave nell'innovazione all'intersezione tra IA e mobilità elettrica. Per una copertura approfondita di queste innovazioni e delle novità su Tesla in particolare, [Tesla-Mag.ch pubblica regolarmente analisi dettagliate](https://tesla-mag.ch/) accessibili sia al grande pubblico che ai professionisti.
 
 ## Le sfide normative ed etiche in Svizzera
 
@@ -134,11 +134,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

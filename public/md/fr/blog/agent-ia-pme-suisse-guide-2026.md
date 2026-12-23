@@ -36,7 +36,7 @@ L’agent commercial prépare le travail du vendeur. Il peut lire une demande, r
 
 Son rôle n’est pas de décider qu’un prospect est prioritaire sans explication ni d’envoyer une séquence massive à la place d’un commercial. Dans une relation B2B, la précision et la continuité comptent davantage qu’un volume de messages. Le premier indicateur à suivre est donc la qualité des dossiers préparés: les informations sont-elles exactes, les contacts sont-ils corrects et les prochaines étapes sont-elles réellement exploitables?
 
-Le[guide CRM intelligent](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)détaille les règles de données, de scoring et de validation nécessaires lorsqu’un agent intervient dans le suivi commercial. Pour les usages orientés acquisition, une priorité claire est de conserver le contexte du prospect avant toute relance.
+Le [guide CRM intelligent](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia) détaille les règles de données, de scoring et de validation nécessaires lorsqu’un agent intervient dans le suivi commercial. Pour les usages orientés acquisition, une priorité claire est de conserver le contexte du prospect avant toute relance.
 
 ### Agent marketing et contenus
 
@@ -44,7 +44,7 @@ Un agent marketing aide une équipe réduite à transformer des éléments déj�
 
 Le risque est de produire des textes rapides mais interchangeables, sans preuve ni tonalité cohérente. L’agent doit donc travailler à partir d’une bibliothèque de contenus, de règles de marque et de sources connues. Une personne valide l’angle, les faits, les images et les appels à l’action avant publication. Le bon indicateur n’est pas la quantité de brouillons générés, mais la proportion de contenus réellement utiles et validés par l’équipe.
 
-L’article[IA marketing digital pour PME suisse](https://iapmesuisse.ch/fr/blog/ia-marketing-digital-pme-suisse-2026)traite ce cas d’usage avec une méthode de préparation, de contrôle et de suivi. Il complète l’agent commercial sans confondre leurs objectifs: le marketing prépare l’intérêt et le message; le commercial gère la relation et la décision.
+L’article [IA marketing digital pour PME suisse](https://iapmesuisse.ch/fr/blog/ia-marketing-digital-pme-suisse-2026) traite ce cas d’usage avec une méthode de préparation, de contrôle et de suivi. Il complète l’agent commercial sans confondre leurs objectifs: le marketing prépare l’intérêt et le message; le commercial gère la relation et la décision.
 
 ### Agent de service client
 
@@ -52,7 +52,7 @@ Dans le service client, un agent peut classer une demande, détecter la langue, 
 
 Le premier périmètre sûr est interne: préparer le ticket, afficher les sources consultées, indiquer les informations absentes et transmettre les cas sensibles à une personne. La réponse adressée au client reste validée au départ. Cette méthode permet de vérifier que les catégories sont pertinentes, que les documents utilisés sont à jour et que les exceptions ne sont pas forcées dans une mauvaise réponse.
 
-Pour approfondir, consultez l’[agent IA de service client](https://iapmesuisse.ch/fr/blog/agent-ia-service-client-pme-suisse)et le guide sur l’[automatisation IA du support client](https://iapmesuisse.ch/fr/blog/automatisation-ia-support-client-pme-suisse). Ces deux pages sont complémentaires: l’une traite l’assistant conversationnel et la base de connaissances; l’autre décrit le workflow de tri, d’escalade et de reprise manuelle.
+Pour approfondir, consultez l’[agent IA de service client](https://iapmesuisse.ch/fr/blog/agent-ia-service-client-pme-suisse) et le guide sur l’[automatisation IA du support client](https://iapmesuisse.ch/fr/blog/automatisation-ia-support-client-pme-suisse). Ces deux pages sont complémentaires: l’une traite l’assistant conversationnel et la base de connaissances; l’autre décrit le workflow de tri, d’escalade et de reprise manuelle.
 
 ### Agent administratif et documentaire
 
@@ -68,7 +68,7 @@ Pour les opérations, un agent peut aider à suivre des demandes internes, retro
 
 Les règles métier doivent être visibles. Lorsqu’une pièce critique, une alerte de sécurité ou une mesure qualité est concernée, l’agent prépare une escalade. Il ne clôture pas seul le sujet. Les responsables peuvent ainsi analyser les erreurs, améliorer la procédure et conserver une trace des décisions prises sur le terrain.
 
-L’[agent IA industrie pour PME suisse](https://iapmesuisse.ch/fr/blog/agent-ia-industrie-pme-suisse)donne des exemples de cadrage pour les environnements de maintenance, de production et de qualité. Un pilote peut commencer avec une seule famille de documents ou une seule ligne de traitement avant d’être étendu.
+L’[agent IA industrie pour PME suisse](https://iapmesuisse.ch/fr/blog/agent-ia-industrie-pme-suisse) donne des exemples de cadrage pour les environnements de maintenance, de production et de qualité. Un pilote peut commencer avec une seule famille de documents ou une seule ligne de traitement avant d’être étendu.
 
 ### Agent pour direction, achats et coordination
 
@@ -101,9 +101,9 @@ Le meilleur premier usage est souvent celui qui prépare un travail déjà accom
 
 Un agent accède parfois à des informations clients, employés, fournisseurs ou partenaires. Avant tout branchement, documentez la finalité du traitement, les données réellement nécessaires, les personnes qui peuvent y accéder, les prestataires impliqués et la règle de conservation. Évitez de connecter une boîte e-mail entière ou un CRM complet si le pilote n’a besoin que d’un sous-ensemble clair.
 
-Le[PFPDT](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees)rappelle que le droit suisse de la protection des données s’applique aux traitements utilisant l’IA. Il insiste notamment sur la transparence de la finalité, du fonctionnement et des sources de données. Les informations du PFPDT sur le[devoir d’informer](https://www.edoeb.admin.ch/fr/devoir-dinformer)sont également pertinentes lorsqu’un traitement concerne des personnes: l’information doit être compréhensible, accessible et adaptée à la situation.
+Le [PFPDT](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees) rappelle que le droit suisse de la protection des données s’applique aux traitements utilisant l’IA. Il insiste notamment sur la transparence de la finalité, du fonctionnement et des sources de données. Les informations du PFPDT sur le [devoir d’informer](https://www.edoeb.admin.ch/fr/devoir-dinformer) sont également pertinentes lorsqu’un traitement concerne des personnes: l’information doit être compréhensible, accessible et adaptée à la situation.
 
-La sécurité est une question d’organisation autant que de technique. Les comptes doivent être personnels, les droits révisés, les connecteurs limités et les incidents signalés. Le[Centre national pour la cybersécurité](https://www.ncsc.admin.ch/ncsc/fr/home.html)fournit des ressources suisses utiles pour la sensibilisation et les pratiques de sécurité. Pour un agent, une règle utile consiste à ne lui donner que les outils et les données nécessaires à son travail précis.
+La sécurité est une question d’organisation autant que de technique. Les comptes doivent être personnels, les droits révisés, les connecteurs limités et les incidents signalés. Le [Centre national pour la cybersécurité](https://www.ncsc.admin.ch/ncsc/fr/home.html) fournit des ressources suisses utiles pour la sensibilisation et les pratiques de sécurité. Pour un agent, une règle utile consiste à ne lui donner que les outils et les données nécessaires à son travail précis.
 
 ## Construire un pilote en étapes
 
@@ -163,7 +163,7 @@ Un bon agent réduit une difficulté identifiable tout en rendant le travail plu
 
 ## Pour aller plus loin
 
-Le[registre des usages IA](https://iapmesuisse.ch/fr/blog/registre-usages-ia-pme-suisse-nlpd)aide à consigner les finalités, données, fournisseurs et validations. Pour choisir un projet avant tout paramétrage, utilisez le guide sur les[cas d’usage IA à prioriser](https://iapmesuisse.ch/fr/blog/cas-usage-ia-pme-suisse-priorisation). L’article sur le[CRM intelligent](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)traite la préparation commerciale, tandis que l’[automatisation du support client](https://iapmesuisse.ch/fr/blog/automatisation-ia-support-client-pme-suisse)détaille un flux de demandes interne.
+Le [registre des usages IA](https://iapmesuisse.ch/fr/blog/registre-usages-ia-pme-suisse-nlpd) aide à consigner les finalités, données, fournisseurs et validations. Pour choisir un projet avant tout paramétrage, utilisez le guide sur les [cas d’usage IA à prioriser](https://iapmesuisse.ch/fr/blog/cas-usage-ia-pme-suisse-priorisation). L’article sur le [CRM intelligent](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia) traite la préparation commerciale, tandis que l’[automatisation du support client](https://iapmesuisse.ch/fr/blog/automatisation-ia-support-client-pme-suisse) détaille un flux de demandes interne.
 
 ## Questions fréquentes
 
@@ -199,11 +199,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -269,7 +269,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/fr/blog/agence-seo-suisse-romande-ia
 
 Pour choisir une agence SEO en Suisse romande, comparez le problème qu'elle propose de résoudre, les preuves de son diagnostic et les changements qu'elle prévoit de mesurer. Une proposition utile relie des pages, des intentions de recherche et une action commerciale. Elle distingue une correction technique, une publication, une page indexée, une visite et une demande qualifiée.
 
-Ce guide fournit une grille de sélection et un exemple de comparaison entièrement fictif. Il ne classe pas les agences et ne recommande aucun vainqueur. Les critères doivent être adaptés à votre site, à vos marchés et à vos moyens. Pour comprendre l'articulation entre recherche classique et réponses assistées par IA, consultez notre[guide SEO pour la Suisse francophone et les moteurs IA](https://iapmesuisse.ch/fr/blog/seo-suisse-francophone-moteurs-ia-2026).
+Ce guide fournit une grille de sélection et un exemple de comparaison entièrement fictif. Il ne classe pas les agences et ne recommande aucun vainqueur. Les critères doivent être adaptés à votre site, à vos marchés et à vos moyens. Pour comprendre l'articulation entre recherche classique et réponses assistées par IA, consultez notre [guide SEO pour la Suisse francophone et les moteurs IA](https://iapmesuisse.ch/fr/blog/seo-suisse-francophone-moteurs-ia-2026).
 
 ## Partir du problème commercial à résoudre
 
@@ -30,7 +30,7 @@ Un diagnostic exploitable identifie les URL, les symptômes, leur impact possibl
 
 Demandez des exemples de contrôles sur les pages importantes: réponse du serveur, canonique, langue, titre, contenu rendu et liens internes. Une exportation d'outil peut aider, mais elle doit être interprétée. Le nombre brut d'alertes ne correspond pas au nombre de problèmes commerciaux. Certaines URL sont volontairement redirigées ou exclues et ne doivent pas être traitées comme des articles à rallonger.
 
-La documentation de Google sur le[choix d'un référenceur](https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=fr)invite notamment à demander des explications et à examiner les recommandations. Google précise également que personne ne peut garantir la première position. Cette limite ne dispense pas une agence de fournir un travail mesurable; elle évite de confondre son obligation de méthode avec une maîtrise des décisions du moteur.
+La documentation de Google sur le [choix d'un référenceur](https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=fr) invite notamment à demander des explications et à examiner les recommandations. Google précise également que personne ne peut garantir la première position. Cette limite ne dispense pas une agence de fournir un travail mesurable; elle évite de confondre son obligation de méthode avec une maîtrise des décisions du moteur.
 
 ## Prévoir les bons accès et conserver leur maîtrise
 
@@ -65,7 +65,7 @@ Pour les pages importantes, demandez un contrat simple: URL finale attendue, lan
 
 ## Lire un rapport Search Console sans confondre les unités
 
-Le[rapport sur les performances de Search Console](https://support.google.com/webmasters/answer/7576553?hl=fr)fournit notamment des clics et des impressions dans la recherche Google. Demandez comment les dimensions et les filtres ont été choisis. Un total de propriété, une ligne de page et une ligne de requête répondent à des questions différentes. Le rapport doit montrer le périmètre utilisé pour chaque conclusion.
+Le [rapport sur les performances de Search Console](https://support.google.com/webmasters/answer/7576553?hl=fr) fournit notamment des clics et des impressions dans la recherche Google. Demandez comment les dimensions et les filtres ont été choisis. Un total de propriété, une ligne de page et une ligne de requête répondent à des questions différentes. Le rapport doit montrer le périmètre utilisé pour chaque conclusion.
 
 La position moyenne est une mesure agrégée. Elle ne décrit pas nécessairement la place observée à un instant donné depuis votre ordinateur. Si une agence montre une requête et une page, demandez si ces deux dimensions ont réellement été rapprochées. Une requête visible sur l'accueil ne prouve pas que votre page de service reçoit la même exposition.
 
@@ -89,13 +89,13 @@ Vérifiez les affirmations de résultat. Un exemple inventé doit être présent
 
 Un lien interne doit orienter vers une page qui apporte la suite utile. Demandez à l'agence pourquoi ce lien se trouve à cet endroit et ce que le lecteur y trouvera. Un bloc répété de nombreux liens n'est pas automatiquement un parcours pertinent. Les liens doivent aussi atteindre des destinations valides dans la bonne langue.
 
-Pour un service technique, le parcours peut conduire du guide général à une méthode de cadrage, puis à un exemple et à la prise de contact. Il n'est pas nécessaire de forcer chaque article à citer toutes les pages commerciales. Le[guide de la stratégie IA pour PME suisses](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026)permet d'explorer un sujet distinct lorsque la difficulté porte d'abord sur la priorisation des usages.
+Pour un service technique, le parcours peut conduire du guide général à une méthode de cadrage, puis à un exemple et à la prise de contact. Il n'est pas nécessaire de forcer chaque article à citer toutes les pages commerciales. Le [guide de la stratégie IA pour PME suisses](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026) permet d'explorer un sujet distinct lorsque la difficulté porte d'abord sur la priorisation des usages.
 
 ## Poser les bonnes questions sur les réponses IA
 
 Une agence qui propose de travailler la visibilité dans les réponses assistées doit définir les services, les langues, les questions et les observations qu'elle compte suivre. Une page techniquement accessible et une citation effectivement observée sont deux preuves différentes. Demandez à voir la réponse complète, sa date et les sources affichées avant de compter une présence.
 
-Dans sa[documentation sur les fonctionnalités d'IA de la recherche](https://developers.google.com/search/docs/appearance/ai-features), Google indique qu'aucune optimisation spéciale ni donnée structurée particulière n'est nécessaire pour ces fonctionnalités. L'éligibilité demande notamment une page indexée et apte à afficher un extrait. Cela ne garantit pas son apparition. La même documentation précise que les données de ces fonctionnalités sont intégrées à la recherche Web dans Search Console.
+Dans sa [documentation sur les fonctionnalités d'IA de la recherche](https://developers.google.com/search/docs/appearance/ai-features), Google indique qu'aucune optimisation spéciale ni donnée structurée particulière n'est nécessaire pour ces fonctionnalités. L'éligibilité demande notamment une page indexée et apte à afficher un extrait. Cela ne garantit pas son apparition. La même documentation précise que les données de ces fonctionnalités sont intégrées à la recherche Web dans Search Console.
 
 Ces indications concernent les fonctionnalités de Google décrites par cette documentation. Elles ne prouvent pas qu'une page est citée dans ChatGPT, Perplexity ou un autre service. Pour ces observations, exigez un protocole distinct. Une capture choisie une seule fois peut illustrer un résultat, mais elle ne permet pas à elle seule de mesurer une présence stable.
 
@@ -160,7 +160,7 @@ Le bilan reprend les hypothèses du démarrage, les actions réellement publiée
 
 Gardez les demandes qualifiées et les résultats commerciaux dans votre suivi, avec leur statut réel. Une prise de rendez-vous ne constitue pas encore un client. Une ouverture d'e-mail ne prouve pas un intérêt pour un service. Cette précision permet de relier la visibilité au travail commercial sans gonfler artificiellement les résultats.
 
-Pour préparer un échange avec IAPME Suisse, rassemblez vos pages prioritaires, vos marchés et les questions que vous souhaitez trancher. Vous pouvez[réserver un diagnostic sur le site](https://iapmesuisse.ch/fr/rendez-vous/audit-ia). Le premier objectif sera de comprendre votre situation et le périmètre pertinent, avec une distinction claire entre travail proposé, preuves disponibles et résultats encore inconnus.
+Pour préparer un échange avec IAPME Suisse, rassemblez vos pages prioritaires, vos marchés et les questions que vous souhaitez trancher. Vous pouvez [réserver un diagnostic sur le site](https://iapmesuisse.ch/fr/rendez-vous/audit-ia). Le premier objectif sera de comprendre votre situation et le périmètre pertinent, avec une distinction claire entre travail proposé, preuves disponibles et résultats encore inconnus.
 
 ## Méthode et fiabilité
 
@@ -174,11 +174,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -244,7 +244,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

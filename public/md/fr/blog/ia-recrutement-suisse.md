@@ -30,13 +30,13 @@ La Suisse affiche un taux de chômage de 2.3 % en 2026, l'un des plus bas au mon
 
 Le processus de recrutement classique d'une PME suisse souffre de plusieurs faiblesses:
 
-- **Tri manuel des CV**: chronophage et subjectif (en moyenne 7 secondes par CV)
+- **Tri manuel des CV** : chronophage et subjectif (en moyenne 7 secondes par CV)
 
-- **Biais inconscients**: origine du nom, photo, âge, école influencent les décisions
+- **Biais inconscients** : origine du nom, photo, âge, école influencent les décisions
 
-- **Communication lente**: les meilleurs candidats acceptent d'autres offres pendant l'attente
+- **Communication lente** : les meilleurs candidats acceptent d'autres offres pendant l'attente
 
-- **Évaluation imprécise**: les entretiens traditionnels ont un taux de prédiction de performance de seulement 14 %
+- **Évaluation imprécise** : les entretiens traditionnels ont un taux de prédiction de performance de seulement 14 %
 
 ## Ce que l'IA peut apporter au recrutement
 
@@ -52,7 +52,7 @@ L'IA générative permet de rédiger des offres d'emploi plus attractives et plu
 
 - Traduction instantanée (français, allemand, anglais — essentiel en Suisse)
 
-**Gain estimé**: réduction de 40 % du temps de rédaction, augmentation de 25 % du nombre de candidatures qualifiées.
+**Gain estimé** : réduction de 40 % du temps de rédaction, augmentation de 25 % du nombre de candidatures qualifiées.
 
 ### 2. Sourcing intelligent de candidats
 
@@ -78,7 +78,7 @@ C'est l'application la plus répandue de l'IA en recrutement:
 
 - Présélection automatique avec justification transparente
 
-**Gain estimé**: réduction de 75 % du temps de tri, amélioration de 30 % de la qualité de la shortlist.
+**Gain estimé** : réduction de 75 % du temps de tri, amélioration de 30 % de la qualité de la shortlist.
 
 ### 4. Évaluation prédictive
 
@@ -136,27 +136,27 @@ L'IA simplifie considérablement la logistique du recrutement:
 
 ### La nLPD et le recrutement IA
 
-L'utilisation de l'IA en recrutement est un domaine particulièrement sensible au regard de la[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme). Plusieurs obligations s'imposent:
+L'utilisation de l'IA en recrutement est un domaine particulièrement sensible au regard de la [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme). Plusieurs obligations s'imposent:
 
-**Information des candidats**: vous devez informer les candidats que leur candidature sera analysée par un outil d'IA. Cette information doit figurer dans l'offre d'emploi ou être communiquée lors du dépôt de candidature.
+**Information des candidats** : vous devez informer les candidats que leur candidature sera analysée par un outil d'IA. Cette information doit figurer dans l'offre d'emploi ou être communiquée lors du dépôt de candidature.
 
-**Décision humaine finale**: conformément à l'article 21 de la nLPD, le candidat peut exiger qu'une décision automatisée (rejet de candidature) soit réexaminée par un être humain. Votre processus doit prévoir ce mécanisme.
+**Décision humaine finale** : conformément à l'article 21 de la nLPD, le candidat peut exiger qu'une décision automatisée (rejet de candidature) soit réexaminée par un être humain. Votre processus doit prévoir ce mécanisme.
 
-**Analyse d'impact**: si votre outil de recrutement IA établit des profils de personnalité ou prend des décisions automatisées, une analyse d'impact relative à la protection des données est obligatoire.
+**Analyse d'impact** : si votre outil de recrutement IA établit des profils de personnalité ou prend des décisions automatisées, une analyse d'impact relative à la protection des données est obligatoire.
 
-**Non-discrimination**: les algorithmes de recrutement peuvent reproduire ou amplifier des biais existants. Vous êtes responsable de vérifier que votre outil ne discrimine pas sur des critères protégés (genre, âge, origine, situation familiale).
+**Non-discrimination** : les algorithmes de recrutement peuvent reproduire ou amplifier des biais existants. Vous êtes responsable de vérifier que votre outil ne discrimine pas sur des critères protégés (genre, âge, origine, situation familiale).
 
 ### Recommandations pratiques
 
-- **Documentez**votre processus de recrutement IA de bout en bout
+- **Documentez** votre processus de recrutement IA de bout en bout
 
-- **Informez**systématiquement les candidats de l'utilisation de l'IA
+- **Informez** systématiquement les candidats de l'utilisation de l'IA
 
-- **Maintenez**une intervention humaine à chaque étape décisionnelle
+- **Maintenez** une intervention humaine à chaque étape décisionnelle
 
-- **Auditez**régulièrement les résultats de l'IA pour détecter les biais
+- **Auditez** régulièrement les résultats de l'IA pour détecter les biais
 
-- **Conservez**les données des candidats conformément aux délais légaux (supprimer après 6 mois maximum si non retenu, sauf consentement explicite)
+- **Conservez** les données des candidats conformément aux délais légaux (supprimer après 6 mois maximum si non retenu, sauf consentement explicite)
 
 ## Mise en oeuvre: plan en 4 phases
 
@@ -202,13 +202,13 @@ L'utilisation de l'IA en recrutement est un domaine particulièrement sensible a
 
 ## Cas d'usage: PME technologique genevoise
 
-**Profil**: entreprise IT, 45 collaborateurs, 15-20 recrutements par an
+**Profil** : entreprise IT, 45 collaborateurs, 15-20 recrutements par an
 
-**Problématique**: délai de recrutement moyen de 67 jours, 3 offres déclinées sur 10 car le candidat avait trouvé ailleurs
+**Problématique** : délai de recrutement moyen de 67 jours, 3 offres déclinées sur 10 car le candidat avait trouvé ailleurs
 
-**Solution déployée**: Personio + AssessFirst + chatbot candidat
+**Solution déployée** : Personio + AssessFirst + chatbot candidat
 
-**Investissement**:
+**Investissement** :
 
 - Setup initial: cadrage personnalisé
 
@@ -216,7 +216,7 @@ L'utilisation de l'IA en recrutement est un domaine particulièrement sensible a
 
 - Formation RH: cadrage personnalisé
 
-**Résultats après 12 mois**:
+**Résultats après 12 mois** :
 
 - Délai de recrutement réduit à 38 jours (-43 %)
 
@@ -232,21 +232,21 @@ L'utilisation de l'IA en recrutement est un domaine particulièrement sensible a
 
 ### Ce que l'IA ne doit pas faire
 
-- **Remplacer l'entretien humain**: l'échange direct reste irremplaçable pour évaluer la compatibilité culturelle et les soft skills
+- **Remplacer l'entretien humain** : l'échange direct reste irremplaçable pour évaluer la compatibilité culturelle et les soft skills
 
-- **Analyser les émotions faciales**: les technologies d'analyse émotionnelle en entretien vidéo sont controversées et peu fiables
+- **Analyser les émotions faciales** : les technologies d'analyse émotionnelle en entretien vidéo sont controversées et peu fiables
 
-- **Scraper les réseaux sociaux personnels**: l'analyse automatisée des profils personnels (Facebook, Instagram) pose de graves problèmes éthiques et légaux
+- **Scraper les réseaux sociaux personnels** : l'analyse automatisée des profils personnels (Facebook, Instagram) pose de graves problèmes éthiques et légaux
 
-- **Décider seule**: l'IA recommande, l'humain décide
+- **Décider seule** : l'IA recommande, l'humain décide
 
 ### Les biais à surveiller
 
-- **Biais de données historiques**: si vos recrutements passés favorisaient certains profils, l'IA reproduira ce biais
+- **Biais de données historiques** : si vos recrutements passés favorisaient certains profils, l'IA reproduira ce biais
 
-- **Biais de langage**: certains CV sont mieux rédigés sans que cela reflète les compétences réelles
+- **Biais de langage** : certains CV sont mieux rédigés sans que cela reflète les compétences réelles
 
-- **Biais de conformité**: l'IA peut favoriser les profils "standards" et pénaliser les parcours atypiques
+- **Biais de conformité** : l'IA peut favoriser les profils "standards" et pénaliser les parcours atypiques
 
 ## Budget récapitulatif
 
@@ -264,11 +264,11 @@ L'IA en recrutement n'est pas une mode passagère: c'est une évolution structur
 
 L'essentiel est d'adopter une approche éthique, transparente et conforme à la nLPD, en positionnant l'IA comme un outil d'aide à la décision et non comme un substitut au jugement humain.
 
-**Vous souhaitez moderniser votre processus de recrutement?**[Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact)et recevez des recommandations adaptées à votre volume de recrutement et votre budget.
+**Vous souhaitez moderniser votre processus de recrutement?** [Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact) et recevez des recommandations adaptées à votre volume de recrutement et votre budget.
 
 ### Articles connexes
 
-- [Automatisation des processus par IA: guide pratique pour PME suisses](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Article pilier
+- [Automatisation des processus par IA: guide pratique pour PME suisses](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Article pilier
 
 - [nLPD et IA: obligations des PME suisses](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
 
@@ -290,11 +290,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -360,7 +360,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

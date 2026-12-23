@@ -1,6 +1,6 @@
-# AI Consulting in Switzerland: An SME Agency Checklist
+# AI Consulting in Switzerland for SMEs: Agency Checklist
 
-> Compare AI consulting agencies in Switzerland using a practical checklist for your SME. Review scope, data handling, training and handover before choosing a partner.
+> Compare AI consulting agencies in Switzerland with a practical SME checklist: scope, FADP data handling, training and handover. Book a free 30-min audit.
 
 Source: https://iapmesuisse.ch/en/blog/agence-ia-pme-suisse-comparatif
 
@@ -8,13 +8,11 @@ Source: https://iapmesuisse.ch/en/blog/agence-ia-pme-suisse-comparatif
 
 ## AI Agency Switzerland: How SMEs Should Choose in 2026
 
-**Short answer:**a Swiss SME should choose an AI agency that can prove sector expertise, FADP-aware data handling, measurable deployment experience and a clear training plan for internal teams. The best partner is not the one with the longest tool list, but the one that can turn one priority workflow into a reliable business process.
+**Short answer:** a Swiss SME should choose an AI agency that can prove sector expertise, FADP-aware data handling, measurable deployment experience and a clear training plan for internal teams. The best partner is not the one with the longest tool list, but the one that can turn one priority workflow into a reliable business process.
 
-The Swiss market for artificial intelligence in SMEs has undergone profound transformation between 2024 and 2026. According to the Digital Switzerland 2025 report, many Swiss SMEs have now explored at least one AI tool in their operations. Yet, only a minority believe they have achieved measurable ROI.
+Between 2024 and 2026, most Swiss SMEs moved from curiosity to a first experiment with generative AI. Far fewer can show a measured result. Official surveys such as Eurostat's enterprise ICT survey show that AI use still grows much faster in large companies than in small ones, and the gap is rarely about technology. It is usually about scoping, data and the choice of partner.
 
-The main reason? A poor choice of partner at the outset.
-
-Whether you are an SME leader in Geneva, Lausanne, Bern, or Zurich, the question is no longer*if*you should adopt AI, but*with whom*and*how*. This guide helps you compare specialized agencies, independent consultants and SaaS platforms using concrete criteria, without reducing the decision to a superficial checklist.
+Whether you are an SME leader in Geneva, Lausanne, Bern, or Zurich, the question is no longer *if* you should adopt AI, but *with whom* and *how*. This guide helps you compare specialized agencies, independent consultants and SaaS platforms using concrete criteria, without reducing the decision to a superficial checklist.
 
 ## Why Choosing the Right AI Partner is Critical for a Swiss SME
 
@@ -22,7 +20,7 @@ A Swiss SME is not a Berlin startup nor an American multinational. It operates i
 
 An AI partner who does not understand these specifics will offer you unsuitable solutions: tools hosted in the U.S. incompatible with the LPD, interfaces only in English, contracts under U.S. law, or promises of automation that actually require an internal technical team you don’t have.
 
-The cost of a partnership mistake is rarely limited to the invoice: abandoned development, lost months, poor adoption and demotivated teams often weigh more than the initial engagement. To calculate what you really stand to gain before signing, check out our guide on the[ROI of AI for Swiss SMEs](https://iapmesuisse.ch/en/blog/roi-intelligence-artificielle-pme-suisse).
+The cost of a partnership mistake is rarely limited to the invoice: abandoned development, lost months, poor adoption and demotivated teams often weigh more than the initial engagement. To calculate what you really stand to gain before signing, check out our guide on the [ROI of AI for Swiss SMEs](https://iapmesuisse.ch/en/blog/roi-intelligence-artificielle-pme-suisse).
 
 ## The Three Partnership Models Available in Switzerland
 
@@ -30,13 +28,15 @@ The cost of a partnership mistake is rarely limited to the invoice: abandoned de
 
 An AI agency offers a multidisciplinary team: project manager, data scientists, developers, and sometimes change management experts. It handles the entire cycle: audit, design, development, deployment, and follow-up.
 
-**Examples of agencies active in the Swiss market in 2026:**
+**Types of agencies you will meet in Switzerland:**
 
-- **Digiboost**(Zurich, Lausanne): focused on digital transformation for SMEs, strong in marketing automation and data analysis. Typical clients: distributors, financial services.
+- **Digital agencies that added AI**: strong on marketing automation, websites and content; check their depth on data protection and integration.
 
-- **Smartup**(Geneva): specialized in AI use cases in HR and legal. Frequently works with consulting firms and law practices.
+- **Data and software boutiques**: strong on integration with ERP, CRM and document flows; check their change-management and training capacity.
 
-- More generalist agencies, such as certain subsidiaries of major IT groups, now integrate AI divisions, but they often require heavier scoping, longer sales cycles and larger internal teams.
+- **AI divisions of larger IT groups**: broad capabilities, but often heavier scoping, longer sales cycles and processes designed for larger organisations.
+
+We deliberately do not publish a ranking of named agencies: rankings age quickly and are hard to verify. Use the criteria and test cases below on every provider you consider.
 
 **Advantages:**
 
@@ -58,13 +58,13 @@ An AI agency offers a multidisciplinary team: project manager, data scientists, 
 
 - Dependence on the agency for future developments
 
-**Best fit:**SMEs that need delivery capacity, change management and a partner able to coordinate technical, legal and operational constraints.
+**Best fit:** SMEs that need delivery capacity, change management and a partner able to coordinate technical, legal and operational constraints.
 
 ### 2. The Independent AI Consultant
 
-The freelance AI consultant has grown significantly in Switzerland since 2024. Today, there are several hundred active profiles, notably via platforms like Malt Suisse or LinkedIn.
+Independent AI consultants have become a common option in Switzerland since 2024, found through professional networks, freelance platforms and referrals.
 
-**Typical profile:**engineer or data scientist with 5 to 10 years of experience, often from large companies (Nestlé, Roche, UBS), working on a mission basis for 3 to 6 months.
+**Typical profile:** an engineer, data scientist or process consultant with several years of experience, often from larger companies, working on a defined mission of a few weeks to a few months.
 
 **Advantages:**
 
@@ -86,7 +86,7 @@ The freelance AI consultant has grown significantly in Switzerland since 2024. T
 
 - Less suited for projects requiring multiple simultaneous skills
 
-**Best fit:**focused diagnostic, prototyping or internal enablement missions where your team can manage the project rhythm.
+**Best fit:** focused diagnostic, prototyping or internal enablement missions where your team can manage the project rhythm.
 
 ### 3. The Turnkey AI SaaS Solution
 
@@ -124,11 +124,11 @@ AI SaaS platforms (software accessible via subscription) represent the most fina
 
 ### Criterion 1: Understanding Your Industry
 
-An AI partner unfamiliar with the specifics of your industry — whether you are in construction, trading, fiduciary services, or healthcare — will offer ineffective generic solutions. Always request**references in your sector**, with contactable references.
+An AI partner unfamiliar with the specifics of your industry — whether you are in construction, trading, fiduciary services, or healthcare — will offer ineffective generic solutions. Always request **references in your sector**, with contactable references.
 
 ### Criterion 2: Mastery of Swiss Legal Framework
 
-The**revised Data Protection Act (LPD)**, effective since September 2023, imposes strict obligations on the processing of personal data. Any AI partner must be able to explain (for a full reminder of obligations, read our article on the[nLPD and AI obligations for Swiss SMEs](https://iapmesuisse.ch/en/blog/nlpd-ia-obligations-pme)):
+The **revised Data Protection Act (LPD)**, effective since September 2023, imposes strict obligations on the processing of personal data. Any AI partner must be able to explain (for a full reminder of obligations, read our article on the [nLPD and AI obligations for Swiss SMEs](https://iapmesuisse.ch/en/blog/nlpd-ia-obligations-pme)):
 
 - Where your data will be hosted (Switzerland, EU, or elsewhere)
 
@@ -142,13 +142,13 @@ If your interlocutor does not master these questions, it’s a major red flag.
 
 ### Criterion 3: Clarity of Value Proposition
 
-Beware of vague promises like "we’ll transform your company with AI." A good partner formulates**SMART objectives**: reduce X% of quote processing time, increase Y% conversion rate, decrease Z% input errors.
+Beware of vague promises like "we’ll transform your company with AI." A good partner formulates **SMART objectives** tied to a baseline you measure first: hours per week spent on quotes, turnaround time, error rate on data entry. Targets come after the baseline, not before.
 
-Request a**documented business case**before any commitment.
+Request a **documented business case** before any commitment.
 
 ### Criterion 4: Ability to Train Your Teams
 
-AI is not a tool you deploy and forget. Your employees must understand how to use it, feed it correctly, and interpret its results. A good partner systematically includes a**training and change management component**. Discover the[AI training options available for Swiss SMEs](https://iapmesuisse.ch/fr/blog/formation-ia-pme-suisse-2026)to evaluate what you’ll need to plan internally.
+AI is not a tool you deploy and forget. Your employees must understand how to use it, feed it correctly, and interpret its results. A good partner systematically includes a **training and change management component**. Discover the [AI training options available for Swiss SMEs](https://iapmesuisse.ch/fr/blog/formation-ia-pme-suisse-2026) to evaluate what you’ll need to plan internally.
 
 ### Criterion 5: Commercial Transparency
 
@@ -188,7 +188,7 @@ Here’s a list of concrete questions to ask any potential partner, whether an a
 
 ## What to ask an AI agency before approving a pilot
 
-In a[published case study](https://iosys.swiss/case-studies/order-processing-automation/), Swiss provider iosys describes how a CNC manufacturer in Central Switzerland moved from typing emailed PDF orders into its ERP to extracting order data automatically. Staff still reviewed exceptions and performed spot checks. The provider reports that weekly processing time fell custom project scope. The manufacturer is unnamed, and the figures come from iosys.
+In a [published case study](https://iosys.swiss/case-studies/order-processing-automation/), Swiss provider iosys describes how a CNC manufacturer in Central Switzerland moved from typing emailed PDF orders into its ERP to extracting order data automatically. Staff still reviewed exceptions and performed spot checks. The provider reports that weekly processing time fell from 20 hours to two. The manufacturer is unnamed, and the figures come from iosys.
 
 If an agency proposes a similar project, ask it to test three orders with your team before rollout.
 
@@ -208,13 +208,13 @@ Agree how you will measure processing time before the pilot starts. Include time
 
 Many SMEs purchase an AI solution because it’s "impressive," without identifying the business problem it’s supposed to solve. Result: an unused tool within three months.
 
-**Golden Rule:**Define your problem first, then look for the solution. Not the other way around.
+**Golden Rule:** Define your problem first, then look for the solution. Not the other way around.
 
 ### Mistake 2: Neglecting Data Quality
 
 AI is only as good as the data it relies on. If your customer data is incomplete, poorly structured, or scattered across multiple systems, no agency will deliver a high-performing tool.
 
-Before any AI project, plan a phase of**data audit and cleaning**: allow 4 to 12 weeks depending on complexity.
+Before any AI project, plan a phase of **data audit and cleaning**: allow 4 to 12 weeks depending on complexity.
 
 ### Mistake 3: Underestimating Internal Resistance
 
@@ -226,7 +226,7 @@ The most polished proposal is not always the safest one. A half-delivered projec
 
 ### Mistake 5: Ignoring Scalability
 
-Your SME will evolve. The chosen AI solution must adapt to your growth, new use cases, and new languages. Ask your partner about their**product roadmap**.
+Your SME will evolve. The chosen AI solution must adapt to your growth, new use cases, and new languages. Ask your partner about their **product roadmap**.
 
 ## Agency vs Consultant vs SaaS: Comparison Table
 
@@ -243,7 +243,7 @@ Your SME will evolve. The chosen AI solution must adapt to your growth, new use 
 
 ## The Role of a Local Resource Like iapmesuisse.ch
 
-Given the market’s complexity, having access to an independent and local resource makes a real difference.**iapmesuisse.ch**positions itself precisely as this reference point for Swiss SMEs: information on available solutions, comparisons, practical guides tailored to the Swiss context, and connections with qualified partners.
+Given the market’s complexity, having access to an independent and local resource makes a real difference. **iapmesuisse.ch** positions itself precisely as this reference point for Swiss SMEs: information on available solutions, comparisons, practical guides tailored to the Swiss context, and connections with qualified partners.
 
 Unlike major international platforms that overlook Swiss specifics (LPD, multilingualism, SME economic fabric), a local resource knows the market players, pitfalls to avoid, and real success stories.
 
@@ -252,27 +252,137 @@ Before signing with an agency or consultant, check out the resources available o
 ## How to Structure Your Selection Process
 
 **Step 1 — Define the Scope (2 weeks)**
+
 Identify 2 to 3 internal processes where you lose the most time or money. Quantify them: how many hours per week, estimated cost, impact on your clients.
 
 **Step 2 — Launch a Targeted Call for Tenders (3 weeks)**
+
 Write a one-page specification (no more) and contact 3 to 5 providers. Beware of agencies that respond immediately with a fixed proposal: they usually have not taken the time to understand your needs.
 
 **Step 3 — Evaluate Proposals (2 weeks)**
+
 Use the criteria and questions listed above. Demand a presentation in person or via video call with the team that will work on your project.
 
 **Step 4 — Start with a Pilot (4 to 8 weeks)**
+
 Never commit immediately to a full project. Negotiate a pilot phase on a reduced scope, with clear deliverables and predefined success indicators.
 
 **Step 5 — Decide Based on Real Results**
+
 The outcome of the pilot is your best indicator. If the results are there, launch the full project. If not, switch partners without regret.
+
+## Data protection: what every AI partner must explain
+
+Since 1 September 2023 the revised Swiss Federal Act on Data Protection (FADP, in French nLPD) applies, and the Federal Data Protection and Information Commissioner (FDPIC) has confirmed that it applies directly to AI-supported processing. A serious partner should walk you through these points without being asked:
+
+- **Information duty**: your clients and employees must know when their personal data is processed with AI and for what purpose.
+
+- **Automated individual decisions**: if a decision with legal or significant effects is taken solely by a system, the person must be informed and can request human review.
+
+- **Data protection impact assessment (DPIA)**: required when processing is likely to create a high risk, for example with sensitive data or extensive profiling.
+
+- **Processors and transfers abroad**: the agency and every AI provider behind it are processors; you remain responsible, and transfers outside Switzerland need an adequate level of protection or safeguards such as standard contractual clauses.
+
+- **Record of processing activities**: companies with fewer than 250 employees are exempt unless they process sensitive data on a large scale or run high-risk profiling.
+
+- **Security breaches** likely to create a high risk must be reported to the FDPIC as soon as possible.
+
+If you serve clients in the EU or your AI output is used there, ask the partner how the **EU AI Act** (Regulation 2024/1689, in force since 1 August 2024 with staged obligations) affects the project. For supervised financial institutions, FINMA Guidance 08/2024 sets expectations on AI governance that suppliers will also be asked about.
+
+## How to read an AI agency proposal
+
+A good proposal answers six questions on paper. If one is missing, ask for it before comparing offers.
+
+| Section | What it should state | Red flag |
+| --- | --- | --- |
+| Problem | The process, its current volume and the baseline measurement | "Transform your company with AI" |
+| Scope | What is in and out of the pilot, in plain words | Open-ended scope with no exclusions |
+| Data | Which data is used, where it is processed, which sub-processors | No mention of hosting or processors |
+| People | Named contact, who reviews AI output, training plan | Only sales contacts, no delivery team |
+| Measurement | Metrics, measurement period, decision date | Gains promised before analysis |
+| Exit | Data export, documentation, ownership of prompts and workflows | Proprietary format with no export |
+
+Compare proposals on these six lines side by side. The cheapest-looking offer is often the one that leaves data, training or exit undefined.
+
+## Red flags during the sales process
+
+- The provider quotes percentage gains before seeing your processes or data.
+
+- Nobody can tell you where data is stored and processed.
+
+- The demo runs only in English on clean sample data.
+
+- The contract has no exit clause or data-return clause.
+
+- Every answer leads to the same tool or platform.
+
+- There is no named person on your side who will own the solution afterwards.
+
+## Sector notes for Swiss SMEs
+
+- **Fiduciaries, law firms, medical practices**: professional secrecy applies; insist on enterprise-grade contracts and, often, Swiss or EU hosting. Some data should never leave internal systems.
+
+- **Health care**: billing has moved to TARDOC since 1 January 2026; documentation and billing assistants must be checked against the new tariff and handle sensitive data under the FADP.
+
+- **Manufacturing and trading**: the fastest wins are often document flows (orders, delivery notes, supplier emails) into the ERP, with exception handling by a person.
+
+- **Construction and trades**: quotes, site reports and supplier communication; teams need tools that work on mobile and in German, French or Italian.
+
+- **Tourism and hospitality**: multilingual booking support and guest communication with clear escalation to staff.
+
+## Funding and public support
+
+Innosuisse supports innovation projects between companies and research partners and offers coaching and innovation cheques for SMEs; several cantons run their own economic promotion programmes. Conditions and deadlines are set by these bodies, so check them before the project starts, since retroactive funding is usually excluded. The federal SME portal [KMU.admin.ch](https://www.kmu.admin.ch/kmu/en/home.html) gathers practical guidance on digitalisation and data protection.
+
+## FAQ: choosing an AI agency in Switzerland
+
+**What is the difference between an AI agency and an AI consultant?**
+
+An agency brings a team that designs, builds and runs the solution; an independent consultant usually covers diagnosis, prototyping or enablement, and your team coordinates the rest. Many SMEs start with a diagnostic and choose the delivery model afterwards.
+
+**How do I compare AI agencies in Switzerland objectively?**
+
+Give every provider the same one-page brief, ask for the same three deliverables (pilot description, governance checklist, training plan) and score proposals on problem, scope, data, people, measurement and exit.
+
+**Does the AI agency need to host data in Switzerland?**
+
+Not always by law, but the FADP requires an adequate level of protection for transfers abroad. With professional or banking secrecy, or sensitive data, Swiss or EU hosting is often a practical requirement from clients.
+
+**Should we start with a pilot?**
+
+Yes. A pilot on a limited scope, with a baseline and a decision date, is the safest way to test both the technology and the partner.
+
+**Who owns the prompts, workflows and models built during the project?**
+
+Settle this in the contract. You should at least be able to export your data, documentation and workflow configurations if you change provider.
+
+**What internal skills do we need?**
+
+One person who owns the process, validates AI output during the pilot and becomes the internal contact afterwards. Technical skills can be shared with the partner, ownership cannot.
+
+**How long does a first AI project take?**
+
+It depends on the process and data access. Plan for scoping, a pilot long enough to compare with the baseline, and a review before any wider rollout.
+
+## Sources
+
+- Federal Act on Data Protection (FADP), [Fedlex](https://www.fedlex.admin.ch/eli/cc/2022/491/en)
+
+- FINMA Guidance 08/2024, [governance and risk management when using AI](https://www.finma.ch/en/news/2024/12/20241218-mm-finma-am-08-24/)
+
+- Regulation (EU) 2024/1689 (AI Act), Official Journal of the EU
+
+- Eurostat, use of artificial intelligence in enterprises (ICT survey)
+
+- iosys case study on order processing automation (figures reported by the provider)
 
 ## Conclusion
 
 In 2026, Swiss SMEs that succeed in their AI transition will be those that choose their partners as rigorously as they choose their suppliers or employees. The AI agency and consultant market is booming, which means it attracts both real experts and opportunists.
 
-Take the time to define your needs, ask the right questions, verify references, and start small. AI is not a revolution that happens overnight: it’s a gradual transformation that, when well-executed, can generate productivity gains of 20 to 40% in the processes concerned.
+Take the time to define your needs, ask the right questions, verify references, and start small. AI is not a revolution that happens overnight: it is a gradual transformation, and its value in your company is whatever your own before-and-after measurement shows.
 
-And if you don’t know where to start,**iapmesuisse.ch**is here to guide you, free from commercial conflicts of interest, in service of Swiss SMEs.
+And if you don’t know where to start, **iapmesuisse.ch** is here to guide you, free from commercial conflicts of interest, in service of Swiss SMEs.
 
 ## Related Articles
 
@@ -281,6 +391,10 @@ And if you don’t know where to start,**iapmesuisse.ch**is here to guide you, f
 - [AI Strategy for Swiss SMEs: The Complete Action Plan 2026](https://iapmesuisse.ch/en/blog/strategie-ia-pme-suisse-2026)
 
 - [AI Audit: Assessing Your SME’s Digital Maturity](https://iapmesuisse.ch/en/blog/audit-ia-maturite-pme)
+
+## Related pillar guide
+
+To scope, buy and verify an AI consulting engagement step by step, read the [AI consulting guide for Swiss SMEs](https://iapmesuisse.ch/en/blog/ai-consulting-sme-switzerland-guide-2026).
 
 ## Method and reliability
 
@@ -294,11 +408,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 
@@ -318,11 +432,11 @@ Federal source
 
 Official source
 
-- [Google Search Central - Article structured data](https://developers.google.com/search/docs/appearance/structured-data/article)Official reference for helping Google understand article titles, images and dates.
+- [Google Search Central - generative AI search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)Official Google guidance for visibility in Search and generative experiences.
 
 Official source
 
-- [Schema.org - BlogPosting](https://schema.org/BlogPosting)Standard vocabulary for describing a blog article and its citations.
+- [Google Search Central - Article structured data](https://developers.google.com/search/docs/appearance/structured-data/article)Official reference for helping Google understand article titles, images and dates.
 
 Official source
 

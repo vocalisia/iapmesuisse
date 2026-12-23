@@ -12,7 +12,7 @@ Ein Digital Audit ist das Röntgenbild Ihres Unternehmens im KI-Zeitalter. Für 
 
 Im Jahr 2026, mit dem Inkrafttreten des revidierten Datenschutzgesetzes (revDSG/nDSG) und der Verbreitung von KI-Tools, ist ein Digital Audit keine Kür mehr, die grossen Unternehmen vorbehalten ist. Es ist eine strategische Notwendigkeit für jedes KMU mit 5 bis 250 Mitarbeitenden.
 
-> Wie KI nach dem Audit in Ihr Unternehmen integriert wird, zeigt unser[Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Wie KI nach dem Audit in Ihr Unternehmen integriert wird, zeigt unser [Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## Was ist ein Digital Audit für Schweizer KMU?
 
@@ -44,7 +44,7 @@ Das Ziel ist eine vollständige Übersicht Ihrer digitalen Assets:
 
 - **Konnektivität**: Bandbreite, VPN, Fernzugriffe
 
-Für ein Genfer KMU mit 30 Arbeitsplätzen dauert dieser Schritt typischerweise 2 bis 3 Tage. Empfohlenes Tool:**Lansweeper**(automatisiertes Inventar) kombiniert mit Interviews der Fachabteilungsleiter.
+Für ein Genfer KMU mit 30 Arbeitsplätzen dauert dieser Schritt typischerweise 2 bis 3 Tage. Empfohlenes Tool: **Lansweeper** (automatisiertes Inventar) kombiniert mit Interviews der Fachabteilungsleiter.
 
 **Schweizer Besonderheit**: Prüfen Sie, wo Ihre Daten gespeichert sind. Daten, die ausserhalb der Schweiz oder der EU gehostet werden, erfordern eine spezifische Analyse im Rahmen des revDSG (Art. 16-17 über Datenübermittlung ins Ausland).
 
@@ -69,7 +69,7 @@ Das Audit identifiziert Prozesse mit hohem Automatisierungspotenzial: Buchhaltun
 
 Seit dem 1. September 2023 stellt das revidierte DSG konkrete Anforderungen an alle Schweizer Unternehmen:
 
-- **Verzeichnis der Bearbeitungstätigkeiten**: obligatorisch individueller Projektumfang, empfohlen individueller Projektumfang
+- **Verzeichnis der Bearbeitungstätigkeiten**: obligatorisch ab 250 Mitarbeitenden, empfohlen ab 10
 
 - **Datenschutz-Folgenabschätzung (DSFA)**: erforderlich bei hohem Risiko (Profiling, besondere Datenkategorien)
 
@@ -101,7 +101,7 @@ Das Cybersicherheits-Audit umfasst:
 
 - **Incident-Response-Plan**: dokumentiertes Verfahren, NCSC-Kontakte, Cyber-Versicherung
 
-Für Schweizer KMU ist der empfohlene Referenzrahmen der vom BABS publizierte**IKT-Minimalstandard**, angepasst für Unternehmen unter 250 Mitarbeitenden.
+Für Schweizer KMU ist der empfohlene Referenzrahmen der vom BABS publizierte **IKT-Minimalstandard**, angepasst für Unternehmen unter 250 Mitarbeitenden.
 
 ### Schritt 5: Geschäftsprozess-Audit
 
@@ -131,11 +131,11 @@ Methode: halbstrukturierte Interviews mit den Abteilungsleitern (30 Min./Leiter)
 
 Ein professioneller Auditbericht umfasst:
 
-- **Executive Summary**(1 Seite): Kernergebnisse, Reifegrad-Score, 3 sofortige Prioritäten
+- **Executive Summary** (1 Seite): Kernergebnisse, Reifegrad-Score, 3 sofortige Prioritäten
 
 - **Dokumentiertes IT-Inventar**: vollständige Asset-Liste, Lizenzen, individueller Projektumfang
 
-- **KI-Reifegrad-Score**(nach Abteilung, Note /5)
+- **KI-Reifegrad-Score** (nach Abteilung, Note /5)
 
 - **DSG-Konformitätsbericht**: Status jeder Pflicht, Umsetzungsplan
 
@@ -147,7 +147,7 @@ Ein professioneller Auditbericht umfasst:
 
 - **Technische Anhänge**: technische Details, empfohlene Konfigurationen
 
-> Um die Ergebnisse Ihres Audits in konkrete Massnahmen umzusetzen, konsultieren Sie unsere[Beratungsseite](https://iapmesuisse.ch/fr/consulting)und unseren[Leitfaden zur KI-Automatisierung](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Um die Ergebnisse Ihres Audits in konkrete Massnahmen umzusetzen, konsultieren Sie unsere [Beratungsseite](https://iapmesuisse.ch/fr/consulting) und unseren [Leitfaden zur KI-Automatisierung](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## Empfohlene Häufigkeit
 
@@ -177,7 +177,8 @@ Auslöser für ein ungeplantes Audit: Führungswechsel, Unternehmensübernahme, 
 
 ## Pour aller plus loin
 
-- [KI-Beratung für KMU der Schweiz Der vollständige](https://iapmesuisse.ch/de/blog/ki-beratung-kmu-schweiz-leitfaden-2026){/* cocon-links:end */}
+- [KI-Beratung für KMU der Schweiz Der vollständige](https://iapmesuisse.ch/de/blog/ki-beratung-kmu-schweiz-leitfaden-2026)
+{/* cocon-links:end */}
 
 ## Methode und Verlässlichkeit
 
@@ -191,11 +192,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

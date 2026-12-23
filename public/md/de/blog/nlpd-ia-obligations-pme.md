@@ -88,7 +88,7 @@ Konkret bedeutet dies, dass, wenn Ihr KI-System automatisch eine Bewerbung ableh
 
 ## Sanktionen bei Nichteinhaltung
 
-Das nLPD sieht Geldstrafen von bis zu**individueller Projektumfang**für verantwortliche natürliche Personen vor. Im Gegensatz zur DSGVO sind nicht die Unternehmen, sondern die Einzelpersonen (Geschäftsführer, IT-Verantwortliche) persönlich betroffen.
+Das nLPD sieht Geldstrafen von bis zu **individueller Projektumfang** für verantwortliche natürliche Personen vor. Im Gegensatz zur DSGVO sind nicht die Unternehmen, sondern die Einzelpersonen (Geschäftsführer, IT-Verantwortliche) persönlich betroffen.
 
 Die häufigsten Verstöße im Zusammenhang mit KI umfassen:
 
@@ -170,11 +170,11 @@ Die nLPD-Konformität im Rahmen von KI-Projekten ist für Schweizer KMU keine Op
 
 Das Wichtigste ist, nicht auf einen Vorfall zu warten, um zu handeln. Ein proaktiver, strukturierter und der Größe Ihres Unternehmens angepasster Ansatz ermöglicht es Ihnen, die Vorteile von KI voll auszuschöpfen und gleichzeitig die Rechte Ihrer Kunden, Mitarbeitenden und Partner zu respektieren.
 
-**Möchten Sie die nLPD-Konformität Ihrer KI-Projekte bewerten?**[Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact)und erhalten Sie eine personalisierte Diagnose innerhalb von 48 Stunden.
+**Möchten Sie die nLPD-Konformität Ihrer KI-Projekte bewerten?** [Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact) und erhalten Sie eine personalisierte Diagnose innerhalb von 48 Stunden.
 
 ### Verwandte Artikel
 
-- [Künstliche Intelligenz für Schweizer KMU: Der vollständige Leitfaden 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026)— Hauptartikel
+- [Künstliche Intelligenz für Schweizer KMU: Der vollständige Leitfaden 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026) — Hauptartikel
 
 - [KI-Audit: Die digitale Reife Ihres KMU bewerten](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)
 
@@ -196,11 +196,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

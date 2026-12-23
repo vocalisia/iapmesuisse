@@ -10,13 +10,13 @@ Source: https://iapmesuisse.ch/fr/blog/ia-traduction-interpretation-suisse-2026
 
 Le multilinguisme est à la fois l'ADN et le défi de toute PME suisse. Une entreprise valaisanne doit communiquer avec ses clients, partenaires et collaborateurs en français, allemand, anglais — et parfois en italien. En 2026, l'IA rend ce défi gérable sans armée de traducteurs.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Panorama des outils de traduction IA pour PME suisses
 
 ### DeepL Pro
 
-Le standard pour les PME suisses: qualité de traduction native pour FR/DE/IT/EN, intégration Word/PowerPoint/PDF, API REST, mode glossaire pour préserver les termes métier. Datacenter EU (Cologne).**Recommandé en première approche**.
+Le standard pour les PME suisses: qualité de traduction native pour FR/DE/IT/EN, intégration Word/PowerPoint/PDF, API REST, mode glossaire pour préserver les termes métier. Datacenter EU (Cologne). **Recommandé en première approche**.
 
 ### Claude et GPT-4 pour la traduction contextuelle
 
@@ -54,7 +54,7 @@ Un workflow typique:
 
 - Une fois validé, publication automatique sur le site ou dans le CRM.
 
-Voir[Make vs n8n vs Zapier: comparatif PME suisse](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
+Voir [Make vs n8n vs Zapier: comparatif PME suisse](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
 
 ## 4. Traductions réglementées: précautions à prendre
 
@@ -66,7 +66,7 @@ Pour certains documents (contrats, documents légaux, notices médicales), la tr
 
 - Traduction humaine: cadrage personnalisé/mot = cadrage personnalisé.
 
-- Traduction DeepL Pro + révision humaine (20 %): cadrage personnalisé + 4h × cadrage personnalisé/h =**cadrage personnalisé**.
+- Traduction DeepL Pro + révision humaine (20 %): cadrage personnalisé + 4h × cadrage personnalisé/h = **cadrage personnalisé**.
 
 - **Économie: cadrage personnalisé soit cadrage personnalisé**.
 
@@ -94,11 +94,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -164,7 +164,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

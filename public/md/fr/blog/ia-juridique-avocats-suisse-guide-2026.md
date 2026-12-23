@@ -8,27 +8,27 @@ Source: https://iapmesuisse.ch/fr/blog/ia-juridique-avocats-suisse-guide-2026
 
 ## IA pour les avocats et études juridiques suisses: guide 2026
 
-Les études d'avocats suisses sont sous pression triple en 2026: clients de plus en plus exigeants sur le délai et la transparence, concurrence des LegalTech, et pénurie de collaborateurs qualifiés. L'IA n'est pas une menace pour la profession — elle est le moyen de**faire plus avec moins**, en concentrant l'expertise humaine sur les 20 % de travail à vraie valeur ajoutée.
+Les études d'avocats suisses sont sous pression triple en 2026: clients de plus en plus exigeants sur le délai et la transparence, concurrence des LegalTech, et pénurie de collaborateurs qualifiés. L'IA n'est pas une menace pour la profession — elle est le moyen de **faire plus avec moins**, en concentrant l'expertise humaine sur les 20 % de travail à vraie valeur ajoutée.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Cinq applications IA à fort impact dans une étude suisse
 
 ### Recherche juridique automatisée
 
-L'IA interroge les bases de données de jurisprudence (Swisslex, Legalis, BGer), synthétise les arrêts pertinents, identifie les précédents applicables et les cite correctement. Pour un avocat junior, le temps de recherche pour une note juridique passe de**6 à 8 heures à 45 minutes**. L'associé se concentre sur l'analyse stratégique.
+L'IA interroge les bases de données de jurisprudence (Swisslex, Legalis, BGer), synthétise les arrêts pertinents, identifie les précédents applicables et les cite correctement. Pour un avocat junior, le temps de recherche pour une note juridique passe de **6 à 8 heures à 45 minutes**. L'associé se concentre sur l'analyse stratégique.
 
 ### Rédaction de premier jet de contrats
 
-À partir d'un brief structuré (parties, objet, clauses clés, loi applicable), l'IA génère un projet de contrat standard en FR/DE, intégrant les clauses habituelles du droit suisse (CO, LTr, Lex Koller selon le cas). Le collaborateur révise et adapte. Gain:**3 à 5 heures par contrat type**.
+À partir d'un brief structuré (parties, objet, clauses clés, loi applicable), l'IA génère un projet de contrat standard en FR/DE, intégrant les clauses habituelles du droit suisse (CO, LTr, Lex Koller selon le cas). Le collaborateur révise et adapte. Gain: **3 à 5 heures par contrat type**.
 
 ### Due diligence documentaire
 
-Pour les transactions M&A ou les levées de fonds, la data room peut contenir des milliers de documents. L'IA lit, classe, synthétise et signale les documents à risque (clauses de changement de contrôle, litiges en cours, engagements hors bilan). Ce qui prenait 3 semaines se fait en**5 jours**.
+Pour les transactions M&A ou les levées de fonds, la data room peut contenir des milliers de documents. L'IA lit, classe, synthétise et signale les documents à risque (clauses de changement de contrôle, litiges en cours, engagements hors bilan). Ce qui prenait 3 semaines se fait en **5 jours**.
 
 ### Analyse de risques contractuels
 
-L'IA parcourt un contrat et signale les clauses potentiellement défavorables: exclusions de responsabilité déséquilibrées, clauses pénales excessives, juridictions défavorables. Rapport structuré à remettre au client en**30 minutes**au lieu de 4 heures.
+L'IA parcourt un contrat et signale les clauses potentiellement défavorables: exclusions de responsabilité déséquilibrées, clauses pénales excessives, juridictions défavorables. Rapport structuré à remettre au client en **30 minutes** au lieu de 4 heures.
 
 ### Suivi réglementaire automatisé
 
@@ -46,7 +46,7 @@ L'IA produit des brouillons. L'avocat reste seul responsable du conseil final. A
 
 ### Hébergement recommandé
 
-Pour les études avec clients institutionnels sensibles:**n8n self-hosted Infomaniak**+**Mistral API EU**= souveraineté maximale. Voir[n8n auto-hébergé pour PME suisses](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+Pour les études avec clients institutionnels sensibles: **n8n self-hosted Infomaniak** + **Mistral API EU** = souveraineté maximale. Voir [n8n auto-hébergé pour PME suisses](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ## 3. Outils IA recommandés pour les études suisses
 
@@ -60,15 +60,15 @@ Pour les études avec clients institutionnels sensibles:**n8n self-hosted Infoma
 
 ## 4. ROI pour une étude de 5 avocats
 
-- Recherche juridique (-5h/dossier × 200 dossiers/an):**-1000h/an**.
+- Recherche juridique (-5h/dossier × 200 dossiers/an): **-1000h/an**.
 
-- Rédaction contrats (-4h/contrat × 80 contrats/an):**-320h/an**.
+- Rédaction contrats (-4h/contrat × 80 contrats/an): **-320h/an**.
 
-- Due diligence (2 opérations/an, -10 jours travaillés):**-80h/an**.
+- Due diligence (2 opérations/an, -10 jours travaillés): **-80h/an**.
 
-- Valorisation horaire moyenne collaborateur: cadrage personnalisé à cadrage personnalisé/h.
+- Valorisation du temps gagné: multipliez ces heures par le taux horaire de votre étude.
 
-- **ROI total: cadrage personnalisé à cadrage personnalisé de temps libéré**— facturable ou consacré au développement.
+- **ROI total: environ 1 400 heures libérées par an** — facturables ou consacrées au développement.
 
 ## Pour aller plus loin
 
@@ -94,7 +94,7 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
@@ -164,7 +164,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

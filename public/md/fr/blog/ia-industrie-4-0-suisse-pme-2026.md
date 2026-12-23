@@ -8,27 +8,27 @@ Source: https://iapmesuisse.ch/fr/blog/ia-industrie-4-0-suisse-pme-2026
 
 ## Industrie 4.0 et IA pour les PME industrielles suisses: guide 2026
 
-L'industrie représente**22 % du PIB suisse**et est dominée par des PME de précision (horlogerie, microtechnique, medical devices, agroalimentaire). Ces entreprises font face à une pression concurrentielle croissante des pays à bas coûts. L'IA et l'Industrie 4.0 sont les leviers de compétitivité décisifs pour les 5 prochaines années.
+L'industrie représente **22 % du PIB suisse** et est dominée par des PME de précision (horlogerie, microtechnique, medical devices, agroalimentaire). Ces entreprises font face à une pression concurrentielle croissante des pays à bas coûts. L'IA et l'Industrie 4.0 sont les leviers de compétitivité décisifs pour les 5 prochaines années.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Cinq applications IA pour l'industrie suisse
 
 ### Maintenance prédictive
 
-Les capteurs IoT (vibration, température, courant) collectent des données en continu. L'IA analyse ces données pour prédire les pannes**2 à 6 semaines avant**qu'elles ne surviennent. Pour une PME avec 10 machines critiques, le gain est considérable: plus d'arrêts de production non planifiés, maintenance ciblée au moment opportun. ROI documenté:**-30 à 50 % des coûts de maintenance**.
+Les capteurs IoT (vibration, température, courant) collectent des données en continu. L'IA analyse ces données pour prédire les pannes **2 à 6 semaines avant** qu'elles ne surviennent. Pour une PME avec 10 machines critiques, le gain est considérable: plus d'arrêts de production non planifiés, maintenance ciblée au moment opportun. ROI documenté: **-30 à 50 % des coûts de maintenance**.
 
 ### Contrôle qualité par vision IA
 
-Des caméras haute résolution + modèles de vision par ordinateur analysent chaque pièce en sortie de production: détection de défauts visuels (rayures, dimensions hors tolérance, inclusions) à une vitesse et une précision inaccessibles à l'œil humain. Pour une PME horlogère, le taux de défauts qui passe en client peut passer de**0,5 % à moins de 0,05 %**.
+Des caméras haute résolution + modèles de vision par ordinateur analysent chaque pièce en sortie de production: détection de défauts visuels (rayures, dimensions hors tolérance, inclusions) à une vitesse et une précision inaccessibles à l'œil humain. Pour une PME horlogère, le taux de défauts qui passe en client peut passer de **0,5 % à moins de 0,05 %**.
 
 ### Optimisation des paramètres de production
 
-L'IA analyse des milliers de cycles de production pour identifier les configurations optimales (température, vitesse, pression, temps de cycle) qui maximisent la qualité tout en minimisant la consommation énergétique. Gains typiques:**5 à 15 % de productivité**,**8 à 20 % d'économies énergétiques**.
+L'IA analyse des milliers de cycles de production pour identifier les configurations optimales (température, vitesse, pression, temps de cycle) qui maximisent la qualité tout en minimisant la consommation énergétique. Gains typiques: **5 à 15 % de productivité**, **8 à 20 % d'économies énergétiques**.
 
 ### Planification de production intelligente
 
-Les algorithmes d'ordonnancement IA tiennent compte des commandes clients, des capacités machine, des délais fournisseurs, des congés et des maintenances prévues pour générer des plannings optimaux.**+20 % de taux d'utilisation des machines**sans heures supplémentaires.
+Les algorithmes d'ordonnancement IA tiennent compte des commandes clients, des capacités machine, des délais fournisseurs, des congés et des maintenances prévues pour générer des plannings optimaux. **+20 % de taux d'utilisation des machines** sans heures supplémentaires.
 
 ### Traçabilité et conformité IA
 
@@ -38,29 +38,29 @@ Pour les secteurs réglementés (medical devices, alimentaire, horlogerie de lux
 
 Déployer l'IA industrielle nécessite une infrastructure minimale:
 
-- **Capteurs**: IoT industriels (Siemens, Schneider, Bosch Rexroth) ou capteurs indépendants (coût cadrage personnalisé à cadrage personnalisé/machine).
+- **Capteurs** : IoT industriels (Siemens, Schneider, Bosch Rexroth) ou capteurs indépendants (coût cadrage personnalisé à cadrage personnalisé/machine).
 
-- **Edge computing**: boîtier local (Raspberry Pi industriel, Siemens SIMATIC) qui prétraite les données avant envoi cloud.
+- **Edge computing** : boîtier local (Raspberry Pi industriel, Siemens SIMATIC) qui prétraite les données avant envoi cloud.
 
-- **Connectivité**: Wi-Fi industriel, Ethernet, 5G privé pour les grandes unités.
+- **Connectivité** : Wi-Fi industriel, Ethernet, 5G privé pour les grandes unités.
 
-- **Plateforme IoT**: AWS IoT Switzerland, Azure IoT Hub EU, ou Bosch IoT Suite.
+- **Plateforme IoT** : AWS IoT Switzerland, Azure IoT Hub EU, ou Bosch IoT Suite.
 
 ## 3. Conformité pour l'industrie suisse
 
-- **nLPD**: si vos capteurs collectent des données impliquant des collaborateurs (gestes, positions), des obligations spécifiques s'appliquent.
+- **nLPD** : si vos capteurs collectent des données impliquant des collaborateurs (gestes, positions), des obligations spécifiques s'appliquent.
 
-- **Normes ISO**: ISO 9001 (qualité), ISO 27001 (sécurité des données), ISO 13485 (medical devices) — l'IA doit s'intégrer dans ces systèmes de management.
+- **Normes ISO** : ISO 9001 (qualité), ISO 27001 (sécurité des données), ISO 13485 (medical devices) — l'IA doit s'intégrer dans ces systèmes de management.
 
-- **Interopérabilité**: préférer les standards ouverts (OPC-UA pour l'IoT industriel) pour éviter l'enfermement propriétaire.
+- **Interopérabilité** : préférer les standards ouverts (OPC-UA pour l'IoT industriel) pour éviter l'enfermement propriétaire.
 
 ## 4. ROI pour une PME industrielle de 30 personnes
 
-- Maintenance prédictive (2 pannes évitées/an × cadrage personnalisé/panne):**+cadrage personnalisé**.
+- Maintenance prédictive (2 pannes évitées/an × cadrage personnalisé/panne): **+cadrage personnalisé**.
 
-- Contrôle qualité IA (-80 % rebuts sur cadrage personnalisé):**+cadrage personnalisé**.
+- Contrôle qualité IA (-80 % rebuts sur cadrage personnalisé): **+cadrage personnalisé**.
 
-- Optimisation production (+10 % productivité sur cadrage personnalisé CA):**+cadrage personnalisé**potentiel.
+- Optimisation production (+10 % productivité sur cadrage personnalisé CA): **+cadrage personnalisé** potentiel.
 
 - **ROI exceptionnel**, supérieur à tout autre investissement IA pour une PME industrielle.
 
@@ -88,11 +88,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -158,7 +158,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

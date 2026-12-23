@@ -1,6 +1,6 @@
-# Test de connaissances IA | IAPME Suisse
+# AI knowledge test: test yourself | IAPME Suisse
 
-> Quiz interactif pour tester les connaissances de base sur l’intelligence artificielle et ses usages en entreprise.
+> Interactive quiz on the basics of artificial intelligence and how companies use it.
 
 Source: https://iapmesuisse.ch/en/quiz/test-connaissances
 

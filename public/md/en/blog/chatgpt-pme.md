@@ -18,7 +18,7 @@ For any SME, writing consumes significant time: client emails, sales proposals, 
 
 In the Swiss multilingual context, this capability is especially valuable. ChatGPT can draft the same message in French, German, Italian, and English simultaneously, maintaining consistent tone and meaning across all versions. For SMEs with clients across linguistic regions, this eliminates the need for separate translation passes and significantly reduces the time from draft to send.
 
-Practical tip: be specific with your prompts. For example:*"Draft a professional yet warm follow-up email in German to a Zurich-based client who hasn't responded to our proposal in two weeks."*The more context you provide, the closer the first draft is to publication-ready.
+Practical tip: be specific with your prompts. For example: *"Draft a professional yet warm follow-up email in German to a Zurich-based client who hasn't responded to our proposal in two weeks."* The more context you provide, the closer the first draft is to publication-ready.
 
 ## Automate Customer Support
 
@@ -50,37 +50,40 @@ For SMEs requiring a higher-assurance solution, OpenAI's enterprise tier offers 
 
 ## Getting Started
 
-- **Create a free account**at chat.openai.com.
+- **Create a free account** at chat.openai.com.
 
 - **Start with simple tasks**: summaries, email drafts, translations.
 
-- **Train your team**on effective prompting techniques — a 2-hour workshop pays dividends immediately.
+- **Train your team** on effective prompting techniques — a 2-hour workshop pays dividends immediately.
 
-- **Evaluate the return on investment**after one month of regular use.
+- **Evaluate the return on investment** after one month of regular use.
 
-- **Graduate to the API**when you are ready to embed AI capabilities directly into your existing tools and workflows.
+- **Graduate to the API** when you are ready to embed AI capabilities directly into your existing tools and workflows.
 
 AI adoption among Swiss SMEs is accelerating rapidly. Those who start today will gain a tangible competitive edge in the months ahead.
 
 ## Three Swiss SME Success Stories
 
-**A Fribourg-based accounting firm (16 employees)**began using ChatGPT for client report drafting and regulatory summary documents. Senior accountants now spend 60% less time on first-draft writing, reviewing and refining AI output instead of composing from scratch. The firm estimates custom project scope per year in recovered billable time, with measurable improvement in report consistency across the team.
+**A Fribourg-based accounting firm (16 employees)** began using ChatGPT for client report drafting and regulatory summary documents. Senior accountants now spend 60% less time on first-draft writing, reviewing and refining AI output instead of composing from scratch. The firm reports significant billable time recovered, with measurable improvement in report consistency across the team.
 
-**A Romandy logistics SME (27 employees)**deployed a ChatGPT-powered website chatbot to handle carrier enquiries, shipment status questions, and quote requests in French and German. The chatbot handles 68% of inbound enquiries autonomously, with complex cases escalated to operations staff. Customer service call volume dropped by 40%, saving approximately custom project scope per year in support overhead.
+**A Romandy logistics SME (27 employees)** deployed a ChatGPT-powered website chatbot to handle carrier enquiries, shipment status questions, and quote requests in French and German. The chatbot handles 68% of inbound enquiries autonomously, with complex cases escalated to operations staff. Customer service call volume dropped by 40%, reducing support overhead.
 
-**A Graubünden tourism operator (9 employees)**uses ChatGPT to generate multilingual content for their booking platform: activity descriptions, seasonal promotions, and guest communications in German, English, French, and Italian. Content production time dropped by 75%, enabling the team to publish four times more seasonal content than previously, contributing to a 31% increase in direct online bookings — estimated incremental revenue of custom project scope per year.
+**A Graubünden tourism operator (9 employees)** uses ChatGPT to generate multilingual content for their booking platform: activity descriptions, seasonal promotions, and guest communications in German, English, French, and Italian. Content production time dropped by 75%, enabling the team to publish four times more seasonal content than previously, contributing to a 31% increase in direct online bookings.
 
 ## FAQ: ChatGPT for Swiss SMEs
 
-**Q: Is ChatGPT reliable enough for business-critical tasks in a Swiss SME?**ChatGPT is highly reliable for drafting, summarising, translating, and structuring content — tasks where a human reviews the output before it is used. For business-critical decisions, legal documents, or compliance-sensitive content, always treat ChatGPT output as a first draft that requires expert review. The productivity gain comes from eliminating the blank-page problem and reducing first-draft time, not from replacing professional judgment.
+**Q: Is ChatGPT reliable enough for business-critical tasks in a Swiss SME?**
+ChatGPT is highly reliable for drafting, summarising, translating, and structuring content — tasks where a human reviews the output before it is used. For business-critical decisions, legal documents, or compliance-sensitive content, always treat ChatGPT output as a first draft that requires expert review. The productivity gain comes from eliminating the blank-page problem and reducing first-draft time, not from replacing professional judgment.
 
-**Q: How do we ensure our use of ChatGPT complies with the nFADP?**Three rules cover most SME use cases: (1) never input personal data of identifiable individuals into the standard ChatGPT interface; (2) use OpenAI's enterprise tier or API if your use case involves sensitive business data, as these include data processing agreements compatible with nFADP; (3) for maximum data sovereignty, deploy a self-hosted open-source model on Swiss infrastructure via providers like Infomaniak or Exoscale. A simple internal policy document defining what can and cannot be submitted to ChatGPT protects your SME and ensures consistent practice across the team.
+**Q: How do we ensure our use of ChatGPT complies with the nFADP?**
+Three rules cover most SME use cases: (1) never input personal data of identifiable individuals into the standard ChatGPT interface; (2) use OpenAI's enterprise tier or API if your use case involves sensitive business data, as these include data processing agreements compatible with nFADP; (3) for maximum data sovereignty, deploy a self-hosted open-source model on Swiss infrastructure via providers like Infomaniak or Exoscale. A simple internal policy document defining what can and cannot be submitted to ChatGPT protects your SME and ensures consistent practice across the team.
 
-**Q: What is the difference between ChatGPT and using AI via the OpenAI API?**The ChatGPT web interface is a general-purpose conversational tool — excellent for individual tasks and ad-hoc use. The OpenAI API allows developers (or no-code platforms) to embed AI capabilities directly into your business applications: your website, your CRM, your email system, your customer portal. The API enables automation — the AI works without a human typing prompts — and integration with your existing data sources. For Swiss SMEs ready to move beyond individual productivity gains to process-level automation, the API is the logical next step.
+**Q: What is the difference between ChatGPT and using AI via the OpenAI API?**
+The ChatGPT web interface is a general-purpose conversational tool — excellent for individual tasks and ad-hoc use. The OpenAI API allows developers (or no-code platforms) to embed AI capabilities directly into your business applications: your website, your CRM, your email system, your customer portal. The API enables automation — the AI works without a human typing prompts — and integration with your existing data sources. For Swiss SMEs ready to move beyond individual productivity gains to process-level automation, the API is the logical next step.
 
 [Voir aussi: Automating Tasks: A Boon for Swiss SMEs](https://iapmesuisse.ch/en/blog/automatiser-taches-atout-pme-suisses)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Method and reliability
 
@@ -94,11 +97,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

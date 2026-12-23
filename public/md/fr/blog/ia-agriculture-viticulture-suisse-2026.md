@@ -8,37 +8,37 @@ Source: https://iapmesuisse.ch/fr/blog/ia-agriculture-viticulture-suisse-2026
 
 ## IA pour l'agriculture et la viticulture suisses: guide pratique 2026
 
-La Suisse compte**51 000 exploitations agricoles**(OFS) et**15 000 hectares de vignes**. La pression économique est forte: coûts de production élevés, changement climatique, exigences de traçabilité OBio et appellation contrôlée. L'IA apporte des solutions concrètes pour les agriculteurs et vignerons suisses innovants.
+La Suisse compte **51 000 exploitations agricoles** (OFS) et **15 000 hectares de vignes**. La pression économique est forte: coûts de production élevés, changement climatique, exigences de traçabilité OBio et appellation contrôlée. L'IA apporte des solutions concrètes pour les agriculteurs et vignerons suisses innovants.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Applications IA pour l'agriculture suisse
 
 ### Agriculture de précision
 
-Les drones équipés de caméras multispectrales et d'IA cartographient les parcelles, détectent les zones de stress hydrique, les maladies (mildiou, oïdium pour la vigne) et les carences minérales**avant qu'elles ne soient visibles à l'œil nu**. L'agriculteur intervient avec précision, réduisant de**25 à 40 % les intrants**(engrais, pesticides).
+Les drones équipés de caméras multispectrales et d'IA cartographient les parcelles, détectent les zones de stress hydrique, les maladies (mildiou, oïdium pour la vigne) et les carences minérales **avant qu'elles ne soient visibles à l'œil nu**. L'agriculteur intervient avec précision, réduisant de **25 à 40 % les intrants** (engrais, pesticides).
 
 ### Prévision des récoltes
 
-Des modèles IA intégrant données météo, historique parcellaire, stade phénologique et données satellitaires prédisent les rendements à**±8 % de précision**6 à 8 semaines avant la récolte. Indispensable pour la planification logistique des caves et des coopératives.
+Des modèles IA intégrant données météo, historique parcellaire, stade phénologique et données satellitaires prédisent les rendements à **±8 % de précision** 6 à 8 semaines avant la récolte. Indispensable pour la planification logistique des caves et des coopératives.
 
 ### Optimisation de l'irrigation
 
-Capteurs IoT + IA: surveillance de l'humidité du sol en temps réel, prévision de la demande en eau selon la météo et le stade végétatif, déclenchement automatique de l'irrigation au moment optimal. Réduction de la consommation d'eau:**20 à 35 %**.
+Capteurs IoT + IA: surveillance de l'humidité du sol en temps réel, prévision de la demande en eau selon la météo et le stade végétatif, déclenchement automatique de l'irrigation au moment optimal. Réduction de la consommation d'eau: **20 à 35 %**.
 
 ### Traçabilité et certification automatisées
 
-L'IA génère automatiquement les documents de traçabilité (lot, parcelle, traitements, récolte, vinification) nécessaires pour les labels OBio, IP-Suisse, Vitiswiss ou les AOC/AOP. Gain:**plusieurs jours de travail administratif par campagne**.
+L'IA génère automatiquement les documents de traçabilité (lot, parcelle, traitements, récolte, vinification) nécessaires pour les labels OBio, IP-Suisse, Vitiswiss ou les AOC/AOP. Gain: **plusieurs jours de travail administratif par campagne**.
 
 ## 2. Applications IA spécifiques à la viticulture romande
 
 ### Marketing digital de la cave
 
-Claude génère des descriptions de cuvées multilingues (FR/DE/EN pour l'export), des textes pour la newsletter, des posts Instagram adaptés à chaque millésime. Une petite cave peut maintenir une présence digitale professionnelle avec**2 heures par mois**au lieu de 10.
+Claude génère des descriptions de cuvées multilingues (FR/DE/EN pour l'export), des textes pour la newsletter, des posts Instagram adaptés à chaque millésime. Une petite cave peut maintenir une présence digitale professionnelle avec **2 heures par mois** au lieu de 10.
 
 ### Chatbot commerce direct
 
-Un agent IA sur le site de la cave répond aux demandes de la clientèle (disponibilité des cuvées, visites, envoi, dégustations), prend les commandes et met à jour le stock. Voir[Automatisation WhatsApp Business avec IA](https://iapmesuisse.ch/fr/blog/automatisation-whatsapp-business-ia-pme-suisse).
+Un agent IA sur le site de la cave répond aux demandes de la clientèle (disponibilité des cuvées, visites, envoi, dégustations), prend les commandes et met à jour le stock. Voir [Automatisation WhatsApp Business avec IA](https://iapmesuisse.ch/fr/blog/automatisation-whatsapp-business-ia-pme-suisse).
 
 ### Prévision des commandes et gestion des stocks de bouteilles
 
@@ -56,13 +56,13 @@ Les données agricoles (parcellaires, traitements, rendements) peuvent être sen
 
 ## 4. ROI pour une exploitation viticole de 5 ha en Valais
 
-- Agriculture de précision (-30 % intrants sur 5 ha à cadrage personnalisé/ha):**+cadrage personnalisé**.
+- Agriculture de précision (-30 % intrants sur 5 ha à cadrage personnalisé/ha): **+cadrage personnalisé**.
 
-- Marketing digital IA (-8h/mois × 12 × cadrage personnalisé/h):**+cadrage personnalisé**de temps libéré.
+- Marketing digital IA (-8h/mois × 12 × cadrage personnalisé/h): **+cadrage personnalisé** de temps libéré.
 
-- Chatbot commandes directes (+15 % ventes directes sur cadrage personnalisé):**+cadrage personnalisé**.
+- Chatbot commandes directes (+15 % ventes directes sur cadrage personnalisé): **+cadrage personnalisé**.
 
-- **ROI total: +cadrage personnalisé**pour une petite exploitation.
+- **ROI total: +cadrage personnalisé** pour une petite exploitation.
 
 ## Pour aller plus loin
 
@@ -88,11 +88,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -158,7 +158,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

@@ -16,15 +16,20 @@ Switzerland stands apart from its European neighbours because of the practical, 
 
 ### Key Institutions
 
-**HES-SO (Haute École Spécialisée de Suisse occidentale)**The HES-SO covers the French-speaking cantons (Geneva, Vaud, Fribourg, Valais, Neuchâtel, Berne, Jura) and offers continuing education in applied AI through its member schools (HEIG-VD, HES-SO Valais-Wallis, HESGE). The focus is firmly applied: real case studies, company projects, practitioner instructors. CAS certificates run approximately 15 ECTS over 4 months.
+**HES-SO (Haute École Spécialisée de Suisse occidentale)**
+The HES-SO covers the French-speaking cantons (Geneva, Vaud, Fribourg, Valais, Neuchâtel, Berne, Jura) and offers continuing education in applied AI through its member schools (HEIG-VD, HES-SO Valais-Wallis, HESGE). The focus is firmly applied: real case studies, company projects, practitioner instructors. CAS certificates run approximately 15 ECTS over 4 months.
 
-**EPFL Extension School (Lausanne)**The École Polytechnique Fédérale de Lausanne offers modular online and in-person programmes in applied AI, machine learning, and data science. Content ranges from technical deep-dives to executive-level strategy. Primarily in English, with some French adaptations.
+**EPFL Extension School (Lausanne)**
+The École Polytechnique Fédérale de Lausanne offers modular online and in-person programmes in applied AI, machine learning, and data science. Content ranges from technical deep-dives to executive-level strategy. Primarily in English, with some French adaptations.
 
-**ZHAW School of Management and Law (Winterthur)**The ZHAW offers CAS and MAS programmes in Digital Business and AI for Business — taught in German. Well-regarded in the German-speaking Swiss business community, with strong ties to the Zurich-Winterthur economic corridor.
+**ZHAW School of Management and Law (Winterthur)**
+The ZHAW offers CAS and MAS programmes in Digital Business and AI for Business — taught in German. Well-regarded in the German-speaking Swiss business community, with strong ties to the Zurich-Winterthur economic corridor.
 
-**HSG Executive Education (St. Gallen)**The University of St. Gallen's executive programmes focus on AI strategy rather than technical implementation. Targeted at CEOs, board members, and senior managers who need to understand AI well enough to lead transformation — not implement it themselves.
+**HSG Executive Education (St. Gallen)**
+The University of St. Gallen's executive programmes focus on AI strategy rather than technical implementation. Targeted at CEOs, board members, and senior managers who need to understand AI well enough to lead transformation — not implement it themselves.
 
-**Berner Fachhochschule (BFH)**Practical continuing education in data science and AI, particularly relevant for SMEs in the cantons of Bern, Fribourg, and Solothurn.
+**Berner Fachhochschule (BFH)**
+Practical continuing education in data science and AI, particularly relevant for SMEs in the cantons of Bern, Fribourg, and Solothurn.
 
 ## In-Person Workshop vs. Online Training: What Works for an SME?
 
@@ -140,19 +145,19 @@ The objective is genuine day-to-day adoption:
 
 - Designation of an internal "AI champion" who supports colleagues after the training.
 
-For our dedicated offering, see our[AI training programme for SMEs](https://iapmesuisse.ch/fr/formation-ia-pme).
+For our dedicated offering, see our [AI training programme for SMEs](https://iapmesuisse.ch/fr/formation-ia-pme).
 
 ## AI Certifications Available in Switzerland
 
 Recognised certifications accessible in Switzerland:
 
-- **CAS HES-SO in Applied AI**: ~15 ECTS, ~4 months, approximately custom project scope–7,000. Well-regarded in the French-speaking Swiss business community.
+- **CAS HES-SO in Applied AI**: ~15 ECTS, ~4 months. Well-regarded in the French-speaking Swiss business community.
 
-- **EPFL Certificate in AI**: modular programme, intensive sessions, custom project scope–8,000 depending on track.
+- **EPFL Certificate in AI**: modular programme with intensive sessions.
 
-- **ZHAW CAS AI Management**: for German-speaking market managers, ~custom project scope
+- **ZHAW CAS AI Management**: for managers in the German-speaking market.
 
-- **Google Cloud Professional AI**/**Microsoft Azure AI**: international certifications, broadly recognised for technical profiles.
+- **Google Cloud Professional AI** / **Microsoft Azure AI**: international certifications, broadly recognised for technical profiles.
 
 - **BFH CAS Data Science & AI**: practical focus, taught in German.
 
@@ -162,15 +167,15 @@ For most SMEs, formal certification is not the primary objective — practical a
 
 Investing in AI training delivers measurable returns:
 
-- Employees trained in prompt engineering save an average of**1 to 3 hours per day**on writing, analysis, and communication tasks.
+- Employees trained in prompt engineering save an average of **1 to 3 hours per day** on writing, analysis, and communication tasks.
 
-- A trained 10-person team recovers**10 to 30 hours per week**for high-value activities.
+- A trained 10-person team recovers **10 to 30 hours per week** for high-value activities.
 
-- AI tool adoption rates are**3 to 5 times higher**in trained teams versus untrained ones.
+- AI tool adoption rates are **3 to 5 times higher** in trained teams versus untrained ones.
 
 - Change resistance — the primary obstacle to AI adoption — is reduced by 60% with appropriate training.
 
-For a 20-person SME, training 10 operational staff (one full-day workshop + online foundations) generates an estimated**custom project scope to custom project scope in annual productivity value**, at a training investment of custom project scope to custom project scope The payback period is typically under 6 months.
+For a 20-person SME, training 10 operational staff (one full-day workshop + online foundations) generates annual productivity value worth several times the training investment. The payback period is typically under 6 months.
 
 ## A Practical Starting Point for Swiss Companies
 
@@ -214,11 +219,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

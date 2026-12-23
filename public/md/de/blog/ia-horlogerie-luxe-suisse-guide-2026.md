@@ -8,27 +8,27 @@ Source: https://iapmesuisse.ch/de/blog/ia-horlogerie-luxe-suisse-guide-2026
 
 ## KI für die Schweizer Uhrenbranche und Luxusindustrie: Leitfaden 2026
 
-Die Schweizer Uhrenindustrie steht für**individueller Projektumfang Milliarden Jahresexporte**(FH, 2025). Sie ist der emblematischste Luxussektor der Eidgenossenschaft, zugleich aber einer der am stärksten von Fälschungen, der Digitalisierung des Kundenservices und Rückverfolgbarkeitsanforderungen geforderten. KI bietet konkrete Lösungen für jeden dieser Bereiche.
+Die Schweizer Uhrenindustrie steht für **individueller Projektumfang Milliarden Jahresexporte** (FH, 2025). Sie ist der emblematischste Luxussektor der Eidgenossenschaft, zugleich aber einer der am stärksten von Fälschungen, der Digitalisierung des Kundenservices und Rückverfolgbarkeitsanforderungen geforderten. KI bietet konkrete Lösungen für jeden dieser Bereiche.
 
-> Zum allgemeinen Kontext siehe den[Pilotleitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Zum allgemeinen Kontext siehe den [Pilotleitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Sechs KI-Anwendungen für die Schweizer Uhrenbranche
 
 ### Authentifizierung und Fälschungsbekämpfung
 
-KI-Vision-Modelle analysieren hochauflösende Uhrenbilder, um Fälschungen mit einer Genauigkeit von**99,3 %**bei groben Fälschungen und**94 %**bei hochwertigen „Super-Fakes" zu erkennen. Anwendungen: digitale Echtheitszertifikate, Herkunfts-NFTs, Zollkontrolle.
+KI-Vision-Modelle analysieren hochauflösende Uhrenbilder, um Fälschungen mit einer Genauigkeit von **99,3 %** bei groben Fälschungen und **94 %** bei hochwertigen „Super-Fakes" zu erkennen. Anwendungen: digitale Echtheitszertifikate, Herkunfts-NFTs, Zollkontrolle.
 
 ### Qualitätskontrolle per KI-Vision
 
-Automatisierte Fehlererkennung an Komponenten (Zifferblätter, Gehäuse, Armbänder, Werke) am Ende der Produktion. Für einen Uhrkomponentenhersteller im Vallée de Joux lässt sich die Qualitätsabweichungsrate um**40 bis 60 %**senken. Siehe auch[KI Industrie 4.0](https://iapmesuisse.ch/fr/blog/ia-industrie-4-0-suisse-pme-2026).
+Automatisierte Fehlererkennung an Komponenten (Zifferblätter, Gehäuse, Armbänder, Werke) am Ende der Produktion. Für einen Uhrkomponentenhersteller im Vallée de Joux lässt sich die Qualitätsabweichungsrate um **40 bis 60 %** senken. Siehe auch [KI Industrie 4.0](https://iapmesuisse.ch/fr/blog/ia-industrie-4-0-suisse-pme-2026).
 
 ### Mehrsprachiger Premium-Kundenservice
 
-Der Luxuskunde erwartet eine perfekte Antwort, in seiner Sprache, zu jeder Zeit. Ein KI-Agent, der auf der Produktenzyklopädie der Marke trainiert wurde, beantwortet technische Fragen (Kaliber, Wartung, Wasserdichtigkeit) in**FR/DE/IT/EN/ZH/AR**— sofort. Sofortige Weiterleitung an einen menschlichen Berater bei persönlichen Anfragen.
+Der Luxuskunde erwartet eine perfekte Antwort, in seiner Sprache, zu jeder Zeit. Ein KI-Agent, der auf der Produktenzyklopädie der Marke trainiert wurde, beantwortet technische Fragen (Kaliber, Wartung, Wasserdichtigkeit) in **FR/DE/IT/EN/ZH/AR** — sofort. Sofortige Weiterleitung an einen menschlichen Berater bei persönlichen Anfragen.
 
 ### Personalisierung und Luxus-CRM
 
-KI analysiert Kaufpräferenzen, Kaufanlässe und Servicehistorie und empfiehlt dem Boutique-Berater die Produkte, die dem jeweiligen Kunden beim nächsten Besuch am ehesten entsprechen. Seit 2022 von den grossen Maisons eingesetzt, individueller Projektumfang.
+KI analysiert Kaufpräferenzen, Kaufanlässe und Servicehistorie und empfiehlt dem Boutique-Berater die Produkte, die dem jeweiligen Kunden beim nächsten Besuch am ehesten entsprechen. Seit 2022 von den grossen Maisons eingesetzt, ab 2026 auch für unabhängige Marken zugänglich.
 
 ### Nachfrageprognose nach Markt und Kollektion
 
@@ -62,11 +62,11 @@ Luxuskunden legen grössten Wert auf ihre Privatsphäre. Verbindliche Regeln:
 
 ## 4. ROI für eine unabhängige Uhrenmarke (200 Stück/Jahr)
 
-- KI-Kundenservice (-50 % einfache Anfragen): -3h/Woche × individueller Projektumfang/h × 50 Wochen =**individueller Projektumfang/Jahr**.
+- KI-Kundenservice (-50 % einfache Anfragen): -3h/Woche × individueller Projektumfang/h × 50 Wochen = **individueller Projektumfang/Jahr**.
 
-- KI-Qualitätskontrolle (-40 % Ausschuss): je nach Umsatz, Potenzial von**individueller Projektumfang bis individueller Projektumfang/Jahr**.
+- KI-Qualitätskontrolle (-40 % Ausschuss): je nach Umsatz, Potenzial von **individueller Projektumfang bis individueller Projektumfang/Jahr**.
 
-- CRM-Personalisierung (+15 % Wiederkauf) bei individueller Projektumfang Umsatz:**+individueller Projektumfang/Jahr**.
+- CRM-Personalisierung (+15 % Wiederkauf) bei individueller Projektumfang Umsatz: **+individueller Projektumfang/Jahr**.
 
 - **ROI: bereits im ersten Jahr sehr signifikant für aktive Marken**.
 
@@ -94,11 +94,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

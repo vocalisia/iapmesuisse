@@ -12,7 +12,7 @@ The CRM is the beating heart of every commercial SME. In 2026, the leading CRMs 
 
 Swiss B2B sales cycles are typically longer and relationship-driven compared to many other markets. A Zurich-based IT services firm selling to cantonal administrations operates differently from a Romandie distributor serving the hospitality sector. AI CRM features must be configured with this context in mind — segment-specific lead scoring, multilingual communication templates, and pipeline stages that reflect Swiss procurement timelines rather than generic sales templates copied from US playbooks.
 
-> For general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. The Native AI Features of Each CRM
 
@@ -46,7 +46,7 @@ Salesforce Einstein is the most powerful option for Swiss SMEs with complex sale
 
 ### Pipedrive AI
 
-- **Writing assistance**for emails and integrated notes.
+- **Writing assistance** for emails and integrated notes.
 
 - **AI report**: automatic analysis of pipeline performance.
 
@@ -68,21 +68,21 @@ For Swiss SMEs using Bexio as their ERP and HubSpot as their CRM, n8n orchestrat
 
 This integration eliminates the double-entry that plagues many Swiss SMEs who use Bexio for accounting and a separate CRM for sales. The n8n workflows run on self-hosted infrastructure (Infomaniak or local server), keeping all data within Switzerland and ensuring maximum Swiss FADP compliance. The setup requires a one-time configuration investment of 8–15 hours but saves an estimated 3–5 hours per week of manual data transfer at scale.
 
-See[self-hosted n8n for Swiss SMEs](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd)and[Bexio + AI integration](https://iapmesuisse.ch/fr/blog/integration-bexio-ia-pme-suisse-guide-2026).
+See [self-hosted n8n for Swiss SMEs](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd) and [Bexio + AI integration](https://iapmesuisse.ch/fr/blog/integration-bexio-ia-pme-suisse-guide-2026).
 
 ## 3. Three Swiss B2B SME Success Stories
 
-**Basel pharmaceutical distributor (18 staff):**Activated HubSpot AI lead scoring across their 340-contact prospect database. The AI identified a segment of 45 prospects showing high purchase-intent signals (multiple page visits, content downloads, LinkedIn engagement) that the sales team had not prioritised. A targeted outreach campaign to this segment generated custom project scope in new contracts over 3 months — a 6:1 return on the time invested.
+**Basel pharmaceutical distributor (18 staff):** Activated HubSpot AI lead scoring across their 340-contact prospect database. The AI identified a segment of 45 prospects showing high purchase-intent signals (multiple page visits, content downloads, LinkedIn engagement) that the sales team had not prioritised. A targeted outreach campaign to this segment generated custom project scope in new contracts over 3 months — a 6:1 return on the time invested.
 
-**Zurich IT services firm (32 staff):**Migrated from Pipedrive to Salesforce with Einstein AI to handle a more complex enterprise sales process. Opportunity Insights flagged 12 at-risk deals in the first quarter that the sales team had assessed as healthy. Proactive intervention recovered 7 of those deals, representing custom project scope in revenue that would otherwise have been lost. Sales forecast accuracy improved custom project scope.
+**Zurich IT services firm (32 staff):** Migrated from Pipedrive to Salesforce with Einstein AI to handle a more complex enterprise sales process. Opportunity Insights flagged 12 at-risk deals in the first quarter that the sales team had assessed as healthy. Proactive intervention recovered 7 of those deals, representing custom project scope in revenue that would otherwise have been lost. Sales forecast accuracy improved from 61% to 84%.
 
-**Romandie industrial supplies SME (11 staff):**Implemented n8n integration between Pipedrive and Bexio. Manual data transfer between the two systems had consumed approximately 4 hours per week across the team. Post-integration, this dropped to 20 minutes of exception handling. The 3.5 hours per week recovered — 182 hours per year — were redirected to prospecting, generating an estimated custom project scope in incremental annual revenue.
+**Romandie industrial supplies SME (11 staff):** Implemented n8n integration between Pipedrive and Bexio. Manual data transfer between the two systems had consumed approximately 4 hours per week across the team. Post-integration, this dropped to 20 minutes of exception handling. The 3.5 hours per week recovered — 182 hours per year — were redirected to prospecting, generating an estimated custom project scope in incremental annual revenue.
 
 ## 4. ROI for a Swiss B2B SME with AI CRM
 
-- Lead scoring (+30% sales conversion on 100 deals/year at custom project scope average value):**+custom project scope**.
+- Lead scoring (+30% sales conversion on 100 deals/year at custom project scope average value): **+custom project scope**.
 
-- Sales time saving (automated emails, AI notes):**-5h/week/salesperson**.
+- Sales time saving (automated emails, AI notes): **-5h/week/salesperson**.
 
 - Accurate sales forecasting: better resource allocation.
 
@@ -104,7 +104,7 @@ HubSpot and Salesforce AI content generation both support French, German, Italia
 
 [See also: AI for Swiss E-Commerce – Shopify and WooCommerce](https://iapmesuisse.ch/en/blog/ia-e-commerce-shopify-suisse-guide-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further Reading
 
@@ -130,11 +130,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

@@ -18,15 +18,15 @@ Grosse Unternehmen verfügen über eigene IT-Abteilungen, 24/7-Sicherheitsmonito
 
 Mobile Sicherheit ist dabei mehrdimensional — sie umfasst:
 
-- Den**Schutz der Geräte**selbst (Verschlüsselung, Fernlöschung bei Verlust)
+- Den **Schutz der Geräte** selbst (Verschlüsselung, Fernlöschung bei Verlust)
 
-- Die**Kontrolle der Anwendungen**(welche Apps dürfen auf Unternehmensdaten zugreifen?)
+- Die **Kontrolle der Anwendungen** (welche Apps dürfen auf Unternehmensdaten zugreifen?)
 
-- Die**Sicherung des Netzwerkzugriffs**(VPN, sichere WLAN-Verbindungen)
+- Die **Sicherung des Netzwerkzugriffs** (VPN, sichere WLAN-Verbindungen)
 
-- Die**nDSG-konforme Datenverwaltung**(Aufbewahrung, Löschung, Zugriffsprotokolle)
+- Die **nDSG-konforme Datenverwaltung** (Aufbewahrung, Löschung, Zugriffsprotokolle)
 
-Das neue**Schweizer Datenschutzgesetz (nDSG)**, in Kraft seit dem 1. September 2023, verschärft die Anforderungen erheblich. Datenpannen müssen dem EDÖB (Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter) gemeldet werden, und Unternehmen können für ungenügende Schutzmasssnahmen haftbar gemacht werden.
+Das neue **Schweizer Datenschutzgesetz (nDSG)**, in Kraft seit dem 1. September 2023, verschärft die Anforderungen erheblich. Datenpannen müssen dem EDÖB (Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter) gemeldet werden, und Unternehmen können für ungenügende Schutzmasssnahmen haftbar gemacht werden.
 
 ## Cloud-basiertes MDM: Die richtige Antwort für KMU
 
@@ -34,7 +34,7 @@ Cloud-basierte Mobile Device Management-Lösungen sind für KMU der pragmatischs
 
 ### Microsoft Intune: Der Standard für Microsoft-365-Umgebungen
 
-**Microsoft Intune**ist die meistgenutzte MDM-Lösung in Schweizer KMU, die bereits Microsoft 365 verwenden. Die Plattform ermöglicht:
+**Microsoft Intune** ist die meistgenutzte MDM-Lösung in Schweizer KMU, die bereits Microsoft 365 verwenden. Die Plattform ermöglicht:
 
 - **Geräteregistrierung und -inventar**: Vollständige Übersicht aller verwalteten Endgeräte, Betriebssystemversionen und Sicherheitsstatus in Echtzeit.
 
@@ -48,7 +48,7 @@ Cloud-basierte Mobile Device Management-Lösungen sind für KMU der pragmatischs
 
 Für KMU, die nicht primär auf Microsoft setzen, bieten sich folgende Alternativen an:
 
-**Jamf**ist die führende Lösung für Apple-Geräte (Mac, iPhone, iPad) und besonders in Kreativagenturen und Arztpraxen verbreitet.**VMware Workspace ONE**eignet sich für heterogene Umgebungen mit iOS, Android und Windows.**Google Workspace**mit den integrierten MDM-Funktionen ist der natürliche Einstiegspunkt für KMU in der Google-Cloud-Welt.
+**Jamf** ist die führende Lösung für Apple-Geräte (Mac, iPhone, iPad) und besonders in Kreativagenturen und Arztpraxen verbreitet. **VMware Workspace ONE** eignet sich für heterogene Umgebungen mit iOS, Android und Windows. **Google Workspace** mit den integrierten MDM-Funktionen ist der natürliche Einstiegspunkt für KMU in der Google-Cloud-Welt.
 
 ## Drei Schweizer KMU-Beispiele aus der Praxis
 
@@ -78,7 +78,7 @@ Ein mittelgrosses Bauunternehmen in der Ostschweiz setzt auf einem Mix aus Andro
 
 Moderne MDM-Plattformen integrieren zunehmend KI-Funktionen. Microsoft Intune nutzt Machine Learning, um ungewöhnliche Zugriffsmuster zu erkennen und potenzielle Bedrohungen automatisch zu isolieren. Ein Gerät, das plötzlich auf ungewohnte Server zugreift oder aussergewöhnlich grosse Datenmengen überträgt, wird automatisch in Quarantäne gesetzt — ohne manuellen Eingriff.
 
-Diese Integration von KI und Sicherheit ist ein direktes Ergebnis der milliardenschweren Investitionen der Tech-Konzerne — und ein weiterer Grund, warum Schweizer KMU heute Zugang zu Sicherheitsniveau haben, das vor fünf Jahren grossen Unternehmen vorbehalten war. Für die strategische Perspektive empfehlen wir unseren Artikel zu[KI-Investitionen und Chancen für Schweizer KMU](https://iapmesuisse.ch/de/blog/investissements-ia-opportunites-pme-suisses).
+Diese Integration von KI und Sicherheit ist ein direktes Ergebnis der milliardenschweren Investitionen der Tech-Konzerne — und ein weiterer Grund, warum Schweizer KMU heute Zugang zu Sicherheitsniveau haben, das vor fünf Jahren grossen Unternehmen vorbehalten war. Für die strategische Perspektive empfehlen wir unseren Artikel zu [KI-Investitionen und Chancen für Schweizer KMU](https://iapmesuisse.ch/de/blog/investissements-ia-opportunites-pme-suisses).
 
 ## FAQ: Sichere Mobilgeräte-Verwaltung für Schweizer KMU
 
@@ -94,7 +94,7 @@ Ja, aber nur mit ausdrücklicher Einwilligung der Mitarbeitenden. In einem BYOD-
 
 Mit einem aktiven MDM-System ist der Offboarding-Prozess für Mobilgeräte auf wenige Klicks reduziert: Der Administrator löscht den beruflichen Container (oder bei unternehmenseigenen Geräten das gesamte Gerät) aus der Ferne, widerruft alle Zugriffsberechtigungen und entfernt das Gerät aus dem Inventar. Ohne MDM bedeutet ein Mitarbeiteraustritt oft, dass Unternehmensdaten auf privaten Geräten dauerhaft zugänglich bleiben — ein erhebliches Datenschutz- und Sicherheitsrisiko.
 
-**Ist Ihre mobile Infrastruktur wirklich sicher?**Buchen Sie ein[kostenloses 30-Minuten-Beratungsgespräch](https://iapmesuisse.ch/de/contact)— wir führen einen schnellen Sicherheits-Check durch und zeigen Ihnen, welche Massnahmen für Ihr KMU am dringendsten sind.
+**Ist Ihre mobile Infrastruktur wirklich sicher?** Buchen Sie ein [kostenloses 30-Minuten-Beratungsgespräch](https://iapmesuisse.ch/de/contact) — wir führen einen schnellen Sicherheits-Check durch und zeigen Ihnen, welche Massnahmen für Ihr KMU am dringendsten sind.
 
 ## Methode und Verlässlichkeit
 
@@ -108,7 +108,7 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 

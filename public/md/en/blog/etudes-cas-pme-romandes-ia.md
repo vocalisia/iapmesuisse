@@ -17,8 +17,11 @@ This article presents six detailed case studies of Swiss SMEs that have embraced
 ### Context
 
 **Company**: Independent accounting firm, Lausanne (VD)
+
 **Staff**: 12 employees
+
 **Revenue**: custom project scope
+
 **Challenge**: Recurring workload overload during closings, increasing error rates, difficulty recruiting qualified accountants
 
 ### Situation Before AI
@@ -35,7 +38,7 @@ This article presents six detailed case studies of Swiss SMEs that have embraced
 
 ### Deployed Solution
 
-- [Bexio Pro](https://iapmesuisse.ch/fr/blog/automatiser-comptabilite-ia)with advanced OCR modules
+- [Bexio Pro](https://iapmesuisse.ch/fr/blog/automatiser-comptabilite-ia) with advanced OCR modules
 
 - Yokoy for client expense management
 
@@ -76,8 +79,11 @@ Initial team resistance was the main challenge. The involvement of two internal 
 ### Context
 
 **Company**: Real estate agency, Geneva (GE)
+
 **Staff**: 8 employees, including 5 agents
+
 **Revenue**: custom project scope
+
 **Challenge**: 40% of phone calls unanswered, lost mandates to more responsive competitors
 
 ### Situation Before AI
@@ -94,9 +100,9 @@ Initial team resistance was the main challenge. The involvement of two internal 
 
 ### Deployed Solution
 
-- [Vocalis AI Voice](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique)for 24/7 phone reception
+- [Vocalis AI Voice](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique) for 24/7 phone reception
 
-- HubSpot CRM with[AI scoring](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
+- HubSpot CRM with [AI scoring](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
 
 - Automated appointment scheduling for visits
 
@@ -138,8 +144,11 @@ The most impactful factor wasn’t the technology itself but eliminating missed 
 ### Context
 
 **Company**: Mechanical components manufacturer, Yverdon-les-Bains (VD)
+
 **Staff**: 65 employees
+
 **Revenue**: custom project scope
+
 **Challenge**: Unanticipated machine breakdowns causing costly production stoppages
 
 ### Situation Before AI
@@ -177,9 +186,9 @@ The most impactful factor wasn’t the technology itself but eliminating missed 
 
 ### Results After 18 Months
 
-- Unplanned breakdowns reduced by 75% (custom project scope.8/month)
+- Unplanned breakdowns reduced by 75% (custom project scope)
 
-- OEE improved custom project scope
+- OEE improved from 72% to 86%
 
 - Maintenance costs reduced by 30%
 
@@ -198,8 +207,11 @@ The project required 6 months of data collection before predictive models became
 ### Context
 
 **Company**: Dental practice (2 practitioners), Neuchâtel (NE)
+
 **Staff**: 6 people (2 dentists, 3 assistants, 1 secretary)
+
 **Revenue**: custom project scope
+
 **Challenge**: Secretary overwhelmed by calls, high no-show rate, time-consuming administrative tasks
 
 ### Situation Before AI
@@ -239,13 +251,13 @@ The project required 6 months of data collection before predictive models became
 
 - 100% of calls answered, including evenings and weekends
 
-- No-show rate reduced custom project scope.5%
+- No-show rate reduced from 12% to 3.5%
 
 - Secretary refocused on physical reception and patient relations
 
 - 8 hours/week freed up from administrative tasks
 
-- Significant increase in patient satisfaction (Google reviews: custom project scope.2 to 4.7)
+- Significant increase in patient satisfaction (Google reviews: from 4.2 to 4.7)
 
 - Additional revenue (recovered slots): custom project scope
 
@@ -260,8 +272,11 @@ Patients readily accepted the voice assistant, contrary to initial fears from pr
 ### Context
 
 **Company**: Online store for Swiss artisanal products, Fribourg (FR)
+
 **Staff**: 4 employees
+
 **Revenue**: custom project scope
+
 **Challenge**: Stagnating revenue, rising customer acquisition costs, rudimentary marketing
 
 ### Situation Before AI
@@ -321,8 +336,11 @@ AI-assisted SEO was the most profitable lever in the medium term. Optimized blog
 ### Context
 
 **Company**: Architecture firm, Sion (VS)
+
 **Staff**: 18 employees
+
 **Revenue**: custom project scope
+
 **Challenge**: Frequent deadline overruns, heavy administrative workload, time-consuming tender management
 
 ### Situation Before AI
@@ -360,11 +378,11 @@ AI-assisted SEO was the most profitable lever in the medium term. Optimized blog
 
 ### Results After 10 Months
 
-- Deadline overruns reduced custom project scope
+- Deadline overruns reduced from 35% to 12%
 
 - Time spent on tenders: -50% (10h/week instead of 20)
 
-- Tender success rate improved custom project scope
+- Tender success rate improved from 18% to 26%
 
 - Meeting minutes automatically generated (saving 3h/week)
 
@@ -389,6 +407,7 @@ Microsoft Copilot was quickly adopted as it integrates into already familiar too
 | Starting small before scaling up | 5/6 |
 
 **Average ROI across 6 cases**: 640%
+
 **Average payback period**: 5.5 months
 
 ## Conclusion
@@ -397,11 +416,11 @@ These six case studies demonstrate that AI is not reserved for tech start-ups or
 
 The common denominator of these successes is neither technology nor budget but the approach: start with a real problem, choose a suitable solution, support teams, and measure results. Your SME can follow the same path.
 
-**Ready to write your own case study?**[Request your free audit](https://iapmesuisse.ch/en/contact)and identify concrete AI opportunities for your business.
+**Ready to write your own case study?** [Request your free audit](https://iapmesuisse.ch/en/contact) and identify concrete AI opportunities for your business.
 
 ### Related Articles
 
-- [Digital Transformation with AI for Swiss SMEs](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Pillar article
+- [Digital Transformation with AI for Swiss SMEs](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Pillar article
 
 - [AI Budget for Swiss SMEs: custom project scope](https://iapmesuisse.ch/fr/contact)
 
@@ -423,11 +442,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

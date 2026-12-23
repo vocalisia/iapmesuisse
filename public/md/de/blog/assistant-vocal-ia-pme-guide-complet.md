@@ -1,6 +1,6 @@
 # KI-Sprachassistent für KMU: Der umfassende Leitfaden 2026
 
-> Umfassender Leitfaden zu KI-Sprachassistenten für Schweizer KMU: Typen, Anwendungsfälle, individueller Projektumfang, Implementierung und empfohlene Lösungen zur Automatisierung des Telefonempfangs und des Kundenservices.
+> Umfassender Leitfaden zu KI-Sprachassistenten für Schweizer KMU: Typen, Anwendungsfälle, Kosten, Implementierung und empfohlene Lösungen zur Automatisierung des Telefonempfangs und des Kundenservices.
 
 Source: https://iapmesuisse.ch/de/blog/assistant-vocal-ia-pme-guide-complet
 
@@ -24,25 +24,25 @@ Nicht alle Sprachassistenten sind gleich, und es ist entscheidend, die verschied
 
 Der eingehende Sprachassistent verwaltet die Anrufe, die Ihr Unternehmen erhält. Dies ist der häufigste Anwendungsfall für Schweizer KMU. Wenn ein Kunde anruft, nimmt der Assistent den Anruf entgegen, stellt sich vor, ermittelt den Grund des Anrufs und bearbeitet die Anfrage. Typische Funktionen umfassen:
 
-- **Intelligente Begrüßung und Weiterleitung:**Der Assistent versteht die Anfrage des Kunden und leitet ihn zum richtigen Service oder Mitarbeiter weiter, ohne mühsame Tastenauswahlmenüs.
+- **Intelligente Begrüßung und Weiterleitung:** Der Assistent versteht die Anfrage des Kunden und leitet ihn zum richtigen Service oder Mitarbeiter weiter, ohne mühsame Tastenauswahlmenüs.
 
-- **Terminvereinbarung:**Verbunden mit dem Kalender des Unternehmens (Google Calendar, Microsoft 365, Branchensoftware) schlägt der Assistent verfügbare Zeitfenster vor und bestätigt die Buchung.
+- **Terminvereinbarung:** Verbunden mit dem Kalender des Unternehmens (Google Calendar, Microsoft 365, Branchensoftware) schlägt der Assistent verfügbare Zeitfenster vor und bestätigt die Buchung.
 
-- **Antworten auf häufig gestellte Fragen:**Öffnungszeiten, individueller Projektumfang, Produktverfügbarkeit, Verfahren – der Assistent greift in Echtzeit auf eine Wissensdatenbank zu.
+- **Antworten auf häufig gestellte Fragen:** Öffnungszeiten, individueller Projektumfang, Produktverfügbarkeit, Verfahren – der Assistent greift in Echtzeit auf eine Wissensdatenbank zu.
 
-- **Qualifizierung von Interessenten:**Der Assistent stellt die richtigen Fragen, um die Bedürfnisse des Interessenten zu identifizieren, und übermittelt eine strukturierte Zusammenfassung an den zuständigen Vertriebsmitarbeiter.
+- **Qualifizierung von Interessenten:** Der Assistent stellt die richtigen Fragen, um die Bedürfnisse des Interessenten zu identifizieren, und übermittelt eine strukturierte Zusammenfassung an den zuständigen Vertriebsmitarbeiter.
 
 ### Ausgehender Sprachassistent (Outbound)
 
 Der ausgehende Sprachassistent führt Anrufe im Namen Ihres Unternehmens durch. Diese Art von Lösung ist besonders nützlich für:
 
-- **Termin-Erinnerungen:**Reduzierung der No-Show-Rate um 35 bis 60 %, je nach Branche.
+- **Termin-Erinnerungen:** Reduzierung der No-Show-Rate um 35 bis 60 %, je nach Branche.
 
-- **Kundenzufriedenheitsumfragen:**Systematische Sammlung von Kundenfeedback nach jeder Dienstleistung.
+- **Kundenzufriedenheitsumfragen:** Systematische Sammlung von Kundenfeedback nach jeder Dienstleistung.
 
-- **Vertriebsnachfassaktionen:**Nachverfolgung von versandten Angeboten, Aktivierung inaktiver Kunden.
+- **Vertriebsnachfassaktionen:** Nachverfolgung von versandten Angeboten, Aktivierung inaktiver Kunden.
 
-- **Bestellbestätigungen:**Validierung von Lieferdetails für wichtige Bestellungen.
+- **Bestellbestätigungen:** Validierung von Lieferdetails für wichtige Bestellungen.
 
 ### Sprachassistent für WhatsApp und Messaging
 
@@ -70,7 +70,7 @@ Immobilienagenturen erhalten eine beträchtliche Anzahl von Anfragen zu Miet- od
 
 ### Autohändler
 
-Die Automobilbranche, die sich mit dem Aufstieg von Elektrofahrzeugen stark verändert, profitiert besonders von Sprachassistenten. Fragen zur Batteriereichweite, zu Lademöglichkeiten, Lieferzeiten und Probefahrtverfügbarkeiten sind häufig und eignen sich perfekt für eine automatisierte Bearbeitung. Die Automobilindustrie veranschaulicht zudem die Konvergenz zwischen künstlicher Intelligenz und traditionellen Berufen, wie die[eingehende Analyse von Tesla-Mag.ch zur digitalen Transformation der Branche](https://tesla-mag.ch/)zeigt.
+Die Automobilbranche, die sich mit dem Aufstieg von Elektrofahrzeugen stark verändert, profitiert besonders von Sprachassistenten. Fragen zur Batteriereichweite, zu Lademöglichkeiten, Lieferzeiten und Probefahrtverfügbarkeiten sind häufig und eignen sich perfekt für eine automatisierte Bearbeitung. Die Automobilindustrie veranschaulicht zudem die Konvergenz zwischen künstlicher Intelligenz und traditionellen Berufen, wie die [eingehende Analyse von Tesla-Mag.ch zur digitalen Transformation der Branche](https://tesla-mag.ch/) zeigt.
 
 ### Hotellerie und Gastronomie
 
@@ -86,7 +86,7 @@ Diese Lösungen bieten grundlegende Funktionen: einfache Telefonbegrüßung, Ant
 
 ### Professionelle Lösungen (200 bis individueller Projektumfang/Monat)
 
-Dieses Segment entspricht den Bedürfnissen der Mehrheit der Schweizer KMU. Diese Lösungen umfassen integrierte Terminvereinbarungen, Multilingualismus, CRM-Integration, detaillierte Aktivitätsberichte und eine unbegrenzte oder sehr hohe Anzahl von Anrufen.[Vocalis positioniert sich in dieser Kategorie mit einem speziell für Schweizer KMU entwickelten Angebot](https://www.vocalis.pro/), das eingehenden Sprachassistenten, WhatsApp-Management und ein Analyse-Dashboard kombiniert, alles mit französischem Support.
+Dieses Segment entspricht den Bedürfnissen der Mehrheit der Schweizer KMU. Diese Lösungen umfassen integrierte Terminvereinbarungen, Multilingualismus, CRM-Integration, detaillierte Aktivitätsberichte und eine unbegrenzte oder sehr hohe Anzahl von Anrufen. [Vocalis positioniert sich in dieser Kategorie mit einem speziell für Schweizer KMU entwickelten Angebot](https://www.vocalis.pro/), das eingehenden Sprachassistenten, WhatsApp-Management und ein Analyse-Dashboard kombiniert, alles mit französischem Support.
 
 ### Unternehmenslösungen (800 bis 3.000+ individueller Projektumfang/Monat)
 
@@ -96,11 +96,11 @@ Diese Lösungen sind für Unternehmen mit komplexen Anforderungen (Callcenter, M
 
 Um die Rentabilität eines KI-Sprachassistenten zu bewerten, sollten Sie folgende Punkte berücksichtigen:
 
-- **Gerettete Anrufe:**Wenn Ihr KMU 15 Anrufe/Tag verpasst und 10 % davon einen durchschnittlichen Umsatz von individueller Projektumfang generiert hätten, rettet der Sprachassistent potenziell individueller Projektumfang/Tag, also etwa individueller Projektumfang/Monat.
+- **Gerettete Anrufe:** Wenn Ihr KMU 15 Anrufe/Tag verpasst und 10 % davon einen durchschnittlichen Umsatz von individueller Projektumfang generiert hätten, rettet der Sprachassistent potenziell individueller Projektumfang/Tag, also etwa individueller Projektumfang/Monat.
 
-- **Freigesetzte Zeit:**Wenn Ihre Empfangskraft 3 Stunden/Tag mit der Verwaltung routinemäßiger Anrufe verbringt, setzt der Sprachassistent diese Zeit für Aufgaben mit höherem Mehrwert frei.
+- **Freigesetzte Zeit:** Wenn Ihre Empfangskraft 3 Stunden/Tag mit der Verwaltung routinemäßiger Anrufe verbringt, setzt der Sprachassistent diese Zeit für Aufgaben mit höherem Mehrwert frei.
 
-- **Kundenzufriedenheit:**Ein Empfang rund um die Uhr, ohne Wartezeit und in der Sprache des Kunden, verbessert die Wahrnehmung Ihres Unternehmens erheblich.
+- **Kundenzufriedenheit:** Ein Empfang rund um die Uhr, ohne Wartezeit und in der Sprache des Kunden, verbessert die Wahrnehmung Ihres Unternehmens erheblich.
 
 Für die meisten Schweizer KMU wird der Return on Investment innerhalb von weniger als drei Monaten erreicht.
 
@@ -204,11 +204,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

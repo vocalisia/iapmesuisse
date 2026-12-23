@@ -26,7 +26,7 @@ Canva bietet einen kostenlosen Plan mit integrierten KI-Funktionen: Bildgenerier
 
 **Ideal für**: visuelles Marketing, Social Media, Verkaufsunterlagen.
 
-**Praxisbeispiel**: Ein Zürcher Gastronomiebetrieb mit zwei Standorten nutzt Canva, um wöchentlich Speisekarten, Instagram-Posts und Veranstaltungsankündigungen selbst zu gestalten. Früher kostete jeder Auftrag an eine externe Agentur zwischen individueller Projektumfang und individueller Projektumfang — heute entstehen die Materialien intern in 30 Minuten.
+**Praxisbeispiel**: Ein Zürcher Gastronomiebetrieb mit zwei Standorten nutzt Canva, um wöchentlich Speisekarten, Instagram-Posts und Veranstaltungsankündigungen selbst zu gestalten. Früher ging jeder Auftrag an eine externe Agentur — heute entstehen die Materialien intern in 30 Minuten.
 
 ## 3. Notion AI — Organisation und Projektmanagement
 
@@ -34,7 +34,7 @@ Notion bietet einen kollaborativen Arbeitsbereich mit integrierten KI-Funktionen
 
 **Ideal für**: Projektmanagement, interne Dokumentation, strukturierte Notizen.
 
-Für Unternehmen, die KI tiefer in ihre Projektprozesse integrieren möchten, empfehlen wir unseren Leitfaden zu[KI und Projektmanagement für Schweizer KMU](https://iapmesuisse.ch/de/blog/ia-gestion-projets-pme-suisse-2026).
+Für Unternehmen, die KI tiefer in ihre Projektprozesse integrieren möchten, empfehlen wir unseren Leitfaden zu [KI und Projektmanagement für Schweizer KMU](https://iapmesuisse.ch/de/blog/ia-gestion-projets-pme-suisse-2026).
 
 ## 4. Google Gemini — Recherche und Analyse
 
@@ -56,27 +56,27 @@ Otter.ai lässt sich direkt mit Zoom und Microsoft Teams verbinden, was besonder
 
 Identifizieren Sie zunächst die Aufgabe, die Sie im Alltag am meisten Zeit kostet. Stellen Sie sich dabei drei Fragen:
 
-- **Wo verliere ich täglich am meisten Zeit?**(E-Mails schreiben, Berichte, Design, Meetings)
+- **Wo verliere ich täglich am meisten Zeit?** (E-Mails schreiben, Berichte, Design, Meetings)
 
-- **Welches Tool löst genau dieses Problem?**(Wählen Sie eines — nicht fünf gleichzeitig)
+- **Welches Tool löst genau dieses Problem?** (Wählen Sie eines — nicht fünf gleichzeitig)
 
-- **Wie messe ich den Erfolg?**(Zeitersparnis, Qualität der Ergebnisse, Mitarbeiterzufriedenheit)
+- **Wie messe ich den Erfolg?** (Zeitersparnis, Qualität der Ergebnisse, Mitarbeiterzufriedenheit)
 
 Testen Sie das gewählte Werkzeug zwei Wochen lang konsequent. Eine schrittweise Einführung ist immer wirkungsvoller als ein umfassender Rollout auf einmal. Sobald das erste Tool produktiv eingesetzt wird, fügen Sie das nächste hinzu.
 
 ## Compliance und Datenschutz: Was Sie beachten müssen
 
-Prüfen Sie vor dem Einsatz eines KI-Tools sorgfältig, wo Ihre Daten gespeichert werden. Das Schweizer**nDSG**(neues Datenschutzgesetz, in Kraft seit 1. September 2023) verlangt, dass personenbezogene Daten mit angemessenen Schutzmassnahmen behandelt werden.
+Prüfen Sie vor dem Einsatz eines KI-Tools sorgfältig, wo Ihre Daten gespeichert werden. Das Schweizer **nDSG** (neues Datenschutzgesetz, in Kraft seit 1. September 2023) verlangt, dass personenbezogene Daten mit angemessenen Schutzmassnahmen behandelt werden.
 
 Konkrete Empfehlungen:
 
-- Verwenden Sie für sensible Mandanten- oder Kundendaten ausschliesslich Tools mit**EU- oder CH-Hosting**(z. B. Microsoft 365 mit Datenresidenz in der Schweiz).
+- Verwenden Sie für sensible Mandanten- oder Kundendaten ausschliesslich Tools mit **EU- oder CH-Hosting** (z. B. Microsoft 365 mit Datenresidenz in der Schweiz).
 
-- Aktivieren Sie die**Opt-out-Funktion**für das KI-Training mit Ihren Daten (verfügbar bei ChatGPT, Gemini und Notion AI in den Einstellungen).
+- Aktivieren Sie die **Opt-out-Funktion** für das KI-Training mit Ihren Daten (verfügbar bei ChatGPT, Gemini und Notion AI in den Einstellungen).
 
 - Informieren Sie Ihre Mitarbeitenden über den datenschutzkonformen Umgang mit KI-Tools — insbesondere welche Informationen nicht in ein externes System eingegeben werden dürfen.
 
-Kostenlose KI ist kein Qualitätskompromiss. Sie ist eine Chance für Schweizer KMU, sich ohne finanzielles Risiko zu modernisieren und gleichzeitig die Grundlagen für eine umfassendere KI-Strategie zu legen. Unser Artikel zu[KI-Investitionen und Chancen für Schweizer KMU](https://iapmesuisse.ch/de/blog/investissements-ia-opportunites-pme-suisses)zeigt, welche nächsten Schritte sinnvoll sind.
+Kostenlose KI ist kein Qualitätskompromiss. Sie ist eine Chance für Schweizer KMU, sich ohne finanzielles Risiko zu modernisieren und gleichzeitig die Grundlagen für eine umfassendere KI-Strategie zu legen. Unser Artikel zu [KI-Investitionen und Chancen für Schweizer KMU](https://iapmesuisse.ch/de/blog/investissements-ia-opportunites-pme-suisses) zeigt, welche nächsten Schritte sinnvoll sind.
 
 ## FAQ: Kostenlose KI-Tools für Schweizer KMU
 
@@ -92,7 +92,7 @@ Erfahrungsgemäss brauchen Mitarbeitende ohne technischen Hintergrund zwei bis v
 
 Kostenlose Pläne finanzieren sich oft dadurch, dass Nutzerdaten zur Verbesserung der KI-Modelle verwendet werden. Das ist in vielen Fällen vertretbar — jedoch nicht für sensible Geschäftsdaten. Aktivieren Sie die Datenschutzoptionen in den Einstellungen jedes Tools und geben Sie keine personenbezogenen Daten Dritter (Kunden, Mitarbeitende) in kostenlose KI-Tools ein, ohne deren Einwilligung zu haben.
 
-**Möchten Sie herausfinden, welche KI-Tools am besten zu Ihrem KMU passen?**Buchen Sie ein[kostenloses 30-Minuten-Beratungsgespräch](https://iapmesuisse.ch/de/contact)mit unseren Experten — wir analysieren Ihre Prozesse und empfehlen die passenden Werkzeuge für Ihren konkreten Bedarf.
+**Möchten Sie herausfinden, welche KI-Tools am besten zu Ihrem KMU passen?** Buchen Sie ein [kostenloses 30-Minuten-Beratungsgespräch](https://iapmesuisse.ch/de/contact) mit unseren Experten — wir analysieren Ihre Prozesse und empfehlen die passenden Werkzeuge für Ihren konkreten Bedarf.
 
 ## Methode und Verlässlichkeit
 
@@ -106,11 +106,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

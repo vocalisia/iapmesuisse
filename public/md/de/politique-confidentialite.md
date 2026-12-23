@@ -33,7 +33,7 @@ Gemäss nDSG haben Sie das Recht auf Auskunft, Berichtigung, Löschung, Datenpor
 
 ## Cookies
 
-Diese Website verwendet ausschliesslich technisch notwendige Cookies. Tracking- oder Werbe-Cookies werden nicht eingesetzt.
+Diese Website verwendet technisch notwendige Cookies und Google Analytics zur Reichweitenmessung. Diese Messung ist standardmässig aktiv; Sie können sie im Banner bei Ihrem ersten Besuch ablehnen. Um Ihre Wahl später zu ändern, löschen Sie die Websitedaten in Ihrem Browser: Das Banner erscheint dann erneut. Werbe-Cookies werden nicht eingesetzt.
 
 ## Datenübermittlung
 

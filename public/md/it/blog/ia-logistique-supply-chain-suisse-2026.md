@@ -10,25 +10,25 @@ Source: https://iapmesuisse.ch/it/blog/ia-logistique-supply-chain-suisse-2026
 
 La catena di approvvigionamento di una PMI svizzera è complessa: fornitori europei, normative doganali, tempi brevi imposti dalla clientela elvetica, perimetro personalizzato logistici elevati. Nel 2026, l'intelligenza artificiale offre risposte concrete a ciascuna di queste sfide, con un ROI misurabile dal primo semestre.
 
-> Per il contesto generale, consultate la[guida pilastro sull'automazione IA per PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale, consultate la [guida pilastro sull'automazione IA per PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Le cinque applicazioni IA chiave per la logistica svizzera
 
 ### Previsione della domanda con IA
 
-Modelli di previsione addestrati sui vostri dati storici (stagionalità, promozioni, meteo, eventi cantonali) predicono la domanda con una precisione perimetro personalizzato. Risultato:**-20 al 35% di scorte eccessive**e**-40% di rotture di stock**.
+Modelli di previsione addestrati sui vostri dati storici (stagionalità, promozioni, meteo, eventi cantonali) predicono la domanda con una precisione da 2 a 3 volte superiore ai metodi tradizionali. Risultato: **-20 al 35% di scorte eccessive** e **-40% di rotture di stock**.
 
 ### Riassortimento automatico
 
-L'IA analizza i livelli delle scorte in tempo reale, anticipa i fabbisogni integrando i tempi di consegna dei fornitori e le previsioni della domanda, e avvia automaticamente gli ordini o gli avvisi al punto di riordino. Per un distributore della Romandia, il guadagno in liquidità immobilizzata è spesso di**perimetro personalizzato - perimetro personalizzato**su 12 mesi.
+L'IA analizza i livelli delle scorte in tempo reale, anticipa i fabbisogni integrando i tempi di consegna dei fornitori e le previsioni della domanda, e avvia automaticamente gli ordini o gli avvisi al punto di riordino. Per un distributore della Romandia, il guadagno in liquidità immobilizzata è spesso di **perimetro personalizzato - perimetro personalizzato** su 12 mesi.
 
 ### Ottimizzazione dei percorsi di consegna
 
-Gli algoritmi di ottimizzazione (VRP — Vehicle Routing Problem) calcolano i tragitti più brevi tenendo conto dei vincoli svizzeri: zone di carico in città, orari cantonali, traffico per tratta, finestre di consegna del cliente. Guadagno medio:**-15 al 25% di perimetro personalizzato carburante e autista**.
+Gli algoritmi di ottimizzazione (VRP — Vehicle Routing Problem) calcolano i tragitti più brevi tenendo conto dei vincoli svizzeri: zone di carico in città, orari cantonali, traffico per tratta, finestre di consegna del cliente. Guadagno medio: **-15 al 25% di perimetro personalizzato carburante e autista**.
 
 ### Tracciabilità e serializzazione IA
 
-Per i settori alimentare, farmaceutico o orologiero, l'IA analizza i dati di lotto, identifica le anomalie della catena del freddo e le deviazioni di processo, e genera automaticamente i documenti di tracciabilità. Conformità**Swissmedic**, norme**IFS/BRC**o**OrdAlim**.
+Per i settori alimentare, farmaceutico o orologiero, l'IA analizza i dati di lotto, identifica le anomalie della catena del freddo e le deviazioni di processo, e genera automaticamente i documenti di tracciabilità. Conformità **Swissmedic**, norme **IFS/BRC** o **OrdAlim**.
 
 ### Gestione dei resi e del servizio post-vendita
 
@@ -70,7 +70,7 @@ La Svizzera non è nell'UE. Ogni import/export richiede documenti doganali speci
 
 - Validazione su 3 mesi prima dell'estensione.
 
-Vedere anche[Agenti IA autonomi per PMI svizzere](https://iapmesuisse.ch/fr/blog/agents-ia-autonomes-pme-suisse-2026)e[n8n self-hosted per PMI svizzere](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+Vedere anche [Agenti IA autonomi per PMI svizzere](https://iapmesuisse.ch/fr/blog/agents-ia-autonomes-pme-suisse-2026) e [n8n self-hosted per PMI svizzere](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ## Per approfondire
 
@@ -96,11 +96,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

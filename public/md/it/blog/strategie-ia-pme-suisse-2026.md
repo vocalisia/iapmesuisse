@@ -32,19 +32,19 @@ Prima di investire un solo franco, dovete conoscere il vostro punto di partenza.
 
 ### Le cinque dimensioni della maturità IA
 
-**1. Dati**— Avete dati strutturati, accessibili e affidabili? Una PMI ginevrina di distribuzione alimentare ha scoperto durante il suo audit che il 40% delle schede prodotto conteneva duplicati. Pulire questa base ha richiesto 3 settimane ma ha condizionato il successo di ogni progetto IA successivo.
+**1. Dati** — Avete dati strutturati, accessibili e affidabili? Una PMI ginevrina di distribuzione alimentare ha scoperto durante il suo audit che il 40% delle schede prodotto conteneva duplicati. Pulire questa base ha richiesto 3 settimane ma ha condizionato il successo di ogni progetto IA successivo.
 
-**2. Processi**— I vostri processi aziendali sono documentati? L'IA automatizza processi esistenti. Se i vostri processi sono informali o incoerenti, l'IA amplificherà il caos anziché l'efficienza.
+**2. Processi** — I vostri processi aziendali sono documentati? L'IA automatizza processi esistenti. Se i vostri processi sono informali o incoerenti, l'IA amplificherà il caos anziché l'efficienza.
 
-**3. Competenze**— Avete internamente profili in grado di gestire un progetto IA? Non si tratta di data scientist, ma di persone capaci di formulare un'esigenza aziendale in termini di dati e logica.
+**3. Competenze** — Avete internamente profili in grado di gestire un progetto IA? Non si tratta di data scientist, ma di persone capaci di formulare un'esigenza aziendale in termini di dati e logica.
 
-**4. Tecnologia**— Qual è lo stato della vostra infrastruttura tecnica? Un ERP obsoleto senza API, un CRM non connesso, file Excel come database — sono tutti ostacoli identificabili già durante l'audit.
+**4. Tecnologia** — Qual è lo stato della vostra infrastruttura tecnica? Un ERP obsoleto senza API, un CRM non connesso, file Excel come database — sono tutti ostacoli identificabili già durante l'audit.
 
-**5. Cultura**— La vostra direzione sostiene attivamente la trasformazione? I progetti IA che falliscono lo fanno quasi sempre per ragioni umane, non tecniche.
+**5. Cultura** — La vostra direzione sostiene attivamente la trasformazione? I progetti IA che falliscono lo fanno quasi sempre per ragioni umane, non tecniche.
 
 ### Griglia di valutazione rapida
 
-Valutate ogni dimensione perimetro personalizzato) a 5 (avanzata):
+Valutate ogni dimensione da 1 (immatura) a 5 (avanzata):
 
 - **Punteggio 5-10**: Fase di fondazione. Priorità ai dati e ai processi prima di qualsiasi strumento IA.
 
@@ -52,7 +52,7 @@ Valutate ogni dimensione perimetro personalizzato) a 5 (avanzata):
 
 - **Punteggio 18-25**: Fase di implementazione. Strategia IA trasversale con governance formale.
 
-La maggior parte delle PMI svizzere con 20-100 collaboratori si colloca tra 9 e 14 — sufficiente per iniziare, insufficiente per scalare senza un piano. Per una valutazione formale, la nostra guida sull'[audit di maturità IA per PMI svizzere](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)offre un metodo completo.
+La maggior parte delle PMI svizzere con 20-100 collaboratori si colloca tra 9 e 14 — sufficiente per iniziare, insufficiente per scalare senza un piano. Per una valutazione formale, la nostra guida sull'[audit di maturità IA per PMI svizzere](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme) offre un metodo completo.
 
 ## Fase 2 — Prioritizzazione dei casi d'uso
 
@@ -70,15 +70,15 @@ Posizionate ogni caso d'uso identificato su due assi:
 
 ### I casi d'uso più redditizi per le PMI svizzere nel 2026
 
-**Servizio clienti automatizzato**— Un chatbot IA multilingue (FR/DE/IT/EN) capace di rispondere al 60-70% delle richieste in entrata senza intervento umano. Una PMI vodese di servizi informatici ha ridotto il tempo di gestione dei ticket perimetro personalizzato. Consultate la nostra[guida all'implementazione di chatbot per PMI svizzere](https://iapmesuisse.ch/fr/blog/chatbot-ia-service-client-pme-suisse)per strutturare questo primo progetto.
+**Servizio clienti automatizzato** — Un chatbot IA multilingue (FR/DE/IT/EN) capace di rispondere al 60-70% delle richieste in entrata senza intervento umano. Una PMI vodese di servizi informatici ha ridotto il tempo di gestione dei ticket da 4 ore a 45 minuti in media dopo il deployment di un assistente IA connesso alla sua base di conoscenze. Consultate la nostra [guida all'implementazione di chatbot per PMI svizzere](https://iapmesuisse.ch/fr/blog/chatbot-ia-service-client-pme-suisse) per strutturare questo primo progetto.
 
-**Generazione e qualificazione di lead**— L'IA può classificare automaticamente i prospect in base al loro profilo, arricchire i dati CRM e dare priorità ai follow-up commerciali. ROI tipico: +35% di tasso di conversione sui lead contattati nelle prime 2 ore.
+**Generazione e qualificazione di lead** — L'IA può classificare automaticamente i prospect in base al loro profilo, arricchire i dati CRM e dare priorità ai follow-up commerciali. ROI tipico: +35% di tasso di conversione sui lead contattati nelle prime 2 ore.
 
-**Contabilità e fatturazione automatizzate**— OCR intelligente accoppiato a un ERP per elaborare le fatture dei fornitori senza inserimento manuale. Una PMI bernese di 45 collaboratori ha risparmiato 1,2 ETP all'anno solo su questa attività.
+**Contabilità e fatturazione automatizzate** — OCR intelligente accoppiato a un ERP per elaborare le fatture dei fornitori senza inserimento manuale. Una PMI bernese di 45 collaboratori ha risparmiato 1,2 ETP all'anno solo su questa attività.
 
-**Generazione di contenuti marketing**— Redazione di articoli, newsletter, schede prodotto in FR/DE tramite LLM addestrato sulla vostra guida editoriale. Risparmio di tempo stimato: 60-70% sulla produzione di contenuti standard.
+**Generazione di contenuti marketing** — Redazione di articoli, newsletter, schede prodotto in FR/DE tramite LLM addestrato sulla vostra guida editoriale. Risparmio di tempo stimato: 60-70% sulla produzione di contenuti standard.
 
-**Analisi predittiva degli stock**— Per le PMI del commercio, l'IA può prevedere la domanda a 4-8 settimane e ottimizzare gli ordini ai fornitori. Riduzione delle rotture di stock del 40% e degli eccessi di stock del 25% presso una PMI zurighese specializzata in materiale medico.
+**Analisi predittiva degli stock** — Per le PMI del commercio, l'IA può prevedere la domanda a 4-8 settimane e ottimizzare gli ordini ai fornitori. Riduzione delle rotture di stock del 40% e degli eccessi di stock del 25% presso una PMI zurighese specializzata in materiale medico.
 
 ## Fase 3 — La roadmap in 5 fasi
 
@@ -94,7 +94,7 @@ Prima di scegliere uno strumento IA, mettete in sicurezza i vostri dati:
 
 - Nominate un referente dati interno (non necessariamente un IT — spesso il responsabile delle operazioni)
 
-**Budget fase 1**: 5.000 - perimetro personalizzato (audit + pulizia dei dati + consulenza legale nLPD). Per un budget dettagliato, leggete la nostra guida sul[budget IA per PMI svizzere](https://iapmesuisse.ch/fr/contact).
+**Budget fase 1**: 5.000 - perimetro personalizzato (audit + pulizia dei dati + consulenza legale nLPD). Per un budget dettagliato, leggete la nostra guida sul [budget IA per PMI svizzere](https://iapmesuisse.ch/fr/contact).
 
 ### Fase 2 — Pilota su un caso d'uso prioritario (mesi 3-4)
 
@@ -190,13 +190,13 @@ L'IA non è un progetto. È una capacità organizzativa permanente:
 
 La nLPD impone obblighi specifici quando si utilizza l'IA per trattare dati personali:
 
-**Trasparenza**— I vostri clienti e prospect devono essere informati se una decisione che li riguarda è presa (anche parzialmente) da un sistema automatizzato. Questo si applica in particolare al credit scoring, alla personalizzazione delle offerte, alla selezione delle candidature HR.
+**Trasparenza** — I vostri clienti e prospect devono essere informati se una decisione che li riguarda è presa (anche parzialmente) da un sistema automatizzato. Questo si applica in particolare al credit scoring, alla personalizzazione delle offerte, alla selezione delle candidature HR.
 
-**Diritto alla spiegazione**— Ogni persona può richiedere una spiegazione su una decisione automatizzata che la riguarda. Dovete essere in grado di fornirla — il che implica scelte tecniche sui modelli IA utilizzati (modelli spiegabili vs scatole nere).
+**Diritto alla spiegazione** — Ogni persona può richiedere una spiegazione su una decisione automatizzata che la riguarda. Dovete essere in grado di fornirla — il che implica scelte tecniche sui modelli IA utilizzati (modelli spiegabili vs scatole nere).
 
-**Privacy by design**— I nuovi sistemi IA devono integrare la protezione dei dati fin dalla progettazione. Non come correttivo dopo il deployment.
+**Privacy by design** — I nuovi sistemi IA devono integrare la protezione dei dati fin dalla progettazione. Non come correttivo dopo il deployment.
 
-**Localizzazione dei dati**— Per i dati sensibili, privilegiate fornitori cloud con datacenter in Svizzera o nell'UE. Microsoft Azure Switzerland North (Zurigo) e Google Cloud Europe-West6 (Zurigo) sono opzioni conformi.
+**Localizzazione dei dati** — Per i dati sensibili, privilegiate fornitori cloud con datacenter in Svizzera o nell'UE. Microsoft Azure Switzerland North (Zurigo) e Google Cloud Europe-West6 (Zurigo) sono opzioni conformi.
 
 ### La carta di governance IA interna
 
@@ -228,7 +228,7 @@ Gli studi dimostrano che il 70% della differenza di performance tra PMI che hann
 
 ### Risorse disponibili in Svizzera
 
-- **HES-SO**(Haute École Spécialisée de Suisse occidentale): corsi di formazione continua in IA applicata, certificazioni riconosciute
+- **HES-SO** (Haute École Spécialisée de Suisse occidentale): corsi di formazione continua in IA applicata, certificazioni riconosciute
 
 - **EPFL Extension School**: corsi online su IA e machine learning, accessibili senza background tecnico
 
@@ -284,15 +284,15 @@ Gli studi dimostrano che il 70% della differenza di performance tra PMI che hann
 
 ## Errori da evitare
 
-**Partire dalla tecnologia invece che dal bisogno**— "Implementeremo ChatGPT" non è una strategia. "Ridurremo del 50% il tempo di gestione delle richieste clienti" lo è.
+**Partire dalla tecnologia invece che dal bisogno** — "Implementeremo ChatGPT" non è una strategia. "Ridurremo del 50% il tempo di gestione delle richieste clienti" lo è.
 
-**Sottovalutare il change management**— L'IA cambia i mestieri. Coinvolgete i team interessati già nella fase di audit, non dopo l'implementazione.
+**Sottovalutare il change management** — L'IA cambia i mestieri. Coinvolgete i team interessati già nella fase di audit, non dopo l'implementazione.
 
-**Trascurare la qualità dei dati**— Garbage in, garbage out. Un'IA addestrata su dati di scarsa qualità produce risultati di scarsa qualità, spesso con una fiducia artificiale che li rende pericolosi.
+**Trascurare la qualità dei dati** — Garbage in, garbage out. Un'IA addestrata su dati di scarsa qualità produce risultati di scarsa qualità, spesso con una fiducia artificiale che li rende pericolosi.
 
-**Ignorare la regolamentazione**— La nLPD e le future regolamentazioni IA europee (che influenzeranno le imprese svizzere che esportano verso l'UE) non sono opzionali.
+**Ignorare la regolamentazione** — La nLPD e le future regolamentazioni IA europee (che influenzeranno le imprese svizzere che esportano verso l'UE) non sono opzionali.
 
-**Voler fare tutto internamente**— Non è redditizio per una PMI di 50 persone assumere un data scientist a tempo pieno. Il modello ibrido (competenze interne leggere + fornitore specializzato svizzero) è quasi sempre più efficace.
+**Voler fare tutto internamente** — Non è redditizio per una PMI di 50 persone assumere un data scientist a tempo pieno. Il modello ibrido (competenze interne leggere + fornitore specializzato svizzero) è quasi sempre più efficace.
 
 ## Conclusione: l'IA come vantaggio competitivo duraturo
 
@@ -322,11 +322,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

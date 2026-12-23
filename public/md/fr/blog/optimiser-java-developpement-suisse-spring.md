@@ -30,13 +30,13 @@ De plus, la modularité de Spring permet de mettre à jour facilement les compos
 
 ## Conseils pratiques pour les PME suisses
 
-- **Commencez petit**: Utilisez Spring Boot pour lancer rapidement des projets pilotes et tester de nouvelles idées dans votre entreprise.
+- **Commencez petit** : Utilisez Spring Boot pour lancer rapidement des projets pilotes et tester de nouvelles idées dans votre entreprise.
 
-- **Formez vos développeurs**: Investissez dans la formation continue de vos équipes sur les dernières fonctionnalités de Spring et les meilleures pratiques en matière de développement Java.
+- **Formez vos développeurs** : Investissez dans la formation continue de vos équipes sur les dernières fonctionnalités de Spring et les meilleures pratiques en matière de développement Java.
 
-- **Conformité avant tout**: Intégrez des solutions de sécurité dès le début du développement pour assurer la conformité avec la nLPD.
+- **Conformité avant tout** : Intégrez des solutions de sécurité dès le début du développement pour assurer la conformité avec la nLPD.
 
-- **Collaborez avec des experts locaux**: Travaillez avec des consultants suisses spécialisés en Spring et Java pour bénéficier de conseils adaptés à votre contexte spécifique.
+- **Collaborez avec des experts locaux** : Travaillez avec des consultants suisses spécialisés en Spring et Java pour bénéficier de conseils adaptés à votre contexte spécifique.
 
 ## Conclusion
 
@@ -54,11 +54,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -124,7 +124,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

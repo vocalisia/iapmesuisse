@@ -8,27 +8,27 @@ Source: https://iapmesuisse.ch/de/blog/ia-sante-cabinet-medical-suisse-2026
 
 ## KI für Schweizer Arztpraxen: Praxisleitfaden 2026
 
-Eine Schweizer Arztpraxis verwaltet durchschnittlich**80 bis 120 Telefonanrufe pro Woche**für Terminbuchungen, Rezeptanfragen oder administrative Fragen. Gleichzeitig erhöhen regulatorische Anforderungen (MedBG, nDSG, Versicherungen) den Verwaltungsaufwand erheblich. Künstliche Intelligenz bietet konkrete Antworten auf diese Herausforderungen, ohne die Qualität der Patientenversorgung zu beeinträchtigen.
+Eine Schweizer Arztpraxis verwaltet durchschnittlich **80 bis 120 Telefonanrufe pro Woche** für Terminbuchungen, Rezeptanfragen oder administrative Fragen. Gleichzeitig erhöhen regulatorische Anforderungen (MedBG, nDSG, Versicherungen) den Verwaltungsaufwand erheblich. Künstliche Intelligenz bietet konkrete Antworten auf diese Herausforderungen, ohne die Qualität der Patientenversorgung zu beeinträchtigen.
 
-> Für den allgemeinen Kontext siehe den[Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext siehe den [Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Drei Prioritätsanwendungen in einer Schweizer Praxis
 
 ### KI-Terminverwaltung 24/7
 
-Ein KI-Sprachagent auf Deutsch, Französisch und Italienisch verwaltet eingehende Anrufe: Qualifizierung der Anfrage (Notfall, Konsultation, Erneuerung), Vorschlag eines Zeitfensters, Bestätigung per SMS, Aktualisierung des Praxisplans. Anteil der Anrufe, die ohne menschliches Eingreifen gelöst werden:**55 bis 70 %**. Verfügbarkeit**24/7**, auch an Wochenenden und Feiertagen.
+Ein KI-Sprachagent auf Deutsch, Französisch und Italienisch verwaltet eingehende Anrufe: Qualifizierung der Anfrage (Notfall, Konsultation, Erneuerung), Vorschlag eines Zeitfensters, Bestätigung per SMS, Aktualisierung des Praxisplans. Anteil der Anrufe, die ohne menschliches Eingreifen gelöst werden: **55 bis 70 %**. Verfügbarkeit **24/7**, auch an Wochenenden und Feiertagen.
 
-Für eine Praxis mit 2 Ärzten befreit dies die medizinische Assistentin**8 bis 12 Stunden pro Woche**, die sie sich auf den persönlichen Empfang und komplexe Aufgaben konzentrieren kann.
+Für eine Praxis mit 2 Ärzten befreit dies die medizinische Assistentin **8 bis 12 Stunden pro Woche**, die sie sich auf den persönlichen Empfang und komplexe Aufgaben konzentrieren kann.
 
-Siehe[KI-Sprachassistent für KMU: vollständiger Leitfaden](https://iapmesuisse.ch/fr/blog/assistant-vocal-ia-pme-guide-complet).
+Siehe [KI-Sprachassistent für KMU: vollständiger Leitfaden](https://iapmesuisse.ch/fr/blog/assistant-vocal-ia-pme-guide-complet).
 
 ### Erinnerungen und Reduktion von No-Shows
 
-Die KI sendet automatisch 48 Stunden und 24 Stunden vor jedem Termin eine Erinnerung per SMS und/oder WhatsApp, einschliesslich spezifischer Vorbereitungsanweisungen (Nüchternheit, Absetzen bestimmter Medikamente). Die No-Show-Rate in Praxen, die diese KI-Erinnerungen verwenden, sinkt von**12 % auf unter 3 %**.
+Die KI sendet automatisch 48 Stunden und 24 Stunden vor jedem Termin eine Erinnerung per SMS und/oder WhatsApp, einschliesslich spezifischer Vorbereitungsanweisungen (Nüchternheit, Absetzen bestimmter Medikamente). Die No-Show-Rate in Praxen, die diese KI-Erinnerungen verwenden, sinkt von **12 % auf unter 3 %**.
 
 ### Rezeptverwaltung und -erneuerungen
 
-Der KI-Agent empfängt Erneuerungsanfragen für Rezepte, überprüft die Kriterien (Zeit seit letzter Konsultation, Medikamententyp, keine vermerkten Gegenanzeigen in der Akte), erstellt einen Rezeptentwurf zur schnellen Validierung durch den Arzt und benachrichtigt den Patienten. Gewinn:**-60 % der ärztlichen Zeit für einfache Erneuerungen**.
+Der KI-Agent empfängt Erneuerungsanfragen für Rezepte, überprüft die Kriterien (Zeit seit letzter Konsultation, Medikamententyp, keine vermerkten Gegenanzeigen in der Akte), erstellt einen Rezeptentwurf zur schnellen Validierung durch den Arzt und benachrichtigt den Patienten. Gewinn: **-60 % der ärztlichen Zeit für einfache Erneuerungen**.
 
 ## 2. nDSG- und MedBG-Konformität
 
@@ -36,7 +36,7 @@ Die Arztpraxis unterliegt zwei wichtigen Regulierungsebenen.
 
 ### nDSG (Personendaten)
 
-Medizinische Daten sind**besonders schützenswerte Personendaten**im Sinne von Art. 5 nDSG. Spezifische Pflichten:
+Medizinische Daten sind **besonders schützenswerte Personendaten** im Sinne von Art. 5 nDSG. Spezifische Pflichten:
 
 - Hosting in der Schweiz zwingend (Infomaniak, HIN).
 
@@ -50,11 +50,11 @@ Der EDÖB (Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter) ist d
 
 ### MedBG (Bundesgesetz über die Gesundheitsberufe)
 
-Die medizinische Verantwortung bleibt vollständig beim Arzt. KI kann nur**assistieren**: vorbereiten, vorschlagen, benachrichtigen. Jede medizinische Entscheidung bleibt menschlich.
+Die medizinische Verantwortung bleibt vollständig beim Arzt. KI kann nur **assistieren**: vorbereiten, vorschlagen, benachrichtigen. Jede medizinische Entscheidung bleibt menschlich.
 
 ### Empfohlenes Hosting
 
-**HIN (Health Info Net AG)**bietet Hosting-Lösungen speziell für den Schweizer Medizinalsektor an, zertifiziert gemäss den Anforderungen von Swissmedic und ODAS. Dies ist die Referenz für jede Praxis, die maximale Konformität anstrebt.
+**HIN (Health Info Net AG)** bietet Hosting-Lösungen speziell für den Schweizer Medizinalsektor an, zertifiziert gemäss den Anforderungen von Swissmedic und ODAS. Dies ist die Referenz für jede Praxis, die maximale Konformität anstrebt.
 
 ## 3. Empfohlene KI-Tools für Schweizer Praxen
 
@@ -68,13 +68,13 @@ Die medizinische Verantwortung bleibt vollständig beim Arzt. KI kann nur**assis
 
 ## 4. ROI für eine Praxis mit 2 Ärzten
 
-- KI-Telefonempfang: -8 Std./Woche Assistentin × individueller Projektumfang/Std. × 50 Wochen =**individueller Projektumfang/Jahr**.
+- KI-Telefonempfang: -8 Std./Woche Assistentin, **rund 400 Stunden pro Jahr**.
 
-- Reduktion No-Shows (-9 %) × 20 Konsultationen/Woche × individueller Projektumfang/Konsultation × 50 Wochen =**+individueller Projektumfang/Jahr**.
+- Reduktion No-Shows (-9 %) bei 20 Konsultationen/Woche: **rund 90 zusätzlich wahrgenommene Termine pro Jahr**.
 
-- Automatisierte Erneuerungen: -2 Std./Woche Arzt × individueller Projektumfang/Std. × 50 Wochen =**+individueller Projektumfang/Jahr freigesetzte ärztliche Zeit**.
+- Automatisierte Erneuerungen: -2 Std./Woche Arzt, **rund 100 Stunden freigesetzte ärztliche Zeit pro Jahr**.
 
-- **Gesamter ROI: +individueller Projektumfang/Jahr**.
+- **Gesamter ROI: rund 500 Stunden und 90 Termine pro Jahr**.
 
 ## Weiterführende Links
 
@@ -100,11 +100,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

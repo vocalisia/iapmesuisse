@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/en/blog/ia-cybersecurite-pme-suisse-2026
 
 ## AI and Cybersecurity for Swiss SMEs: Protecting Your Business in 2026
 
-In 2026,**a Swiss SME is attacked on average every 40 hours**by an automated intrusion attempt or targeted phishing (NCSC, 2025 report). The good news: artificial intelligence is now accessible to SMEs, enabling them to defend themselves with tools equivalent to those used by large enterprises, at a fraction of the cost.
+In 2026, **a Swiss SME is attacked on average every 40 hours** by an automated intrusion attempt or targeted phishing (NCSC, 2025 report). The good news: artificial intelligence is now accessible to SMEs, enabling them to defend themselves with tools equivalent to those used by large enterprises, at a fraction of the cost.
 
-> For general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. The Specific Threats Facing Swiss SMEs in 2026
 
@@ -34,15 +34,15 @@ A customer data breach forces the SME to notify the FDPIC within 72 hours. Witho
 
 ### Behavioural Anomaly Detection (UEBA)
 
-Tools such as**Microsoft Sentinel**,**Darktrace**, or**CrowdStrike Falcon**continuously analyse user and machine behaviour. An employee downloading 10 GB on a Friday evening → immediate alert. Access from an unknown IP at 3 a.m. → automatic block.
+Tools such as **Microsoft Sentinel**, **Darktrace**, or **CrowdStrike Falcon** continuously analyse user and machine behaviour. An employee downloading 10 GB on a Friday evening → immediate alert. Access from an unknown IP at 3 a.m. → automatic block.
 
 ### AI Email Filtering
 
-Solutions like**Proofpoint**,**Mimecast**, or**Microsoft Defender for Office 365**use AI models to detect phishing emails with a detection rate exceeding 99%. The Microsoft 365 Business Premium version includes this filtering natively for SMEs.
+Solutions like **Proofpoint**, **Mimecast**, or **Microsoft Defender for Office 365** use AI models to detect phishing emails with a detection rate exceeding 99%. The Microsoft 365 Business Premium version includes this filtering natively for SMEs.
 
 ### Automated Vulnerability Analysis
 
-AI scanners like**Tenable.io**or**Rapid7 InsightVM**continuously map your attack surface and prioritise patches to apply based on actual criticality for your context.
+AI scanners like **Tenable.io** or **Rapid7 InsightVM** continuously map your attack surface and prioritise patches to apply based on actual criticality for your context.
 
 ### Smart Backup
 
@@ -80,7 +80,7 @@ AI backup solutions (Veeam, Acronis Cyber Protect) detect abnormal encryption be
 
 Article 8 of the Swiss FADP requires security measures "appropriate to the risk". In the event of an incident, the FDPIC evaluates whether sufficient measures were in place. The list above (MFA, backup, AI email filtering, anomaly detection) is now considered the minimum acceptable standard for an SME processing personal data.
 
-See also[DPO and Swiss FADP facing AI: practical obligations](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+See also [DPO and Swiss FADP facing AI: practical obligations](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 5. AI Cybersecurity Budget for an SME of 20 People
 
@@ -90,7 +90,7 @@ See also[DPO and Swiss FADP facing AI: practical obligations](https://iapmesuiss
 
 - Vulnerability scanner (Tenable Essentials): free up to 16 IPs.
 
-- **Total: ~custom project scope**for enterprise-level protection.
+- **Total: ~custom project scope** for enterprise-level protection.
 
 ## Further Resources
 
@@ -116,11 +116,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

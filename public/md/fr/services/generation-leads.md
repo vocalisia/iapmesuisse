@@ -1,32 +1,32 @@
-# Generation de leads IA pour PME suisses - IAPME | IAPME Suisse
+# Génération de leads IA pour PME suisses - IAPME | IAPME Suisse
 
-> Automatisez votre prospection B2B avec l'IA. Generez plus de leads qualifies et boostez votre pipeline commercial. Audit gratuit.
+> Automatisez votre prospection B2B avec l'IA. Générez plus de leads qualifiés et boostez votre pipeline commercial. Audit gratuit.
 
 Source: https://iapmesuisse.ch/fr/services/generation-leads
 
 ---
 
-Prospection B2B automatisee
+Prospection B2B automatisée
 
-# Generez des leads qualifies grace a l'IA
+# Générez des leads qualifiés grâce à l'IA
 
-Automatisez votre prospection commerciale et remplissez votre pipeline avec des prospects reellement interesses par vos offres.
+Automatisez votre prospection commerciale et remplissez votre pipeline avec des prospects réellement intéressés par vos offres.
 
-- Identification automatique des prospects a fort potentiel
+- Identification automatique des prospects à fort potentiel
 
 - Scoring IA pour prioriser vos efforts commerciaux
 
-- Integration directe dans votre CRM existant
+- Intégration directe dans votre CRM existant
 
 [Obtenir un audit gratuit](https://iapmesuisse.ch/fr/contact)[Voir tous nos services](https://iapmesuisse.ch/fr/services)
 
 +340%
 
-de leads qualifies en moyenne
+de leads qualifiés en moyenne
 
 x2.8
 
-taux de conversion ameliore
+taux de conversion amélioré
 
 6 mois
 
@@ -34,65 +34,65 @@ retour sur investissement
 
 4 sem.
 
-mise en place complete
+mise en place complète
 
-## Comment ca fonctionne
+## Comment ça fonctionne
 
-Un processus structure en 4 etapes pour une prospection IA efficace des le premier mois
+Un processus structuré en 4 étapes pour une prospection IA efficace dès le premier mois
 
 1
 
 ### Analyse de votre ICP
 
-Identification precise de votre client ideal: secteur, taille entreprise, poste decisionnel, signaux achat.
+Identification précise de votre client idéal: secteur, taille entreprise, poste décisionnel, signaux achat.
 
 2
 
 ### Ciblage IA
 
-L'IA identifie et qualifie les prospects correspondant a votre ICP dans votre marche cible suisse et international.
+L'IA identifie et qualifie les prospects correspondant à votre ICP dans votre marché cible suisse et international.
 
 3
 
 ### Automatisation
 
-Sequences outreach personnalisees par email, LinkedIn et telephone. Relances automatiques intelligentes.
+Séquences outreach personnalisées par email, LinkedIn et téléphone. Relances automatiques intelligentes.
 
 4
 
 ### Suivi et optimisation
 
-Dashboard en temps reel, A/B testing automatique et optimisation continue des performances.
+Dashboard en temps réel, A/B testing automatique et optimisation continue des performances.
 
-## Fonctionnalites incluses
+## Fonctionnalités incluses
 
-Integration CRM
+Intégration CRM
 
 Synchronisation automatique avec Salesforce, HubSpot, Pipedrive et 50+ outils.
 
 Lead scoring IA
 
-Chaque prospect score selon 40+ criteres comportementaux et firmographiques.
+Chaque prospect scoré selon 40+ critères comportementaux et firmographiques.
 
-Nurturing automatise
+Nurturing automatisé
 
-Sequences email personnalisees qui eduquent et convertissent a votre place.
+Séquences email personnalisées qui éduquent et convertissent à votre place.
 
-Reporting temps reel
+Reporting temps réel
 
-Tableau de bord complet: cout par lead, taux de conversion, pipeline revenue.
+Tableau de bord complet: coût par lead, taux de conversion, pipeline revenue.
 
 Multi-canal
 
-Email, LinkedIn, WhatsApp Business et telephone coordonnes par l'IA.
+Email, LinkedIn, WhatsApp Business et téléphone coordonnés par l'IA.
 
 Conforme RGPD/LPD
 
-Collecte et traitement des donnees conformes au droit suisse et europeen.
+Collecte et traitement des données conformes au droit suisse et européen.
 
-## Pret a remplir votre pipeline?
+## Prêt à remplir votre pipeline?
 
-Obtenez un audit gratuit de votre strategie de prospection actuelle et decouvrez votre potentiel de croissance.
+Obtenez un audit gratuit de votre stratégie de prospection actuelle et découvrez votre potentiel de croissance.
 
 [Demander mon audit gratuit](https://iapmesuisse.ch/fr/contact)
 

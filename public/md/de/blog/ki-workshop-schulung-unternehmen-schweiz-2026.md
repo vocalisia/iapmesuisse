@@ -16,13 +16,17 @@ Die Schweiz unterscheidet sich von ihren europäischen Nachbarn durch die praxis
 
 ### Wichtige Institutionen in der Deutschschweiz
 
-**ZHAW School of Management and Law**Die ZHAW Winterthur bietet CAS (Certificate of Advanced Studies) und MAS (Master of Advanced Studies) in Digital Business sowie «KI für Unternehmen» an. Die Programme verbinden theoretische Grundlagen mit Fallstudien aus dem Schweizer KMU-Umfeld. Unterrichtssprache: Deutsch.
+**ZHAW School of Management and Law**
+Die ZHAW Winterthur bietet CAS (Certificate of Advanced Studies) und MAS (Master of Advanced Studies) in Digital Business sowie «KI für Unternehmen» an. Die Programme verbinden theoretische Grundlagen mit Fallstudien aus dem Schweizer KMU-Umfeld. Unterrichtssprache: Deutsch.
 
-**HSG Executive Education (St. Gallen)**Das Weiterbildungsangebot der Universität St. Gallen richtet sich primär an Führungskräfte und Entscheidungsträger. Strategischer Fokus, wenig technische Tiefe — ideal für CEOs und Verwaltungsräte, die den strategischen Umgang mit KI verstehen wollen.
+**HSG Executive Education (St. Gallen)**
+Das Weiterbildungsangebot der Universität St. Gallen richtet sich primär an Führungskräfte und Entscheidungsträger. Strategischer Fokus, wenig technische Tiefe — ideal für CEOs und Verwaltungsräte, die den strategischen Umgang mit KI verstehen wollen.
 
-**Berner Fachhochschule (BFH)**Die BFH bietet Weiterbildungsprogramme im Bereich Data Science und KI an, mit Fokus auf den Wirtschaftsbereich. Besonders relevant für KMU in den Kantonen Bern, Fribourg und Solothurn.
+**Berner Fachhochschule (BFH)**
+Die BFH bietet Weiterbildungsprogramme im Bereich Data Science und KI an, mit Fokus auf den Wirtschaftsbereich. Besonders relevant für KMU in den Kantonen Bern, Fribourg und Solothurn.
 
-**HES-SO (Haute École Spécialisée de Suisse occidentale)**Für Unternehmen mit mehrsprachigen Teams — oder für Westschweizer Firmen, die im deutschschweizer Markt tätig sind — bietet die HES-SO bilinguale und französischsprachige Programme mit demselben Praxisbezug.
+**HES-SO (Haute École Spécialisée de Suisse occidentale)**
+Für Unternehmen mit mehrsprachigen Teams — oder für Westschweizer Firmen, die im deutschschweizer Markt tätig sind — bietet die HES-SO bilinguale und französischsprachige Programme mit demselben Praxisbezug.
 
 ## Präsenzworkshop vs. Online-Schulung: Was passt für Ihr KMU?
 
@@ -62,13 +66,13 @@ Die Schweiz unterscheidet sich von ihren europäischen Nachbarn durch die praxis
 
 **Nachteile**:
 
-- Höhere individueller Projektumfang (Logistik, Referentenhonorar).
+- Höhere Kosten (Logistik, Referentenhonorar).
 
 - Blockierte Agenda der Mitarbeitenden.
 
 - Qualität stark abhängig vom Referenten.
 
-**Empfehlung für Schweizer KMU**: Hybrides Modell — Online-Grundlagen (4–8 Stunden) kombiniert mit einem Präsenz-Workshop (halber Tag bis 2 Tage) für den konkreten Anwendungsbezug. Dieses Format optimiert individueller Projektumfang und Lerneffekt.
+**Empfehlung für Schweizer KMU**: Hybrides Modell — Online-Grundlagen (4–8 Stunden) kombiniert mit einem Präsenz-Workshop (halber Tag bis 2 Tage) für den konkreten Anwendungsbezug. Dieses Format optimiert Kosten und Lerneffekt.
 
 ## Typischer Inhalt eines KI-Workshops für KMU
 
@@ -142,13 +146,13 @@ Das Ziel ist die tatsächliche Anwendung im Tagesgeschäft:
 
 Anerkannte Zertifizierungen für den Schweizer Markt:
 
-- **CAS ZHAW KI für Unternehmen**: ~15 ECTS, ~4 Monate, individueller Projektumfang–7 500. Im deutschschweizer Unternehmensumfeld gut anerkannt.
+- **CAS ZHAW KI für Unternehmen**: ~15 ECTS, ~4 Monate. Im deutschschweizer Unternehmensumfeld gut anerkannt.
 
-- **EPFL Certificate in AI**: modulares Programm, Intensivsessions, individueller Projektumfang–8 000 je nach Modul.
+- **EPFL Certificate in AI**: modulares Programm mit Intensivsessions, Umfang je nach Modul.
 
 - **CAS BFH Data Science & KI**: praxisnah, Unterrichtssprache Deutsch.
 
-- **Google Cloud Professional AI**/**Microsoft Azure AI**: internationale Zertifizierungen, relevant für technische Profile.
+- **Google Cloud Professional AI** / **Microsoft Azure AI**: internationale Zertifizierungen, relevant für technische Profile.
 
 Für die meisten KMU ist eine formale Zertifizierung kein primäres Ziel — praktische Adoption und Anwendung sind entscheidender. Zertifizierungen sind besonders relevant für Profile, die eine dedizierte KI-Rolle anstreben.
 
@@ -156,11 +160,11 @@ Für die meisten KMU ist eine formale Zertifizierung kein primäres Ziel — pra
 
 In KI-Schulung zu investieren bringt messbaren Mehrwert:
 
-- Mitarbeitende mit Prompt-Engineering-Kenntnissen sparen täglich**1 bis 3 Stunden**bei Schreib-, Analyse- und Kommunikationsaufgaben.
+- Mitarbeitende mit Prompt-Engineering-Kenntnissen sparen täglich **1 bis 3 Stunden** bei Schreib-, Analyse- und Kommunikationsaufgaben.
 
-- Ein 10-köpfiges geschultes Team gewinnt**10 bis 30 Stunden pro Woche**für wertschöpfende Tätigkeiten.
+- Ein 10-köpfiges geschultes Team gewinnt **10 bis 30 Stunden pro Woche** für wertschöpfende Tätigkeiten.
 
-- Die KI-Tool-Adoptionsrate ist bei geschulten Teams**3- bis 5-mal höher**als bei ungeschulten.
+- Die KI-Tool-Adoptionsrate ist bei geschulten Teams **3- bis 5-mal höher** als bei ungeschulten.
 
 - Veränderungsresistenz — das grösste Hindernis bei der KI-Einführung — wird durch passende Schulung um 60 % reduziert.
 
@@ -194,6 +198,10 @@ Diese Abfolge liefert in 6 bis 8 Wochen sichtbare Ergebnisse — ohne langfristi
 
 - [KI-Chatbot für Schweizer Unternehmen: Lösungen und ROI 2026](https://iapmesuisse.ch/de/chatbot-ia-entreprise-suisse)
 
+## Weiterführender Leitfaden
+
+Lernziele, Formate und Erfolgsmessung für Führungskräfte und Teams beschreibt der [Leitfaden zur KI-Weiterbildung für KMU](https://iapmesuisse.ch/de/blog/ki-weiterbildung-kmu-fuehrungskraefte-leitfaden-2026).
+
 ## Methode und Verlässlichkeit
 
 Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quellen für Schweizer KMU verbunden.
@@ -206,11 +214,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

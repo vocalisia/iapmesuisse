@@ -1,6 +1,6 @@
 # Intelligenza artificiale per le PMI della Svizzera italiana: guida pratica 2026
 
-> Come possono le PMI della Svizzera italiana adottare l'intelligenza artificiale? Strumenti concreti, perimetro personalizzato reali in perimetro personalizzato, casi d'uso per settore e roadmap per iniziare.
+> Come possono le PMI della Svizzera italiana adottare l'intelligenza artificiale? Strumenti concreti, costi reali in CHF, casi d'uso per settore e roadmap per iniziare.
 
 Source: https://iapmesuisse.ch/it/blog/intelligence-artificielle-pme-suisse-romande
 
@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/it/blog/intelligence-artificielle-pme-suisse-roma
 
 ## Intelligenza artificiale per le PMI della Svizzera italiana: guida pratica 2026
 
-La**Svizzera italiana**conta oltre 15.000 PMI distribuite principalmente nel Cantone Ticino. Queste aziende condividono un contesto comune: mercato plurilingue, forza lavoro qualificata ma costosa, concorrenza internazionale crescente e pressione crescente sui margini. L'intelligenza artificiale risponde direttamente a molte di queste sfide — a condizione che venga adottata in modo strutturato.
+La **Svizzera italiana** conta oltre 15.000 PMI distribuite principalmente nel Cantone Ticino. Queste aziende condividono un contesto comune: mercato plurilingue, forza lavoro qualificata ma costosa, concorrenza internazionale crescente e pressione crescente sui margini. L'intelligenza artificiale risponde direttamente a molte di queste sfide — a condizione che venga adottata in modo strutturato.
 
 Questa guida è pensata per i dirigenti e i responsabili delle PMI della Svizzera italiana che vogliono capire concretamente cosa l'IA può (e non può) fare per loro, senza tecnicismi.
 
@@ -155,8 +155,9 @@ Per una PMI della Svizzera italiana di 15 persone con un budget IA di perimetro 
 
 - Marketing automatizzato (equivalente 0,3 FTE): ~perimetro personalizzato
 
-**ROI mensile netto:**8.500 - 1.500 = perimetro personalizzato
-**ROI annualizzato:**~470%
+**ROI mensile netto:** 8.500 - 1.500 = perimetro personalizzato
+
+**ROI annualizzato:** ~470%
 
 Questi numeri sono conservativi e basati su casi osservati. Le aziende con un alto volume di interazioni con i clienti (HoReCa, servizi) spesso mostrano ROI superiori.
 
@@ -216,7 +217,7 @@ In pratica per le PMI della Svizzera italiana: verificare che i fornitori IA osp
 
 Le PMI della Svizzera italiana hanno tutto ciò che serve per trarre il massimo dall'intelligenza artificiale: una cultura dell'eccellenza, la vicinanza alle migliori scuole universitarie d'Europa e un tessuto economico diversificato ricco di casi d'uso. Il momento di agire è ora.
 
-Per un accompagnamento personalizzato adatto al vostro settore e al vostro cantone, consultate[iapmesuisse.ch](https://iapmesuisse.ch/it).
+Per un accompagnamento personalizzato adatto al vostro settore e al vostro cantone, consultate [iapmesuisse.ch](https://iapmesuisse.ch/it).
 
 ## Metodo e affidabilità
 
@@ -230,11 +231,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

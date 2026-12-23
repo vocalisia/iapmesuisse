@@ -18,15 +18,15 @@ Mais comment choisir le bon partenaire dans un marché où les prestataires se m
 
 La plupart des PME suisses ne disposent pas des compétences suivantes:
 
-- **Data science et machine learning**: conception et entraînement de modèles IA
+- **Data science et machine learning** : conception et entraînement de modèles IA
 
-- **Intégration de systèmes**: connexion entre outils existants et nouvelles solutions IA
+- **Intégration de systèmes** : connexion entre outils existants et nouvelles solutions IA
 
-- **UX/UI pour l'IA**: conception d'interfaces utilisateur pour les outils IA
+- **UX/UI pour l'IA** : conception d'interfaces utilisateur pour les outils IA
 
-- **Conformité IA**: expertise juridique sur la[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)et l'AI Act
+- **Conformité IA** : expertise juridique sur la [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme) et l'AI Act
 
-- **Gestion du changement**: accompagnement des équipes dans la transformation
+- **Gestion du changement** : accompagnement des équipes dans la transformation
 
 ### Le risque de faire seul
 
@@ -56,7 +56,7 @@ Demandez systématiquement:
 
 - Des noms de clients suisses que vous pouvez contacter
 
-- Des[études de cas documentées](https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia)avec des résultats chiffrés
+- Des [études de cas documentées](https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia) avec des résultats chiffrés
 
 - La taille des entreprises accompagnées (un prestataire habitué aux grandes entreprises ne sera pas nécessairement adapté à une PME de 15 personnes)
 
@@ -64,7 +64,7 @@ Demandez systématiquement:
 
 Un bon partenaire IA suit une démarche structurée:
 
-- Diagnostic et[audit préalable](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)
+- Diagnostic et [audit préalable](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)
 
 - Identification et priorisation des cas d'usage
 
@@ -147,7 +147,7 @@ Votre partenaire doit:
 
 ### Hautes écoles et laboratoires
 
-Les hautes écoles suisses sont des partenaires précieux pour les projets IA innovants, notamment dans le cadre des[subventions Innosuisse](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse):
+Les hautes écoles suisses sont des partenaires précieux pour les projets IA innovants, notamment dans le cadre des [subventions Innosuisse](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse) :
 
 | Institution | Laboratoire/Centre | Spécialité |
 | --- | --- | --- |
@@ -158,7 +158,7 @@ Les hautes écoles suisses sont des partenaires précieux pour les projets IA in
 | HEG Genève | Digital Lab | Transformation digitale PME |
 | HEIG-VD | Institut IESE | Systèmes embarqués intelligents |
 
-**Avantage**: les projets en partenariat avec une haute école peuvent bénéficier de subventions Innosuisse couvrant 100 % des coûts du partenaire académique.
+**Avantage** : les projets en partenariat avec une haute école peuvent bénéficier de subventions Innosuisse couvrant 100 % des coûts du partenaire académique.
 
 ### Organismes de soutien et d'accompagnement
 
@@ -225,19 +225,19 @@ Les hautes écoles suisses sont des partenaires précieux pour les projets IA in
 
 Votre contrat avec un partenaire IA doit impérativement couvrir:
 
-- **Propriété intellectuelle**: qui possède les développements réalisés, les modèles entraînés, les données générées?
+- **Propriété intellectuelle** : qui possède les développements réalisés, les modèles entraînés, les données générées?
 
-- **Confidentialité**: engagement de non-divulgation, durée, périmètre
+- **Confidentialité** : engagement de non-divulgation, durée, périmètre
 
-- **Protection des données**: conformité nLPD, sous-traitance, transferts internationaux
+- **Protection des données** : conformité nLPD, sous-traitance, transferts internationaux
 
-- **Niveaux de service (SLA)**: temps de réponse, disponibilité, pénalités
+- **Niveaux de service (SLA)** : temps de réponse, disponibilité, pénalités
 
-- **Réversibilité**: conditions de reprise des données et des développements en fin de contrat
+- **Réversibilité** : conditions de reprise des données et des développements en fin de contrat
 
-- **Responsabilité**: plafond de responsabilité, assurance professionnelle
+- **Responsabilité** : plafond de responsabilité, assurance professionnelle
 
-- **Modalités de paiement**: jalons de facturation liés à des livrables validés
+- **Modalités de paiement** : jalons de facturation liés à des livrables validés
 
 ## Budget type pour un accompagnement IA
 
@@ -250,25 +250,25 @@ Votre contrat avec un partenaire IA doit impérativement couvrir:
 | Développement IA sur mesure | 3-6 mois | 50'000 – 200'000 |
 | Accompagnement au changement | 3-12 mois | 10'000 – 40'000 |
 
-**cadrage personnalisé journalier moyen en Suisse romande**: 1'200 – cadrage personnalisé selon le niveau d'expertise et la séniorité du consultant.
+**cadrage personnalisé journalier moyen en Suisse romande** : 1'200 – cadrage personnalisé selon le niveau d'expertise et la séniorité du consultant.
 
 ## Les signaux d'alerte
 
 Méfiez-vous des partenaires qui:
 
-- **Promettent des résultats garantis**: l'IA implique toujours une part d'incertitude
+- **Promettent des résultats garantis** : l'IA implique toujours une part d'incertitude
 
-- **Vendent avant de comprendre**: une proposition sans phase de diagnostic est suspecte
+- **Vendent avant de comprendre** : une proposition sans phase de diagnostic est suspecte
 
-- **Sont opaques sur les cadrage personnalisé**: les coûts doivent être transparents et prévisibles
+- **Sont opaques sur les cadrage personnalisé** : les coûts doivent être transparents et prévisibles
 
-- **N'ont pas de références en Suisse**: le contexte suisse a ses spécificités
+- **N'ont pas de références en Suisse** : le contexte suisse a ses spécificités
 
-- **Proposent uniquement leur propre technologie**: l'indépendance technologique est essentielle
+- **Proposent uniquement leur propre technologie** : l'indépendance technologique est essentielle
 
-- **Minimisent l'importance des données et de la formation**: ce sont les clés du succès
+- **Minimisent l'importance des données et de la formation** : ce sont les clés du succès
 
-- **Ne mentionnent jamais la conformité**: la nLPD n'est pas optionnelle
+- **Ne mentionnent jamais la conformité** : la nLPD n'est pas optionnelle
 
 ## Conclusion
 
@@ -276,11 +276,11 @@ Le choix d'un partenaire IA est une décision stratégique qui influencera direc
 
 Prenez le temps de sélectionner rigoureusement, exigez des références vérifiables, et structurez la relation avec un contrat clair. Un bon partenaire IA ne se contente pas de livrer une solution technique: il vous accompagne dans la transformation de votre entreprise et vous rend progressivement autonome.
 
-**Besoin d'être orienté vers le bon partenaire IA pour votre projet?**[Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact)et recevez des recommandations de partenaires adaptés à votre secteur et votre budget.
+**Besoin d'être orienté vers le bon partenaire IA pour votre projet?** [Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact) et recevez des recommandations de partenaires adaptés à votre secteur et votre budget.
 
 ### Articles connexes
 
-- [Transformation digitale IA des PME romandes](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Article pilier
+- [Transformation digitale IA des PME romandes](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Article pilier
 
 - [Études de cas: PME romandes transformées par l'IA](https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia)
 
@@ -302,11 +302,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -372,7 +372,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

@@ -12,7 +12,7 @@ A digital audit is your company's X-ray in the AI era. For Swiss SMEs, it is the
 
 In 2026, with the new Federal Act on Data Protection (nFADP/revDSG) in force and AI tools proliferating, conducting a digital audit is no longer a luxury reserved for large corporations. It is a strategic necessity for any SME with 5 to 250 employees.
 
-> To understand how AI integrates into your transformation after the audit, see our[guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> To understand how AI integrates into your transformation after the audit, see our [guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## What Is a Digital Audit for a Swiss SME?
 
@@ -44,7 +44,7 @@ The goal is a comprehensive overview of your digital assets:
 
 - **Connectivity**: bandwidth, VPN, remote access
 
-For a Geneva-based SME with 30 workstations, this step typically takes 2 to 3 days. Recommended tool:**Lansweeper**(automated inventory) combined with interviews with department heads.
+For a Geneva-based SME with 30 workstations, this step typically takes 2 to 3 days. Recommended tool: **Lansweeper** (automated inventory) combined with interviews with department heads.
 
 **Swiss specificity**: verify where your data is hosted. Data hosted outside Switzerland or the EU requires specific analysis under the nFADP (Art. 16-17 on cross-border data transfers).
 
@@ -69,7 +69,7 @@ The audit identifies processes with high automation potential: accounting (invoi
 
 Since 1 September 2023, the nFADP imposes concrete obligations on all Swiss companies:
 
-- **Register of processing activities**: mandatory custom project scope, recommended custom project scope
+- **Register of processing activities**: mandatory from 250 employees, recommended from 10
 
 - **Data Protection Impact Assessment (DPIA)**: required for high-risk processing (profiling, sensitive data)
 
@@ -101,7 +101,7 @@ The cybersecurity audit covers:
 
 - **Incident response plan**: documented procedure, NCSC contacts, cyber insurance
 
-For Swiss SMEs, the recommended framework is the**ICT Minimum Standard**published by FOCP, adapted for companies under 250 employees.
+For Swiss SMEs, the recommended framework is the **ICT Minimum Standard** published by FOCP, adapted for companies under 250 employees.
 
 ### Step 5: Business Process Audit
 
@@ -131,11 +131,11 @@ Method: semi-structured interviews with department heads (30 min/head), suppleme
 
 A professional audit report includes:
 
-- **Executive Summary**(1 page): key findings, maturity score, 3 immediate priorities
+- **Executive Summary** (1 page): key findings, maturity score, 3 immediate priorities
 
 - **Documented IT inventory**: comprehensive asset list, licences, costs
 
-- **AI maturity score**(by department, score /5)
+- **AI maturity score** (by department, score /5)
 
 - **nFADP compliance report**: status of each obligation, compliance plan
 
@@ -147,7 +147,7 @@ A professional audit report includes:
 
 - **Technical annexes**: technical details, recommended configurations
 
-> To turn your audit results into concrete actions, see our[consulting page](https://iapmesuisse.ch/fr/consulting)and our[guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> To turn your audit results into concrete actions, see our [consulting page](https://iapmesuisse.ch/fr/consulting) and our [guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## Recommended Frequency
 
@@ -179,7 +179,8 @@ Triggers for an unplanned audit: management change, company acquisition, securit
 
 - [Consulting for Swiss SMEs The Complete Guide](https://iapmesuisse.ch/en/blog/ai-consulting-sme-switzerland-guide-2026)
 
-- [Audit Assessing Your SME's Digital Maturity](https://iapmesuisse.ch/en/blog/audit-ia-maturite-pme){/* cocon-links:end */}
+- [Audit Assessing Your SME's Digital Maturity](https://iapmesuisse.ch/en/blog/audit-ia-maturite-pme)
+{/* cocon-links:end */}
 
 ## Method and reliability
 
@@ -193,11 +194,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

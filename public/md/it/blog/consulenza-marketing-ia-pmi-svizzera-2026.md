@@ -22,13 +22,13 @@ Un'agenzia IA marketing non sostituisce il marketing umano — lo amplifica. Le 
 | Fatturazione a ore | A performance o canone fisso mensile |
 | Tempi di produzione: 1-2 settimane | Tempi di produzione: 24-72 ore |
 
-Per una PMI svizzera, questo significa un volume di marketing perimetro personalizzato, con un budget comparabile o inferiore a quello di un'agenzia convenzionale.
+Per una PMI svizzera, questo significa un volume di marketing da 5 a 10 volte superiore, con un budget comparabile o inferiore a quello di un'agenzia convenzionale.
 
 ## 1. Contenuti multilingue IA per il mercato svizzero
 
 Il mercato svizzero è unico: un'azienda che vuole raggiungere l'intero mercato nazionale deve comunicare in tedesco, francese, italiano e spesso inglese. Con i metodi tradizionali, questo rappresenta un moltiplicatore di costo considerevole — una traduzione professionale costa perimetro personalizzato.
 
-L'IA riduce questo costo del**70-85%**mantenendo la qualità. Il workflow tipico:
+L'IA riduce questo costo del **70-85%** mantenendo la qualità. Il workflow tipico:
 
 - Brief del contenuto nella lingua di lavoro dell'azienda.
 
@@ -58,7 +58,7 @@ Il SEO con IA analizza automaticamente le opportunità di keyword per cantone, g
 
 ### Google Ads con IA
 
-Il mercato pubblicitario svizzero è competitivo ma di dimensioni gestibili. Per una PMI B2B con un budget perimetro personalizzato, un Google Ads ben configurato genera un ROAS perimetro personalizzato.
+Il mercato pubblicitario svizzero è competitivo ma di dimensioni gestibili. Per una PMI B2B con un budget perimetro personalizzato, un Google Ads ben configurato genera un ROAS da 3 a 8 volte a seconda del settore.
 
 L'IA ottimizza continuamente:
 
@@ -106,7 +106,7 @@ La lead generation con IA coordina più canali per un flusso continuo di prospec
 
 - Alerta commerciale quando un lead raggiunge la soglia di qualificazione.
 
-Per una visione completa del nostro approccio, vedere il nostro articolo su[marketing digitale IA per PMI svizzere](https://iapmesuisse.ch/fr/blog/ia-marketing-digital-pme-suisse-2026)o la pagina[agenzia IA svizzera](https://iapmesuisse.ch/fr/agence-ia-suisse).
+Per una visione completa del nostro approccio, vedere il nostro articolo su [marketing digitale IA per PMI svizzere](https://iapmesuisse.ch/fr/blog/ia-marketing-digital-pme-suisse-2026) o la pagina [agenzia IA svizzera](https://iapmesuisse.ch/fr/agence-ia-suisse).
 
 ## 5. Intervento one-shot vs accompagnamento continuo
 
@@ -160,15 +160,15 @@ Il Ticino presenta caratteristiche di marketing specifiche che non vanno ignorat
 
 Domande da porre durante la valutazione:
 
-- **Quali referenze avete in Svizzera?**Chiedere esempi con metriche concrete (crescita del traffico organico, costo per lead, ROAS).
+- **Quali referenze avete in Svizzera?** Chiedere esempi con metriche concrete (crescita del traffico organico, costo per lead, ROAS).
 
-- **Come integrate l'IA nella vostra produzione?**Un'agenzia seria descrive con precisione i propri workflow IA.
+- **Come integrate l'IA nella vostra produzione?** Un'agenzia seria descrive con precisione i propri workflow IA.
 
-- **Cosa succede in caso di disdetta?**La proprietà dei contenuti, degli account Google/Meta e dei dati deve restare al cliente.
+- **Cosa succede in caso di disdetta?** La proprietà dei contenuti, degli account Google/Meta e dei dati deve restare al cliente.
 
-- **Come misurate i risultati?**KPI definiti prima dell'inizio del progetto, dashboard accessibili.
+- **Come misurate i risultati?** KPI definiti prima dell'inizio del progetto, dashboard accessibili.
 
-- **Conoscete le specificità svizzere?**nLPD, plurilinguismo, B2B Ticino vs. Svizzera romanda vs. Deutschschweiz.
+- **Conoscete le specificità svizzere?** nLPD, plurilinguismo, B2B Ticino vs. Svizzera romanda vs. Deutschschweiz.
 
 ## Per approfondire
 
@@ -192,11 +192,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

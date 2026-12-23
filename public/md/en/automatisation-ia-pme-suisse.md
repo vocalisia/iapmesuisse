@@ -6,304 +6,304 @@ Source: https://iapmesuisse.ch/en/automatisation-ia-pme-suisse
 
 ---
 
-Guide pilier 2026
+Practical guide 2026
 
-# Automatisation IA pour PME suissesDes agents utiles, contrôlés et mesurables
+# AI automation for Swiss SMEsUseful, controlled and measurable agents
 
-Transformez les demandes, messages et documents qui s'accumulent en processus suivis. Cette page présente les agents IA que nous pouvons déployer pour une PME suisse, avec une validation humaine et un cadre nLPD dès le départ.
+Turn mounting enquiries, messages and documents into tracked workflows. This page presents the AI agents we can deploy for a Swiss SME, with human validation and a Swiss nFADP framework from the outset.
 
-[Demander un audit gratuit](https://iapmesuisse.ch/en/contact)[Voir nos offres de conseil](https://iapmesuisse.ch/en/consulting)
+[Request a free audit](https://iapmesuisse.ch/en/contact)[View our consulting services](https://iapmesuisse.ch/en/consulting)
 
-Équipe de PME suisse qui valide un processus d'automatisation IA Illustration créée pour IAPME Suisse : l'automatisation prépare et trace les actions, l'équipe garde la décision.
+Swiss SME team validating an AI automation process Illustration created for IAPME Suisse: automation prepares and tracks actions; the team retains decision-making authority.
 
-## Qu'est-ce que l'automatisation IA pour une PME suisse ?
+## What is AI automation for a Swiss SME?
 
-L'automatisation IA combine un processus clair, des outils connectés et un contrôle humain. Elle sert à préparer une réponse, classer une demande, relancer un prospect, extraire une information d'un document ou signaler une action à traiter. Elle ne remplace pas le jugement de la direction ni la relation client lorsqu'une décision engage l'entreprise.
+AI automation combines a clear process, connected tools and human oversight. It can prepare a reply, categorise an enquiry, follow up with a prospect, extract information from a document or flag an action requiring attention. It does not replace management judgement or the customer relationship when a decision commits the business.
 
-Pour une PME, le bon point de départ n'est pas un agent qui fait tout : c'est un flux concret, un responsable identifié, une règle d'escalade et un indicateur de résultat. Les études suisses soulignent que l'automatisation et l'efficacité sont les bénéfices les plus recherchés, alors que la sécurité des données et la traçabilité restent des priorités.
+For an SME, the right starting point is a specific workflow, a named owner, an escalation rule and an outcome metric. Raiffeisen’s 2024 Swiss SME study, cited below, identifies automation and efficiency gains among the main perceived benefits, while highlighting risks relating to data security and traceability.
 
-## Les outils d'automatisation IA adaptés aux PME suisses
+## AI automation tools suited to Swiss SMEs
 
-| Outil | Usage principal | Déploiement |
+| Tool | Main use | Deployment |
 | --- | --- | --- |
-| Make (ex-Integromat) | Orchestration de workflows multi-étapes | SaaS européen possible |
-| n8n (auto-hébergé) | Workflows connectés et contrôle de l'hébergement | Auto-hébergeable |
-| ChatGPT / Claude | Rédaction, analyse, réponse client, synthèse | Politique données requise |
-| Bexio + IA | Comptabilité automatisée, facturation, rappels | Écosystème suisse |
-| HubSpot CRM | Qualification de leads, nurturing automatisé | Connecteurs CRM |
-| Vocalis | Accueil téléphonique et qualification des demandes | Routage multilingue |
+| Make (formerly Integromat) | Orchestrating workflows with multiple steps | SaaS; check data region and contract |
+| n8n (self-hosted) | Connected workflows and control over hosting | Can be self-hosted |
+| ChatGPT / Claude | Writing, analysis, customer replies and summaries | Data policy required |
+| Bexio + AI | Automated accounting, invoicing and reminders | Swiss ecosystem |
+| HubSpot CRM | Lead qualification and automated nurturing | CRM connectors |
+| Vocalis | Handling incoming calls and qualifying enquiries | Multilingual routing |
 
-À évaluer selon les données, les accès et le processus concerné
+To be assessed according to the data, access permissions and process involved
 
-## Mesurer un agent IA avant de l'étendre
+## Measure an AI agent before expanding its scope
 
-Nous définissons une ligne de départ puis mesurons le flux réel. Aucun gain n'est promis avant d'avoir observé vos volumes, vos outils et vos règles métier.
+We establish a baseline, then measure the actual workflow. No gains are promised before we have assessed your volumes, tools and business rules.
 
-Réactivité
+Responsiveness
 
-Délai de première réponse
+Time to first response
 
-Temps entre la demande et la prise en charge
+Time between the enquiry and the start of handling
 
-Qualité
+Quality
 
-Demandes qualifiées
+Qualified enquiries
 
-Informations complètes avant transmission à l'équipe
+Complete information before handover to the team
 
-Suivi
+Follow-up
 
-Relances utiles
+Useful follow-ups
 
-Prospects relancés selon une règle et un consentement définis
+Prospects contacted again under defined rules and consent requirements
 
-Contrôle
+Control
 
-Escalades humaines
+Human escalations
 
-Cas sensibles remis à la bonne personne au bon moment
+Sensitive cases handed to the right person at the right time
 
-### Le cadrage qui rend le résultat vérifiable
+### A clear scope makes results verifiable
 
-Chaque pilote commence avec un périmètre, une ligne de départ et des critères d'arrêt explicites.
+Every pilot starts with an explicit scope, baseline and stopping criteria.
 
-Périmètre
+Scope
 
-Un flux précis
+A specific workflow
 
-Une source, un responsable et une sortie définis
+A defined source, owner and output
 
-Contrôle
+Control
 
-Validation humaine
+Human validation
 
-Escalade obligatoire pour les exceptions et les cas sensibles
+Mandatory handover to a person for exceptions and sensitive cases
 
-Décision
+Decision
 
-Mesure avant extension
+Measure before expanding
 
-Les indicateurs réels guident la suite du déploiement
+Actual indicators guide the next deployment steps
 
-La méthode de mesure est adaptée à votre processus, vos données et vos obligations. [Voir la méthode complète de calcul ROI](https://iapmesuisse.ch/en/blog/roi-intelligence-artificielle-pme-suisse)
+The measurement method is adapted to your process, data and obligations. [View the full ROI calculation method](https://iapmesuisse.ch/en/blog/roi-intelligence-artificielle-pme-suisse)
 
-## Spécificités suisses : nLPD, multilinguisme et hébergement local
+## Swiss requirements: nFADP, multilingual operations and local hosting
 
-### Conformité nLPD (loi fédérale sur la protection des données)
+### Compliance with the Swiss nFADP (Federal Act on Data Protection)
 
-La nLPD encadre le traitement de données personnelles en Suisse. Un projet d'automatisation doit notamment définir sa finalité, limiter les données et les accès, documenter les traitements, protéger les informations et informer les personnes de manière appropriée. Les exigences précises dépendent du processus et du niveau de risque.
+The Swiss nFADP governs the processing of personal data in Switzerland. An automation project must, among other things, define its purpose, limit data and access, document processing, protect information and inform people appropriately. The precise requirements depend on the process and the level of risk.
 
-- ✓Cartographier les données, les sous-traitants, les accès et les destinations avant le déploiement
+- ✓Map data, processors, access permissions and destinations before deployment
 
-- ✓Définir une base de connaissance approuvée et une règle d'escalade humaine pour chaque agent
+- ✓Define an approved knowledge base and a human escalation rule for each agent
 
-- ✓Appliquer la minimisation des données et la conservation limitée au besoin métier
+- ✓Minimise data and retain it only as required for the business purpose
 
-- ✓Faire évaluer les traitements à risque élevé avec la personne compétente en protection des données
+- ✓Have high-risk processing assessed with the appropriate data protection specialist
 
-### Multilinguisme : l'avantage suisse
+### Multilingual operations: a Swiss advantage
 
-Une PME suisse peut devoir interagir en français, allemand, italien et anglais selon sa clientèle. Les langues, les contenus de référence et les règles de transfert doivent être testés sur vos cas réels avant mise en production.
+Depending on its customers, a Swiss SME may need to communicate in French, German, Italian and English. Languages, reference content and handover rules must be tested against your actual cases before production deployment.
 
-## Les 5 agents IA que votre PME peut déployer en priorité
+## The 5 AI agents your SME can prioritise
 
 ①
 
-### Agent de qualification et de relance
+### Qualification and follow-up agent
 
-- →Lit les demandes entrantes, extrait les besoins et les transmet dans votre CRM
+- →Reads incoming enquiries, identifies needs and transfers them to your CRM
 
-- →Demande les informations manquantes avec un scénario validé
+- →Requests missing information using an approved script
 
-- →Relance seulement les contacts autorisés et signale les priorités à un commercial
+- →Follows up only with authorised contacts and flags priorities to a sales representative
 
-À suivre : délai de réponse, complétude des demandes et rendez-vous obtenus
+Track: response time, completeness of enquiries and appointments secured
 
 ②
 
-### Assistant WhatsApp commercial
+### WhatsApp sales assistant
 
-- →Répond aux questions récurrentes à partir de contenus approuvés
+- →Answers recurring questions using approved content
 
-- →Recueille le contexte avant de proposer un créneau ou un rappel
+- →Collects context before suggesting an appointment or callback
 
-- →Bascule vers une personne quand une demande est sensible, complexe ou hors périmètre
+- →Hands over to a person when an enquiry is sensitive, complex or outside its scope
 
-À suivre : délai de réponse, conversations prises en charge et qualité des transferts
+Track: response time, conversations handled and quality of handovers
 
 ③
 
-### Agent de prise de rendez-vous
+### Appointment scheduling agent
 
-- →Propose des créneaux selon les disponibilités réellement partagées
+- →Suggests appointments based on availability that has actually been shared
 
-- →Confirme, rappelle et prépare le motif du rendez-vous
+- →Confirms appointments, sends reminders and prepares the reason for the meeting
 
-- →Ne prend aucune décision commerciale, médicale, financière ou assurantielle à votre place
+- →Makes no commercial, medical, financial or insurance decisions on your behalf
 
-À suivre : rendez-vous confirmés, annulations et temps administratif évité
+Track: confirmed appointments, cancellations and administrative time saved
 
 ④
 
-### Agent de dossiers et documents
+### Case file and document agent
 
-- →Vérifie la présence des pièces attendues sans statuer sur leur validité métier
+- →Checks that expected documents are present without deciding on their validity for the business process
 
-- →Classe les documents dans le bon dossier et demande les éléments manquants
+- →Files documents in the correct case file and requests missing items
 
-- →Conserve une trace de la source, de l'action et du responsable de validation
+- →Keeps a record of the source, action and person responsible for validation
 
-À suivre : dossiers complets, délais de traitement et erreurs détectées avant transmission
+Track: complete case files, processing times and errors detected before handover
 
 ⑤
 
-### Agent de veille commerciale
+### Sales intelligence agent
 
-- →Surveille les sources publiques définies avec vous : appels d'offres, changements sectoriels ou signaux de marché
+- →Monitors public sources agreed with you: tenders, industry developments or market signals
 
-- →Résume les éléments pertinents et les relie à vos secteurs ou comptes cibles
+- →Summarises relevant information and links it to your target sectors or accounts
 
-- →Laisse la vérification, la décision et toute prise de contact à votre équipe
+- →Leaves verification, decisions and all outreach to your team
 
-À suivre : alertes pertinentes, opportunités examinées et décisions documentées
+Track: relevant alerts, opportunities reviewed and documented decisions
 
-### Le cadre de confiance d'un agent IA
+### The trust framework for an AI agent
 
-L'agent travaille dans un périmètre documenté : données minimisées, accès limités, journal des actions, contenu approuvé et relais humain. Il n'effectue pas de décision automatisée à fort impact et ne remplace pas l'expertise métier. Ces points sont particulièrement importants lorsque des données personnelles sont traitées.
+The agent operates within a documented scope: minimised data, restricted access, an action log, approved content and human handover. It makes no automated decisions with a significant impact and does not replace professional expertise. These safeguards are particularly important when personal data is processed.
 
-Contexte : l'[Étude PME Suisse 2024 de Raiffeisen](https://www.raiffeisen.ch/content/dam/www/rch/firmenkunden/unternehmerthemen/mittelstandstudie/2024/kmu-mittelstandstudie-2024-fr.pdf)identifie l'automatisation et les gains d'efficacité parmi les principaux bénéfices perçus, tout en soulignant les enjeux de sécurité des données et de traçabilité. Le [PFPDT rappelle que la LPD s'applique directement aux traitements de données recourant à l'IA](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees). Pour les obligations applicables, consultez aussi notre [guide nLPD pour PME](https://iapmesuisse.ch/en/blog/nlpd-ia-obligations-pme).
+Context: [Raiffeisen's 2024 Swiss SME study (German source)](https://www.raiffeisen.ch/rch/de/wissen/unternehmensthemen/forschungs-und-werkplatz-schweiz/kmu-mittelstandstudie.html) identifies automation and efficiency gains among the main perceived benefits, while highlighting data security and traceability issues. [The FDPIC states that the Swiss FADP applies directly to data processing using AI](https://www.edoeb.admin.ch/en/ai-and-data-protection). For applicable obligations, also see our [Swiss nFADP guide for SMEs](https://iapmesuisse.ch/en/blog/nlpd-ia-obligations-pme).
 
-## Roadmap 90 jours : automatiser votre PME étape par étape
+## Illustrative 90-day roadmap: automate your SME step by step, adapted to your needs
 
 1
 
-Phase 1 — Jours 1-30
+Phase 1 — Days 1-30
 
-### Audit et diagnostic
+### Audit and assessment
 
-- Cartographie des processus répétitifs (≥ 5h/semaine = candidat à l'automatisation)
+- Map repetitive processes (≥ 5 hours/week = candidate for automation)
 
-- Sélection de 2-3 processus prioritaires (ratio impact/effort)
+- Select 2-3 priority processes (impact-to-effort ratio)
 
-- Choix des outils adaptés à votre secteur et contraintes nLPD
+- Choose tools suited to your sector and Swiss nFADP requirements
 
-- Configuration de base et tests en environnement isolé
+- Basic configuration and testing in an isolated environment
 
-Livrable : Stratégie d'automatisation documentée + plan d'action chiffré
+Deliverable: Expected deliverable, subject to scope, results and validation: documented automation strategy + costed action plan
 
 2
 
-Phase 2 — Jours 31-60
+Phase 2 — Days 31-60
 
-### Déploiement pilote
+### Pilot deployment
 
-- Mise en production des premières automatisations sur périmètre restreint
+- Deploy initial automations to production within a limited scope
 
-- Formation des collaborateurs concernés (demi-journée max)
+- Train the employees involved (half a day as an indicative duration, to be adapted to their needs)
 
-- Intégration avec systèmes existants (ERP, CRM, messagerie)
+- Integrate with existing systems (ERP, CRM, email)
 
-- Mesure des premiers KPI : temps gagné, erreurs réduites, satisfaction
+- Measure initial KPIs: time saved, fewer errors and satisfaction
 
-Livrable : 2-3 automatisations opérationnelles, équipes formées
+Deliverable: Expected deliverable, subject to scope, results and validation: 2-3 operational automations and trained teams
 
 3
 
-Phase 3 — Jours 61-90
+Phase 3 — Days 61-90
 
-### Optimisation et extension
+### Optimisation and expansion
 
-- Analyse du ROI réel vs. estimé
+- Analyse actual versus estimated ROI
 
-- Ajustements et optimisations des workflows
+- Adjust and optimise workflows
 
-- Identification des prochains processus à automatiser
+- Identify the next processes to automate
 
-- Rapport ROI à la direction + plan d'extension 6 mois
+- ROI report for management + 6-month expansion plan
 
-Livrable : ROI mesuré, plan d'extension validé, processus d'amélioration continue
+Deliverable: Expected deliverable, subject to scope, results and validation: measured ROI, validated expansion plan and continuous improvement process
 
-## Questions fréquentes sur l'automatisation IA pour PME suisses
+## Frequently asked questions about AI automation for Swiss SMEs
 
-Comment cadrer l'automatisation IA pour une PME suisse ?
+How should AI automation be scoped for a Swiss SME?
 
-Un projet pilote se cadre selon vos outils, vos données et le niveau d'intégration attendu. L'audit initial sert à définir un quick-win mesurable, les risques nLPD et les étapes de déploiement adaptées à votre PME.
+A pilot project is scoped around your tools, data and expected level of integration. The initial audit defines a measurable quick win, Swiss nFADP risks and deployment stages suited to your SME.
 
-Faut-il des compétences techniques pour automatiser les processus ?
+Are technical skills needed to automate processes?
 
-Non. Les outils modernes comme Make, Zapier ou n8n fonctionnent en mode no-code avec des interfaces visuelles. Pour les intégrations complexes, un partenaire spécialisé comme IAPME Suisse prend en charge l'ensemble du déploiement.
+Not necessarily. Modern tools such as Make, Zapier and n8n offer no-code operation with visual interfaces. For complex integrations, a specialist partner such as IAPME Suisse supports you and handles the deployment.
 
-L'automatisation IA est-elle conforme à la nLPD suisse ?
+Does AI automation comply with the Swiss nFADP?
 
-La conformité dépend du traitement concret : données utilisées, finalité, personnes concernées, sous-traitants, accès et mesures de sécurité. Le projet doit être cadré dès la conception et, si nécessaire, revu avec la personne compétente en protection des données.
+Compliance depends on the specific processing: the data used, purpose, people affected, processors, access and security measures. The project must be scoped from the design stage and, where necessary, reviewed with the appropriate data protection specialist.
 
-Quand sait-on si un agent IA fonctionne ?
+When can you tell whether an AI agent works?
 
-Après une phase pilote définie avec vous : le processus, les cas d'escalade et les indicateurs sont comparés à une ligne de départ. Un agent n'est étendu que si les résultats et les garde-fous sont validés.
+After a pilot phase agreed with you: the process, escalation cases and indicators are compared against a baseline. An agent is expanded only once its results and safeguards have been validated.
 
-Peut-on automatiser en plusieurs langues pour le marché suisse ?
+Can automation support several languages for the Swiss market?
 
-Oui. Les solutions d'automatisation modernes supportent nativement le français, l'allemand, l'italien et l'anglais. C'est un avantage décisif pour les PME suisses qui opèrent sur plusieurs régions linguistiques.
+Yes. Modern automation solutions natively support French, German, Italian and English. This is a decisive advantage for Swiss SMEs operating across several language regions.
 
-## Cluster complet — guides et outils
+## Related guides and tools
 
-- [→Make vs n8n vs Zapier : comparatif outils d'automatisation pour PME suisse](https://iapmesuisse.ch/en/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026)
+- [→Make vs n8n vs Zapier: comparing automation tools for Swiss SMEs](https://iapmesuisse.ch/en/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026)
 
-- [→n8n auto-hébergé : automatisation souveraine et conformité nLPD](https://iapmesuisse.ch/en/blog/n8n-auto-heberge-pme-suisse-nlpd)
+- [→Self-hosted n8n: sovereign automation and Swiss nFADP compliance](https://iapmesuisse.ch/en/blog/n8n-auto-heberge-pme-suisse-nlpd)
 
-- [→Agents IA autonomes pour PME suisses (2026)](https://iapmesuisse.ch/en/blog/agents-ia-autonomes-pme-suisse-2026)
+- [→Autonomous AI agents for Swiss SMEs (2026)](https://iapmesuisse.ch/en/blog/agents-ia-autonomes-pme-suisse-2026)
 
-- [→Automatisation WhatsApp Business avec IA en FR/DE/IT](https://iapmesuisse.ch/en/blog/automatisation-whatsapp-business-ia-pme-suisse)
+- [→WhatsApp Business automation with AI in French, German and Italian](https://iapmesuisse.ch/en/blog/automatisation-whatsapp-business-ia-pme-suisse)
 
-- [→Automatisation des e-mails par IA : guide complet 2026](https://iapmesuisse.ch/en/blog/automatisation-emails-ia-pme-suisse-guide-2026)
+- [→AI email automation: complete 2026 guide](https://iapmesuisse.ch/en/blog/automatisation-emails-ia-pme-suisse-guide-2026)
 
-- [→Top 15 des outils IA gratuits pour PME suisses](https://iapmesuisse.ch/en/blog/outils-ia-gratuits-pme-suisse-top-15-2026)
+- [→Top 15 free AI tools for Swiss SMEs](https://iapmesuisse.ch/en/blog/outils-ia-gratuits-pme-suisse-top-15-2026)
 
-- [→Intégration de Bexio avec l'IA : guide complet 2026](https://iapmesuisse.ch/en/blog/integration-bexio-ia-pme-suisse-guide-2026)
+- [→Integrating Bexio with AI: complete 2026 guide](https://iapmesuisse.ch/en/blog/integration-bexio-ia-pme-suisse-guide-2026)
 
-- [→Microsoft Copilot pour PME suisses : guide et conformité](https://iapmesuisse.ch/en/blog/copilot-microsoft-365-pme-suisse-guide-2026)
+- [→Microsoft Copilot for Swiss SMEs: guide and compliance](https://iapmesuisse.ch/en/blog/copilot-microsoft-365-pme-suisse-guide-2026)
 
-- [→DPO et nLPD face à l'IA : obligations pratiques](https://iapmesuisse.ch/en/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse)
+- [→DPOs, the Swiss nFADP and AI: practical obligations](https://iapmesuisse.ch/en/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse)
 
-- [→Automatisation des processus par IA : guide pratique](https://iapmesuisse.ch/en/blog/automatisation-processus-ia-guide-pratique-pme-suisses)
+- [→AI process automation: practical guide](https://iapmesuisse.ch/en/blog/automatisation-processus-ia-guide-pratique-pme-suisses)
 
-- [→Automatisation du service client par IA](https://iapmesuisse.ch/en/blog/automatisation-service-client-ia-suisse)
+- [→AI customer service automation](https://iapmesuisse.ch/en/blog/automatisation-service-client-ia-suisse)
 
-- [→Automatisation des ventes et prospection B2B](https://iapmesuisse.ch/en/blog/automatisation-ventes-prospection-suisse)
+- [→Sales automation and B2B prospecting](https://iapmesuisse.ch/en/blog/automatisation-ventes-prospection-suisse)
 
-- [→Automatiser la comptabilité avec l'IA](https://iapmesuisse.ch/en/blog/automatiser-comptabilite-ia)
+- [→Automating accounting with AI](https://iapmesuisse.ch/en/blog/automatiser-comptabilite-ia)
 
-- [→Chatbot IA pour service client multilingue](https://iapmesuisse.ch/en/blog/chatbot-ia-service-client-pme-suisse)
+- [→AI chatbot for multilingual customer service](https://iapmesuisse.ch/en/blog/chatbot-ia-service-client-pme-suisse)
 
-- [→Assistant vocal IA pour PME : guide complet](https://iapmesuisse.ch/en/blog/assistant-vocal-ia-pme-guide-complet)
+- [→AI voice assistant for SMEs: complete guide](https://iapmesuisse.ch/en/blog/assistant-vocal-ia-pme-guide-complet)
 
-- [→Méthode complète de calcul ROI IA pour PME](https://iapmesuisse.ch/en/blog/roi-intelligence-artificielle-pme-suisse)
+- [→Complete method for calculating AI ROI for SMEs](https://iapmesuisse.ch/en/blog/roi-intelligence-artificielle-pme-suisse)
 
-- [→nLPD et IA : obligations concrètes pour les PME](https://iapmesuisse.ch/en/blog/nlpd-ia-obligations-pme)
+- [→The Swiss nFADP and AI: practical obligations for SMEs](https://iapmesuisse.ch/en/blog/nlpd-ia-obligations-pme)
 
-- [→AI Act EU : conformité PME suisse 2026](https://iapmesuisse.ch/en/blog/ai-act-eu-pme-suisse-conformite-2026)
+- [→EU AI Act: compliance for Swiss SMEs in 2026](https://iapmesuisse.ch/en/blog/ai-act-eu-pme-suisse-conformite-2026)
 
-- [→Chatbot IA pour entreprise suisse : guide complet 2026](https://iapmesuisse.ch/en/chatbot-ia-entreprise-suisse)
+- [→AI chatbot for Swiss businesses: complete 2026 guide](https://iapmesuisse.ch/en/chatbot-ia-entreprise-suisse)
 
-- [→Agence IA pour PME suisses : choisir le bon partenaire](https://iapmesuisse.ch/en/agence-ia-suisse)
+- [→AI agency for Swiss SMEs: choosing the right partner](https://iapmesuisse.ch/en/agence-ia-suisse)
 
-- [→KI-Beratung für KMU Schweiz : guide complet 2026](https://iapmesuisse.ch/en/ki-beratung-kmu-schweiz)
+- [→AI consulting for Swiss SMEs: complete 2026 guide](https://iapmesuisse.ch/en/ki-beratung-kmu-schweiz)
 
-- [→Comment choisir un consultant IA pour PME suisse](https://iapmesuisse.ch/en/blog/ai-consulting-sme-switzerland-guide-2026)
+- [→How to choose an AI consultant for a Swiss SME](https://iapmesuisse.ch/en/blog/ai-consulting-sme-switzerland-guide-2026)
 
-- [→IA générative pour PME suisses : guide pratique 2026](https://iapmesuisse.ch/en/blog/generative-ai-swiss-sme-guide-2026)
+- [→Generative AI for Swiss SMEs: practical 2026 guide](https://iapmesuisse.ch/en/blog/generative-ai-swiss-sme-guide-2026)
 
-- [→Migration cloud et marketing automation pour PME suisse](https://iapmesuisse.ch/en/blog/cloud-migration-swiss-sme-guide-2026)
+- [→Cloud migration and marketing automation for Swiss SMEs](https://iapmesuisse.ch/en/blog/cloud-migration-swiss-sme-guide-2026)
 
-- [→Formation IA pour dirigeants et collaborateurs de PME](https://iapmesuisse.ch/en/formation-ia-pme)
+- [→AI training for SME managers and employees](https://iapmesuisse.ch/en/formation-ia-pme)
 
-- [→Conseil IA pour PME — nos offres d'accompagnement](https://iapmesuisse.ch/en/consulting)
+- [→AI consulting for SMEs — our support services](https://iapmesuisse.ch/en/consulting)
 
-- [→Services IA pour PME suisses](https://iapmesuisse.ch/en/services)
+- [→AI services for Swiss SMEs](https://iapmesuisse.ch/en/services)
 
-- [→IA par canton : pages dédiées Genève, Vaud, Valais, Zurich…](https://iapmesuisse.ch/en/cantons)
+- [→AI by canton: dedicated pages for Geneva, Vaud, Valais, Zurich…](https://iapmesuisse.ch/en/cantons)
 
-- [→Audit IA gratuit (30 min)](https://iapmesuisse.ch/en/contact)
+- [→Free AI audit (30 min)](https://iapmesuisse.ch/en/contact)
 
 ## Ready to transform your SME?
 

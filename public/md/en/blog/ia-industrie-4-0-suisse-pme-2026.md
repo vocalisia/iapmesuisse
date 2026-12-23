@@ -8,27 +8,27 @@ Source: https://iapmesuisse.ch/en/blog/ia-industrie-4-0-suisse-pme-2026
 
 ## Industry 4.0 and AI for Swiss Industrial SMEs: Guide 2026
 
-Industry represents**22% of Swiss GDP**and is dominated by precision SMEs (watchmaking, microtechnology, medical devices, agri-food). These companies face increasing competitive pressure from low-cost countries. AI and Industry 4.0 are the decisive competitiveness levers for the next 5 years.
+Industry represents **22% of Swiss GDP** and is dominated by precision SMEs (watchmaking, microtechnology, medical devices, agri-food). These companies face increasing competitive pressure from low-cost countries. AI and Industry 4.0 are the decisive competitiveness levers for the next 5 years.
 
-> For the general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For the general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Five AI Applications for the Swiss Industry
 
 ### Predictive Maintenance
 
-IoT sensors (vibration, temperature, current) continuously collect data. AI analyses this data to predict failures**2 to 6 weeks in advance**. For an SME with 10 critical machines, the gain is considerable: no more unplanned production stoppages, targeted maintenance at the right moment. Documented ROI:**-30 to 50% in maintenance costs**. For Swiss precision manufacturers where a single unplanned stoppage can disrupt a delivery schedule for a tier-1 watchmaking or medical device client, the reputational value of uninterrupted production is at least as significant as the direct cost saving.
+IoT sensors (vibration, temperature, current) continuously collect data. AI analyses this data to predict failures **2 to 6 weeks in advance**. For an SME with 10 critical machines, the gain is considerable: no more unplanned production stoppages, targeted maintenance at the right moment. Documented ROI: **-30 to 50% in maintenance costs**. For Swiss precision manufacturers where a single unplanned stoppage can disrupt a delivery schedule for a tier-1 watchmaking or medical device client, the reputational value of uninterrupted production is at least as significant as the direct cost saving.
 
 ### Quality Control via AI Vision
 
-High-resolution cameras and computer vision models analyse each part at the end of production: detection of visual defects (scratches, dimensions outside tolerance, inclusions) at a speed and precision inaccessible to the human eye. For a watchmaking SME, the defect rate reaching the client can drop from**0.5% to less than 0.05%**. In sectors where a single defective component reaching a final product can trigger a full recall — medical devices, aerospace subcontracting — this quality gate is not optional, and AI delivers it at a cost and throughput that manual inspection cannot approach.
+High-resolution cameras and computer vision models analyse each part at the end of production: detection of visual defects (scratches, dimensions outside tolerance, inclusions) at a speed and precision inaccessible to the human eye. For a watchmaking SME, the defect rate reaching the client can drop from **0.5% to less than 0.05%**. In sectors where a single defective component reaching a final product can trigger a full recall — medical devices, aerospace subcontracting — this quality gate is not optional, and AI delivers it at a cost and throughput that manual inspection cannot approach.
 
 ### Production Parameter Optimisation
 
-AI analyses thousands of production cycles to identify optimal configurations (temperature, speed, pressure, cycle time) that maximise quality while minimising energy consumption. Typical gains:**5 to 15% productivity**,**8 to 20% energy savings**. In Switzerland's high-cost energy environment, the energy component alone is a meaningful contribution to margin — and increasingly relevant as Swiss industrial firms face carbon reporting obligations under revised CO2 Act targets.
+AI analyses thousands of production cycles to identify optimal configurations (temperature, speed, pressure, cycle time) that maximise quality while minimising energy consumption. Typical gains: **5 to 15% productivity**, **8 to 20% energy savings**. In Switzerland's high-cost energy environment, the energy component alone is a meaningful contribution to margin — and increasingly relevant as Swiss industrial firms face carbon reporting obligations under revised CO2 Act targets.
 
 ### Intelligent Production Planning
 
-AI scheduling algorithms take into account customer orders, machine capacities, supplier lead times, holidays and planned maintenance to generate optimal schedules.**+20% machine utilisation rate**without overtime. For SMEs supplying just-in-time components to larger Swiss or European industrial groups, AI planning is the difference between a supply partner that reliably meets delivery windows and one that creates friction at every scheduling cycle.
+AI scheduling algorithms take into account customer orders, machine capacities, supplier lead times, holidays and planned maintenance to generate optimal schedules. **+20% machine utilisation rate** without overtime. For SMEs supplying just-in-time components to larger Swiss or European industrial groups, AI planning is the difference between a supply partner that reliably meets delivery windows and one that creates friction at every scheduling cycle.
 
 ### AI-driven Traceability and Compliance
 
@@ -70,11 +70,11 @@ Swiss industrial SMEs operating in regulated sectors should treat AI tool select
 
 ## 5. ROI for an Industrial SME with 30 Employees
 
-- Predictive maintenance (2 breakdowns avoided/year × custom project scope/breakdown):**+custom project scope**.
+- Predictive maintenance (2 breakdowns avoided/year × custom project scope/breakdown): **+custom project scope**.
 
-- AI quality control (-80% rejects on custom project scope):**+custom project scope**.
+- AI quality control (-80% rejects on custom project scope): **+custom project scope**.
 
-- Production optimisation (+10% productivity on custom project scope revenue):**+custom project scope**potential.
+- Production optimisation (+10% productivity on custom project scope revenue): **+custom project scope** potential.
 
 - **Exceptional ROI**, surpassing any other AI investment for an industrial SME.
 
@@ -94,15 +94,18 @@ A 35-person Neuchâtel SME producing single-use surgical instruments for the EU 
 
 ## 7. FAQ: AI and Industry 4.0 for Swiss SMEs
 
-**Q: Do we need to hire a data scientist to implement AI in our production environment?**No. The most successful implementations at Swiss industrial SMEs use vendor-provided AI tools (Siemens, Rockwell, Landing AI) that are configured rather than built from scratch. A technically competent production engineer or IT manager can lead the implementation with vendor support. For more custom applications — proprietary defect detection models trained on your specific parts — a 3 to 6 month engagement with an AI integration specialist is more cost-effective than a permanent hire at an early stage. As AI becomes embedded in your processes, internal competence grows organically.
+**Q: Do we need to hire a data scientist to implement AI in our production environment?**
+No. The most successful implementations at Swiss industrial SMEs use vendor-provided AI tools (Siemens, Rockwell, Landing AI) that are configured rather than built from scratch. A technically competent production engineer or IT manager can lead the implementation with vendor support. For more custom applications — proprietary defect detection models trained on your specific parts — a 3 to 6 month engagement with an AI integration specialist is more cost-effective than a permanent hire at an early stage. As AI becomes embedded in your processes, internal competence grows organically.
 
-**Q: Our machines are old (10–20 years). Can we still implement predictive maintenance without replacing them?**Yes. Retrofit IoT sensors attach to existing machines via vibration pads, current clamps, and temperature probes — no modification to the machine itself is required. The sensor reads external signals (bearing vibration signature, motor current draw, surface temperature) that are reliable indicators of internal condition regardless of machine age. Swiss precision SMEs routinely retrofit sensors onto 1980s and 1990s vintage equipment that will remain in service for another decade. The older the machine, the more valuable predictive maintenance becomes — because the parts are harder to source and replacement lead times are longer.
+**Q: Our machines are old (10–20 years). Can we still implement predictive maintenance without replacing them?**
+Yes. Retrofit IoT sensors attach to existing machines via vibration pads, current clamps, and temperature probes — no modification to the machine itself is required. The sensor reads external signals (bearing vibration signature, motor current draw, surface temperature) that are reliable indicators of internal condition regardless of machine age. Swiss precision SMEs routinely retrofit sensors onto 1980s and 1990s vintage equipment that will remain in service for another decade. The older the machine, the more valuable predictive maintenance becomes — because the parts are harder to source and replacement lead times are longer.
 
-**Q: How does Industry 4.0 AI interact with existing ISO 9001 quality management systems?**AI quality control tools must be validated as measurement and monitoring equipment under ISO 9001 clause 7.1.5. This means documenting the AI system's performance characteristics (detection accuracy, false positive rate, operating conditions), calibrating against reference standards, and establishing a deviation-handling procedure for cases where the AI flags an item that a human review clears, or vice versa. Most industrial AI vendors for regulated sectors provide validation documentation templates. Your quality manager should be involved in the tool selection process from the start — not brought in after implementation.
+**Q: How does Industry 4.0 AI interact with existing ISO 9001 quality management systems?**
+AI quality control tools must be validated as measurement and monitoring equipment under ISO 9001 clause 7.1.5. This means documenting the AI system's performance characteristics (detection accuracy, false positive rate, operating conditions), calibrating against reference standards, and establishing a deviation-handling procedure for cases where the AI flags an item that a human review clears, or vice versa. Most industrial AI vendors for regulated sectors provide validation documentation templates. Your quality manager should be involved in the tool selection process from the start — not brought in after implementation.
 
 [See also: AI for Swiss real estate agencies and developers](https://iapmesuisse.ch/en/blog/ia-immobilier-suisse-agence-guide-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further Reading
 
@@ -128,11 +131,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

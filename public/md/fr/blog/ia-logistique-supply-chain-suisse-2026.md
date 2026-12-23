@@ -10,25 +10,25 @@ Source: https://iapmesuisse.ch/fr/blog/ia-logistique-supply-chain-suisse-2026
 
 La chaîne d'approvisionnement d'une PME suisse est complexe: fournisseurs européens, réglementations douanières, délais courts imposés par la clientèle helvétique, coûts logistiques élevés. L'intelligence artificielle apporte en 2026 des réponses concrètes à chacun de ces défis, avec un ROI mesurable dès le premier semestre.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Les cinq applications IA clés pour la logistique suisse
 
 ### Prévision de la demande par IA
 
-Des modèles de prévision entraînés sur vos données historiques (saisonnalité, promotions, météo, événements cantonaux) prédisent la demande avec une précision 2 à 3 fois supérieure aux méthodes traditionnelles. Résultat:**-20 à 35 % de sur-stockage**et**-40 % de ruptures de stock**.
+Des modèles de prévision entraînés sur vos données historiques (saisonnalité, promotions, météo, événements cantonaux) prédisent la demande avec une précision 2 à 3 fois supérieure aux méthodes traditionnelles. Résultat: **-20 à 35 % de sur-stockage** et **-40 % de ruptures de stock**.
 
 ### Réapprovisionnement automatique
 
-L'IA analyse les niveaux de stock en temps réel, anticipe les besoins en intégrant les délais fournisseurs et les prévisions de demande, et déclenche automatiquement les commandes ou les alertes au point de commande. Pour un distributeur romand, le gain en trésorerie immobilisée est souvent de**cadrage personnalisé à cadrage personnalisé**sur 12 mois.
+L'IA analyse les niveaux de stock en temps réel, anticipe les besoins en intégrant les délais fournisseurs et les prévisions de demande, et déclenche automatiquement les commandes ou les alertes au point de commande. Pour un distributeur romand, le gain en trésorerie immobilisée est souvent de **cadrage personnalisé à cadrage personnalisé** sur 12 mois.
 
 ### Optimisation des routes de livraison
 
-Les algorithmes d'optimisation (VRP — Vehicle Routing Problem) calculent les tournées les plus courtes en tenant compte des contraintes suisses: zones de chargement en ville, horaires cantonaux, trafic par tronçon, fenêtres de livraison client. Gain moyen:**-15 à 25 % de coûts de carburant et de temps conducteur**.
+Les algorithmes d'optimisation (VRP — Vehicle Routing Problem) calculent les tournées les plus courtes en tenant compte des contraintes suisses: zones de chargement en ville, horaires cantonaux, trafic par tronçon, fenêtres de livraison client. Gain moyen: **-15 à 25 % de coûts de carburant et de temps conducteur**.
 
 ### Traçabilité et sérialisation IA
 
-Pour les industries alimentaire, pharmaceutique ou horlogère, l'IA analyse les données de lot, identifie les anomalies de chaîne du froid, les déviations de processus et génère automatiquement les documents de traçabilité. Conformité**Swissmedic**, normes**IFS/BRC**ou**OrdAlim**.
+Pour les industries alimentaire, pharmaceutique ou horlogère, l'IA analyse les données de lot, identifie les anomalies de chaîne du froid, les déviations de processus et génère automatiquement les documents de traçabilité. Conformité **Swissmedic**, normes **IFS/BRC** ou **OrdAlim**.
 
 ### Gestion des retours et du SAV
 
@@ -74,7 +74,7 @@ La Suisse n'est pas dans l'UE. Chaque import/export implique des documents douan
 
 - Validation sur 3 mois avant extension.
 
-Voir aussi[Agents IA autonomes pour PME suisses](https://iapmesuisse.ch/fr/blog/agents-ia-autonomes-pme-suisse-2026)et[n8n auto-hébergé pour PME suisses](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+Voir aussi [Agents IA autonomes pour PME suisses](https://iapmesuisse.ch/fr/blog/agents-ia-autonomes-pme-suisse-2026) et [n8n auto-hébergé pour PME suisses](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ## Pour aller plus loin
 
@@ -100,11 +100,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -170,7 +170,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

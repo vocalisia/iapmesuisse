@@ -1,6 +1,6 @@
 # Automatizzare la contabilità con l'IA in Svizzera
 
-> Come l'intelligenza artificiale trasforma la contabilità delle PMI svizzere: strumenti, automazione delle fatture, conformità IVA, risparmio di tempo e perimetro personalizzato in perimetro personalizzato.
+> Come l'intelligenza artificiale trasforma la contabilità delle PMI svizzere: strumenti, automazione delle fatture, conformità IVA, risparmio di tempo e costi in CHF.
 
 Source: https://iapmesuisse.ch/it/blog/automatiser-comptabilite-ia
 
@@ -54,7 +54,7 @@ Bexio è la soluzione contabile più utilizzata dalle PMI svizzere, e per una bu
 
 **Prezzo**: a partire perimetro personalizzato), perimetro personalizzato con moduli avanzati
 
-**Il nostro parere**: base imprescindibile per le PMI svizzere perimetro personalizzato. L'OCR funziona correttamente sulle fatture svizzere standardizzate (QR-fatture), ma richiede ancora correzioni manuali su documenti atipici.
+**Il nostro parere**: base imprescindibile per le PMI svizzere da 1 a 50 collaboratori. L'OCR funziona correttamente sulle fatture svizzere standardizzate (QR-fatture), ma richiede ancora correzioni manuali su documenti atipici.
 
 ### Abacus: per le PMI strutturate
 
@@ -72,7 +72,7 @@ Abacus è il software di gestione aziendale di riferimento per le PMI svizzere d
 
 **Prezzo**: su preventivo, generalmente 200 – perimetro personalizzato a seconda dei moduli
 
-**Il nostro parere**: soluzione robusta per le PMI perimetro personalizzato.
+**Il nostro parere**: soluzione robusta per le PMI da 30 a 250 collaboratori con esigenze contabili complesse.
 
 ### Yokoy: l'IA per le note spese
 
@@ -126,7 +126,7 @@ Prima di automatizzare, documentate con precisione i vostri processi attuali:
 
 - Quanto tempo dedicate alle riconciliazioni bancarie?
 
-Un[audit di maturità IA](https://iapmesuisse.ch/it/blog/audit-ia-maturite-pme)consente di identificare con precisione i potenziali vantaggi.
+Un [audit di maturità IA](https://iapmesuisse.ch/it/blog/audit-ia-maturite-pme) consente di identificare con precisione i potenziali vantaggi.
 
 ### Passo 2: Scegliere la soluzione giusta
 
@@ -150,6 +150,7 @@ La migrazione verso un sistema automatizzato richiede dati puliti:
 - Verifica dei codici IVA
 
 **Durata stimata**: 2-5 giorni a seconda della complessità
+
 **Costo**: 1'500 – perimetro personalizzato (con l'aiuto di un fiduciario)
 
 ### Passo 4: Configurare le automazioni
@@ -264,7 +265,7 @@ I dati contabili sono tra i più sensibili dell'azienda. Nella scelta di una sol
 
 - **Backup**: verificate la politica di backup e ripristino
 
-- **Conformità[nLPD](https://iapmesuisse.ch/it/blog/nlpd-ia-obligations-pme)**: assicuratevi che il trattamento dei dati sia conforme
+- **Conformità [nLPD](https://iapmesuisse.ch/it/blog/nlpd-ia-obligations-pme)**: assicuratevi che il trattamento dei dati sia conforme
 
 ## I limiti attuali dell'IA in contabilità
 
@@ -286,11 +287,11 @@ L'automazione della contabilità tramite l'IA non è più un progetto futuristic
 
 La chiave del successo risiede in un approccio progressivo: iniziate con le attività più ripetitive, misurate i risultati, quindi estendete l'automazione passo dopo passo.
 
-**Pronti ad automatizzare la vostra contabilità?**[Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact)e identificate i vantaggi potenziali per la vostra azienda.
+**Pronti ad automatizzare la vostra contabilità?** [Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact) e identificate i vantaggi potenziali per la vostra azienda.
 
 ### Articoli correlati
 
-- [Automazione dei processi con IA: guida pratica per PMI svizzere](https://iapmesuisse.ch/it/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Articolo pilastro
+- [Automazione dei processi con IA: guida pratica per PMI svizzere](https://iapmesuisse.ch/it/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Articolo pilastro
 
 - [Budget IA per PMI svizzere: perimetro personalizzato](https://iapmesuisse.ch/it/contact)
 
@@ -312,11 +313,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

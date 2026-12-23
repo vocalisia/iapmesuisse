@@ -32,7 +32,7 @@ Innosuisse is the main federal body supporting innovation for Swiss SMEs. Severa
 
 - **How to apply**: online application via the Innosuisse website
 
-**Relevance for AI**: excellent for funding an[AI maturity audit](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)or a feasibility study in partnership with an applied university.
+**Relevance for AI**: excellent for funding an [AI maturity audit](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme) or a feasibility study in partnership with an applied university.
 
 #### Innovation Projects
 
@@ -145,7 +145,7 @@ The French-speaking cantons of Switzerland each offer specific programs. Here’
 
 ### Industry and Manufacturing
 
-- **Swissmem**(Swiss mechanical engineering association): industrial digitalization programs, training, networking
+- **Swissmem** (Swiss mechanical engineering association): industrial digitalization programs, training, networking
 
 - **Industry 2025**: initiative for the digital transformation of Swiss industry, guides, and support programs
 
@@ -167,7 +167,7 @@ Beyond direct subsidies, Swiss SMEs benefit from several tax advantages related 
 
 ### Investment Deductions
 
-Investments in digital transformation (software, hardware, consulting, training) are deductible from taxable income. Depending on the canton and tax rate, this represents savings of**15 to 25%**of the invested amount.
+Investments in digital transformation (software, hardware, consulting, training) are deductible from taxable income. Depending on the canton and tax rate, this represents savings of **15 to 25%** of the invested amount.
 
 ### Accelerated Depreciation
 
@@ -185,7 +185,7 @@ For AI projects involving proprietary development, the Patent Box regime (introd
 | Fribourg | 50% | 90% |
 | Neuchâtel | 50% | 90% |
 
-**Tip**: Consult your fiduciary to optimize the tax structuring of your AI investments. Tax savings can cover 15 to 30% of the[total budget of an AI project](https://iapmesuisse.ch/fr/contact).
+**Tip**: Consult your fiduciary to optimize the tax structuring of your AI investments. Tax savings can cover 15 to 30% of the [total budget of an AI project](https://iapmesuisse.ch/fr/contact).
 
 ## Bank and Alternative Financing
 
@@ -223,7 +223,7 @@ A subsidy application should include:
 
 - Market analysis and competitive positioning
 
-- [Detailed budget](https://iapmesuisse.ch/fr/contact)with funding sources
+- [Detailed budget](https://iapmesuisse.ch/fr/contact) with funding sources
 
 - Implementation timeline
 
@@ -273,11 +273,11 @@ Subsidies for digitalization and AI in Switzerland are numerous, varied, and oft
 
 The process requires research and preparation, but the effort is well worth it. Every franc of subsidy obtained is a franc that can be reinvested in your company’s growth.
 
-**Need help identifying the right subsidies for your project?**[Request your free audit](https://iapmesuisse.ch/en/contact)and receive a personalized financing plan.
+**Need help identifying the right subsidies for your project?** [Request your free audit](https://iapmesuisse.ch/en/contact) and receive a personalized financing plan.
 
 ### Related Articles
 
-- [Digital Transformation and AI for French-speaking Swiss SMEs](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Pillar article
+- [Digital Transformation and AI for French-speaking Swiss SMEs](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Pillar article
 
 - [AI Budget for Swiss SMEs: custom project scope](https://iapmesuisse.ch/fr/contact)
 
@@ -299,11 +299,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

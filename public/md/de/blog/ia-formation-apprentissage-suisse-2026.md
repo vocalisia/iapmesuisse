@@ -8,19 +8,19 @@ Source: https://iapmesuisse.ch/de/blog/ia-formation-apprentissage-suisse-2026
 
 ## KI für die Berufsbildung und Lehre in der Schweiz: Leitfaden 2026
 
-Die Schweiz ist stolz auf ihr duales Bildungssystem:**Zwei Drittel der Jugendlichen**durchlaufen eine Berufslehre. Berufsbildungszentren (EFZ, EBA, Berufsmaturität) und Privatschulen stehen vor einer wachsenden Anforderung nach individueller Pädagogik. KI ermöglicht es endlich, dieses Versprechen in grossem Massstab einzulösen.
+Die Schweiz ist stolz auf ihr duales Bildungssystem: **Zwei Drittel der Jugendlichen** durchlaufen eine Berufslehre. Berufsbildungszentren (EFZ, EBA, Berufsmaturität) und Privatschulen stehen vor einer wachsenden Anforderung nach individueller Pädagogik. KI ermöglicht es endlich, dieses Versprechen in grossem Massstab einzulösen.
 
-> Für den allgemeinen Kontext siehe den[Pilotleitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext siehe den [Pilotleitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Fünf KI-Anwendungen in der Schweizer Berufsbildung
 
 ### Adaptiver Lernpfad
 
-Die KI analysiert die Leistungen jedes Lernenden (Ergebnisse, Lernzeit, häufige Fehler), identifiziert Lücken und passt Inhalt und Tempo automatisch an. In internationalen Studien dokumentiertes Ergebnis:**+25 bis 40 % Erfolgsquote**im Vergleich zu standardisierten Ausbildungen.
+Die KI analysiert die Leistungen jedes Lernenden (Ergebnisse, Lernzeit, häufige Fehler), identifiziert Lücken und passt Inhalt und Tempo automatisch an. In internationalen Studien dokumentiertes Ergebnis: **+25 bis 40 % Erfolgsquote** im Vergleich zu standardisierten Ausbildungen.
 
 ### KI-gestützte Erstellung von Lernmaterialien
 
-Claude oder GPT-4 erstellt Quiz, korrigierte Übungen, Modulzusammenfassungen, Fallstudien und Simulationen beruflicher Situationen auf FR/DE/IT. Ein Ausbilder, der früher 8 Stunden Inhalte pro Woche erstellte, produziert nun**24 Stunden**bei gleicher Arbeitsbelastung.
+Claude oder GPT-4 erstellt Quiz, korrigierte Übungen, Modulzusammenfassungen, Fallstudien und Simulationen beruflicher Situationen auf FR/DE/IT. Ein Ausbilder, der früher 8 Stunden Inhalte pro Woche erstellte, produziert nun **24 Stunden** bei gleicher Arbeitsbelastung.
 
 ### 24/7-Tutor-Chatbot
 
@@ -28,7 +28,7 @@ Ein KI-Agent beantwortet Fragen der Lernenden ausserhalb der Unterrichtszeiten, 
 
 ### Automatisierte Bewertung und Korrektur
 
-Die KI korrigiert schriftliche Übungen, Fallanalysen und praktische Arbeiten, gibt personalisiertes Feedback und vergibt eine indikative Note. Der Ausbilder validiert und ergänzt. Gewinn:**-60 % Korrekturzeit**.
+Die KI korrigiert schriftliche Übungen, Fallanalysen und praktische Arbeiten, gibt personalisiertes Feedback und vergibt eine indikative Note. Der Ausbilder validiert und ergänzt. Gewinn: **-60 % Korrekturzeit**.
 
 ### Simulation beruflicher Situationen
 
@@ -36,7 +36,7 @@ KI-Agenten simulieren Kunden, Patienten oder berufliche Gesprächspartner, damit
 
 ## 2. BBG- und nDSG-Konformität
 
-Die Berufsbildung in der Schweiz wird durch das**Berufsbildungsgesetz (BBG)**geregelt und vom SBFI beaufsichtigt. Wichtige Punkte für den KI-Einsatz:
+Die Berufsbildung in der Schweiz wird durch das **Berufsbildungsgesetz (BBG)** geregelt und vom SBFI beaufsichtigt. Wichtige Punkte für den KI-Einsatz:
 
 - Akademische Ergebnisse sind sensible Personendaten: Schweizer Hosting erforderlich.
 
@@ -44,7 +44,7 @@ Die Berufsbildung in der Schweiz wird durch das**Berufsbildungsgesetz (BBG)**ger
 
 - Lernende müssen über den Einsatz von KI in ihrem Ausbildungsweg informiert werden.
 
-Die Aufsichtsbehörde für den Datenschutz ist der**EDÖB**(Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragte).
+Die Aufsichtsbehörde für den Datenschutz ist der **EDÖB** (Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragte).
 
 ## 3. KI-Werkzeuge für Schweizer Berufsbildungszentren
 
@@ -58,11 +58,11 @@ Die Aufsichtsbehörde für den Datenschutz ist der**EDÖB**(Eidgenössischer Dat
 
 ## 4. ROI für ein Ausbildungszentrum mit 5 Ausbildenden
 
-- Inhaltserstellung (+3×):**-60 Std./Woche**repetitive Arbeit.
+- Inhaltserstellung (+3×): **-60 Std./Woche** repetitive Arbeit.
 
-- Automatisierte Korrektur (-60 %):**-8 Std./Woche/Ausbildende(r)**.
+- Automatisierte Korrektur (-60 %): **-8 Std./Woche/Ausbildende(r)**.
 
-- Tutor-Chatbot:**+25 % Erfolgsquote**= besserer Ruf, mehr Anmeldungen.
+- Tutor-Chatbot: **+25 % Erfolgsquote** = besserer Ruf, mehr Anmeldungen.
 
 - **Indirekter ROI: stark**, hauptsächlich durch qualitative Verbesserung und die Fähigkeit, mehr Lernende aufzunehmen.
 
@@ -82,7 +82,12 @@ Die Aufsichtsbehörde für den Datenschutz ist der**EDÖB**(Eidgenössischer Dat
 
 ## Pour aller plus loin
 
-- [für und automatisiertes Recruiting der Schweiz Leitfaden](https://iapmesuisse.ch/de/blog/ia-rh-recrutement-automatise-suisse-2026){/* cocon-links:end */}
+- [für und automatisiertes Recruiting der Schweiz Leitfaden](https://iapmesuisse.ch/de/blog/ia-rh-recrutement-automatise-suisse-2026)
+{/* cocon-links:end */}
+
+## Weiterführender Leitfaden
+
+Lernziele, Formate und Erfolgsmessung für Führungskräfte und Teams beschreibt der [Leitfaden zur KI-Weiterbildung für KMU](https://iapmesuisse.ch/de/blog/ki-weiterbildung-kmu-fuehrungskraefte-leitfaden-2026).
 
 ## Methode und Verlässlichkeit
 
@@ -96,7 +101,7 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 

@@ -1,4 +1,4 @@
-# Ollama e LLM locali per le PMI svizzere: IA senza cloud, senza perimetro personalizzato (2026)
+# Ollama e LLM locali per le PMI svizzere: IA senza cloud, senza costi (2026)
 
 > Eseguire LLM in locale con Ollama per una PMI svizzera: modelli disponibili, casi d'uso, performance, massima sovranità dei dati. Guida pratica 2026.
 
@@ -8,19 +8,19 @@ Source: https://iapmesuisse.ch/it/blog/llm-local-ollama-suisse-pme-guide-2026
 
 ## Ollama e LLM locali per le PMI svizzere: IA senza cloud, senza perimetro personalizzato
 
-**Ollama**è uno strumento open-source che permette di eseguire modelli linguistici (LLM) direttamente sul proprio computer o server, senza API cloud, senza abbonamento mensile e senza che i propri dati escano dall'infrastruttura aziendale. Nel 2026, questo approccio è diventato accessibile alle PMI svizzere grazie alla democratizzazione delle GPU economiche e all'emergere di modelli compatti ad alte prestazioni.
+**Ollama** è uno strumento open-source che permette di eseguire modelli linguistici (LLM) direttamente sul proprio computer o server, senza API cloud, senza abbonamento mensile e senza che i propri dati escano dall'infrastruttura aziendale. Nel 2026, questo approccio è diventato accessibile alle PMI svizzere grazie alla democratizzazione delle GPU economiche e all'emergere di modelli compatti ad alte prestazioni.
 
 È la risposta definitiva ai vincoli più severi della nLPD: zero trasferimento di dati, zero dipendenza dal fornitore, costo marginale nullo in fase operativa.
 
-> Per il contesto generale, vedere la[guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale, vedere la [guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Cosa permette concretamente Ollama
 
 Ollama semplifica l'installazione e l'utilizzo di LLM open-source in un unico comando. Una volta installato, è possibile:
 
-- Avviare una chat locale da riga di comando:`ollama run mistral`.
+- Avviare una chat locale da riga di comando: `ollama run mistral`.
 
-- Esporre un'API REST compatibile OpenAI su`localhost:11434`— integrabile in n8n, LangChain, i propri script Python.
+- Esporre un'API REST compatibile OpenAI su `localhost:11434` — integrabile in n8n, LangChain, i propri script Python.
 
 - Gestire più modelli contemporaneamente e passare dall'uno all'altro in pochi secondi.
 
@@ -60,7 +60,7 @@ Il miglior modello in lingua francese disponibile localmente. Paragonabile a Cla
 
 - Mini-PC con RTX 3080/4070 (10–12 GB VRAM): perfetto per i modelli 7B–13B ad alta velocità.
 
-- Server con GPU RTX 4090: esegue modelli perimetro personalizzato.
+- Server con GPU RTX 4090: esegue modelli da 30–70B.
 
 - Hosting on-premise o VPS dedicato Infomaniak con GPU: sovranità totale dei dati.
 
@@ -68,13 +68,13 @@ Il miglior modello in lingua francese disponibile localmente. Paragonabile a Cla
 
 Ollama espone un'API compatibile OpenAI. Per integrarla in n8n:
 
-- Nodo HTTP Request verso`http://localhost:11434/api/generate`.
+- Nodo HTTP Request verso `http://localhost:11434/api/generate`.
 
-- Oppure nodo OpenAI di n8n, modificando il base URL in`http://localhost:11434/v1`.
+- Oppure nodo OpenAI di n8n, modificando il base URL in `http://localhost:11434/v1`.
 
-Risultato: i workflow di automazione (promemoria clienti, generazione di contenuti, analisi di documenti) girano**interamente in locale**, senza perimetro personalizzato API e senza trasferimento di dati.
+Risultato: i workflow di automazione (promemoria clienti, generazione di contenuti, analisi di documenti) girano **interamente in locale**, senza perimetro personalizzato API e senza trasferimento di dati.
 
-Vedere[n8n self-hosted per le PMI svizzere](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd)e[Make vs. n8n vs. Zapier](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
+Vedere [n8n self-hosted per le PMI svizzere](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd) e [Make vs. n8n vs. Zapier](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
 
 ## 5. Casi d'uso locali ad alto valore per le PMI svizzere
 
@@ -96,7 +96,7 @@ Ollama + LangChain + la propria documentazione PDF interna = chatbot HR, chatbot
 
 - **Consumo energetico**: un server GPU attivo 24/7 consuma dai 200 ai 500 W. Da includere nel calcolo del TCO.
 
-- **Aggiornamento manuale**dei modelli: nessun aggiornamento automatico come con un'API cloud.
+- **Aggiornamento manuale** dei modelli: nessun aggiornamento automatico come con un'API cloud.
 
 - **Multimodalità limitata**: visione e audio sono meno accessibili in locale rispetto al cloud.
 
@@ -108,7 +108,7 @@ Per 1 milione di token elaborati al mese:
 
 - **Ollama locale (server ammortizzato)**: costo elettrico ≈ perimetro personalizzato–perimetro personalizzato
 
-Per le PMI che generano volumi elevati (analisi di file di grandi dimensioni, generazione quotidiana di contenuti), l'ammortamento dell'hardware viene raggiunto in**6–18 mesi**.
+Per le PMI che generano volumi elevati (analisi di file di grandi dimensioni, generazione quotidiana di contenuti), l'ammortamento dell'hardware viene raggiunto in **6–18 mesi**.
 
 ## Per approfondire
 
@@ -134,11 +134,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

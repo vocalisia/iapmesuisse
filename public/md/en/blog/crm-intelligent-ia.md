@@ -18,15 +18,15 @@ A smart CRM does more than store contacts: it predicts opportunities, prioritize
 
 A traditional CRM manages contacts, tracks interactions, and organizes the sales pipeline. A smart CRM adds a layer of artificial intelligence that:
 
-- **Analyzes**customer data automatically to extract insights
+- **Analyzes** customer data automatically to extract insights
 
-- **Predicts**buying behaviors and churn risks
+- **Predicts** buying behaviors and churn risks
 
-- **Recommends**the most relevant actions for each prospect or client
+- **Recommends** the most relevant actions for each prospect or client
 
-- **Automates**low-value sales tasks
+- **Automates** low-value sales tasks
 
-- **Learns**continuously to improve its predictions
+- **Learns** continuously to improve its predictions
 
 ### AI Features of a Modern CRM
 
@@ -163,13 +163,13 @@ Each objective will guide the choice of tool and its AI features.
 
 A CRM's AI is only as good as the data it receives. Before deployment:
 
-- **Clean**your contact database (duplicates, outdated data, errors)
+- **Clean** your contact database (duplicates, outdated data, errors)
 
-- **Enrich**client profiles (industry, size, purchase history)
+- **Enrich** client profiles (industry, size, purchase history)
 
-- **Standardize**fields and data entry processes
+- **Standardize** fields and data entry processes
 
-- **Record**past interactions (emails, calls, meetings)
+- **Record** past interactions (emails, calls, meetings)
 
 **Golden Rule**: A minimum of 6 months of history and 500 qualified contacts is necessary for the AI to produce reliable predictions.
 
@@ -181,7 +181,7 @@ A CRM's AI is only as good as the data it receives. Before deployment:
 
 - Activate AI features (scoring, prediction, automation)
 
-- Integrate with existing tools (email, telephony,[accounting](https://iapmesuisse.ch/fr/blog/automatiser-comptabilite-ia), website)
+- Integrate with existing tools (email, telephony, [accounting](https://iapmesuisse.ch/fr/blog/automatiser-comptabilite-ia), website)
 
 - Migrate data
 
@@ -245,7 +245,7 @@ After 3 months, evaluate the following KPIs:
 
 - Conversion rate improved by 28%
 
-- 90-day forecast accuracy at 85% (up custom project scope)
+- 90-day forecast accuracy at 85% (up from 55%)
 
 - Sales administrative time reduced by 45%
 
@@ -285,11 +285,11 @@ Smart CRM is no longer a luxury reserved for large companies: it’s an accessib
 
 The investment, typically custom project scope to 30,000 in the first year for an SME with 10-50 employees, pays off within 6 to 12 months thanks to increased sales and reduced non-productive sales time.
 
-**Ready to transform your sales approach?**[Request your free audit](https://iapmesuisse.ch/en/contact)and identify the smart CRM tailored to your SME.
+**Ready to transform your sales approach?** [Request your free audit](https://iapmesuisse.ch/en/contact) and identify the smart CRM tailored to your SME.
 
 ### Related Articles
 
-- [Automating Processes with AI: Practical Guide for Swiss SMEs](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Pillar Article
+- [Automating Processes with AI: Practical Guide for Swiss SMEs](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Pillar Article
 
 - [Automated Marketing with AI for Swiss SMEs](https://iapmesuisse.ch/fr/blog/marketing-automatise-ia-pme)
 
@@ -311,11 +311,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

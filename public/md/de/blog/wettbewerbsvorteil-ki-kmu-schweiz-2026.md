@@ -12,7 +12,7 @@ Künstliche Intelligenz ist keine Zukunftstechnologie mehr. Sie ist ein Wettbewe
 
 Laut den neuesten Daten des Bundesamts für Statistik (BFS) setzten 34 % der Schweizer KMU mit 10 bis 249 Mitarbeitenden im Jahr 2025 mindestens ein KI-Tool in ihrem Betrieb ein. Diese Zahl verdeckt eine schärfere Realität: Die 15 % fortschrittlichsten KMU konzentrieren den Grossteil der Produktivitätsgewinne, während die restlichen 85 % wachsende Nachteile erleiden.
 
-> Dieser Leitfaden richtet sich an Führungskräfte. Für technische Aspekte empfehlen wir unsere[Seite zur KI-Strategie für Schweizer KMU](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026)und unsere[Beratungsseite](https://iapmesuisse.ch/fr/consulting).
+> Dieser Leitfaden richtet sich an Führungskräfte. Für technische Aspekte empfehlen wir unsere [Seite zur KI-Strategie für Schweizer KMU](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026) und unsere [Beratungsseite](https://iapmesuisse.ch/fr/consulting).
 
 ## Warum KI einen strukturellen Wettbewerbsvorteil schafft
 
@@ -20,21 +20,24 @@ Der KI-Vorteil ist nicht linear — er ist exponenziell. Ein KMU, das 30 % seine
 
 Drei Mechanismen verstärken diesen strukturellen Vorteil:
 
-**1. Die Datenlernkurve**Je mehr ein KMU KI einsetzt, desto besser werden seine Modelle mit eigenen Daten. Ein Genfer Finanzdienstleistungs-KMU, das seit 18 Monaten ein KI-CRM nutzt, verfügt über ein Verkaufsprognosemodell, das für ein heute startendes Konkurrenzunternehmen unerreichbar ist.
+**1. Die Datenlernkurve**
+Je mehr ein KMU KI einsetzt, desto besser werden seine Modelle mit eigenen Daten. Ein Genfer Finanzdienstleistungs-KMU, das seit 18 Monaten ein KI-CRM nutzt, verfügt über ein Verkaufsprognosemodell, das für ein heute startendes Konkurrenzunternehmen unerreichbar ist.
 
-**2. Der interne Netzwerkeffekt**KI, die in einer Abteilung eingeführt wird, verbreitet sich natürlich in andere. Das Marketing, das die Content-Erstellung automatisiert, inspiriert die HR-Abteilung zur Automatisierung der Bewerbungssichtung, die wiederum die Buchhaltung zur Automatisierung der Rechnungsverarbeitung inspiriert. Jede Einführung beschleunigt die nächste.
+**2. Der interne Netzwerkeffekt**
+KI, die in einer Abteilung eingeführt wird, verbreitet sich natürlich in andere. Das Marketing, das die Content-Erstellung automatisiert, inspiriert die HR-Abteilung zur Automatisierung der Bewerbungssichtung, die wiederum die Buchhaltung zur Automatisierung der Rechnungsverarbeitung inspiriert. Jede Einführung beschleunigt die nächste.
 
-**3. Differenziertes Humankapital**Mitarbeitende, die in KI geschult sind, werden zu strategischen Assets. Sie ziehen ähnliche Talente an, verhindern Abgänge zu technologisch weniger fortschrittlichen Konkurrenten und schaffen eine Innovationskultur, die schwer zu replizieren ist.
+**3. Differenziertes Humankapital**
+Mitarbeitende, die in KI geschult sind, werden zu strategischen Assets. Sie ziehen ähnliche Talente an, verhindern Abgänge zu technologisch weniger fortschrittlichen Konkurrenten und schaffen eine Innovationskultur, die schwer zu replizieren ist.
 
 ## Was die Schweizer Daten zeigen
 
 Verfügbare Studien zum Schweizer Markt konvergieren auf konsistente Ergebnisse:
 
-- **+23 % Produktivitätssteigerung**für KMU mit KI in mindestens 3 Geschäftsprozessen (Quelle: Digitalswitzerland-Studie 2025)
+- **+23 % Produktivitätssteigerung** für KMU mit KI in mindestens 3 Geschäftsprozessen (Quelle: Digitalswitzerland-Studie 2025)
 
-- **-18 % Betriebskosten**für KMU, die Prozessautomatisierung (RPA + KI) bei administrativen Aufgaben einsetzen
+- **-18 % Betriebskosten** für KMU, die Prozessautomatisierung (RPA + KI) bei administrativen Aufgaben einsetzen
 
-- **+31 % Kundenzufriedenheit**in KMU, die einen KI-First-Line-Chatbot eingesetzt haben
+- **+31 % Kundenzufriedenheit** in KMU, die einen KI-First-Line-Chatbot eingesetzt haben
 
 - **Durchschnittliche Zeit bis zu messbaren Ergebnissen**: 4 bis 6 Monate nach der Implementierung
 
@@ -66,7 +69,7 @@ Bevor irgendetwas eingesetzt wird, müssen die Führungskräfte selbst KI verste
 
 Empfohlene Schulungen für Schweizer Kader:
 
-- **Interne Seminare**(1 Tag) mit einem KI-Berater zur Entmystifizierung der Tools
+- **Interne Seminare** (1 Tag) mit einem KI-Berater zur Entmystifizierung der Tools
 
 - **Branchen-Benchmark**: Analyse der KI-Aktivitäten Ihrer 3 wichtigsten Konkurrenten
 
@@ -110,19 +113,19 @@ Schlüsselkompetenzen, die bei mittleren Führungskräften zu entwickeln sind:
 
 **Angewandte DSG-Compliance**: Welche Daten an externe KI-Tools gesendet werden dürfen, welche lokal oder auf souveränen Schweizer Lösungen bleiben müssen.
 
-> Für ein strukturiertes Schulungsprogramm konsultieren Sie unsere[Seite KI-Schulung für KMU](https://iapmesuisse.ch/fr/formation-ia-pme).
+> Für ein strukturiertes Schulungsprogramm konsultieren Sie unsere [Seite KI-Schulung für KMU](https://iapmesuisse.ch/fr/formation-ia-pme).
 
 ## Die 5 häufigsten Fehler Schweizer Führungskräfte
 
-- **Warten, bis die Technologie perfekt ist**: Das wird sie nie sein. KMU, die warten, verlieren nicht einholbare Wettbewerbszeit.
+**Warten, bis die Technologie perfekt ist**: Das wird sie nie sein. KMU, die warten, verlieren nicht einholbare Wettbewerbszeit.
 
-- **Vollständige Delegation an die IT**: KI-Adoption ist ein strategisches, kein IT-Projekt. Die Führungskraft muss aktiver Sponsor sein.
+**Vollständige Delegation an die IT**: KI-Adoption ist ein strategisches, kein IT-Projekt. Die Führungskraft muss aktiver Sponsor sein.
 
-- **Enterprise-Lösungen kopieren**: SAP AI, Salesforce Einstein sind für KMU oft überdimensioniert. Gezielte, günstigere Tools liefern bessere Ergebnisse.
+**Enterprise-Lösungen kopieren**: SAP AI, Salesforce Einstein sind für KMU oft überdimensioniert. Gezielte, günstigere Tools liefern bessere Ergebnisse.
 
-- **Schulung vernachlässigen**: Ein nicht beherrschtes KI-Tool ist nutzlos. Budgetieren Sie 20-30 % der Implementierungskosten für Schulungen.
+**Schulung vernachlässigen**: Ein nicht beherrschtes KI-Tool ist nutzlos. Budgetieren Sie 20-30 % der Implementierungskosten für Schulungen.
 
-- **DSG ignorieren**: Kunden- oder Vertraulichkeitsdaten ohne rechtliche Voranalyse an KI-Tools zu senden, setzt das Unternehmen Sanktionen und erheblichen Reputationsrisiken aus.
+**DSG ignorieren**: Kunden- oder Vertraulichkeitsdaten ohne rechtliche Voranalyse an KI-Tools zu senden, setzt das Unternehmen Sanktionen und erheblichen Reputationsrisiken aus.
 
 ## Weiterführende Informationen
 
@@ -154,11 +157,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

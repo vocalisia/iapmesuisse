@@ -10,21 +10,21 @@ Source: https://iapmesuisse.ch/en/blog/ia-rh-recrutement-automatise-suisse-2026
 
 The HR function is one of the most transformed by AI in 2026. For a Swiss SME with 20 to 200 employees, where HR is often handled by a single person or a small team, AI frees up considerable time and improves the quality of recruitment and development decisions.
 
-> For general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Six AI Applications in Swiss HR
 
 ### CV Screening and Analysis
 
-AI reads every CV, extracts key skills, compares them against the job specification, and generates a relevance score. For a role attracting 200 applications, pre-selection time drops from**40 hours to 3 hours**, with a false-negative rate below 5%. Beyond speed, AI screening reduces unconscious bias by evaluating candidates against objective criteria rather than proxies like university prestige or name recognition. HR managers review a shortlist of genuinely qualified candidates rather than filtering through noise.
+AI reads every CV, extracts key skills, compares them against the job specification, and generates a relevance score. For a role attracting 200 applications, pre-selection time drops from **40 hours to 3 hours**, with a false-negative rate below 5%. Beyond speed, AI screening reduces unconscious bias by evaluating candidates against objective criteria rather than proxies like university prestige or name recognition. HR managers review a shortlist of genuinely qualified candidates rather than filtering through noise.
 
 ### AI Video Interviews
 
-Tools such as**HireVue**or**Paradox (Olivia)**enable asynchronous interviews: the candidate answers predefined video questions, AI analyses the responses (content, coherence, structure), and the recruiter only watches the top profiles. Gain:**-60% of interview time**. For Swiss SMEs recruiting across linguistic regions, these tools also handle multilingual interview protocols in German, French, Italian, and English without requiring a bilingual recruiter to be present.
+Tools such as **HireVue** or **Paradox (Olivia)** enable asynchronous interviews: the candidate answers predefined video questions, AI analyses the responses (content, coherence, structure), and the recruiter only watches the top profiles. Gain: **-60% of interview time**. For Swiss SMEs recruiting across linguistic regions, these tools also handle multilingual interview protocols in German, French, Italian, and English without requiring a bilingual recruiter to be present.
 
 ### Automated Onboarding
 
-AI orchestrates the integration journey: sending documents for signature (Swiss Qualified Electronic Signature), access to mandatory training, automatic check-ins at Day 7/30/90, internal FAQ accessible 24/7 in EN/FR/DE. The new employee feels supported, and HR saves**5 to 10 hours**per new arrival. Well-structured onboarding also measurably reduces 90-day attrition — a significant cost in a Swiss labour market where a failed hire typically costs between six and twelve months of the departing employee's salary.
+AI orchestrates the integration journey: sending documents for signature (Swiss Qualified Electronic Signature), access to mandatory training, automatic check-ins at Day 7/30/90, internal FAQ accessible 24/7 in EN/FR/DE. The new employee feels supported, and HR saves **5 to 10 hours** per new arrival. Well-structured onboarding also measurably reduces 90-day attrition — a significant cost in a Swiss labour market where a failed hire typically costs between six and twelve months of the departing employee's salary.
 
 ### Absence and Time Management
 
@@ -42,7 +42,7 @@ AI analyses weak signals (tool usage frequency, lateness, absenteeism, communica
 
 HR data is among the most sensitive processed by an SME. Specific obligations:
 
-- **DPIA mandatory**for any automated processing that influences a hiring, promotion, or dismissal decision.
+- **DPIA mandatory** for any automated processing that influences a hiring, promotion, or dismissal decision.
 
 - **Transparency**: the candidate must be informed that AI is involved in the evaluation.
 
@@ -64,11 +64,11 @@ Swiss employers must also ensure that AI HR tools processing employee data are h
 
 ## 4. ROI for a Swiss SME of 50 Employees
 
-- CV screening (3 recruitments/year × -37h):**-111h/year**.
+- CV screening (3 recruitments/year × -37h): **-111h/year**.
 
-- AI onboarding (5 arrivals/year × -8h):**-40h/year**.
+- AI onboarding (5 arrivals/year × -8h): **-40h/year**.
 
-- Automated absence management:**-3h/week**= -150h/year.
+- Automated absence management: **-3h/week** = -150h/year.
 
 - **Total: ~300h/year**, equivalent to a 15% FTE redeployed towards human development.
 
@@ -78,7 +78,7 @@ Swiss employers must also ensure that AI HR tools processing employee data are h
 
 A 90-person precision engineering firm in St. Gallen was spending approximately custom project scope per year on external recruitment agency fees for technical roles. After deploying an AI-powered ATS with automated CV scoring and multilingual job posting optimisation, they brought 70% of hiring in-house. The AI system screened over 1,400 applications in the first year, reducing HR time spent on initial filtering by 68%. They retained agency relationships only for senior leadership roles.
 
-### IT Services Firm in Zurich — Onboarding Time Cut custom project scope
+### IT Services Firm in Zurich — Onboarding Time Cut from 3 Weeks to 5 Days
 
 A Zurich-based IT consultancy with 45 employees was losing an average of three billable weeks per new hire to onboarding administration. After implementing an AI onboarding orchestration tool — automated document signing, structured Day 7/30/90 check-ins, and an internal AI knowledge assistant — effective onboarding time dropped to five days. The firm calculated a custom project scope annual gain in billable hours recovered across eight new hires per year.
 
@@ -102,7 +102,7 @@ Absence management automation is typically the fastest win. The setup time is sh
 
 [See also: AI and Innovation in Swiss Startups: Accelerating with Artificial Intelligence](https://iapmesuisse.ch/en/blog/ia-innovation-startup-suisse-guide-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further Resources
 
@@ -128,11 +128,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

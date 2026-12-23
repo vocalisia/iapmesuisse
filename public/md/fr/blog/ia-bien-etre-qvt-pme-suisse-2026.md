@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/fr/blog/ia-bien-etre-qvt-pme-suisse-2026
 
 ## IA et bien-être au travail dans les PME suisses: guide QVT 2026
 
-Le coût du**burnout et de l'absentéisme**représente en Suisse plus de**cadrage personnalisé par an**(SECO, 2025). Les PME sont particulièrement touchées car chaque absence pèse proportionnellement plus lourd. L'IA peut aider à détecter les signaux faibles, à équilibrer les charges et à créer un environnement de travail plus humain — pas moins humain.
+Le coût du **burnout et de l'absentéisme** représente en Suisse plus de **cadrage personnalisé par an** (SECO, 2025). Les PME sont particulièrement touchées car chaque absence pèse proportionnellement plus lourd. L'IA peut aider à détecter les signaux faibles, à équilibrer les charges et à créer un environnement de travail plus humain — pas moins humain.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Trois applications IA pour le bien-être en PME
 
@@ -18,27 +18,27 @@ Le coût du**burnout et de l'absentéisme**représente en Suisse plus de**cadrag
 
 L'IA analyse des indicateurs indirects et anonymisés (fréquence des heures supplémentaires, délais de réponse aux e-mails, patterns de communication, absences courtes répétées) pour identifier les collaborateurs à risque. Alerte confidentielle au manager ou au DRH — pas de surveillance invasive, mais une aide précoce.
 
-**Important**: cette application nécessite une information complète et le consentement des collaborateurs, une AIPD nLPD, et une utilisation strictement préventive. Jamais pour licencier.
+**Important** : cette application nécessite une information complète et le consentement des collaborateurs, une AIPD nLPD, et une utilisation strictement préventive. Jamais pour licencier.
 
 ### Feedback et reconnaissance continus
 
-Des outils comme**Leapsome**,**Lattice**ou**Peakon**utilisent l'IA pour envoyer des micro-sondages réguliers, analyser les tendances d'engagement, identifier les équipes en difficulté et suggérer des actions managériales. Résultat documenté:**+25 à 40 % d'engagement**dans les entreprises utilisant ces outils.
+Des outils comme **Leapsome**, **Lattice** ou **Peakon** utilisent l'IA pour envoyer des micro-sondages réguliers, analyser les tendances d'engagement, identifier les équipes en difficulté et suggérer des actions managériales. Résultat documenté: **+25 à 40 % d'engagement** dans les entreprises utilisant ces outils.
 
 ### Équilibrage intelligent de la charge de travail
 
-L'IA analyse en temps réel la charge de travail par collaborateur (tâches assignées, délais, calendrier) et alerte le manager si un déséquilibre se creuse. Redistribution proactive. Voir[IA et gestion de projets suisse](https://iapmesuisse.ch/fr/blog/ia-gestion-projets-pme-suisse-2026).
+L'IA analyse en temps réel la charge de travail par collaborateur (tâches assignées, délais, calendrier) et alerte le manager si un déséquilibre se creuse. Redistribution proactive. Voir [IA et gestion de projets suisse](https://iapmesuisse.ch/fr/blog/ia-gestion-projets-pme-suisse-2026).
 
 ## 2. L'équilibre éthique: surveillance vs soutien
 
-Le principe directeur dans toute PME suisse:**l'IA soutient, ne surveille pas**. Frontière claire:
+Le principe directeur dans toute PME suisse: **l'IA soutient, ne surveille pas**. Frontière claire:
 
-- **Autorisé**: analyse agrégée et anonymisée, sondages consentis, alertes préventives confidentielles.
+- **Autorisé** : analyse agrégée et anonymisée, sondages consentis, alertes préventives confidentielles.
 
-- **Interdit**: surveillance du keylogging, suivi des déplacements physiques, analyse des messages personnels.
+- **Interdit** : surveillance du keylogging, suivi des déplacements physiques, analyse des messages personnels.
 
 La nLPD est stricte sur ces sujets. L'AIPD est obligatoire. L'information préalable des collaborateurs est non négociable.
 
-Voir[DPO et nLPD face à l'IA](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+Voir [DPO et nLPD face à l'IA](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 3. Outils QVT IA pour PME suisses
 
@@ -51,9 +51,9 @@ Voir[DPO et nLPD face à l'IA](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obliga
 
 ## 4. ROI pour une PME de 30 personnes
 
-- Réduction absentéisme (-20 % × 4 jours/an/personne × cadrage personnalisé):**cadrage personnalisé**.
+- Réduction absentéisme (-20 % × 4 jours/an/personne × cadrage personnalisé): **cadrage personnalisé**.
 
-- Réduction turnover (-15 % × coût remplacement cadrage personnalisé × 2 remplacements/an):**+cadrage personnalisé**.
+- Réduction turnover (-15 % × coût remplacement cadrage personnalisé × 2 remplacements/an): **+cadrage personnalisé**.
 
 - Gain de productivité (+10 % engagement): difficile à chiffrer mais documenté à +6 % de CA.
 
@@ -83,11 +83,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -153,7 +153,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

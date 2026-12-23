@@ -10,11 +10,11 @@ Source: https://iapmesuisse.ch/fr/blog/ia-analyse-donnees-pme-suisse-guide-2026
 
 La donnée est le carburant de l'IA. Mais pour la plupart des PME suisses, cette donnée est dispersée dans trois ou quatre outils (Bexio, CRM, tableurs Excel, logiciel de caisse) et exploitée une fois par mois pour un reporting manuel. L'IA change radicalement ce paradigme en 2026: elle consolide, analyse et livre des insights actionnables en continu, sans équipe data.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. De Excel au BI IA: le saut quantique pour les PME
 
-La Business Intelligence (BI) était réservée aux grandes entreprises jusqu'en 2022. Aujourd'hui,**Power BI**,**Metabase**,**Tableau**et surtout les interfaces IA conversationnelles (« chat with your data ») permettent à un dirigeant de PME de poser des questions en langage naturel et d'obtenir des graphiques instantanément.
+La Business Intelligence (BI) était réservée aux grandes entreprises jusqu'en 2022. Aujourd'hui, **Power BI**, **Metabase**, **Tableau** et surtout les interfaces IA conversationnelles (« chat with your data ») permettent à un dirigeant de PME de poser des questions en langage naturel et d'obtenir des graphiques instantanément.
 
 Exemples de questions auxquelles l'IA répond en 30 secondes:
 
@@ -44,38 +44,39 @@ L'IA signale automatiquement toute écriture inhabituelle: montant anormalement 
 
 ### Optimisation des cadrage personnalisé
 
-Analyse de l'élasticité-cadrage personnalisé par produit et par segment de clientèle. L'IA recommande les cadrage personnalisé optimaux selon la saisonnalité, la concurrence et la valeur perçue. Sur un catalogue de 100 SKUs, le gain de marge peut atteindre**3 à 8 points**.
+Analyse de l'élasticité-cadrage personnalisé par produit et par segment de clientèle. L'IA recommande les cadrage personnalisé optimaux selon la saisonnalité, la concurrence et la valeur perçue. Sur un catalogue de 100 SKUs, le gain de marge peut atteindre **3 à 8 points**.
 
 ## 3. Stack BI IA pour PME suisse (par budget)
 
 ### Budget minimal (
-- **Metabase**(self-hosted sur Infomaniak) + connexion Bexio via API → dashboards opérationnels gratuits.
 
-- **Microsoft Copilot dans Excel**(Microsoft 365 Business) → analyse conversationnelle des feuilles existantes.
+- **Metabase** (self-hosted sur Infomaniak) + connexion Bexio via API → dashboards opérationnels gratuits.
+
+- **Microsoft Copilot dans Excel** (Microsoft 365 Business) → analyse conversationnelle des feuilles existantes.
 
 ### Budget intermédiaire (cadrage personnalisé à 500/mois)
 
-- **Power BI Pro**(cadrage personnalisé/utilisateur/mois) + connecteur Bexio/Sage + gateway on-premise.
+- **Power BI Pro** (cadrage personnalisé/utilisateur/mois) + connecteur Bexio/Sage + gateway on-premise.
 
-- **Metabase Cloud**(EU) pour une équipe de 5 à 20 utilisateurs.
+- **Metabase Cloud** (EU) pour une équipe de 5 à 20 utilisateurs.
 
 ### Budget avancé (> cadrage personnalisé)
 
-- **Tableau Cloud**(EU) + Salesforce CRM + analyses prédictives intégrées.
+- **Tableau Cloud** (EU) + Salesforce CRM + analyses prédictives intégrées.
 
-- **Azure Synapse**(tenant EU) pour les PME avec volumes de données importants.
+- **Azure Synapse** (tenant EU) pour les PME avec volumes de données importants.
 
 ## 4. Conformité nLPD pour l'analyse de données
 
 Toute analyse de données clients ou employés tombe sous la nLPD. Règles clés:
 
-- **Pseudonymisation**pour les analyses statistiques (pas besoin du nom complet).
+- **Pseudonymisation** pour les analyses statistiques (pas besoin du nom complet).
 
-- **Minimisation**: n'utiliser que les données strictement nécessaires à l'analyse.
+- **Minimisation** : n'utiliser que les données strictement nécessaires à l'analyse.
 
-- **Hébergement**: Power BI tenant EU ou Metabase self-hosted en Suisse.
+- **Hébergement** : Power BI tenant EU ou Metabase self-hosted en Suisse.
 
-- **Durée de conservation**: définir une durée de conservation des snapshots et logs d'analyse.
+- **Durée de conservation** : définir une durée de conservation des snapshots et logs d'analyse.
 
 ## 5. Cas d'usage: PME de distribution romande
 
@@ -109,7 +110,7 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
@@ -179,7 +180,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

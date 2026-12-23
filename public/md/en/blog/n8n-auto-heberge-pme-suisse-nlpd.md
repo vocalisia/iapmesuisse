@@ -8,15 +8,15 @@ Source: https://iapmesuisse.ch/en/blog/n8n-auto-heberge-pme-suisse-nlpd
 
 ## n8n self-hosted for Swiss SMEs: the path to sovereign automation
 
-In 2026,**data sovereignty**is no longer an academic debate for Swiss SMEs: it has become a compliance criterion, a commercial argument and, in certain sectors, a legal obligation.**n8n self-hosted**is today the automation tool that most rigorously addresses all three requirements.
+In 2026, **data sovereignty** is no longer an academic debate for Swiss SMEs: it has become a compliance criterion, a commercial argument and, in certain sectors, a legal obligation. **n8n self-hosted** is today the automation tool that most rigorously addresses all three requirements.
 
 This article is aimed at CEOs, IT managers and AI consultants working with Swiss SMEs — particularly those in sensitive sectors: healthcare, legal, finance, HR and education.
 
-> For the general context:[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For the general context: [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Why n8n leads in 2026
 
-**n8n**is an open-source workflow automation platform founded in Germany in 2019. In three years it has become the European reference alternative to US solutions such as Zapier.
+**n8n** is an open-source workflow automation platform founded in Germany in 2019. In three years it has become the European reference alternative to US solutions such as Zapier.
 
 ### Three differentiators of n8n for Switzerland
 
@@ -24,11 +24,11 @@ This article is aimed at CEOs, IT managers and AI consultants working with Swiss
 
 - **"Fair-code" model**: the source code is public and auditable. No black box, no single-vendor lock-in.
 
-- **Unlimited extensibility**: you can write custom JavaScript nodes to integrate any system — including Switzerland-specific tools such as**Bexio**,**ProffixPX**,**PostFinance Direct**or cantonal ERPs.
+- **Unlimited extensibility**: you can write custom JavaScript nodes to integrate any system — including Switzerland-specific tools such as **Bexio**, **ProffixPX**, **PostFinance Direct** or cantonal ERPs.
 
 ## 2. Swiss FADP compliance: why n8n self-hosted ticks every box
 
-The new**Swiss Federal Act on Data Protection (nFADP)**, in force since 1 September 2023, imposes several obligations on SMEs automating personal data processing.
+The new **Swiss Federal Act on Data Protection (nFADP)**, in force since 1 September 2023, imposes several obligations on SMEs automating personal data processing.
 
 ### Transparency
 
@@ -40,7 +40,7 @@ Unlike SaaS tools that capture everything by default, n8n lets you define precis
 
 ### Technical security
 
-By self-hosting at**Infomaniak**(Geneva) or**Exoscale**(Zürich, Geneva), you benefit from:
+By self-hosting at **Infomaniak** (Geneva) or **Exoscale** (Zürich, Geneva), you benefit from:
 
 - Physical hosting in Switzerland (ISO 27001 certified data centres).
 
@@ -54,9 +54,9 @@ By self-hosting at**Infomaniak**(Geneva) or**Exoscale**(Zürich, Geneva), you be
 
 ### Option A — Infomaniak (Geneva): managed simplicity
 
-Infomaniak offers a**Cloud Server**sized for n8n:
+Infomaniak offers a **Cloud Server** sized for n8n:
 
-- custom project scope, ideal for SMEs with 5–50 employees.
+- From 4 vCPUs / 8 GB RAM, ideal for SMEs with 5–50 employees.
 
 - Support in French, German and Italian.
 
@@ -78,7 +78,7 @@ For SMEs with their own infrastructure (Synology NAS, ESXi): n8n can run on Dock
 
 ### Fiduciary in Lausanne
 
-Automatic sync of scanned supplier invoices → OCR → entry into Bexio → accountant notification.**18 hours saved per month**for the bookkeeper.
+Automatic sync of scanned supplier invoices → OCR → entry into Bexio → accountant notification. **18 hours saved per month** for the bookkeeper.
 
 ### Medical practice in Zurich
 
@@ -90,7 +90,7 @@ Prospect qualification workflow: contact form → anonymised data enrichment →
 
 ## 5. ROI: comment cadrer a Swiss SME save with n8n?
 
-For an**SME with 25 employees**, conservative assumptions:
+For an **SME with 25 employees**, conservative assumptions:
 
 - Total n8n self-hosted cost: custom project scope hosting + custom project scope setup amortised over 24 months = approx. custom project scope.
 
@@ -106,7 +106,7 @@ For an**SME with 25 employees**, conservative assumptions:
 
 ## 6. Conclusion
 
-n8n self-hosted is the**strategic investment**for any Swiss SME that answers YES to at least one of these questions:
+n8n self-hosted is the **strategic investment** for any Swiss SME that answers YES to at least one of these questions:
 
 - Do you process sensitive data (health, legal, financial, HR)?
 
@@ -140,11 +140,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

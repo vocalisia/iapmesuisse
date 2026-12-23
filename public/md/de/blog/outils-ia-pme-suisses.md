@@ -10,7 +10,7 @@ Source: https://iapmesuisse.ch/de/blog/outils-ia-pme-suisses
 
 Der Markt für KI-Tools für Unternehmen ist unübersichtlich. Zwischen Marketingversprechen, schnell wechselnden Anbietern und Lösungen ohne Schweizer Kontext braucht ein KMU eine klare Auswahlmethode.
 
-Dieser Leitfaden zeigt getestete**AI Tools für KMU**in der Schweiz. Der Fokus liegt auf Praxisnutzen, Datenschutz, Teamakzeptanz, Integrationen und langfristiger Wartbarkeit.
+Dieser Leitfaden zeigt getestete **AI Tools für KMU** in der Schweiz. Der Fokus liegt auf Praxisnutzen, Datenschutz, Teamakzeptanz, Integrationen und langfristiger Wartbarkeit.
 
 ## Auswahlkriterien für den Schweizer Markt
 
@@ -26,7 +26,7 @@ Wir bewerten AI Tools für Schweizer KMU nach fünf Kriterien:
 
 - **Einführungsaufwand**: Kann ein KMU-Team das Tool ohne übermässige Komplexität nutzen?
 
-Offizielle Grundlagen finden Sie auf[KMU.admin.ch zum revDSG](https://www.kmu.admin.ch/kmu/de/home/fakten-trends/digitalisierung/datenschutz/neues-datenschutzgesetz-rev-dsg.html)und zur[Digitalisierung von KMU](https://www.kmu.admin.ch/kmu/de/home/fakten-trends/digitalisierung.html).
+Offizielle Grundlagen finden Sie auf [KMU.admin.ch zum revDSG](https://www.kmu.admin.ch/de/neues-datenschutzgesetz-revdsg) und zur [Digitalisierung von KMU](https://www.kmu.admin.ch/de/unterstuetzung-bei-der-digitalisierung-der-kmu).
 
 ## Kategorie 1: Allgemeine KI-Assistenten
 
@@ -306,7 +306,7 @@ Wählen Sie einen Prozess, testen Sie mit wenigen Personen, dokumentieren Sie di
 
 AI Tools für KMU entwickeln sich schnell. Schweizer Unternehmen gewinnen aber nicht durch die längste Tool-Liste, sondern durch saubere Auswahl, klare Datenregeln und echte Prozessverbesserung. Starten Sie klein, messen Sie konkret und skalieren Sie nur, was im Alltag funktioniert.
 
-**Möchten Sie die passenden AI Tools für Ihr KMU identifizieren?**[Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact).
+**Möchten Sie die passenden AI Tools für Ihr KMU identifizieren?** [Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact).
 
 ### Verwandte Artikel
 
@@ -318,7 +318,7 @@ AI Tools für KMU entwickeln sich schnell. Schweizer Unternehmen gewinnen aber n
 
 ### Externe Ressourcen
 
-- [SECO-KMU-Portal: Digitalisierung](https://www.kmu.admin.ch/kmu/de/home/fakten-trends/digitalisierung.html)
+- [SECO-KMU-Portal: Digitalisierung](https://www.kmu.admin.ch/de/unterstuetzung-bei-der-digitalisierung-der-kmu)
 
 - [Innosuisse: Innovationsförderung für KMU](https://www.innosuisse.admin.ch/de/innovationsfoerderung-fuer-kmu)
 
@@ -334,11 +334,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

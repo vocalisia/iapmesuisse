@@ -1,6 +1,6 @@
 # Buchhaltung mit KI in der Schweiz automatisieren
 
-> Wie künstliche Intelligenz die Buchhaltung von Schweizer KMU transformiert: Tools, Rechnungsautomatisierung, MWST-Konformität, Zeitersparnis und individueller Projektumfang in individueller Projektumfang.
+> Wie künstliche Intelligenz die Buchhaltung von Schweizer KMU transformiert: Tools, Rechnungsautomatisierung, MWST-Konformität, Zeitersparnis und Kosten in CHF.
 
 Source: https://iapmesuisse.ch/de/blog/automatiser-comptabilite-ia
 
@@ -126,7 +126,7 @@ Vor der Automatisierung sollten Sie Ihre aktuellen Prozesse genau dokumentieren:
 
 - Wie viel Zeit verbringen Sie mit Bankabgleichen?
 
-Ein[KI-Reifegrad-Audit](https://iapmesuisse.ch/de/blog/audit-ia-maturite-pme)hilft, die potenziellen Einsparungen genau zu identifizieren.
+Ein [KI-Reifegrad-Audit](https://iapmesuisse.ch/de/blog/audit-ia-maturite-pme) hilft, die potenziellen Einsparungen genau zu identifizieren.
 
 ### Schritt 2: Die richtige Lösung wählen
 
@@ -150,6 +150,7 @@ Die Migration zu einem automatisierten System erfordert saubere Daten:
 - Überprüfung der MWST-Codes
 
 **Geschätzte Dauer**: 2 bis 5 Tage je nach Komplexität
+
 **individueller Projektumfang**: 1'500 – individueller Projektumfang (mit Unterstützung eines Treuhänders)
 
 ### Schritt 4: Automatisierungen konfigurieren
@@ -206,7 +207,7 @@ Nach drei Monaten Betrieb sollten Sie die Ergebnisse messen:
 
 - Fehlerquote bei der Dateneingabe: 4.2 %
 
-**Eingesetzte Lösung:**Bexio Pro + Yokoy + Automatisierung mit Make
+**Eingesetzte Lösung:** Bexio Pro + Yokoy + Automatisierung mit Make
 
 **Investition:**
 
@@ -264,7 +265,7 @@ Finanzdaten gehören zu den sensibelsten Informationen eines Unternehmens. Bei d
 
 - **Backup**: Überprüfen Sie die Backup- und Wiederherstellungspolitik
 
-- **Konformität[nLPD](https://iapmesuisse.ch/de/blog/nlpd-ia-obligations-pme)**: Stellen Sie sicher, dass die Datenverarbeitung konform ist
+- **Konformität [nLPD](https://iapmesuisse.ch/de/blog/nlpd-ia-obligations-pme)**: Stellen Sie sicher, dass die Datenverarbeitung konform ist
 
 ## Aktuelle Grenzen der KI in der Buchhaltung
 
@@ -286,11 +287,11 @@ Die Automatisierung der Buchhaltung durch KI ist für Schweizer KMU keine Zukunf
 
 Der Schlüssel zum Erfolg liegt in einem schrittweisen Ansatz: Beginnen Sie mit den repetitivsten Aufgaben, messen Sie die Ergebnisse und erweitern Sie die Automatisierung Schritt für Schritt.
 
-**Bereit, Ihre Buchhaltung zu automatisieren?**[Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact)und identifizieren Sie die potenziellen Einsparungen für Ihr Unternehmen.
+**Bereit, Ihre Buchhaltung zu automatisieren?** [Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact) und identifizieren Sie die potenziellen Einsparungen für Ihr Unternehmen.
 
 ### Verwandte Artikel
 
-- [Automatisierung von Prozessen mit KI: Praktischer Leitfaden für Schweizer KMU](https://iapmesuisse.ch/de/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Artikel-Pfeiler
+- [Automatisierung von Prozessen mit KI: Praktischer Leitfaden für Schweizer KMU](https://iapmesuisse.ch/de/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Artikel-Pfeiler
 
 - [KI-Budget für Schweizer KMU: Von 500 bis individueller Projektumfang](https://iapmesuisse.ch/de/contact)
 
@@ -312,11 +313,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

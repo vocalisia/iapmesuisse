@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/de/blog/ai-act-eu-pme-suisse-conformite-2026
 
 ## EU AI Act & Schweizer KMU: Konformitätsleitfaden 2026
 
-Viele Geschäftsführer Schweizer KMU glauben, der**AI Act**sei eine EU-Regelung, die sie nicht betreffe. Falsch. Wie die DSGVO zuvor gilt der AI Act extraterritorial für jedes Unternehmen, dessen KI-Systeme in der EU genutzt werden oder dessen Ergebnisse in der EU verwendet werden. Klartext: Wenn Sie auch nur einen einzigen EU-Kunden haben, sind Sie betroffen. Hier sind die Fristen, die konkreten Pflichten je Risikokategorie, die Verzahnung mit dem**nDSG**und die 7-Schritte-Checkliste.
+Viele Geschäftsführer Schweizer KMU glauben, der **AI Act** sei eine EU-Regelung, die sie nicht betreffe. Falsch. Wie die DSGVO zuvor gilt der AI Act extraterritorial für jedes Unternehmen, dessen KI-Systeme in der EU genutzt werden oder dessen Ergebnisse in der EU verwendet werden. Klartext: Wenn Sie auch nur einen einzigen EU-Kunden haben, sind Sie betroffen. Hier sind die Fristen, die konkreten Pflichten je Risikokategorie, die Verzahnung mit dem **nDSG** und die 7-Schritte-Checkliste.
 
 ## Warum der AI Act Schweizer KMU betrifft
 
@@ -20,13 +20,13 @@ Drei Wege machen ihn unumgänglich:
 
 - **In der EU verwendete Outputs**: Ein mehrsprachiger Chatbot eines Romandie-KMU, der französische Interessenten beantwortet, ist betroffen.
 
-Das**nDSG**deckt personenbezogene Daten ab, der**AI Act**das KI-System selbst (Konzeption, Markteinführung, Marktüberwachung). Beides addiert sich. Mehr zur Datenschutzseite in unserem[nDSG-Leitfaden für KMU](https://iapmesuisse.ch/de/blog/nlpd-ia-obligations-pme).
+Das **nDSG** deckt personenbezogene Daten ab, der **AI Act** das KI-System selbst (Konzeption, Markteinführung, Marktüberwachung). Beides addiert sich. Mehr zur Datenschutzseite in unserem [nDSG-Leitfaden für KMU](https://iapmesuisse.ch/de/blog/nlpd-ia-obligations-pme).
 
 ## Die 4 Risikostufen des AI Act
 
 | Stufe | Definition | Status |
 | --- | --- | --- |
-| Inakzeptabel | Social Scoring, kognitive Manipulation, biometrische Echtzeit-Fernidentifizierung zu Strafverfolgung | Verbotenseit Februar 2025 |
+| Inakzeptabel | Social Scoring, kognitive Manipulation, biometrische Echtzeit-Fernidentifizierung zu Strafverfolgung | Verboten seit Februar 2025 |
 | Hochrisiko | Recruiting, Kreditscoring, medizinische Tests, kritische Infrastruktur, Justiz, Migration | Strenge Pflichten: Konformität, Audit, CE-Kennzeichnung, menschliche Aufsicht |
 | Begrenztes Risiko | Chatbots, Deepfakes, generative KI für Endnutzer | Transparenzpflicht: Hinweis auf KI-Interaktion |
 | Minimales Risiko | Spamfilter, Game-KI, einfache E-Commerce-Empfehlungen | Keine besonderen Pflichten |
@@ -47,7 +47,7 @@ Für Schweizer KMU fallen 90% der Use Cases auf begrenztes oder minimales Risiko
 
 ### Schritt 1: Vollständiges Inventar der KI-Systeme
 
-Listen Sie**alle**KI-Tools auf (deklariert UND Schatten-IT) mit: Geschäftsnutzen, Anbieter, verarbeitete Daten, Zielpublikum (EU ja/nein). KMU entdecken meist 3 bis 5 vergessene Tools. Starten Sie mit einem[kostenlosen KI-Audit](https://iapmesuisse.ch/de/contact).
+Listen Sie **alle** KI-Tools auf (deklariert UND Schatten-IT) mit: Geschäftsnutzen, Anbieter, verarbeitete Daten, Zielpublikum (EU ja/nein). KMU entdecken meist 3 bis 5 vergessene Tools. Starten Sie mit einem [kostenlosen KI-Audit](https://iapmesuisse.ch/de/contact).
 
 ### Schritt 2: Klassifizierung nach Risikostufe
 
@@ -67,7 +67,7 @@ Hochrisikosysteme: Nutzer müssen den KI-Output ignorieren können, sind auf Bia
 
 ### Schritt 6: Schulung der Teams (Art. 4 AI Act)
 
-**Pflicht in Kraft seit 2. Februar 2025**: Jeder Mitarbeiter, der ein KI-System beruflich nutzt, muss angemessen geschult sein. Für ein KMU bedeutet das eine Erstschulung von 2-4h + jährliches Update. Siehe unser[KI-Schulungskatalog](https://iapmesuisse.ch/de/formation-ia-pme).
+**Pflicht in Kraft seit 2. Februar 2025**: Jeder Mitarbeiter, der ein KI-System beruflich nutzt, muss angemessen geschult sein. Für ein KMU bedeutet das eine Erstschulung von 2-4h + jährliches Update. Siehe unser [KI-Schulungskatalog](https://iapmesuisse.ch/de/formation-ia-pme).
 
 ### Schritt 7: Logs, Audits, Marktüberwachung
 
@@ -81,7 +81,7 @@ KI-Nutzungslogs mindestens 6 Monate aufbewahren. Vorfallmeldeverfahren etabliere
 | Hochrisiko-Verstoss | 15 Mio. individueller Projektumfang oder 3% Weltumsatz |
 | Falschangaben gegenüber Behörden | 7,5 Mio. individueller Projektumfang oder 1% Weltumsatz |
 
-Sanktionen sind**grössengewichtet**. Für ein KMU mit 5 Mio. individueller Projektumfang Umsatz beträgt die Maximalstrafe bei inakzeptablem Risiko ca. individueller Projektumfang — weit von den medienwirksamen 35 Mio., aber existenzbedrohend.
+Sanktionen sind **grössengewichtet**. Für ein KMU mit 5 Mio. individueller Projektumfang Umsatz beträgt die Maximalstrafe bei inakzeptablem Risiko ca. individueller Projektumfang — weit von den medienwirksamen 35 Mio., aber existenzbedrohend.
 
 ## Verzahnung mit nDSG: nichts doppelt machen
 
@@ -111,7 +111,7 @@ Nein, der AI Act schreibt keinen dedizierten Beauftragten für KMU vor. Ein inte
 
 ### Sind GPT, Claude, Copilot Hochrisiko?
 
-Die GPAI-Modelle selbst sind nicht Hochrisiko. Die**Nutzung**entscheidet. ChatGPT zur E-Mail-Erstellung = begrenztes Risiko. Dasselbe ChatGPT zur Bewerberbewertung = Hochrisiko.
+Die GPAI-Modelle selbst sind nicht Hochrisiko. Die **Nutzung** entscheidet. ChatGPT zur E-Mail-Erstellung = begrenztes Risiko. Dasselbe ChatGPT zur Bewerberbewertung = Hochrisiko.
 
 ### Was passiert, wenn ich nichts unternehme?
 
@@ -119,9 +119,9 @@ Solange kein EU-Kunde klagt, bleibt das konkrete Risiko niedrig. Aber B2B verlan
 
 ### Kann man nDSG- und AI-Act-Konformität kombinieren?
 
-Ja, sogar empfohlen. Die Pflichten überschneiden sich zu 40-60%. Unser[kostenloses KI-Audit](https://iapmesuisse.ch/de/contact)deckt beide Dimensionen ab.
+Ja, sogar empfohlen. Die Pflichten überschneiden sich zu 40-60%. Unser [kostenloses KI-Audit](https://iapmesuisse.ch/de/contact) deckt beide Dimensionen ab.
 
-Möchten Sie wissen, wo Ihr KMU beim AI Act steht?[Buchen Sie ein kostenloses KI-Audit](https://iapmesuisse.ch/de/contact). Vertiefen Sie mit unserem[KI-Budget-Leitfaden](https://iapmesuisse.ch/de/contact)und unseren[Beratungsleistungen](https://iapmesuisse.ch/de/consulting).
+Möchten Sie wissen, wo Ihr KMU beim AI Act steht? [Buchen Sie ein kostenloses KI-Audit](https://iapmesuisse.ch/de/contact). Vertiefen Sie mit unserem [KI-Budget-Leitfaden](https://iapmesuisse.ch/de/contact) und unseren [Beratungsleistungen](https://iapmesuisse.ch/de/consulting).
 
 ## Methode und Verlässlichkeit
 
@@ -135,11 +135,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

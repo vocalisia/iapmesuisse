@@ -16,7 +16,7 @@ Ce guide propose une grille de préparation pour une PME suisse. Il ne constitue
 
 Précisez la situation de départ. Quels outils sont utilisés? Qui détient les données? Quelle partie du travail dépend d'un client, d'un fournisseur ou d'un partenaire? Une difficulté de collecte ne se résout pas nécessairement par un algorithme. Le dossier doit expliquer pourquoi l'approche envisagée répond au problème et quelles autres options ont été considérées.
 
-Définissez ensuite le résultat à produire. Une étude peut remettre une analyse de faisabilité, un protocole d'essai et une décision documentée. Un déploiement peut remettre une connexion opérationnelle, une procédure et des utilisateurs formés. Ces livrables ne correspondent pas au même besoin. Pour structurer le chantier, notre[guide de l'automatisation IA pour PME](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse)distingue les étapes de cadrage et de mise en œuvre.
+Définissez ensuite le résultat à produire. Une étude peut remettre une analyse de faisabilité, un protocole d'essai et une décision documentée. Un déploiement peut remettre une connexion opérationnelle, une procédure et des utilisateurs formés. Ces livrables ne correspondent pas au même besoin. Pour structurer le chantier, notre [guide de l'automatisation IA pour PME](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse) distingue les étapes de cadrage et de mise en œuvre.
 
 ### La fiche projet en une page
 
@@ -41,7 +41,7 @@ Séparez les étapes dans le plan de travail. L'étude de faisabilité peut pré
 
 ## Ce que vise le chèque d'innovation Innosuisse
 
-La[page officielle du chèque d'innovation Innosuisse](https://www.innosuisse.admin.ch/fr/cheque-dinnovation)présente un soutien à une étude préliminaire d'une idée innovante, réalisée avec un partenaire de recherche suisse. Elle mentionne notamment le développement de concepts et l'analyse du potentiel d'innovation et de commercialisation. Ce dispositif ne doit donc pas être présenté comme une remise automatique sur tout achat de logiciel.
+La [page officielle du chèque d'innovation Innosuisse](https://www.innosuisse.admin.ch/fr/cheque-dinnovation) présente un soutien à une étude préliminaire d'une idée innovante, réalisée avec un partenaire de recherche suisse. Elle mentionne notamment le développement de concepts et l'analyse du potentiel d'innovation et de commercialisation. Ce dispositif ne doit donc pas être présenté comme une remise automatique sur tout achat de logiciel.
 
 Parmi les conditions publiées figurent un siège en Suisse avec numéro IDE, moins de 250 équivalents plein temps en tenant compte du groupe, un partenaire de recherche suisse prêt à mener l'étude et l'absence d'un crédit pour étude préliminaire durant les deux dernières années. La page précise que la date de décision fait foi pour ce dernier point. Vérifiez la liste officielle complète et votre situation avant de soumettre.
 
@@ -89,11 +89,11 @@ La qualité d'une question ne prouve pas qu'elle sera financée. Elle sert à ob
 
 ## Trois cas pédagogiques pour utiliser la grille
 
-**Cas A: une entreprise veut déplacer ses documents vers un outil partagé.**Elle connaît les fonctions souhaitées et cherche un accompagnement de configuration. La première étape consiste à distinguer l'installation courante d'une éventuelle incertitude à étudier. Le seul usage d'une recherche assistée par IA ne permet pas de conclure que le chèque d'innovation convient. L'entreprise prépare son besoin et interroge le bon interlocuteur sans annoncer de financement acquis.
+**Cas A: une entreprise veut déplacer ses documents vers un outil partagé.** Elle connaît les fonctions souhaitées et cherche un accompagnement de configuration. La première étape consiste à distinguer l'installation courante d'une éventuelle incertitude à étudier. Le seul usage d'une recherche assistée par IA ne permet pas de conclure que le chèque d'innovation convient. L'entreprise prépare son besoin et interroge le bon interlocuteur sans annoncer de financement acquis.
 
-**Cas B: une PME souhaite étudier une méthode nouvelle sur un corpus de documents difficile.**Elle sait décrire les erreurs actuelles et dispose d'un interlocuteur métier. Elle prépare une hypothèse, une méthode de comparaison et un livrable de décision avec un partenaire de recherche. La grille l'aide à vérifier les conditions administratives publiées. Le dossier demeure soumis à l'évaluation de l'organisme; ce cas fictif ne prédit pas son acceptation.
+**Cas B: une PME souhaite étudier une méthode nouvelle sur un corpus de documents difficile.** Elle sait décrire les erreurs actuelles et dispose d'un interlocuteur métier. Elle prépare une hypothèse, une méthode de comparaison et un livrable de décision avec un partenaire de recherche. La grille l'aide à vérifier les conditions administratives publiées. Le dossier demeure soumis à l'évaluation de l'organisme; ce cas fictif ne prédit pas son acceptation.
 
-**Cas C: une structure a déjà reçu une décision sur une étude préliminaire.**Avant de supposer qu'un autre projet est admissible, elle retrouve la date et la nature de cette décision. Elle les confronte au critère courant et demande une clarification si nécessaire. Le changement de titre du projet ne suffit pas à régler la question de l'antécédent. L'exemple montre l'utilité d'un historique fiable, sans interpréter une situation réelle.
+**Cas C: une structure a déjà reçu une décision sur une étude préliminaire.** Avant de supposer qu'un autre projet est admissible, elle retrouve la date et la nature de cette décision. Elle les confronte au critère courant et demande une clarification si nécessaire. Le changement de titre du projet ne suffit pas à régler la question de l'antécédent. L'exemple montre l'utilité d'un historique fiable, sans interpréter une situation réelle.
 
 ### Ce que ces exemples ne démontrent pas
 
@@ -111,11 +111,11 @@ Sur les sujets fiscaux, ne reprenez pas un pourcentage ou un article de loi trou
 
 ## Examiner les possibilités cantonales sans les inventer
 
-Un projet local peut justifier un échange avec les services de promotion économique ou un organisme d'accompagnement pertinent. Le[Portail PME de la Confédération présente des organismes de soutien à la numérisation](https://www.kmu.admin.ch/fr/soutien-a-la-numerisation-des-pme), en précisant que cette présentation n’est pas exhaustive. Cette liste sert à identifier un interlocuteur; elle ne confirme pas une prise en charge de votre projet. Préparez les mêmes informations de base: lieu d'implantation, activité, effectif, problème, stade et interlocuteurs. Demandez le nom exact du dispositif, sa version, les conditions et la procédure. Une réponse orale générale doit être précisée avant d'être intégrée au plan du projet.
+Un projet local peut justifier un échange avec les services de promotion économique ou un organisme d'accompagnement pertinent. Le [Portail PME de la Confédération présente des organismes de soutien à la numérisation](https://www.kmu.admin.ch/fr/soutien-a-la-numerisation-des-pme), en précisant que cette présentation n’est pas exhaustive. Cette liste sert à identifier un interlocuteur; elle ne confirme pas une prise en charge de votre projet. Préparez les mêmes informations de base: lieu d'implantation, activité, effectif, problème, stade et interlocuteurs. Demandez le nom exact du dispositif, sa version, les conditions et la procédure. Une réponse orale générale doit être précisée avant d'être intégrée au plan du projet.
 
 Ne transposez pas les conditions d'un canton à un autre et ne supposez pas qu'un dispositif nommé dans un ancien article est toujours ouvert. Conservez l'adresse de la page officielle et la date de consultation. Si un formulaire renvoie à un règlement, lisez les deux. En présence d'une contradiction, demandez une clarification plutôt que de retenir la version la plus favorable.
 
-Notre[guide des aides à l'innovation en Suisse](https://iapmesuisse.ch/fr/blog/aides-innovation-suisse-2026)sert à explorer un autre angle du sujet. Utilisez ensuite la documentation officielle du programme retenu pour arrêter les conditions de votre dossier. Le rôle de cette page est la préparation de l'éligibilité d'un projet de digitalisation, pas la reproduction d'un catalogue de tous les soutiens suisses.
+Notre [guide des aides à l'innovation en Suisse](https://iapmesuisse.ch/fr/blog/aides-innovation-suisse-2026) sert à explorer un autre angle du sujet. Utilisez ensuite la documentation officielle du programme retenu pour arrêter les conditions de votre dossier. Le rôle de cette page est la préparation de l'éligibilité d'un projet de digitalisation, pas la reproduction d'un catalogue de tous les soutiens suisses.
 
 ## Vérifier le cumul et le calendrier auprès des organismes
 
@@ -153,7 +153,11 @@ Prévoyez une date à laquelle l'équipe décide de déposer, de réviser ou de 
 
 À la fin de cette démarche, vous devez disposer d'une fiche projet, d'une liste de conditions vérifiées, des questions ouvertes et d'un interlocuteur pour chacune. C'est un résultat utile même si le dispositif initial n'est pas adapté. Vous pouvez alors revoir le périmètre, rechercher une autre forme d'accompagnement ou décider de poursuivre par vos propres moyens.
 
-Pour comprendre le rôle des partenaires de recherche, consultez le[guide de l'écosystème Innosuisse, EPFL et HEG](https://iapmesuisse.ch/fr/blog/ecosysteme-innosuisse-epfl-heg-aides-pme). Pour clarifier d'abord la tâche à simplifier, vous pouvez[réserver un diagnostic IA avec IAPME Suisse](https://iapmesuisse.ch/fr/rendez-vous/audit-ia). Ce premier échange ne vaut ni validation d'éligibilité, ni engagement d'un organisme de financement.
+Pour comprendre le rôle des partenaires de recherche, consultez le [guide de l'écosystème Innosuisse, EPFL et HEG](https://iapmesuisse.ch/fr/blog/ecosysteme-innosuisse-epfl-heg-aides-pme). Pour clarifier d'abord la tâche à simplifier, vous pouvez [réserver un diagnostic IA avec IAPME Suisse](https://iapmesuisse.ch/fr/rendez-vous/audit-ia). Ce premier échange ne vaut ni validation d'éligibilité, ni engagement d'un organisme de financement.
+
+## Guide pilier associé
+
+Pour articuler aides fédérales, aides cantonales et partenaire de recherche, consultez le [guide pour financer un projet d'IA en Suisse](https://iapmesuisse.ch/fr/blog/financer-projet-ia-pme-suisse-aides-guide-pilier-2026).
 
 ## Méthode et fiabilité
 
@@ -167,11 +171,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -237,7 +241,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

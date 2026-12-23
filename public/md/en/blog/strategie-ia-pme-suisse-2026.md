@@ -32,19 +32,19 @@ Before investing a single franc, you need to know your starting point. The AI ma
 
 ### The Five Dimensions of AI Maturity
 
-**1. Data**— Do you have structured, accessible, and reliable data? A Geneva-based food distribution SME discovered during its audit that 40% of its product records contained duplicates. Cleaning this database took three weeks but was essential for the success of all subsequent AI projects.
+**1. Data** — Do you have structured, accessible, and reliable data? A Geneva-based food distribution SME discovered during its audit that 40% of its product records contained duplicates. Cleaning this database took three weeks but was essential for the success of all subsequent AI projects.
 
-**2. Processes**— Are your business processes documented? AI automates existing processes. If your processes are informal or inconsistent, AI will amplify chaos rather than efficiency.
+**2. Processes** — Are your business processes documented? AI automates existing processes. If your processes are informal or inconsistent, AI will amplify chaos rather than efficiency.
 
-**3. Skills**— Do you have internal profiles capable of managing an AI project? This doesn’t mean data scientists but people who can translate business needs into data and logic terms.
+**3. Skills** — Do you have internal profiles capable of managing an AI project? This doesn’t mean data scientists but people who can translate business needs into data and logic terms.
 
-**4. Technology**— What is the state of your tech stack? An aging ERP without APIs, an unconnected CRM, Excel files as databases — all are barriers identifiable during the audit.
+**4. Technology** — What is the state of your tech stack? An aging ERP without APIs, an unconnected CRM, Excel files as databases — all are barriers identifiable during the audit.
 
-**5. Culture**— Does your leadership actively support transformation? AI projects fail almost always due to human reasons, not technical ones.
+**5. Culture** — Does your leadership actively support transformation? AI projects fail almost always due to human reasons, not technical ones.
 
 ### Quick Scoring Grid
 
-Rate each dimension custom project scope) to 5 (advanced):
+Rate each dimension from 1 (immature) to 5 (advanced):
 
 - **Score 5-10**: Foundation phase. Prioritize data and processes before any AI tool.
 
@@ -52,7 +52,7 @@ Rate each dimension custom project scope) to 5 (advanced):
 
 - **Score 18-25**: Deployment phase. Cross-functional AI strategy with formal governance.
 
-Most Swiss SMEs with 20 to 100 employees score between 9 and 14 — sufficient to start but insufficient to scale without a plan. For a formal evaluation, our guide on[AI maturity audit for Swiss SMEs](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)provides a complete methodology.
+Most Swiss SMEs with 20 to 100 employees score between 9 and 14 — sufficient to start but insufficient to scale without a plan. For a formal evaluation, our guide on [AI maturity audit for Swiss SMEs](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme) provides a complete methodology.
 
 ## Step 2 — Prioritization of Use Cases
 
@@ -70,15 +70,15 @@ Position each identified use case on two axes:
 
 ### The Most Profitable Use Cases for Swiss SMEs in 2026
 
-**Automated Customer Service**— A multilingual AI chatbot (FR/DE/IT/EN) capable of handling 60-70% of incoming requests without human intervention. A Vaud-based IT services SME reduced its ticket processing time custom project scope. Check out our[Swiss SME chatbot implementation guide](https://iapmesuisse.ch/fr/blog/chatbot-ia-service-client-pme-suisse)to structure this first project.
+**Automated Customer Service** — A multilingual AI chatbot (FR/DE/IT/EN) capable of handling 60-70% of incoming requests without human intervention. A Vaud-based IT services SME reduced its ticket processing time from 4 hours to 45 minutes on average after deploying an AI assistant connected to its knowledge base. Check out our [Swiss SME chatbot implementation guide](https://iapmesuisse.ch/fr/blog/chatbot-ia-service-client-pme-suisse) to structure this first project.
 
-**Lead Generation and Qualification**— AI can automatically score incoming prospects based on their profile, enrich CRM data, and prioritize sales follow-ups. Typical ROI: +35% conversion rate for leads contacted within the first two hours.
+**Lead Generation and Qualification** — AI can automatically score incoming prospects based on their profile, enrich CRM data, and prioritize sales follow-ups. Typical ROI: +35% conversion rate for leads contacted within the first two hours.
 
-**Automated Accounting and Invoicing**— Intelligent OCR coupled with an ERP to process supplier invoices without manual entry. A Bern-based SME with 45 employees saved 1.2 FTE annually on this single task.
+**Automated Accounting and Invoicing** — Intelligent OCR coupled with an ERP to process supplier invoices without manual entry. A Bern-based SME with 45 employees saved 1.2 FTE annually on this single task.
 
-**Marketing Content Generation**— Writing articles, newsletters, product sheets in FR/DE via LLM fine-tuned to your editorial guidelines. Estimated time savings: 60-70% on standard content production.
+**Marketing Content Generation** — Writing articles, newsletters, product sheets in FR/DE via LLM fine-tuned to your editorial guidelines. Estimated time savings: 60-70% on standard content production.
 
-**Predictive Stock Analysis**— For retail SMEs, AI can forecast demand 4-8 weeks ahead and optimize supplier orders. Reduced stockouts by 40% and overstock by 25% for a Zurich-based SME specializing in medical equipment.
+**Predictive Stock Analysis** — For retail SMEs, AI can forecast demand 4-8 weeks ahead and optimize supplier orders. Reduced stockouts by 40% and overstock by 25% for a Zurich-based SME specializing in medical equipment.
 
 ## Step 3 — The 5-Step Roadmap
 
@@ -191,13 +191,13 @@ AI is not a project. It’s a permanent organizational capability:
 
 The nLPD imposes specific obligations when using AI to process personal data:
 
-**Transparency**— Your clients and prospects must be informed if a decision affecting them is made (even partially) by an automated system. This applies notably to credit scoring, offer personalization, and HR application sorting.
+**Transparency** — Your clients and prospects must be informed if a decision affecting them is made (even partially) by an automated system. This applies notably to credit scoring, offer personalization, and HR application sorting.
 
-**Right to Explanation**— Anyone can request an explanation for an automated decision affecting them. You must be able to provide it — which requires technical choices on the AI models used (explainable models vs black boxes).
+**Right to Explanation** — Anyone can request an explanation for an automated decision affecting them. You must be able to provide it — which requires technical choices on the AI models used (explainable models vs black boxes).
 
-**Privacy by Design**— New AI systems must integrate data protection from the design stage, not as a post-deployment fix.
+**Privacy by Design** — New AI systems must integrate data protection from the design stage, not as a post-deployment fix.
 
-**Data Localization**— For sensitive data, prioritize cloud providers with data centers in Switzerland or the EU. Microsoft Azure Switzerland North (Zurich) and Google Cloud Europe-West6 (Zurich) are compliant options.
+**Data Localization** — For sensitive data, prioritize cloud providers with data centers in Switzerland or the EU. Microsoft Azure Switzerland North (Zurich) and Google Cloud Europe-West6 (Zurich) are compliant options.
 
 ### Internal AI Governance Charter
 
@@ -229,7 +229,7 @@ Studies show that 70% of the performance gap between SMEs deploying AI is not du
 
 ### Resources Available in Switzerland
 
-- **HES-SO**(University of Applied Sciences Western Switzerland): Continuing education in applied AI, recognized certifications
+- **HES-SO** (University of Applied Sciences Western Switzerland): Continuing education in applied AI, recognized certifications
 
 - **EPFL Extension School**: Online courses on AI and machine learning, accessible without technical background
 
@@ -285,15 +285,15 @@ Studies show that 70% of the performance gap between SMEs deploying AI is not du
 
 ## Mistakes to Avoid
 
-**Starting with technology instead of needs**— "We will deploy ChatGPT" is not a strategy. "We will reduce client request processing time by 50%" is.
+**Starting with technology instead of needs** — "We will deploy ChatGPT" is not a strategy. "We will reduce client request processing time by 50%" is.
 
-**Underestimating change management**— AI changes jobs. Involve affected teams from the audit phase, not after deployment.
+**Underestimating change management** — AI changes jobs. Involve affected teams from the audit phase, not after deployment.
 
-**Neglecting data quality**— Garbage in, garbage out. AI trained on poor-quality data produces poor-quality results, often with artificial confidence that makes them dangerous.
+**Neglecting data quality** — Garbage in, garbage out. AI trained on poor-quality data produces poor-quality results, often with artificial confidence that makes them dangerous.
 
-**Ignoring regulations**— The nLPD and future European AI regulations (affecting Swiss companies exporting to the EU) are not optional.
+**Ignoring regulations** — The nLPD and future European AI regulations (affecting Swiss companies exporting to the EU) are not optional.
 
-**Trying to do everything in-house**— It’s not cost-effective for a 50-person SME to hire a full-time data scientist. The hybrid model (light internal skills + specialized Swiss provider) is almost always more efficient.
+**Trying to do everything in-house** — It’s not cost-effective for a 50-person SME to hire a full-time data scientist. The hybrid model (light internal skills + specialized Swiss provider) is almost always more efficient.
 
 ## Conclusion: AI as a Sustainable Competitive Advantage
 
@@ -323,11 +323,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

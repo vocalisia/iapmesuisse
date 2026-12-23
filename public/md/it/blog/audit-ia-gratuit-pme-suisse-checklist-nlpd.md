@@ -8,11 +8,11 @@ Source: https://iapmesuisse.ch/it/blog/audit-ia-gratuit-pme-suisse-checklist-nlp
 
 ## Audit IA gratuito PMI svizzere · Checklist nLPD + AI Act 2026
 
-Lei dirige una PMI nella Svizzera romanda, tedesca o italiana e sente parlare di IA ovunque senza sapere da dove cominciare? Un audit IA gratuito non è un argomento di marketing, è un risultato concreto: 30-60 minuti per cartografare i suoi processi, identificare 5 quick win, stimare il ROI e verificare la conformità con la**nLPD (nuova LPD)**e l'**AI Act**. Questa guida mostra esattamente cosa contiene, le tappe da seguire e la checklist 12 punti da utilizzare oggi stesso.
+Lei dirige una PMI nella Svizzera romanda, tedesca o italiana e sente parlare di IA ovunque senza sapere da dove cominciare? Un audit IA gratuito non è un argomento di marketing, è un risultato concreto: 30-60 minuti per cartografare i suoi processi, identificare 5 quick win, stimare il ROI e verificare la conformità con la **nLPD (nuova LPD)** e l'**AI Act**. Questa guida mostra esattamente cosa contiene, le tappe da seguire e la checklist 12 punti da utilizzare oggi stesso.
 
 ## Perché un audit IA gratuito (non solo una demo)
 
-Una demo Le mostra uno strumento. Un audit IA esamina**la sua**azienda: workflow, volumi, conformità, team, dati. La differenza è cardinale nel 2026: con l'**AI Act**che si applica extraterritorialmente alle PMI svizzere che servono clienti UE, e la**nLPD**in vigore da settembre 2023, scegliere uno strumento IA senza audit equivale a firmare un contratto senza leggerlo.
+Una demo Le mostra uno strumento. Un audit IA esamina **la sua** azienda: workflow, volumi, conformità, team, dati. La differenza è cardinale nel 2026: con l'**AI Act** che si applica extraterritorialmente alle PMI svizzere che servono clienti UE, e la **nLPD** in vigore da settembre 2023, scegliere uno strumento IA senza audit equivale a firmare un contratto senza leggerlo.
 
 Concretamente, un audit IA gratuito serio fornisce:
 
@@ -20,11 +20,11 @@ Concretamente, un audit IA gratuito serio fornisce:
 
 - **5 quick win**: automazioni ad alto ROI realizzabili in meno di 4 settimane
 
-- **Punteggio di maturità IA**su 100 (team, dati, processi, governance)
+- **Punteggio di maturità IA** su 100 (team, dati, processi, governance)
 
-- **Roadmap 90 giorni**prioritizzata per ROI/sforzo
+- **Roadmap 90 giorni** prioritizzata per ROI/sforzo
 
-- **Valutazione conformità nLPD + AI Act**per ogni caso d'uso identificato
+- **Valutazione conformità nLPD + AI Act** per ogni caso d'uso identificato
 
 ## I 12 punti della checklist nLPD + AI Act 2026
 
@@ -43,21 +43,21 @@ Concretamente, un audit IA gratuito serio fornisce:
 | 11 | Meccanismo di notifica violazione dati entro 72h | ✓ | — |
 | 12 | Log di utilizzo IA conservati per almeno 6 mesi | — | ✓ |
 
-Per i dettagli completi, consulti la nostra[guida nLPD per PMI](https://iapmesuisse.ch/it/blog/nlpd-ia-obligations-pme).
+Per i dettagli completi, consulti la nostra [guida nLPD per PMI](https://iapmesuisse.ch/it/blog/nlpd-ia-obligations-pme).
 
 ## I 5 quick win più frequenti nelle PMI svizzere
 
 ### 1. Redazione di rapporti, preventivi e documenti
 
-Risparmio tipico:**60-70%**del tempo di redazione. Strumenti: ChatGPT Team, Microsoft Copilot, Claude Pro. Costo: 18-perimetro personalizzato/utente/mese.
+Risparmio tipico: **60-70%** del tempo di redazione. Strumenti: ChatGPT Team, Microsoft Copilot, Claude Pro. Costo: 18-perimetro personalizzato/utente/mese.
 
 ### 2. Pre-elaborazione delle email in entrata
 
-Smistamento, classificazione, suggerimenti di risposta. Risparmio:**40-50%**del tempo nella casella postale. Conforme alla nLPD con Microsoft 365 ospitato in Svizzera o UE.
+Smistamento, classificazione, suggerimenti di risposta. Risparmio: **40-50%** del tempo nella casella postale. Conforme alla nLPD con Microsoft 365 ospitato in Svizzera o UE.
 
 ### 3. Automazione della prospezione B2B
 
-Arricchimento lead, scoring, sequenze personalizzate. Attenzione: l'**AI Act**classifica la prospezione automatizzata con profilazione come rischio limitato (trasparenza obbligatoria).
+Arricchimento lead, scoring, sequenze personalizzate. Attenzione: l'**AI Act** classifica la prospezione automatizzata con profilazione come rischio limitato (trasparenza obbligatoria).
 
 ### 4. Servizio clienti multilingue 24/7
 
@@ -65,7 +65,7 @@ Chatbot specializzati FAQ + passaggio a operatore umano. Risparmio: 30-50% dei t
 
 ### 5. Supporto decisionale in contabilità
 
-Categorizzazione automatica delle scritture, rilevamento anomalie, pre-inserimento. Veda i nostri casi concreti negli[studi di caso PMI svizzere](https://iapmesuisse.ch/it/blog/etudes-cas-pme-romandes-ia).
+Categorizzazione automatica delle scritture, rilevamento anomalie, pre-inserimento. Veda i nostri casi concreti negli [studi di caso PMI svizzere](https://iapmesuisse.ch/it/blog/etudes-cas-pme-romandes-ia).
 
 ## Lo svolgimento di un audit IA gratuito IAPME Suisse
 
@@ -77,7 +77,7 @@ Categorizzazione automatica delle scritture, rilevamento anomalie, pre-inserimen
 | 4. Restituzione | 30 min | 5 quick win prioritizzati + ROI stimato |
 | 5. Roadmap 90 giorni | inclusa | Piano d'azione con perimetro personalizzato |
 
-Prenoti il suo[audit gratuito online](https://iapmesuisse.ch/it/contact).
+Prenoti il suo [audit gratuito online](https://iapmesuisse.ch/it/contact).
 
 ## Errori frequenti rivelati dall'audit
 
@@ -89,7 +89,7 @@ Prenoti il suo[audit gratuito online](https://iapmesuisse.ch/it/contact).
 
 - **Sovrainvestimento in strumenti**: 5-8 abbonamenti IA cumulati quando 2 basterebbero
 
-- **Nessuna formazione**: adozione al 15-20% invece del 70% potenziale (veda[formazione IA per dirigenti](https://iapmesuisse.ch/it/blog/formation-ia-dirigeants))
+- **Nessuna formazione**: adozione al 15-20% invece del 70% potenziale (veda [formazione IA per dirigenti](https://iapmesuisse.ch/it/blog/formation-ia-dirigeants))
 
 ## FAQ
 
@@ -113,7 +113,7 @@ NDA disponibile su richiesta. Nessun dato cliente reale viene analizzato durante
 
 Specializzazione PMI svizzere 5-50 dipendenti, multilingue FR/DE/IT/EN, ancoraggio locale a Sion VS, vocabolario operativo invece di gergo corporate. Ed è gratuito.
 
-Vuole quantificare il potenziale IA della sua PMI in 30 minuti?[Prenoti il suo audit IA gratuito](https://iapmesuisse.ch/it/contact). Può anche testare il suo livello con il[quiz di maturità IA](https://iapmesuisse.ch/it/quiz/maturite-ia)prima della chiamata.
+Vuole quantificare il potenziale IA della sua PMI in 30 minuti? [Prenoti il suo audit IA gratuito](https://iapmesuisse.ch/it/contact). Può anche testare il suo livello con il [quiz di maturità IA](https://iapmesuisse.ch/it/quiz/maturite-ia) prima della chiamata.
 
 ## Metodo e affidabilità
 
@@ -127,11 +127,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

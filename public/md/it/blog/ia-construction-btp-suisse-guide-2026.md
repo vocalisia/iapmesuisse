@@ -8,15 +8,15 @@ Source: https://iapmesuisse.ch/it/blog/ia-construction-btp-suisse-guide-2026
 
 ## IA per l'edilizia svizzera: guida pratica 2026
 
-Il settore delle costruzioni rappresenta**l'8 % del PIL svizzero**e impiega 330 000 persone. È anche uno dei settori meno digitalizzati, con margini sotto pressione e una carenza strutturale di manodopera. Nel 2026 l'IA fornisce risposte concrete a queste sfide, trasformando le PMI edili da aziende reattive a organizzazioni proattive e data-driven.
+Il settore delle costruzioni rappresenta **l'8 % del PIL svizzero** e impiega 330 000 persone. È anche uno dei settori meno digitalizzati, con margini sotto pressione e una carenza strutturale di manodopera. Nel 2026 l'IA fornisce risposte concrete a queste sfide, trasformando le PMI edili da aziende reattive a organizzazioni proattive e data-driven.
 
-> Per il contesto generale, vedere la[guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale, vedere la [guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Cinque applicazioni IA concrete nell'edilizia svizzera
 
 ### Qualificazione automatica delle gare d'appalto
 
-L'IA analizza i dossier di gara (SIMAP, construire.ch), estrae i criteri chiave (scadenze, requisiti tecnici, budget stimato), li confronta con le capacità dell'azienda e genera una raccomandazione: rispondere o meno, con un punteggio di pertinenza. Per una PMI edile che gestisce 80 gare/anno, la selezione manuale richiede**120 ore**. Con l'IA:**15 ore**. Il tempo risparmiato viene reindirizzato verso l'elaborazione di offerte più competitive e più mirate.
+L'IA analizza i dossier di gara (SIMAP, construire.ch), estrae i criteri chiave (scadenze, requisiti tecnici, budget stimato), li confronta con le capacità dell'azienda e genera una raccomandazione: rispondere o meno, con un punteggio di pertinenza. Per una PMI edile che gestisce 80 gare/anno, la selezione manuale richiede **120 ore**. Con l'IA: **15 ore**. Il tempo risparmiato viene reindirizzato verso l'elaborazione di offerte più competitive e più mirate.
 
 ### Generazione e verifica di documenti normativi
 
@@ -28,11 +28,11 @@ Tablet o smartphone dotati di IA acquisiscono le foto del cantiere, le confronta
 
 ### Previsione dei perimetro personalizzato e rilevamento delle deviazioni
 
-L'IA confronta i perimetro personalizzato reali con i budget in tempo reale, identifica precocemente le voci in deviazione e propone misure correttive. Per le PMI con 5-10 cantieri simultanei, il guadagno è stimato in**3-5 % del costo totale dei progetti**. Questo significa che su un volume d'affari di perimetro personalizzato milioni annui, il risparmio supera facilmente i perimetro personalizzato
+L'IA confronta i perimetro personalizzato reali con i budget in tempo reale, identifica precocemente le voci in deviazione e propone misure correttive. Per le PMI con 5-10 cantieri simultanei, il guadagno è stimato in **3-5 % del costo totale dei progetti**. Questo significa che su un volume d'affari di perimetro personalizzato milioni annui, il risparmio supera facilmente i perimetro personalizzato
 
 ### Sicurezza predittiva
 
-Analisi degli incidenti storici e delle condizioni meteorologiche per prevedere i rischi di sicurezza per cantiere. Avvisi automatici ai responsabili di cantiere. Riduzione degli incidenti:**15-25 %**secondo gli studi di settore. Meno incidenti significa anche premi SUVA più bassi e una reputazione aziendale più solida, elementi fondamentali per vincere appalti pubblici.
+Analisi degli incidenti storici e delle condizioni meteorologiche per prevedere i rischi di sicurezza per cantiere. Avvisi automatici ai responsabili di cantiere. Riduzione degli incidenti: **15-25 %** secondo gli studi di settore. Meno incidenti significa anche premi SUVA più bassi e una reputazione aziendale più solida, elementi fondamentali per vincere appalti pubblici.
 
 ## 2. Strumenti IA consigliati per l'edilizia svizzera
 
@@ -52,9 +52,9 @@ L'IFPDT (Incaricato federale della protezione dei dati e della trasparenza) è l
 
 ## 4. ROI per una PMI edile di 30 persone
 
-- Qualificazione gare: -105 ore/anno × perimetro personalizzato/ora =**perimetro personalizzatono**.
+- Qualificazione gare: -105 ore/anno × perimetro personalizzato/ora = **perimetro personalizzatono**.
 
-- Riduzione deviazioni di budget (3 % di perimetro personalizzatono):**perimetro personalizzatono**.
+- Riduzione deviazioni di budget (3 % di perimetro personalizzatono): **perimetro personalizzatono**.
 
 - Riduzione incidenti (-20 %): diminuzione dei premi SUVA, meno assenze. Valore difficile da quantificare ma reale.
 
@@ -64,15 +64,15 @@ L'IFPDT (Incaricato federale della protezione dei dati e della trasparenza) è l
 
 ### Caso 1 — Impresa edile ticinese, 25 dipendenti
 
-Un'impresa edile di medie dimensioni nel Canton Ticino gestiva ogni anno circa 60 gare d'appalto pubbliche tramite SIMAP. Il processo di selezione e qualificazione manuale occupava due tecnici per quasi quattro mesi all'anno. Dopo l'implementazione di un sistema IA per la qualificazione automatica, il tempo dedicato è sceso perimetro personalizzato. Il team ha potuto concentrarsi sulla redazione di offerte di qualità superiore, aumentando il tasso di aggiudicazione dal 12 % al 19 %. Impatto finanziario stimato:**perimetro personalizzato di nuovi contratti aggiudicati**nel primo anno.
+Un'impresa edile di medie dimensioni nel Canton Ticino gestiva ogni anno circa 60 gare d'appalto pubbliche tramite SIMAP. Il processo di selezione e qualificazione manuale occupava due tecnici per quasi quattro mesi all'anno. Dopo l'implementazione di un sistema IA per la qualificazione automatica, il tempo dedicato è sceso da 110 ore a 14 ore annue. Il team ha potuto concentrarsi sulla redazione di offerte di qualità superiore, aumentando il tasso di aggiudicazione dal 12 % al 19 %. Impatto finanziario stimato: **perimetro personalizzato di nuovi contratti aggiudicati** nel primo anno.
 
 ### Caso 2 — Costruttore di strade, Canton Vaud, 18 persone
 
-Una PMI specializzata in lavori stradali ha adottato il monitoraggio IA dei cantieri con PlanRadar. Prima dell'implementazione, i ritardi venivano rilevati mediamente 3 settimane dopo il loro inizio, quando era già difficile intervenire. Con l'IA, gli alert anticipatori permettono di intervenire entro 4 giorni. Risultato: riduzione degli sforamenti di budget del**4,2 %**su un fatturato annuo di perimetro personalizzato milioni, pari a un risparmio netto di**perimetro personalizzato**in 12 mesi.
+Una PMI specializzata in lavori stradali ha adottato il monitoraggio IA dei cantieri con PlanRadar. Prima dell'implementazione, i ritardi venivano rilevati mediamente 3 settimane dopo il loro inizio, quando era già difficile intervenire. Con l'IA, gli alert anticipatori permettono di intervenire entro 4 giorni. Risultato: riduzione degli sforamenti di budget del **4,2 %** su un fatturato annuo di perimetro personalizzato milioni, pari a un risparmio netto di **perimetro personalizzato** in 12 mesi.
 
 ### Caso 3 — Studio di architettura e ingegneria, Zurigo, 12 persone
 
-Uno studio zurighese che lavora principalmente con committenti istituzionali ha automatizzato la generazione dei documenti normativi SIA. Prima, ogni progetto richiedeva 6-8 ore di redazione documentale. Con l'IA, il tempo è sceso a 45 minuti per progetto. Su 35 progetti annui, il guadagno è di oltre**220 ore**, equivalenti a**perimetro personalizzato**di capacità produttiva liberata.
+Uno studio zurighese che lavora principalmente con committenti istituzionali ha automatizzato la generazione dei documenti normativi SIA. Prima, ogni progetto richiedeva 6-8 ore di redazione documentale. Con l'IA, il tempo è sceso a 45 minuti per progetto. Su 35 progetti annui, il guadagno è di oltre **220 ore**, equivalenti a **perimetro personalizzato** di capacità produttiva liberata.
 
 ## 6. FAQ — Domande frequenti sull'IA nell'edilizia svizzera
 
@@ -90,7 +90,7 @@ I passi fondamentali sono tre: primo, scegliere un fornitore con datacenter in S
 
 [Vedi anche: IA e gestione dei progetti per le PMI svizzere](https://iapmesuisse.ch/it/blog/ia-gestion-projets-pme-suisse-2026)
 
-Pronto a trasformare la tua PMI con l'IA?[Contatta i nostri esperti per un audit gratuito di 30 minuti](https://iapmesuisse.ch/it/contact).
+Pronto a trasformare la tua PMI con l'IA? [Contatta i nostri esperti per un audit gratuito di 30 minuti](https://iapmesuisse.ch/it/contact).
 
 ## Per approfondire
 
@@ -116,11 +116,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/fr/blog/ia-sap-erp-pme-suisse-guide-2026
 
 ## IA pour les ERP suisses (SAP, Abacus, ProConcept): guide PME 2026
 
-Plus de**40 % des PME suisses de 20 à 250 employés**utilisent un ERP (Abacus, SAP Business One, ProConcept, Sage 200, Microsoft Dynamics). Ces systèmes centraux contiennent la majorité des données opérationnelles. Les augmenter par IA est l'une des voies à plus fort ROI en 2026.
+Plus de **40 % des PME suisses de 20 à 250 employés** utilisent un ERP (Abacus, SAP Business One, ProConcept, Sage 200, Microsoft Dynamics). Ces systèmes centraux contiennent la majorité des données opérationnelles. Les augmenter par IA est l'une des voies à plus fort ROI en 2026.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Quatre façons d'augmenter votre ERP avec l'IA
 
@@ -20,25 +20,25 @@ Un LLM indexe vos données ERP (commandes, stocks, clients, finances) et répond
 
 ### Prévision de demande et réapprovisionnement intelligent
 
-L'IA analyse les données de vente de l'ERP, intègre les données externes (météo, événements, saisons), et produit des prévisions de demande par référence. Résultat: moins de ruptures, moins de surstocks. Voir[IA pour la logistique suisse](https://iapmesuisse.ch/fr/blog/ia-logistique-supply-chain-suisse-2026).
+L'IA analyse les données de vente de l'ERP, intègre les données externes (météo, événements, saisons), et produit des prévisions de demande par référence. Résultat: moins de ruptures, moins de surstocks. Voir [IA pour la logistique suisse](https://iapmesuisse.ch/fr/blog/ia-logistique-supply-chain-suisse-2026).
 
 ### Automatisation des processus ERP via n8n
 
-n8n se connecte à l'API de votre ERP et automatise: création de commande fournisseur déclenchée par le niveau de stock, notification client sur l'état de sa commande, synchronisation ERP ↔ CRM, génération de rapports périodiques. Voir[n8n auto-hébergé pour PME suisses](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+n8n se connecte à l'API de votre ERP et automatise: création de commande fournisseur déclenchée par le niveau de stock, notification client sur l'état de sa commande, synchronisation ERP ↔ CRM, génération de rapports périodiques. Voir [n8n auto-hébergé pour PME suisses](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ### Intégration Bexio + ERP
 
-Pour les PME qui migrent de Bexio vers un ERP plus puissant, ou qui maintiennent les deux en parallèle, l'IA orchestre la synchronisation des données. Voir[Intégration Bexio + IA](https://iapmesuisse.ch/fr/blog/integration-bexio-ia-pme-suisse-guide-2026).
+Pour les PME qui migrent de Bexio vers un ERP plus puissant, ou qui maintiennent les deux en parallèle, l'IA orchestre la synchronisation des données. Voir [Intégration Bexio + IA](https://iapmesuisse.ch/fr/blog/integration-bexio-ia-pme-suisse-guide-2026).
 
 ## 2. SAP Business One et IA en Suisse
 
-SAP Business One est utilisé par des milliers de PME suisses (20 à 200 empleados). SAP a lancé**SAP Business AI**en 2024: modules prédictifs natifs pour la chaîne d'approvisionnement, la trésorerie et la gestion du service client. Les partenaires SAP suisses proposent désormais des implémentations avec IA intégrée.
+SAP Business One est utilisé par des milliers de PME suisses (20 à 200 empleados). SAP a lancé **SAP Business AI** en 2024: modules prédictifs natifs pour la chaîne d'approvisionnement, la trésorerie et la gestion du service client. Les partenaires SAP suisses proposent désormais des implémentations avec IA intégrée.
 
-Pour les PME alémaniques, les partenaires comme**Swissadvisors**,**NetSuite by Oracle**ou**Solvaxis**proposent des modules IA spécifiques au marché suisse (facturation QR, TVA suisse, déclarations aux caisses de pension).
+Pour les PME alémaniques, les partenaires comme **Swissadvisors**, **NetSuite by Oracle** ou **Solvaxis** proposent des modules IA spécifiques au marché suisse (facturation QR, TVA suisse, déclarations aux caisses de pension).
 
 ## 3. Abacus et IA en Suisse
 
-**Abacus Business Software**est le leader ERP pour les PME suisses, avec plus de 60 000 installations. Abacus a lancé son module IA en 2025:
+**Abacus Business Software** est le leader ERP pour les PME suisses, avec plus de 60 000 installations. Abacus a lancé son module IA en 2025:
 
 - Comptabilité IA: proposition automatique de comptes pour chaque écriture.
 
@@ -58,11 +58,11 @@ Les ERP centralisent les données les plus sensibles de la PME. Règles:
 
 ## 5. ROI pour une PME industrielle de 50 personnes
 
-- Chatbot ERP (questions direction): -3h/semaine management × cadrage personnalisé/h × 50 semaines =**cadrage personnalisé**.
+- Chatbot ERP (questions direction): -3h/semaine management × cadrage personnalisé/h × 50 semaines = **cadrage personnalisé**.
 
-- Prévision demande (-20 % surstocks sur cadrage personnalisé de stocks):**+cadrage personnalisé**de capital libéré.
+- Prévision demande (-20 % surstocks sur cadrage personnalisé de stocks): **+cadrage personnalisé** de capital libéré.
 
-- Automatisation workflows ERP: -8h/semaine administration =**cadrage personnalisé**.
+- Automatisation workflows ERP: -8h/semaine administration = **cadrage personnalisé**.
 
 - **ROI total: très significatif dès l'année 1**.
 
@@ -90,11 +90,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -160,7 +160,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

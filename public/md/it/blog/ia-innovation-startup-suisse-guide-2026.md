@@ -8,21 +8,21 @@ Source: https://iapmesuisse.ch/it/blog/ia-innovation-startup-suisse-guide-2026
 
 ## IA e innovazione nelle startup svizzere: accelerare con l'intelligenza artificiale
 
-La Svizzera si classifica regolarmente**al 1° posto mondiale per l'innovazione**(GII, 2025). L'ecosistema EPFL-ETH-Innosuisse ha prodotto più di 500 startup deep tech in 10 anni. Nel 2026, le startup svizzere più performanti usano l'IA non solo come prodotto, ma come**processo operativo**per accelerare ogni fase del loro sviluppo.
+La Svizzera si classifica regolarmente **al 1° posto mondiale per l'innovazione** (GII, 2025). L'ecosistema EPFL-ETH-Innosuisse ha prodotto più di 500 startup deep tech in 10 anni. Nel 2026, le startup svizzere più performanti usano l'IA non solo come prodotto, ma come **processo operativo** per accelerare ogni fase del loro sviluppo.
 
-> Per il contesto generale, consulta la[guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale, consulta la [guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. L'IA come leva di accelerazione, non solo come prodotto
 
-Molte startup svizzere*costruiscono*IA. Poche usano l'IA per*far crescere la loro startup più velocemente*. La distinzione è fondamentale.
+Molte startup svizzere *costruiscono* IA. Poche usano l'IA per *far crescere la loro startup più velocemente*. La distinzione è fondamentale.
 
 ### Sviluppo prodotto accelerato
 
-GitHub Copilot, Claude Code, Cursor: i team di sviluppo producono**perimetro personalizzato**a qualità equivalente. Una startup con 3 ingegneri si comporta come un team di 8.
+GitHub Copilot, Claude Code, Cursor: i team di sviluppo producono **da 2 a 4 volte più codice** a qualità equivalente. Una startup con 3 ingegneri si comporta come un team di 8.
 
 ### GTM (Go-to-Market) guidato dall'IA
 
-L'IA genera materiali di marketing, script di vendita, analisi di mercato e pitch differenziati per buyer persona. Una startup early-stage può testare**5 posizionamenti diversi in una settimana**invece di 3 mesi.
+L'IA genera materiali di marketing, script di vendita, analisi di mercato e pitch differenziati per buyer persona. Una startup early-stage può testare **5 posizionamenti diversi in una settimana** invece di 3 mesi.
 
 ### Fundraising assistito dall'IA
 
@@ -44,9 +44,9 @@ Iniziativa federale che coordina la ricerca sull'IA tra le scuole universitarie 
 
 ## 3. Conformità all'AI Act per le startup che esportano nell'UE
 
-Le startup svizzere che vendono soluzioni IA in Europa devono rispettare l'AI Act dall'agosto 2024. I sistemi IA ad alto rischio (medico, legale, HR, credito) devono essere certificati CE. Questo processo richiede**perimetro personalizzato**— va anticipato fin dalla progettazione del prodotto.
+Le startup svizzere che vendono soluzioni IA in Europa devono rispettare l'AI Act dall'agosto 2024. I sistemi IA ad alto rischio (medico, legale, HR, credito) devono essere certificati CE. Questo processo richiede **da 6 a 18 mesi** — va anticipato fin dalla progettazione del prodotto.
 
-Vedi[AI Act UE e conformità per le PMI svizzere 2026](https://iapmesuisse.ch/fr/blog/ai-act-eu-pme-suisse-conformite-2026).
+Vedi [AI Act UE e conformità per le PMI svizzere 2026](https://iapmesuisse.ch/fr/blog/ai-act-eu-pme-suisse-conformite-2026).
 
 ## 4. Stack IA consigliato per una startup svizzera
 
@@ -93,11 +93,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

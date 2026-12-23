@@ -12,7 +12,7 @@ Un audit digitale è la radiografia della vostra azienda nell'era dell'IA. Per u
 
 Nel 2026, con la nuova Legge federale sulla protezione dei dati (nLPD/revDSG) in vigore e la proliferazione degli strumenti IA, condurre un audit digitale non è più un lusso riservato alle grandi imprese. È una necessità strategica per qualsiasi PMI con 5-250 dipendenti.
 
-> Per capire come l'IA si integra nella vostra trasformazione dopo l'audit, consultate la nostra[guida all'automazione IA per PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per capire come l'IA si integra nella vostra trasformazione dopo l'audit, consultate la nostra [guida all'automazione IA per PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## Che cos'è un Audit Digitale per una PMI Svizzera?
 
@@ -44,13 +44,13 @@ L'obiettivo è ottenere una panoramica esaustiva dei vostri asset digitali:
 
 - **Connettività**: larghezza di banda, VPN, accessi remoti
 
-Per una PMI con sede a Ginevra con 30 postazioni di lavoro, questo passo richiede tipicamente 2-3 giorni. Strumento consigliato:**Lansweeper**(inventario automatizzato) combinato con interviste ai responsabili di dipartimento.
+Per una PMI con sede a Ginevra con 30 postazioni di lavoro, questo passo richiede tipicamente 2-3 giorni. Strumento consigliato: **Lansweeper** (inventario automatizzato) combinato con interviste ai responsabili di dipartimento.
 
 **Specificità svizzera**: verificate dove sono ospitati i vostri dati. I dati ospitati al di fuori della Svizzera o dell'UE richiedono un'analisi specifica ai sensi della nLPD (art. 16-17 sui trasferimenti di dati all'estero).
 
 ### Passo 2: Valutazione della Maturità IA
 
-Questo è il cuore dell'audit IA. La maturità viene valutata su una scala perimetro personalizzato
+Questo è il cuore dell'audit IA. La maturità viene valutata su una scala da 0 a 5:
 
 | Livello | Descrizione | Esempio PMI svizzera |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ L'audit identifica i processi ad alto potenziale di automazione: contabilità (e
 
 Dal 1° settembre 2023, la nLPD impone obblighi concreti a tutte le aziende svizzere:
 
-- **Registro delle attività di trattamento**: obbligatorio perimetro personalizzato, raccomandato perimetro personalizzato
+- **Registro delle attività di trattamento**: obbligatorio da 250 dipendenti, raccomandato da 10
 
 - **Valutazione d'impatto sulla protezione dei dati (VIPD)**: richiesta per i trattamenti ad alto rischio (profilazione, dati sensibili)
 
@@ -101,7 +101,7 @@ L'audit di cybersicurezza comprende:
 
 - **Piano di risposta agli incidenti**: procedura documentata, contatti NCSC, assicurazione cyber
 
-Per le PMI svizzere, il quadro di riferimento raccomandato è lo**Standard minimo ICT**pubblicato dall'UFPP, adattato per le aziende con meno di 250 dipendenti.
+Per le PMI svizzere, il quadro di riferimento raccomandato è lo **Standard minimo ICT** pubblicato dall'UFPP, adattato per le aziende con meno di 250 dipendenti.
 
 ### Passo 5: Audit dei Processi Aziendali
 
@@ -131,11 +131,11 @@ Metodo: interviste semi-strutturate con i responsabili di ogni dipartimento (30 
 
 Un report di audit professionale comprende:
 
-- **Executive Summary**(1 pagina): risultati chiave, punteggio di maturità, 3 priorità immediate
+- **Executive Summary** (1 pagina): risultati chiave, punteggio di maturità, 3 priorità immediate
 
 - **Inventario IT documentato**: elenco esaustivo degli asset, licenze, perimetro personalizzato
 
-- **Punteggio di maturità IA**(per dipartimento, voto /5)
+- **Punteggio di maturità IA** (per dipartimento, voto /5)
 
 - **Report di conformità nLPD**: stato di ogni obbligo, piano di adeguamento
 
@@ -147,7 +147,7 @@ Un report di audit professionale comprende:
 
 - **Allegati tecnici**: dettagli tecnici, configurazioni raccomandate
 
-> Per trasformare i risultati del vostro audit in azioni concrete, consultate la nostra[pagina di consulenza](https://iapmesuisse.ch/fr/consulting)e la nostra[guida all'automazione IA](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per trasformare i risultati del vostro audit in azioni concrete, consultate la nostra [pagina di consulenza](https://iapmesuisse.ch/fr/consulting) e la nostra [guida all'automazione IA](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## Frequenza Raccomandata
 
@@ -185,11 +185,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

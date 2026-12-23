@@ -8,23 +8,23 @@ Source: https://iapmesuisse.ch/fr/blog/ia-horlogerie-luxe-suisse-guide-2026
 
 ## IA pour l'horlogerie et les industries du luxe suisses: guide 2026
 
-L'horlogerie suisse représente**cadrage personnalisé d'exportations annuelles**(FH, 2025). C'est le secteur de luxe le plus emblématique de la Confédération, mais aussi l'un des plus défis par la contrefaçon, la digitalisation du service client et l'exigence de traçabilité. L'IA apporte des solutions concrètes à chacun de ces enjeux.
+L'horlogerie, l'un des grands secteurs exportateurs du pays (FH, 2025), est le secteur de luxe le plus emblématique de la Confédération, mais aussi l'un des plus défis par la contrefaçon, la digitalisation du service client et l'exigence de traçabilité. L'IA apporte des solutions concrètes à chacun de ces enjeux.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Six applications IA adaptées au secteur horloger suisse
 
 ### Authentification et lutte contre la contrefaçon
 
-Des modèles de vision IA analysent les images haute résolution d'une montre pour détecter les contrefaçons avec une précision de**99,3 %**sur les faux grossiers, et**94 %**sur les « super-fakes » de haute qualité. Applications: certificats d'authenticité digitaux, NFT de provenance, inspection douanière.
+Des modèles de vision IA analysent les images haute résolution d'une montre pour détecter les contrefaçons avec une précision de **99,3 %** sur les faux grossiers, et **94 %** sur les « super-fakes » de haute qualité. Applications: certificats d'authenticité digitaux, NFT de provenance, inspection douanière.
 
 ### Contrôle qualité par vision IA
 
-Détection automatisée des défauts sur les composants (cadrans, boîtes, bracelets, mouvements) en sortie de production. Pour un fabricant de composants horlogers dans la Vallée de Joux, le taux de dérogation qualité peut être réduit de**40 à 60 %**. Voir aussi[IA industrie 4.0](https://iapmesuisse.ch/fr/blog/ia-industrie-4-0-suisse-pme-2026).
+Détection automatisée des défauts sur les composants (cadrans, boîtes, bracelets, mouvements) en sortie de production. Pour un fabricant de composants horlogers dans la Vallée de Joux, le taux de dérogation qualité peut être réduit de **40 à 60 %**. Voir aussi [IA industrie 4.0](https://iapmesuisse.ch/fr/blog/ia-industrie-4-0-suisse-pme-2026).
 
 ### Service client premium multilingue
 
-Le client luxe attend une réponse parfaite, dans sa langue, à toute heure. Un agent IA formé sur l'encyclopédie produit de la marque répond aux questions techniques (calibres, entretien, résistance eau) en**FR/DE/IT/EN/ZH/AR**, instantanément. Escalade immédiate vers un conseiller humain pour les demandes relationnelles.
+Le client luxe attend une réponse parfaite, dans sa langue, à toute heure. Un agent IA formé sur l'encyclopédie produit de la marque répond aux questions techniques (calibres, entretien, résistance eau) en **FR/DE/IT/EN/ZH/AR**, instantanément. Escalade immédiate vers un conseiller humain pour les demandes relationnelles.
 
 ### Personnalisation et CRM luxe
 
@@ -46,7 +46,7 @@ Les clients luxe accordent une importance extrême à leur vie privée. Règles 
 
 - Les données biométriques (si collectées pour authentification) sont des données sensibles nLPD.
 
-- Les transactions luxe en espèces >cadrage personnalisé sont soumises aux règles LBA (lutte anti-blanchiment).
+- Les transactions luxe en espèces au-delà du seuil légal sont soumises aux règles LBA (lutte anti-blanchiment).
 
 - Hébergement Suisse recommandé pour les données clients VIP.
 
@@ -62,11 +62,11 @@ Les clients luxe accordent une importance extrême à leur vie privée. Règles 
 
 ## 4. ROI pour une marque horlogère indépendante (200 pièces/an)
 
-- Service client IA (-50 % requêtes simples): -3h/semaine × cadrage personnalisé/h × 50 semaines =**cadrage personnalisé**.
+- Service client IA (-50 % requêtes simples): -3h/semaine, soit **environ 150 heures par an**.
 
-- Contrôle qualité IA (-40 % rebuts): selon le CA, potentiel de**cadrage personnalisé à cadrage personnalisé**.
+- Contrôle qualité IA (-40 % rebuts): un gain proportionnel au volume produit.
 
-- Personnalisation CRM (+15 % réachat) sur cadrage personnalisé CA:**+cadrage personnalisé**.
+- Personnalisation CRM (+15 % réachat): **jusqu'à 15 % de chiffre d'affaires de réachat en plus**.
 
 - **ROI: très significatif dès l'an 1 pour les marques actives**.
 
@@ -94,11 +94,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -164,7 +164,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

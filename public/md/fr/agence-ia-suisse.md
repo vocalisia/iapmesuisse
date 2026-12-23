@@ -71,11 +71,11 @@ Pour une PME romande ou zurichoise de 10–30 employés cherchant à automatiser
 
 ## Focus Lausanne et Genève : le marché des agences IA en Suisse romande
 
-### Lausanne / Losanna
+### Lausanne
 
 Lausanne est devenue un hub IA de référence en Europe francophone, grâce à l'EPFL, à son écosystème de startups deeptech et à la présence de multinationales. Les PME lausannoises opèrent dans un marché où la concurrence est forte — hôtellerie de luxe, medtech, finance privée, logistique. Les agences IA actives à Lausanne se spécialisent souvent dans ces verticales avec des solutions orientées données et conformité.
 
-### Genève / Ginevra / Geneva
+### Genève
 
 Genève concentre les sièges de grandes organisations internationales (ONU, OMS, CICR) qui créent un effet d'entraînement sur l'écosystème PME local. Les PME genevoises opèrent dans un contexte très international (anglais requis), avec des exigences de confidentialité élevées (finance privée, juridique, diplomatique). Les agences IA à Genève doivent maîtriser la conformité RGPD + nLPD simultanément.
 

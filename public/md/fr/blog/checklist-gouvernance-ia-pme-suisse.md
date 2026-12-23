@@ -72,7 +72,7 @@ Avant de connecter un outil IA à vos données, vérifiez:
 
 - le support en cas d'incident.
 
-Cette étape complète le comparatif sur le choix d'une[agence IA pour PME suisse](https://iapmesuisse.ch/fr/blog/agence-ia-pme-suisse-comparatif).
+Cette étape complète le comparatif sur le choix d'une [agence IA pour PME suisse](https://iapmesuisse.ch/fr/blog/agence-ia-pme-suisse-comparatif).
 
 ## 6. Former les équipes
 
@@ -84,7 +84,7 @@ Un atelier court par métier fonctionne souvent mieux qu'une grande session gén
 
 Tenez un registre simple des usages IA validés: outil, équipe, finalité, données utilisées, responsable, date de revue et risques connus. Ce registre devient la base de vos audits internes.
 
-Il peut aussi alimenter votre réflexion sur la[stratégie IA PME suisse](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026)et sur la[maturité numérique](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme).
+Il peut aussi alimenter votre réflexion sur la [stratégie IA PME suisse](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026) et sur la [maturité numérique](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme).
 
 ## Checklist finale
 
@@ -120,9 +120,11 @@ Oui pour des données publiques ou non sensibles, si les conditions d'utilisatio
 
 La direction doit arbitrer, mais les métiers doivent participer. La gouvernance ne fonctionne pas si elle reste uniquement technique ou juridique.
 
+Les règles de gouvernance doivent aussi orienter le choix des projets. Pour relier les usages autorisés, les responsabilités et la décision de déploiement, consultez notre [méthode de stratégie IA pour PME suisse](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026).
+
 ## Pour aller plus loin
 
-Commencez par l'[audit de maturité IA](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme), puis reliez cette checklist au[guide complet IA pour PME suisses](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026).
+Commencez par l'[audit de maturité IA](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme), puis reliez cette checklist au [guide complet IA pour PME suisses](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026).
 
 ## Méthode et fiabilité
 
@@ -136,11 +138,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -206,7 +208,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

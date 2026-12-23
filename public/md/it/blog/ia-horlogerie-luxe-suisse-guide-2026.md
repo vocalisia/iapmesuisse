@@ -8,23 +8,23 @@ Source: https://iapmesuisse.ch/it/blog/ia-horlogerie-luxe-suisse-guide-2026
 
 ## IA per l'orologeria e il lusso svizzero: guida 2026
 
-L'orologeria svizzera rappresenta**perimetro personalizzato miliardi di esportazioni annuali**(FH, 2025). È il settore del lusso più emblematico della Confederazione, ma anche uno dei più sfidati dalla contraffazione, dalla digitalizzazione del servizio clienti e dall'esigenza di tracciabilità. L'IA offre soluzioni concrete per ciascuna di queste sfide.
+L'orologeria svizzera rappresenta **perimetro personalizzato miliardi di esportazioni annuali** (FH, 2025). È il settore del lusso più emblematico della Confederazione, ma anche uno dei più sfidati dalla contraffazione, dalla digitalizzazione del servizio clienti e dall'esigenza di tracciabilità. L'IA offre soluzioni concrete per ciascuna di queste sfide.
 
-> Per il contesto generale, consultare la[guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale, consultare la [guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Sei applicazioni IA adatte al settore orologiero svizzero
 
 ### Autenticazione e lotta alla contraffazione
 
-I modelli di visione IA analizzano immagini ad alta risoluzione degli orologi per rilevare le contraffazioni con una precisione del**99,3 %**sui falsi grossolani e del**94 %**sui "super-fake" di alta qualità. Applicazioni: certificati di autenticità digitali, NFT di provenienza, ispezione doganale.
+I modelli di visione IA analizzano immagini ad alta risoluzione degli orologi per rilevare le contraffazioni con una precisione del **99,3 %** sui falsi grossolani e del **94 %** sui "super-fake" di alta qualità. Applicazioni: certificati di autenticità digitali, NFT di provenienza, ispezione doganale.
 
 ### Controllo qualità tramite visione IA
 
-Rilevamento automatizzato dei difetti sui componenti (quadranti, casse, cinturini, movimenti) in uscita dalla produzione. Per un produttore di componenti orologieri nella Vallée de Joux, il tasso di deroghe qualitative può essere ridotto del**40-60 %**. Si veda anche[IA industria 4.0](https://iapmesuisse.ch/fr/blog/ia-industrie-4-0-suisse-pme-2026).
+Rilevamento automatizzato dei difetti sui componenti (quadranti, casse, cinturini, movimenti) in uscita dalla produzione. Per un produttore di componenti orologieri nella Vallée de Joux, il tasso di deroghe qualitative può essere ridotto del **40-60 %**. Si veda anche [IA industria 4.0](https://iapmesuisse.ch/fr/blog/ia-industrie-4-0-suisse-pme-2026).
 
 ### Servizio clienti premium multilingue
 
-Il cliente del lusso si aspetta una risposta perfetta, nella propria lingua, in qualsiasi momento. Un agente IA addestrato sull'enciclopedia prodotti del marchio risponde alle domande tecniche (calibri, manutenzione, resistenza all'acqua) in**FR/DE/IT/EN/ZH/AR**— istantaneamente. Escalation immediata verso un consulente umano per le richieste relazionali.
+Il cliente del lusso si aspetta una risposta perfetta, nella propria lingua, in qualsiasi momento. Un agente IA addestrato sull'enciclopedia prodotti del marchio risponde alle domande tecniche (calibri, manutenzione, resistenza all'acqua) in **FR/DE/IT/EN/ZH/AR** — istantaneamente. Escalation immediata verso un consulente umano per le richieste relazionali.
 
 ### Personalizzazione e CRM di lusso
 
@@ -62,11 +62,11 @@ I clienti del lusso attribuiscono un'importanza estrema alla propria privacy. Re
 
 ## 4. ROI per un marchio orologiero indipendente (200 pezzi/anno)
 
-- Servizio clienti IA (-50 % richieste semplici): -3h/settimana × perimetro personalizzato/h × 50 settimane =**perimetro personalizzatono**.
+- Servizio clienti IA (-50 % richieste semplici): -3h/settimana × perimetro personalizzato/h × 50 settimane = **perimetro personalizzatono**.
 
-- Controllo qualità IA (-40 % scarti): secondo il fatturato, potenziale di**perimetro personalizzato a perimetro personalizzatono**.
+- Controllo qualità IA (-40 % scarti): secondo il fatturato, potenziale di **perimetro personalizzato a perimetro personalizzatono**.
 
-- Personalizzazione CRM (+15 % riacquisto) su perimetro personalizzato di fatturato:**+perimetro personalizzatono**.
+- Personalizzazione CRM (+15 % riacquisto) su perimetro personalizzato di fatturato: **+perimetro personalizzatono**.
 
 - **ROI: molto significativo già dal primo anno per i marchi attivi**.
 
@@ -94,11 +94,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

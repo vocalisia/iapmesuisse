@@ -8,27 +8,27 @@ Source: https://iapmesuisse.ch/it/blog/ia-industrie-4-0-suisse-pme-2026
 
 ## Industria 4.0 e IA per le PMI industriali svizzere: guida 2026
 
-L'industria rappresenta il**22 % del PIL svizzero**ed è dominata da PMI di precisione (orologeria, microtecnica, dispositivi medici, agroalimentare). Queste aziende affrontano una crescente pressione concorrenziale dai paesi a basso costo. L'IA e l'Industria 4.0 sono le leve di competitività decisive per i prossimi 5 anni.
+L'industria rappresenta il **22 % del PIL svizzero** ed è dominata da PMI di precisione (orologeria, microtecnica, dispositivi medici, agroalimentare). Queste aziende affrontano una crescente pressione concorrenziale dai paesi a basso costo. L'IA e l'Industria 4.0 sono le leve di competitività decisive per i prossimi 5 anni.
 
-> Per il contesto generale, vedere la[guida pillar sull'automazione IA per PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale, vedere la [guida pillar sull'automazione IA per PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Cinque applicazioni IA per l'industria svizzera
 
 ### Manutenzione predittiva
 
-I sensori IoT (vibrazione, temperatura, corrente) raccolgono dati in continuo. L'IA analizza questi dati per prevedere i guasti**2-6 settimane prima**che si verifichino. Per una PMI con 10 macchinari critici, il vantaggio è considerevole: nessuna interruzione di produzione non pianificata, manutenzione mirata al momento opportuno. ROI documentato:**-30-50 % dei perimetro personalizzato di manutenzione**.
+I sensori IoT (vibrazione, temperatura, corrente) raccolgono dati in continuo. L'IA analizza questi dati per prevedere i guasti **2-6 settimane prima** che si verifichino. Per una PMI con 10 macchinari critici, il vantaggio è considerevole: nessuna interruzione di produzione non pianificata, manutenzione mirata al momento opportuno. ROI documentato: **-30-50 % dei perimetro personalizzato di manutenzione**.
 
 ### Controllo qualità tramite visione IA
 
-Telecamere ad alta risoluzione e modelli di visione artificiale analizzano ogni pezzo in uscita dalla produzione: rilevamento di difetti visivi (graffi, dimensioni fuori tolleranza, inclusioni) con velocità e precisione inaccessibili all'occhio umano. Per una PMI orologiera, il tasso di difetti che raggiunge il cliente può scendere dallo**0,5 % a meno dello 0,05 %**.
+Telecamere ad alta risoluzione e modelli di visione artificiale analizzano ogni pezzo in uscita dalla produzione: rilevamento di difetti visivi (graffi, dimensioni fuori tolleranza, inclusioni) con velocità e precisione inaccessibili all'occhio umano. Per una PMI orologiera, il tasso di difetti che raggiunge il cliente può scendere dallo **0,5 % a meno dello 0,05 %**.
 
 ### Ottimizzazione dei parametri di produzione
 
-L'IA analizza migliaia di cicli produttivi per identificare le configurazioni ottimali (temperatura, velocità, pressione, tempo di ciclo) che massimizzano la qualità riducendo al minimo il consumo energetico. Guadagni tipici:**5-15 % di produttività**,**8-20 % di risparmio energetico**.
+L'IA analizza migliaia di cicli produttivi per identificare le configurazioni ottimali (temperatura, velocità, pressione, tempo di ciclo) che massimizzano la qualità riducendo al minimo il consumo energetico. Guadagni tipici: **5-15 % di produttività**, **8-20 % di risparmio energetico**.
 
 ### Pianificazione intelligente della produzione
 
-Gli algoritmi di schedulazione IA tengono conto degli ordini clienti, delle capacità macchina, dei tempi dei fornitori, delle ferie e delle manutenzioni programmate per generare piani ottimali.**+20 % di tasso di utilizzo delle macchine**senza straordinari.
+Gli algoritmi di schedulazione IA tengono conto degli ordini clienti, delle capacità macchina, dei tempi dei fornitori, delle ferie e delle manutenzioni programmate per generare piani ottimali. **+20 % di tasso di utilizzo delle macchine** senza straordinari.
 
 ### Tracciabilità e conformità IA
 
@@ -56,11 +56,11 @@ Implementare l'IA industriale richiede un'infrastruttura minima:
 
 ## 4. ROI per una PMI industriale di 30 persone
 
-- Manutenzione predittiva (2 guasti evitati/anno × perimetro personalizzato/guasto):**+perimetro personalizzatono**.
+- Manutenzione predittiva (2 guasti evitati/anno × perimetro personalizzato/guasto): **+perimetro personalizzatono**.
 
-- Controllo qualità IA (-80 % scarti su perimetro personalizzatono):**+perimetro personalizzatono**.
+- Controllo qualità IA (-80 % scarti su perimetro personalizzatono): **+perimetro personalizzatono**.
 
-- Ottimizzazione produzione (+10 % produttività su perimetro personalizzato fatturato):**+perimetro personalizzatono**potenziale.
+- Ottimizzazione produzione (+10 % produttività su perimetro personalizzato fatturato): **+perimetro personalizzatono** potenziale.
 
 - **ROI eccezionale**, superiore a qualsiasi altro investimento IA per una PMI industriale.
 
@@ -88,11 +88,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

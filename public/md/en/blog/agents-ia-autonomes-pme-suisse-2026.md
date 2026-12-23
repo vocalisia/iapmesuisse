@@ -8,21 +8,21 @@ Source: https://iapmesuisse.ch/en/blog/agents-ia-autonomes-pme-suisse-2026
 
 ## Autonomous AI agents for Swiss SMEs: strategic guide 2026
 
-In 2026, the term**«autonomous AI agent»**is replacing «chatbot». The difference is not cosmetic: a chatbot answers questions, an AI agent executes multi-step tasks, makes decisions and coordinates multiple tools autonomously. For Swiss SMEs, this shift fundamentally changes the ROI of artificial intelligence.
+In 2026, the term **«autonomous AI agent»** is replacing «chatbot». The difference is not cosmetic: a chatbot answers questions, an AI agent executes multi-step tasks, makes decisions and coordinates multiple tools autonomously. For Swiss SMEs, this shift fundamentally changes the ROI of artificial intelligence.
 
-This article is written for CEOs and digital managers of French-, German- and Italian-speaking Swiss SMEs who want to understand**concretely what AI agents can automate**, at what cost, under what Swiss FADP constraints, and with what ROI.
+This article is written for CEOs and digital managers of French-, German- and Italian-speaking Swiss SMEs who want to understand **concretely what AI agents can automate**, at what cost, under what Swiss FADP constraints, and with what ROI.
 
-> This article complements our[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> This article complements our [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. What is an autonomous AI agent?
 
-An**autonomous AI agent**is a program combining four capabilities:
+An **autonomous AI agent** is a program combining four capabilities:
 
-- **Natural language understanding**(via an LLM such as Claude, GPT-4 or Mistral).
+- **Natural language understanding** (via an LLM such as Claude, GPT-4 or Mistral).
 
-- **Context memory**(short-term in conversation, long-term in a database).
+- **Context memory** (short-term in conversation, long-term in a database).
 
-- **Tool usage**(web search, CRM reading, email sending, code execution).
+- **Tool usage** (web search, CRM reading, email sending, code execution).
 
 - **Multi-step planning**: breaking down a goal into sub-tasks, executing them, verifying the result.
 
@@ -37,17 +37,17 @@ An**autonomous AI agent**is a program combining four capabilities:
 | Typical use case | FAQ, basic info | Lead qualification, appointment booking, order tracking |
 | Risk | Low (text replies) | Moderate (can act in the real world) |
 
-For Swiss SMEs, adopting AI agents marks the shift from**simple assistance**to**cognitive automation**.
+For Swiss SMEs, adopting AI agents marks the shift from **simple assistance** to **cognitive automation**.
 
 ## 2. The three main categories of AI agents relevant to an SME
 
 ### Sales agent
 
-Tasks: qualify inbound prospects, enrich their data, score purchase intent, schedule follow-ups, hand warm leads to the human sales rep. For a Swiss B2B services SME, a sales agent can process**2 to 5 times more leads**with no additional headcount.
+Tasks: qualify inbound prospects, enrich their data, score purchase intent, schedule follow-ups, hand warm leads to the human sales rep. For a Swiss B2B services SME, a sales agent can process **2 to 5 times more leads** with no additional headcount.
 
 ### Customer support agent
 
-Tasks: receive a customer request (chat, email, voice), understand intent, retrieve CRM history, propose a solution, and escalate to a human only when needed. A retail or e-commerce SME can achieve**60–70% of requests resolved without human intervention**.
+Tasks: receive a customer request (chat, email, voice), understand intent, retrieve CRM history, propose a solution, and escalate to a human only when needed. A retail or e-commerce SME can achieve **60–70% of requests resolved without human intervention**.
 
 ### Operations agent (Ops agent)
 
@@ -61,7 +61,7 @@ The open-source reference for orchestrating complex agents. Ideal for SMEs with 
 
 ### CrewAI
 
-A Python framework that thinks in**agent teams**: each agent has a role (researcher, writer, checker) and collaborates with the others. Well suited to marketing agencies, consultancies and editorial teams.
+A Python framework that thinks in **agent teams**: each agent has a role (researcher, writer, checker) and collaborates with the others. Well suited to marketing agencies, consultancies and editorial teams.
 
 ### AutoGen (Microsoft)
 
@@ -69,7 +69,7 @@ A well-documented multi-agent conversation framework, integrated with Azure Open
 
 ### Claude Agent SDK (Anthropic)
 
-Launched in late 2024, this SDK enables building agents with**Claude 4**as the brain. Very effective for complex business tasks (contract analysis, multi-step reasoning, regulatory analysis).
+Launched in late 2024, this SDK enables building agents with **Claude 4** as the brain. Very effective for complex business tasks (contract analysis, multi-step reasoning, regulatory analysis).
 
 ### Mistral Agents (Mistral AI, France)
 
@@ -79,45 +79,45 @@ The quintessential European option. Mistral models can run either in a sovereign
 
 A production-ready AI agent for an SME typically rests on 5 components:
 
-- **The LLM**(Claude, GPT-4, Mistral) that thinks and decides.
+- **The LLM** (Claude, GPT-4, Mistral) that thinks and decides.
 
-- **The orchestrator**(n8n, LangGraph, Make) that executes actions.
+- **The orchestrator** (n8n, LangGraph, Make) that executes actions.
 
-- **Vector memory**(Qdrant, Weaviate or pgvector) for long-term context.
+- **Vector memory** (Qdrant, Weaviate or pgvector) for long-term context.
 
-- **Business tools**(CRM, ERP, calendar, messaging, knowledge base).
+- **Business tools** (CRM, ERP, calendar, messaging, knowledge base).
 
-- **Guardrails**(filters, business rules, human validation for sensitive actions).
+- **Guardrails** (filters, business rules, human validation for sensitive actions).
 
-The most effective combination for an SME in 2026:**self-hosted n8n + Claude 4 + pgvector + Bexio/HubSpot + human validation on payments and signatures**.
+The most effective combination for an SME in 2026: **self-hosted n8n + Claude 4 + pgvector + Bexio/HubSpot + human validation on payments and signatures**.
 
-More on n8n:[n8n self-hosted for Swiss SMEs](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+More on n8n: [n8n self-hosted for Swiss SMEs](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ## 5. Six concrete use cases in Swiss SMEs
 
 ### Case 1 — Automated sales qualification (B2B services SME)
 
-An agent receives the contact form, enriches data (company, size, sector), checks CRM history, scores lead quality, and schedules a follow-up or personalised email. Measured result:**+45% qualified leads**passed to sales reps with no extra workload.
+An agent receives the contact form, enriches data (company, size, sector), checks CRM history, scores lead quality, and schedules a follow-up or personalised email. Measured result: **+45% qualified leads** passed to sales reps with no extra workload.
 
 ### Case 2 — Multilingual AI phone reception (medical practice)
 
-A voice agent in English, French, German and Italian handles patient calls, identifies the purpose (appointment, emergency, admin), accesses the practice management software, proposes a slot and confirms by SMS. Availability**24/7**. See also[AI voice assistant for SMEs](https://iapmesuisse.ch/fr/blog/assistant-vocal-ia-pme-guide-complet).
+A voice agent in English, French, German and Italian handles patient calls, identifies the purpose (appointment, emergency, admin), accesses the practice management software, proposes a slot and confirms by SMS. Availability **24/7**. See also [AI voice assistant for SMEs](https://iapmesuisse.ch/fr/blog/assistant-vocal-ia-pme-guide-complet).
 
 ### Case 3 — E-commerce order tracking
 
-The agent monitors delivery statuses, anticipates delays, proactively updates customers in EN/FR/DE/IT, and offers a goodwill gesture when there is a problem. Result:**-60% support tickets, +12% customer satisfaction**.
+The agent monitors delivery statuses, anticipates delays, proactively updates customers in EN/FR/DE/IT, and offers a goodwill gesture when there is a problem. Result: **-60% support tickets, +12% customer satisfaction**.
 
 ### Case 4 — Overdue invoice follow-up (fiduciary or B2B SME)
 
-The agent identifies overdue invoices, checks customer history, generates an appropriately toned reminder (commercial, firm, legal), sends it and reschedules a follow-up. For a Swiss SME:**-30 average debtor days**. See also[Automating bookkeeping with AI](https://iapmesuisse.ch/fr/blog/automatiser-comptabilite-ia).
+The agent identifies overdue invoices, checks customer history, generates an appropriately toned reminder (commercial, firm, legal), sends it and reschedules a follow-up. For a Swiss SME: **-30 average debtor days**. See also [Automating bookkeeping with AI](https://iapmesuisse.ch/fr/blog/automatiser-comptabilite-ia).
 
 ### Case 5 — Intelligent document research (law firm)
 
-An agent that can query case-law databases, synthesise, compare and cite correctly. Estimated saving:**8 to 14 hours per lawyer per week**on preparatory research.
+An agent that can query case-law databases, synthesise, compare and cite correctly. Estimated saving: **8 to 14 hours per lawyer per week** on preparatory research.
 
 ### Case 6 — Automated management reporting (30–100-person SME)
 
-Every Monday morning the agent consolidates commercial, operational and financial KPIs custom project scope, generates an English-language report with analysis and emails it to management. Saving:**3 to 5 hours per week**for the controller or executive assistant.
+Every Monday morning the agent consolidates commercial, operational and financial KPIs from 4 to 6 sources, generates an English-language report with analysis and emails it to management. Saving: **3 to 5 hours per week** for the controller or executive assistant.
 
 ## 6. Swiss FADP and AI Act compliance for AI agents
 
@@ -127,7 +127,7 @@ Your clients must know that an AI agent is handling their request. A short sente
 
 ### Human validation for high-stakes decisions
 
-Art. 21 Swiss FADP requires that no**automated individual decision**with significant legal or similar effect is taken without human intervention, unless the person concerned has given explicit consent. Concretely: an AI agent may**propose**a credit refusal, but a human must**decide**.
+Art. 21 Swiss FADP requires that no **automated individual decision** with significant legal or similar effect is taken without human intervention, unless the person concerned has given explicit consent. Concretely: an AI agent may **propose** a credit refusal, but a human must **decide**.
 
 ## 7. Real ROI in a Swiss SME
 
@@ -155,11 +155,13 @@ Autonomous AI agents are no longer a marketing promise in 2026: they are operati
 
 - [EU AI Act and compliance for Swiss SMEs 2026](https://iapmesuisse.ch/fr/blog/ai-act-eu-pme-suisse-conformite-2026)
 
-- [Free AI audit for your SME](https://iapmesuisse.ch/fr/contact){/* cocon-links:start */}
+- [Free AI audit for your SME](https://iapmesuisse.ch/fr/contact)
+{/* cocon-links:start */}
 
 ## Pour aller plus loin
 
-- [AI-powered WhatsApp Business automation for Swiss SMEs](https://iapmesuisse.ch/en/blog/automatisation-whatsapp-business-ia-pme-suisse){/* cocon-links:end */}
+- [AI-powered WhatsApp Business automation for Swiss SMEs](https://iapmesuisse.ch/en/blog/automatisation-whatsapp-business-ia-pme-suisse)
+{/* cocon-links:end */}
 
 ## Method and reliability
 
@@ -173,11 +175,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

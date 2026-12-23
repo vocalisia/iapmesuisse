@@ -8,15 +8,15 @@ Source: https://iapmesuisse.ch/de/blog/n8n-auto-heberge-pme-suisse-nlpd
 
 ## n8n self-hosted für Schweizer KMU: der Weg zur souveränen Automatisierung
 
-Im Jahr 2026 ist**Datensouveränität**für Schweizer KMU kein akademisches Thema mehr: Es ist ein Konformitätskriterium, ein kommerzielles Argument und in bestimmten Sektoren eine rechtliche Pflicht.**n8n self-hosted**ist heute das Automatisierungstool, das diese drei Anforderungen am rigidesten erfüllt.
+Im Jahr 2026 ist **Datensouveränität** für Schweizer KMU kein akademisches Thema mehr: Es ist ein Konformitätskriterium, ein kommerzielles Argument und in bestimmten Sektoren eine rechtliche Pflicht. **n8n self-hosted** ist heute das Automatisierungstool, das diese drei Anforderungen am rigidesten erfüllt.
 
 Dieser Artikel richtet sich an Geschäftsführerinnen, IT-Verantwortliche und KI-Berater, die mit Schweizer KMU arbeiten — insbesondere solchen aus sensiblen Branchen: Gesundheit, Recht, Finanzen, HR, Bildung.
 
-> Für den allgemeinen Kontext:[Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext: [Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Warum n8n 2026 die erste Wahl ist
 
-**n8n**ist eine Open-Source-Automatisierungsplattform, die 2019 in Deutschland gegründet wurde. In drei Jahren hat sie sich zur europäischen Referenz gegenüber US-Lösungen wie Zapier entwickelt.
+**n8n** ist eine Open-Source-Automatisierungsplattform, die 2019 in Deutschland gegründet wurde. In drei Jahren hat sie sich zur europäischen Referenz gegenüber US-Lösungen wie Zapier entwickelt.
 
 ### Die drei Alleinstellungsmerkmale von n8n für die Schweiz
 
@@ -24,11 +24,11 @@ Dieser Artikel richtet sich an Geschäftsführerinnen, IT-Verantwortliche und KI
 
 - **«Fair-Code»-Modell**: Der Quellcode ist öffentlich und auditierbar. Keine Black Box, keine Abhängigkeit von einem einzigen Anbieter.
 
-- **Unbegrenzte Erweiterbarkeit**: Sie können benutzerdefinierte JavaScript-Nodes schreiben, um jedes System zu integrieren — auch Schweizer-spezifische Tools wie**Bexio**,**ProffixPX**,**PostFinance Direct**oder kantonale ERPs.
+- **Unbegrenzte Erweiterbarkeit**: Sie können benutzerdefinierte JavaScript-Nodes schreiben, um jedes System zu integrieren — auch Schweizer-spezifische Tools wie **Bexio**, **ProffixPX**, **PostFinance Direct** oder kantonale ERPs.
 
 ## 2. nDSG-Konformität: warum n8n self-hosted alle Anforderungen erfüllt
 
-Das neue Schweizer**Datenschutzgesetz (nDSG)**, in Kraft seit dem 1. September 2023, stellt KMU, die die Datenverarbeitung automatisieren, vor mehrere Pflichten.
+Das neue Schweizer **Datenschutzgesetz (nDSG)**, in Kraft seit dem 1. September 2023, stellt KMU, die die Datenverarbeitung automatisieren, vor mehrere Pflichten.
 
 ### Transparenz
 
@@ -40,7 +40,7 @@ Im Gegensatz zu SaaS-Tools, die standardmässig alles erfassen, können Sie in n
 
 ### Technische Sicherheit
 
-Beim Self-Hosting bei**Infomaniak**(Genf) oder**Exoscale**(Zürich, Genf) profitieren Sie von:
+Beim Self-Hosting bei **Infomaniak** (Genf) oder **Exoscale** (Zürich, Genf) profitieren Sie von:
 
 - Physischem Hosting in der Schweiz (ISO 27001 zertifizierte Rechenzentren).
 
@@ -54,9 +54,9 @@ Beim Self-Hosting bei**Infomaniak**(Genf) oder**Exoscale**(Zürich, Genf) profit
 
 ### Option A — Infomaniak (Genf): verwaltete Einfachheit
 
-Infomaniak bietet eine**Cloud Server**-Lösung, die für n8n dimensioniert ist:
+Infomaniak bietet eine **Cloud Server**-Lösung, die für n8n dimensioniert ist:
 
-- individueller Projektumfang, ideal für KMU mit 5–50 Mitarbeitenden.
+- Ab 4 vCPUs / 8 GB RAM, ideal für KMU mit 5–50 Mitarbeitenden.
 
 - Support auf Deutsch, Französisch und Italienisch.
 
@@ -78,7 +78,7 @@ Für KMU mit eigener Infrastruktur (Synology NAS, ESXi): n8n kann mit Docker in 
 
 ### Treuhandkanzlei in Zürich
 
-Automatische Synchronisierung von gescannten Lieferantenrechnungen → OCR → Erfassung in Bexio → Benachrichtigung des zuständigen Buchhalters.**18 Stunden pro Monat eingespart**für eine Buchhalterin.
+Automatische Synchronisierung von gescannten Lieferantenrechnungen → OCR → Erfassung in Bexio → Benachrichtigung des zuständigen Buchhalters. **18 Stunden pro Monat eingespart** für eine Buchhalterin.
 
 ### Arztpraxis in Zürich
 
@@ -90,7 +90,7 @@ Interessenten-Qualifizierungs-Workflow: Kontaktformular → anonymisierte Datena
 
 ## 5. ROI: wie viel spart ein Schweizer KMU mit n8n?
 
-Für ein**KMU mit 25 Mitarbeitenden**, konservative Annahmen:
+Für ein **KMU mit 25 Mitarbeitenden**, konservative Annahmen:
 
 - Gesamtkosten n8n self-hosted: individueller Projektumfang/Monat Hosting + individueller Projektumfang Setup amortisiert über 24 Monate = ca. individueller Projektumfang/Monat.
 
@@ -106,7 +106,7 @@ Für ein**KMU mit 25 Mitarbeitenden**, konservative Annahmen:
 
 ## 6. Schlussfolgerung
 
-n8n self-hosted ist die**strategische Investition**für jedes Schweizer KMU, das JA auf mindestens eine dieser Fragen antwortet:
+n8n self-hosted ist die **strategische Investition** für jedes Schweizer KMU, das JA auf mindestens eine dieser Fragen antwortet:
 
 - Verarbeiten Sie sensible Daten (Gesundheit, Recht, Finanzen, HR)?
 
@@ -140,11 +140,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

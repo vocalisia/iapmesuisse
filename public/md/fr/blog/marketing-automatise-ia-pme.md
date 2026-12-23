@@ -1,6 +1,6 @@
 # Marketing automatisé par IA pour PME suisses
 
-> Comment automatiser votre marketing avec l'intelligence artificielle: emailing, réseaux sociaux, SEO, publicité. Guide complet pour PME suisses avec outils et budgets en cadrage personnalisé.
+> Comment automatiser votre marketing avec l'intelligence artificielle: emailing, réseaux sociaux, SEO, publicité. Guide complet pour PME suisses avec outils et budgets en CHF.
 
 Source: https://iapmesuisse.ch/fr/blog/marketing-automatise-ia-pme
 
@@ -20,17 +20,17 @@ Les PME suisses font face à un paradoxe: elles ont autant besoin de visibilité
 
 ### Les domaines du marketing transformés par l'IA
 
-- **Création de contenu**: rédaction d'articles, d'emails, de posts sociaux
+- **Création de contenu** : rédaction d'articles, d'emails, de posts sociaux
 
-- **SEO**: optimisation du référencement naturel
+- **SEO** : optimisation du référencement naturel
 
-- **Email marketing**: segmentation, personnalisation, envoi automatisé
+- **Email marketing** : segmentation, personnalisation, envoi automatisé
 
-- **Publicité digitale**: ciblage, enchères, optimisation des campagnes
+- **Publicité digitale** : ciblage, enchères, optimisation des campagnes
 
-- **Réseaux sociaux**: planification, création visuelle, analyse
+- **Réseaux sociaux** : planification, création visuelle, analyse
 
-- **Analytics**: compréhension du parcours client, attribution
+- **Analytics** : compréhension du parcours client, attribution
 
 ## Les 6 piliers du marketing automatisé par IA
 
@@ -59,7 +59,7 @@ La production de contenu est la pierre angulaire du marketing digital. L'IA perm
 | Canva Pro + Magic Studio | Visuels et design | 13 par utilisateur |
 | Opus Clip | Création de short videos | Dès 15 |
 
-**Précaution essentielle**: tout contenu généré par IA doit être relu, vérifié et adapté par un humain. L'IA produit la matière première, le marketeur apporte l'expertise, le ton et la vérification factuelle.
+**Précaution essentielle** : tout contenu généré par IA doit être relu, vérifié et adapté par un humain. L'IA produit la matière première, le marketeur apporte l'expertise, le ton et la vérification factuelle.
 
 ### 2. Email marketing intelligent
 
@@ -86,7 +86,7 @@ L'email reste le canal marketing au meilleur ROI (cadrage personnalisé de retou
 | ActiveCampaign | Automation avancée | Dès 29 |
 | HubSpot Marketing | Intégration CRM native | Dès 800 (Pro) |
 
-**Résultats typiques**: +35 % de taux d'ouverture, +50 % de taux de clic grâce à la personnalisation IA.
+**Résultats typiques** : +35 % de taux d'ouverture, +50 % de taux de clic grâce à la personnalisation IA.
 
 ### 3. SEO et référencement naturel
 
@@ -163,7 +163,7 @@ Les plateformes publicitaires (Google Ads, Meta Ads, LinkedIn Ads) intègrent de
 | Meta Ads (Facebook/Instagram) | 500 – 3'000 | B2C, notoriété, engagement |
 | LinkedIn Ads | 1'000 – 5'000 | B2B, recrutement |
 
-**Conseil**: commencez avec un budget modeste (500-cadrage personnalisé), laissez l'IA optimiser pendant 4-6 semaines, puis augmentez progressivement en fonction des résultats.
+**Conseil** : commencez avec un budget modeste (500-cadrage personnalisé), laissez l'IA optimiser pendant 4-6 semaines, puis augmentez progressivement en fonction des résultats.
 
 ### 6. Analytics et mesure de performance
 
@@ -179,7 +179,7 @@ L'IA transforme les données brutes en insights actionnables:
 
 - Détection d'anomalies (baisse de trafic, pic de rebond)
 
-**Outils recommandés**: Google Analytics 4 (gratuit, IA intégrée), Hotjar (analyse comportementale, dès cadrage personnalisé), Databox (tableaux de bord, dès gratuit)
+**Outils recommandés** : Google Analytics 4 (gratuit, IA intégrée), Hotjar (analyse comportementale, dès cadrage personnalisé), Databox (tableaux de bord, dès gratuit)
 
 ## Budget marketing IA: plans par taille de PME
 
@@ -214,7 +214,7 @@ L'IA transforme les données brutes en insights actionnables:
 
 ## Cas pratique: PME de services B2B, Genève
 
-**Profil**: cabinet de conseil en management, 15 collaborateurs, CA cadrage personnalisé
+**Profil** : cabinet de conseil en management, 15 collaborateurs, CA cadrage personnalisé
 
 **Situation avant marketing IA:**
 
@@ -234,9 +234,9 @@ L'IA transforme les données brutes en insights actionnables:
 
 - Google Ads: campagnes ciblées PME romandes
 
-- [CRM HubSpot](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)avec scoring de leads
+- [CRM HubSpot](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia) avec scoring de leads
 
-**Investissement mensuel total**: cadrage personnalisé (outils + publicité + 15h de temps interne)
+**Investissement mensuel total** : cadrage personnalisé (outils + publicité + 15h de temps interne)
 
 **Résultats après 8 mois:**
 
@@ -252,35 +252,35 @@ L'IA transforme les données brutes en insights actionnables:
 
 Voici un exemple de workflow marketing entièrement automatisé:
 
-- **Visiteur**arrive sur le site via Google (SEO optimisé par IA)
+- **Visiteur** arrive sur le site via Google (SEO optimisé par IA)
 
-- **Formulaire**: télécharge un guide gratuit en échange de son email
+- **Formulaire** : télécharge un guide gratuit en échange de son email
 
-- **Email automatique**: envoi immédiat du guide + email de bienvenue personnalisé
+- **Email automatique** : envoi immédiat du guide + email de bienvenue personnalisé
 
-- **Séquence nurturing**: 5 emails sur 3 semaines, contenu adapté au profil
+- **Séquence nurturing** : 5 emails sur 3 semaines, contenu adapté au profil
 
-- **Scoring IA**: le lead atteint un score suffisant (ouvertures, clics, pages visitées)
+- **Scoring IA** : le lead atteint un score suffisant (ouvertures, clics, pages visitées)
 
-- **Alerte commerciale**: notification au commercial avec résumé IA du profil
+- **Alerte commerciale** : notification au commercial avec résumé IA du profil
 
-- **Prise de contact**: le commercial appelle avec un brief complet
+- **Prise de contact** : le commercial appelle avec un brief complet
 
-- **Post-vente**: séquence automatique de satisfaction et d'upsell
+- **Post-vente** : séquence automatique de satisfaction et d'upsell
 
 Ce workflow, une fois configuré, fonctionne en continu sans intervention manuelle.
 
 ## Erreurs fréquentes à éviter
 
-- **Tout automatiser sans stratégie**: l'automatisation amplifie votre stratégie, elle ne la remplace pas
+- **Tout automatiser sans stratégie** : l'automatisation amplifie votre stratégie, elle ne la remplace pas
 
-- **Négliger la qualité au profit de la quantité**: 2 contenus de qualité valent mieux que 10 médiocres
+- **Négliger la qualité au profit de la quantité** : 2 contenus de qualité valent mieux que 10 médiocres
 
-- **Ignorer la réglementation**: le marketing par email est soumis à la LCD (loi sur la concurrence déloyale) et à la nLPD
+- **Ignorer la réglementation** : le marketing par email est soumis à la LCD (loi sur la concurrence déloyale) et à la nLPD
 
-- **Copier sans adapter**: les stratégies marketing américaines ne fonctionnent pas telles quelles en Suisse
+- **Copier sans adapter** : les stratégies marketing américaines ne fonctionnent pas telles quelles en Suisse
 
-- **Oublier le multilinguisme**: en Suisse, ignorer l'allemand revient à négliger 60 % du marché
+- **Oublier le multilinguisme** : en Suisse, ignorer l'allemand revient à négliger 60 % du marché
 
 ## Conclusion
 
@@ -288,11 +288,11 @@ Le marketing automatisé par IA démocratise l'accès à des stratégies marketi
 
 La clé du succès réside dans une approche progressive et mesurée: commencez par un ou deux canaux, automatisez ce qui peut l'être, mesurez les résultats et élargissez en fonction des données. L'IA est votre multiplicateur de force, mais la stratégie et l'authenticité restent des responsabilités humaines.
 
-**Prêt à automatiser votre marketing?**[Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact)et recevez un plan marketing personnalisé pour votre PME.
+**Prêt à automatiser votre marketing?** [Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact) et recevez un plan marketing personnalisé pour votre PME.
 
 ### Articles connexes
 
-- [Automatisation des processus par IA: guide pratique pour PME suisses](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Article pilier
+- [Automatisation des processus par IA: guide pratique pour PME suisses](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Article pilier
 
 - [CRM intelligent: booster vos ventes avec l'IA](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
 
@@ -314,11 +314,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -384,7 +384,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

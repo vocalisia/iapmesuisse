@@ -1,6 +1,6 @@
 # ROI of AI for Swiss SMEs: Figures and Calculation Method 2026
 
-> How to concretely calculate the return on investment of AI in your Swiss SME? Step-by-step method, sector benchmarks in custom project scope, profitability timelines, and mistakes to avoid.
+> How to concretely calculate the return on investment of AI in your Swiss SME? Step-by-step method, sector benchmarks in CHF, profitability timelines, and mistakes to avoid.
 
 Source: https://iapmesuisse.ch/en/blog/roi-intelligence-artificielle-pme-suisse
 
@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/en/blog/roi-intelligence-artificielle-pme-suisse
 
 ## ROI of AI for Swiss SMEs: Figures and Calculation Method 2026
 
-Artificial intelligence is no longer reserved for large corporations. In Switzerland, thousands of SMEs have already taken the leap—and the results speak for themselves. However, one question consistently arises during initial discussions:**how much will this actually bring me?**
+Artificial intelligence is no longer reserved for large corporations. In Switzerland, thousands of SMEs have already taken the leap—and the results speak for themselves. However, one question consistently arises during initial discussions: **how much will this actually bring me?**
 
 This question is valid. Investing in AI without a rigorous calculation method risks leading to disappointment or, worse, premature abandonment of a project that could have been profitable. In 2026, Swiss sectoral data now allows for precise answers.
 
@@ -16,7 +16,7 @@ This guide provides a complete method to calculate the AI ROI for your Swiss SME
 
 ## Why AI ROI Differs from Classic ROI
 
-Before diving into the numbers, it’s important to understand a fundamental specificity of AI investment:**gains accelerate over time**, unlike most technological investments.
+Before diving into the numbers, it’s important to understand a fundamental specificity of AI investment: **gains accelerate over time**, unlike most technological investments.
 
 An ERP or a traditional CRM generates stable gains once deployment is stabilized. AI, however, improves as models are trained on your data, your teams master the tools, and you identify new use cases. The ROI in year 1 is therefore structurally lower than the ROI in year 3—something many SMEs overlook when evaluating a project.
 
@@ -46,7 +46,7 @@ The calculation starts with an exhaustive view of costs. Many SMEs only account 
 
 - Support from a Swiss AI consultant (custom project scope to custom project scope)
 
-To choose the right type of partner (agency, consultant, SaaS), consult our[comparison of AI agencies for Swiss SMEs](https://iapmesuisse.ch/fr/blog/agence-ia-pme-suisse-comparatif).
+To choose the right type of partner (agency, consultant, SaaS), consult our [comparison of AI agencies for Swiss SMEs](https://iapmesuisse.ch/fr/blog/agence-ia-pme-suisse-comparatif).
 
 **Year 1 Total Cost Formula:**
 
@@ -70,27 +70,30 @@ Concrete example for an industrial SME with 25 employees in Biel:
 
 AI gains fall into three main categories:
 
-**Productivity Gains (time freed × hourly cost):**This is the most immediate item. Identify automatable tasks, estimate the time saved per week, and multiply by the loaded hourly cost of the relevant employee.
+**Productivity Gains (time freed × hourly cost):**
+This is the most immediate item. Identify automatable tasks, estimate the time saved per week, and multiply by the loaded hourly cost of the relevant employee.
 
-Example: automating order entry—8 hours/week × custom project scope/hour × 48 weeks =**custom project scope**
+Example: automating order entry—8 hours/week × custom project scope/hour × 48 weeks = **custom project scope**
 
-**Quality Gains and Error Reduction:**Human errors are costly. In logistics, a picking error costs an average of custom project scope in Switzerland (returns, reprocessing, goodwill gestures). An SME processing 500 orders/week with a 2% error rate that reduces this rate to 0.3% thanks to AI saves:
+**Quality Gains and Error Reduction:**
+Human errors are costly. In logistics, a picking error costs an average of custom project scope in Switzerland (returns, reprocessing, goodwill gestures). An SME processing 500 orders/week with a 2% error rate that reduces this rate to 0.3% thanks to AI saves:
 
 ```
 (2% - 0.3%) × 500 orders × 48 weeks × custom project scope = custom project scope
 ```
 
-**Revenue Gains:**Harder to isolate but often the most significant: better conversion, personalized offers, AI-assisted cross-selling. Swiss retail SMEs using AI recommendation engines see an average increase of 12–18% in average basket size.
+**Revenue Gains:**
+Harder to isolate but often the most significant: better conversion, personalized offers, AI-assisted cross-selling. Swiss retail SMEs using AI recommendation engines see an average increase of 12–18% in average basket size.
 
 ### Step 3: Identify Indirect Gains
 
 These gains don’t directly appear in accounting but influence the company’s value:
 
-- **Customer Satisfaction:**A Zurich-based financial services SME reduced its client response time custom project scope, increasing its NPS by 18 points.
+- **Customer Satisfaction:** A Zurich-based financial services SME reduced its client response time from 4 hours to 12 minutes with an AI assistant, increasing its NPS by 18 points.
 
-- **Employer Attractiveness:**SMEs using AI to automate repetitive tasks reduce turnover by 15–25%, according to a Travail.Suisse 2025 study.
+- **Employer Attractiveness:** SMEs using AI to automate repetitive tasks reduce turnover by 15–25%, according to a Travail.Suisse 2025 study.
 
-- **Operational Resilience:**Ability to maintain service without hiring during labor market tensions.
+- **Operational Resilience:** Ability to maintain service without hiring during labor market tensions.
 
 ### Step 4: Calculate ROI and Payback Period
 
@@ -137,27 +140,27 @@ The table below compiles 2025–2026 data from Swiss SMEs’ AI implementation e
 
 ### Sectoral Analysis: Fastest ROI Sectors
 
-**Professional Services (fiduciaries, HR firms, agencies):**ROI is fastest because initial investment is low, and productivity gains are immediate. A Geneva fiduciary with 8 employees automated document classification with a custom project scope solution. Gain: 14 hours of work saved per week, or custom project scope (at a loaded hourly rate of custom project scope). ROI: 1,260% in the first year.
+**Professional Services (fiduciaries, HR firms, agencies):** ROI is fastest because initial investment is low, and productivity gains are immediate. A Geneva fiduciary with 8 employees automated document classification with a custom project scope solution. Gain: 14 hours of work saved per week, or custom project scope (at a loaded hourly rate of custom project scope). ROI: 1,260% in the first year.
 
-**Finance and Accounting:**Automating bank reconciliations, anomaly detection, and report generation generates massive gains with low implementation risks. A wealth management SME in Lucerne achieved a 340% ROI in 8 months. For a detailed analysis of this sector, read our guide on[AI for Finance and Accounting in Swiss SMEs](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-finance-comptabilite-pme-suisse).
+**Finance and Accounting:** Automating bank reconciliations, anomaly detection, and report generation generates massive gains with low implementation risks. A wealth management SME in Lucerne achieved a 340% ROI in 8 months. For a detailed analysis of this sector, read our guide on [AI for Finance and Accounting in Swiss SMEs](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-finance-comptabilite-pme-suisse).
 
-**Retail:**AI recommendation engines and stock optimization deliver measurable results in 4–6 months. A Vaud-based e-commerce retailer reduced dormant stock by 22% (freeing custom project scope in cash flow) while increasing its conversion rate by 14%.
+**Retail:** AI recommendation engines and stock optimization deliver measurable results in 4–6 months. A Vaud-based e-commerce retailer reduced dormant stock by 22% (freeing custom project scope in cash flow) while increasing its conversion rate by 14%.
 
 ## Real-Life Cases with custom project scope Figures
 
 ### Case 1: Industrial SME — AI for Predictive Maintenance (Winterthur)
 
-**Context:**Mechanical components manufacturer, 45 employees, 3 production lines.
+**Context:** Mechanical components manufacturer, 45 employees, 3 production lines.
 
-**Problem:**Unplanned downtimes costing an average of custom project scope/hour (lost production + overtime), 4–6 incidents/year.
+**Problem:** Unplanned downtimes costing an average of custom project scope/hour (lost production + overtime), 4–6 incidents/year.
 
-**AI Solution:**IoT sensors + predictive maintenance algorithms. Investment: custom project scope (hardware + software + integration).
+**AI Solution:** IoT sensors + predictive maintenance algorithms. Investment: custom project scope (hardware + software + integration).
 
 **Results after 12 months:**
 
-- Incidents reduced custom project scope
+- Incidents reduced from 5 to 1
 
-- Savings: 4 incidents × custom project scope × average duration 4h =**custom project scope**
+- Savings: 4 incidents × custom project scope × average duration 4h = **custom project scope**
 
 - Reduced spare parts stock: custom project scope freed
 
@@ -169,19 +172,19 @@ The table below compiles 2025–2026 data from Swiss SMEs’ AI implementation e
 
 ### Case 2: HR Firm — Automated Candidate Sorting (Basel)
 
-**Context:**Recruitment firm, 6 consultants, 300 dossiers processed per month.
+**Context:** Recruitment firm, 6 consultants, 300 dossiers processed per month.
 
-**Problem:**Each consultant spent 35% of their time sorting applications—low-value work.
+**Problem:** Each consultant spent 35% of their time sorting applications—low-value work.
 
-**AI Solution:**Semantic CV analysis tool with automatic scoring. Cost: custom project scope.
+**AI Solution:** Semantic CV analysis tool with automatic scoring. Cost: custom project scope.
 
 **Results:**
 
-- Sorting time reduced custom project scope
+- Sorting time reduced from 35% to 8% of consultant time
 
-- 6 consultants × 27% time freed × 1,600 h/year × custom project scope/h loaded =**custom project scope capacity freed**
+- 6 consultants × 27% time freed × 1,600 h/year × custom project scope/h loaded = **custom project scope capacity freed**
 
-- 60% redirected to billable tasks =**custom project scope additional revenue**
+- 60% redirected to billable tasks = **custom project scope additional revenue**
 
 - Annual AI cost: custom project scope
 
@@ -189,9 +192,9 @@ The table below compiles 2025–2026 data from Swiss SMEs’ AI implementation e
 
 ### Case 3: Watch Retailer — AI for Customer Personalization (La Chaux-de-Fonds)
 
-**Context:**Multi-brand watch boutique, annual revenue custom project scope, 4,500 active customers.
+**Context:** Multi-brand watch boutique, annual revenue custom project scope, 4,500 active customers.
 
-**AI Solution:**CRM platform with AI recommendation engine. Investment: custom project scope
+**AI Solution:** CRM platform with AI recommendation engine. Investment: custom project scope
 
 **Results after 18 months:**
 
@@ -265,11 +268,11 @@ AI creates new capabilities that can generate unforeseen revenue streams. This "
 
 To convince your partners, board, or banker, structure your presentation into three parts:
 
-**1. The Cost of Inaction:**Calculate what you lose each month by not having the AI solution. In production, if your competitors have 15% lower costs thanks to AI, your competitiveness is quantifiably eroding.
+**1. The Cost of Inaction:** Calculate what you lose each month by not having the AI solution. In production, if your competitors have 15% lower costs thanks to AI, your competitiveness is quantifiably eroding.
 
-**2. The Conservative Scenario:**Present the ROI by reducing estimated gains by 30% and increasing costs by 20%. If the project remains profitable in this scenario, the investment is solid.
+**2. The Conservative Scenario:** Present the ROI by reducing estimated gains by 30% and increasing costs by 20%. If the project remains profitable in this scenario, the investment is solid.
 
-**3. The 3-Year Trajectory:**Show the acceleration curve of ROI. This is where the true value of AI investment lies.
+**3. The 3-Year Trajectory:** Show the acceleration curve of ROI. This is where the true value of AI investment lies.
 
 ## Conclusion: AI, a Strategic Investment for Swiss SMEs
 
@@ -301,11 +304,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

@@ -1,6 +1,6 @@
 # Chatbot IA per PMI svizzere: la guida all'implementazione 2026
 
-> Tutto ciò che una PMI svizzera deve sapere per implementare un chatbot IA: tipi, perimetro personalizzato in perimetro personalizzato, piattaforme, conformità nLPD, fasi chiave e KPI da monitorare.
+> Tutto ciò che una PMI svizzera deve sapere per implementare un chatbot IA: tipi, costi in CHF, piattaforme, conformità nLPD, fasi chiave e KPI da monitorare.
 
 Source: https://iapmesuisse.ch/it/blog/chatbot-ia-service-client-pme-suisse
 
@@ -20,43 +20,43 @@ La confusione tra le diverse categorie di chatbot è fonte di molte delusioni. E
 
 È il chatbot più semplice. Funziona su un sistema ad albero decisionale: se l'utente dice X, rispondere Y. Non si tratta di una vera IA in senso stretto.
 
-**Vantaggi:**Implementazione rapida (1-3 settimane), costo basso, comportamento 100% prevedibile e controllabile, nessuna possibilità di "allucinazioni".
+**Vantaggi:** Implementazione rapida (1-3 settimane), costo basso, comportamento 100% prevedibile e controllabile, nessuna possibilità di "allucinazioni".
 
-**Limiti:**Incapace di gestire domande fuori script, frustrante per gli utenti che non seguono il percorso previsto, manutenzione onerosa man mano che i casi si moltiplicano.
+**Limiti:** Incapace di gestire domande fuori script, frustrante per gli utenti che non seguono il percorso previsto, manutenzione onerosa man mano che i casi si moltiplicano.
 
-**Per chi:**PMI con flussi di servizio clienti molto standardizzati (FAQ, prenotazione appuntamenti, semplice tracciamento ordini). Adatto a piccole strutture che iniziano.
+**Per chi:** PMI con flussi di servizio clienti molto standardizzati (FAQ, prenotazione appuntamenti, semplice tracciamento ordini). Adatto a piccole strutture che iniziano.
 
-**Costo:**500-perimetro personalizzatono per soluzioni SaaS di base.
+**Costo:** 500-perimetro personalizzatono per soluzioni SaaS di base.
 
 ### Tipo 2: Il chatbot NLP (elaborazione del linguaggio naturale)
 
 Questo tipo di chatbot comprende l'intenzione dietro i messaggi grazie a modelli linguistici. Può gestire formulazioni diverse per la stessa richiesta e imparare nel tempo.
 
-**Vantaggi:**Esperienza utente molto migliore, capacità di gestire varianti linguistiche (cruciale in Svizzera con francese, tedesco, italiano e inglese), miglioramento progressivo.
+**Vantaggi:** Esperienza utente molto migliore, capacità di gestire varianti linguistiche (cruciale in Svizzera con francese, tedesco, italiano e inglese), miglioramento progressivo.
 
-**Limiti:**Richiede una fase di addestramento sui vostri dati, maggiore complessità di implementazione.
+**Limiti:** Richiede una fase di addestramento sui vostri dati, maggiore complessità di implementazione.
 
-**Per chi:**PMI con un volume medio di richieste (50-500 interazioni/giorno), multilingue o con una varietà di domande ricorrenti.
+**Per chi:** PMI con un volume medio di richieste (50-500 interazioni/giorno), multilingue o con una varietà di domande ricorrenti.
 
-**Costo:**3'000-perimetro personalizzatono a seconda della piattaforma e del volume.
+**Costo:** 3'000-perimetro personalizzatono a seconda della piattaforma e del volume.
 
 ### Tipo 3: Il chatbot IA generativa (basato su LLM)
 
 La generazione attuale di chatbot si basa su grandi modelli linguistici (GPT-4o, Claude, Gemini) capaci di comprendere e generare linguaggio naturale con una fluidità quasi umana. Questi chatbot possono essere collegati alla vostra base di conoscenze (RAG — Retrieval Augmented Generation) per rispondere in modo preciso sui vostri prodotti, servizi e politiche.
 
-**Vantaggi:**Esperienza conversazionale molto naturale, capace di gestire richieste complesse e impreviste, multilingue nativamente, altamente personalizzabile.
+**Vantaggi:** Esperienza conversazionale molto naturale, capace di gestire richieste complesse e impreviste, multilingue nativamente, altamente personalizzabile.
 
-**Limiti:**Costo più elevato, rischio di "allucinazioni" se mal configurato, necessita di supervisione umana e chiari meccanismi di controllo.
+**Limiti:** Costo più elevato, rischio di "allucinazioni" se mal configurato, necessita di supervisione umana e chiari meccanismi di controllo.
 
-**Per chi:**PMI con un volume elevato, diversità di richieste o posizionamento premium dove l'esperienza cliente è un elemento distintivo.
+**Per chi:** PMI con un volume elevato, diversità di richieste o posizionamento premium dove l'esperienza cliente è un elemento distintivo.
 
-**Costo:**8'000-perimetro personalizzatono a seconda della complessità. Per valutare se questo investimento è redditizio per la vostra struttura, consultate la nostra guida sul[ROI dell'IA per le PMI svizzere](https://iapmesuisse.ch/fr/blog/roi-intelligence-artificielle-pme-suisse).
+**Costo:** 8'000-perimetro personalizzatono a seconda della complessità. Per valutare se questo investimento è redditizio per la vostra struttura, consultate la nostra guida sul [ROI dell'IA per le PMI svizzere](https://iapmesuisse.ch/fr/blog/roi-intelligence-artificielle-pme-suisse).
 
 ### Tipo 4: Il chatbot ibrido (IA + escalation umana)
 
 È l'approccio raccomandato per la maggior parte delle PMI svizzere nel 2026. L'IA gestisce le richieste standard e trasferisce fluidamente i casi complessi, sensibili o ad alto valore commerciale a un operatore umano.
 
-**È il modello più pragmatico:**beneficiare dell'automazione senza sacrificare la qualità nei casi che lo meritano.
+**È il modello più pragmatico:** beneficiare dell'automazione senza sacrificare la qualità nei casi che lo meritano.
 
 ## Piattaforme di chatbot disponibili per le PMI svizzere
 
@@ -116,11 +116,11 @@ La generazione attuale di chatbot si basa su grandi modelli linguistici (GPT-4o,
 
 Per le PMI molto sensibili alla sovranità dei dati (sanità, finanza, legale):
 
-**Exoscale + soluzione custom:**Hosting 100% svizzero (Ginevra, Zurigo), prezzo su richiesta, ideale per progetti che richiedono una conformità massima con la nLPD rivista.
+**Exoscale + soluzione custom:** Hosting 100% svizzero (Ginevra, Zurigo), prezzo su richiesta, ideale per progetti che richiedono una conformità massima con la nLPD rivista.
 
-**Nine.ch:**Fornitore svizzero che offre ambienti per implementare soluzioni IA su infrastruttura locale.
+**Nine.ch:** Fornitore svizzero che offre ambienti per implementare soluzioni IA su infrastruttura locale.
 
-**SwissSign / integrazione SwissID:**Per chatbot che richiedono un'autenticazione forte degli utenti.
+**SwissSign / integrazione SwissID:** Per chatbot che richiedono un'autenticazione forte degli utenti.
 
 ## Casi d'uso settoriali: esempi concreti di PMI svizzere
 
@@ -134,7 +134,7 @@ Uno studio dentistico con 4 professionisti a Losanna ha implementato un chatbot 
 
 - Tasso di cancellazione aumentato solo del 2% (inferiore alle preoccupazioni iniziali)
 
-- **Risparmio netto: perimetro personalizzatono**per un investimento di perimetro personalizzato
+- **Risparmio netto: perimetro personalizzatono** per un investimento di perimetro personalizzato
 
 ### Settore: E-commerce orologiero (Giura)
 
@@ -162,7 +162,7 @@ Risultati:
 
 - Tempo liberato: 6 ore/settimana per i soci
 
-- **Valore liberato: perimetro personalizzatono**(basato sulla tariffa oraria del consulente)
+- **Valore liberato: perimetro personalizzatono** (basato sulla tariffa oraria del consulente)
 
 ### Settore: Hotellerie (Vallese)
 
@@ -186,15 +186,15 @@ La Legge federale sulla protezione dei dati (nLPD) rivista, in vigore da settemb
 
 ### Principi fondamentali nLPD per i chatbot
 
-**1. Principio di finalità:**I dati raccolti tramite il chatbot possono essere utilizzati solo per gli scopi dichiarati. Se il vostro chatbot prende appuntamenti, non potete utilizzare questi dati per il marketing senza consenso esplicito.
+**1. Principio di finalità:** I dati raccolti tramite il chatbot possono essere utilizzati solo per gli scopi dichiarati. Se il vostro chatbot prende appuntamenti, non potete utilizzare questi dati per il marketing senza consenso esplicito.
 
-**2. Minimizzazione dei dati:**Raccogliere solo ciò che è strettamente necessario. Evitate di richiedere informazioni sensibili (stato di salute, dati finanziari) tramite il chatbot, salvo che sia indispensabile e sicuro.
+**2. Minimizzazione dei dati:** Raccogliere solo ciò che è strettamente necessario. Evitate di richiedere informazioni sensibili (stato di salute, dati finanziari) tramite il chatbot, salvo che sia indispensabile e sicuro.
 
-**3. Trasparenza:**L'utente deve sapere che sta interagendo con un bot. In Svizzera, è illegale far passare un chatbot per un umano senza segnalarlo chiaramente. Aggiungete sempre una menzione del tipo "Stai parlando con il nostro assistente virtuale" all'inizio della conversazione. Per una panoramica completa degli obblighi legali, consultate il nostro articolo sulla[nLPD e gli obblighi IA delle PMI svizzere](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme).
+**3. Trasparenza:** L'utente deve sapere che sta interagendo con un bot. In Svizzera, è illegale far passare un chatbot per un umano senza segnalarlo chiaramente. Aggiungete sempre una menzione del tipo "Stai parlando con il nostro assistente virtuale" all'inizio della conversazione. Per una panoramica completa degli obblighi legali, consultate il nostro articolo sulla [nLPD e gli obblighi IA delle PMI svizzere](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme).
 
-**4. Diritto di accesso e cancellazione:**Gli utenti possono richiedere l'accesso ai loro dati di conversazione e la loro cancellazione. Il vostro chatbot deve essere configurato per trasmettere queste richieste al vostro DPO o alla persona responsabile.
+**4. Diritto di accesso e cancellazione:** Gli utenti possono richiedere l'accesso ai loro dati di conversazione e la loro cancellazione. Il vostro chatbot deve essere configurato per trasmettere queste richieste al vostro DPO o alla persona responsabile.
 
-**5. Durata di conservazione:**Definite una politica chiara. I log delle conversazioni non devono essere conservati indefinitamente. 90 giorni è un termine comunemente utilizzato per esigenze di miglioramento; oltre questo periodo, è necessario giustificare.
+**5. Durata di conservazione:** Definite una politica chiara. I log delle conversazioni non devono essere conservati indefinitamente. 90 giorni è un termine comunemente utilizzato per esigenze di miglioramento; oltre questo periodo, è necessario giustificare.
 
 ### Checklist nLPD prima del deployment
 
@@ -216,19 +216,19 @@ La Legge federale sulla protezione dei dati (nLPD) rivista, in vigore da settemb
 
 I chatbot IA generativa moderni memorizzano a volte le conversazioni per personalizzare gli scambi futuri. Questa funzionalità, molto apprezzata, crea un obbligo nLPD aggiuntivo: il consenso esplicito alla memorizzazione dei dati, chiaramente distinto dal consenso alla conversazione iniziale.
 
-**Raccomandazione pratica:**Disattivate la memoria cross-session per impostazione predefinita e proponetela come opzione opt-in. È più sicuro dal punto di vista giuridico e spesso apprezzato dagli utenti che vogliono controllare la propria privacy.
+**Raccomandazione pratica:** Disattivate la memoria cross-session per impostazione predefinita e proponetela come opzione opt-in. È più sicuro dal punto di vista giuridico e spesso apprezzato dagli utenti che vogliono controllare la propria privacy.
 
 ## Le fasi di implementazione: da zero al chatbot in produzione
 
 ### Fase 1: Definizione (2-4 settimane)
 
-**Definire l'obiettivo principale:**Un chatbot che vuole fare tutto non fa nulla bene. Scegliete un caso d'uso prioritario: prenotazione appuntamenti, FAQ prodotti, tracciamento ordini, qualificazione lead. Per identificare le vostre priorità IA, iniziate con un[audit di maturità IA della vostra PMI](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme).
+**Definire l'obiettivo principale:** Un chatbot che vuole fare tutto non fa nulla bene. Scegliete un caso d'uso prioritario: prenotazione appuntamenti, FAQ prodotti, tracciamento ordini, qualificazione lead. Per identificare le vostre priorità IA, iniziate con un [audit di maturità IA della vostra PMI](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme).
 
-**Mappare i flussi attuali:**Documentate le 10-20 domande più frequenti dei vostri clienti. Queste sono le prime da integrare nel bot. Analizzate i vostri ticket di supporto, le email in entrata, le domande poste in negozio.
+**Mappare i flussi attuali:** Documentate le 10-20 domande più frequenti dei vostri clienti. Queste sono le prime da integrare nel bot. Analizzate i vostri ticket di supporto, le email in entrata, le domande poste in negozio.
 
-**Definire i limiti del bot:**Quando deve trasferire a un umano? Quali argomenti non deve trattare? Quali risposte richiedono una validazione? Questi meccanismi di controllo sono essenziali.
+**Definire i limiti del bot:** Quando deve trasferire a un umano? Quali argomenti non deve trattare? Quali risposte richiedono una validazione? Questi meccanismi di controllo sono essenziali.
 
-**Budget della fase:**0-perimetro personalizzato (interno o con supporto di un consulente)
+**Budget della fase:** 0-perimetro personalizzato (interno o con supporto di un consulente)
 
 ### Fase 2: Selezione della piattaforma (1-2 settimane)
 
@@ -242,31 +242,31 @@ Sulla base del vostro caso d'uso, del volume previsto e dei vincoli nLPD, selezi
 
 - La conformità nLPD e le opzioni di hosting europeo o svizzero
 
-**Budget della fase:**perimetro personalizzato (prove gratuite) + tempo interno
+**Budget della fase:** perimetro personalizzato (prove gratuite) + tempo interno
 
 ### Fase 3: Progettazione e addestramento (3-8 settimane)
 
 Questa è la fase più critica. Include:
 
-**Costruzione della base di conoscenze:**Per un chatbot IA generativa, create un corpus documentale strutturato — FAQ, schede prodotto, politica di reso, condizioni generali. Più questo corpus è preciso e strutturato, più il bot sarà performante.
+**Costruzione della base di conoscenze:** Per un chatbot IA generativa, create un corpus documentale strutturato — FAQ, schede prodotto, politica di reso, condizioni generali. Più questo corpus è preciso e strutturato, più il bot sarà performante.
 
-**Redazione dei flussi conversazionali:**Anche con un'IA generativa, definite i messaggi di benvenuto, le formulazioni per il trasferimento a un umano, i messaggi di errore. La voce del bot deve riflettere la vostra identità di marca.
+**Redazione dei flussi conversazionali:** Anche con un'IA generativa, definite i messaggi di benvenuto, le formulazioni per il trasferimento a un umano, i messaggi di errore. La voce del bot deve riflettere la vostra identità di marca.
 
-**Test interni:**Testate sistematicamente con scenari reali. Provate a "rompere" il bot ponendo domande fuori tema, adottando un tono aggressivo, testando i limiti. Documentate e correggete.
+**Test interni:** Testate sistematicamente con scenari reali. Provate a "rompere" il bot ponendo domande fuori tema, adottando un tono aggressivo, testando i limiti. Documentate e correggete.
 
-**Budget della fase:**2'000-perimetro personalizzato a seconda che lo facciate internamente o con un fornitore
+**Budget della fase:** 2'000-perimetro personalizzato a seconda che lo facciate internamente o con un fornitore
 
 ### Fase 4: Deployment progressivo (2-4 settimane)
 
 Non implementate in modalità "tutto o niente". Approccio raccomandato:
 
-**Settimana 1:**Implementate su un solo canale (ad esempio, solo sul sito web) con un monitoraggio intensivo. Controllate i log quotidianamente.
+**Settimana 1:** Implementate su un solo canale (ad esempio, solo sul sito web) con un monitoraggio intensivo. Controllate i log quotidianamente.
 
-**Settimane 2-3:**Regolate le risposte imprecise, arricchite la base di conoscenze con le domande non coperte, affinate le soglie di trasferimento umano.
+**Settimane 2-3:** Regolate le risposte imprecise, arricchite la base di conoscenze con le domande non coperte, affinate le soglie di trasferimento umano.
 
-**Settimana 4:**Estensione agli altri canali (WhatsApp, email, telefonia se applicabile).
+**Settimana 4:** Estensione agli altri canali (WhatsApp, email, telefonia se applicabile).
 
-**Budget della fase:**Tempo interno + eventualmente 500-perimetro personalizzato di consulente per la supervisione iniziale
+**Budget della fase:** Tempo interno + eventualmente 500-perimetro personalizzato di consulente per la supervisione iniziale
 
 ### Fase 5: Ottimizzazione continua (mensile)
 
@@ -280,49 +280,59 @@ Un chatbot non mantenuto si degrada rapidamente. Prevedete:
 
 - Raccolta del feedback dei clienti (valutazione di soddisfazione post-conversazione)
 
-**Budget della fase:**2-4 ore/settimana di tempo interno + abbonamento piattaforma
+**Budget della fase:** 2-4 ore/settimana di tempo interno + abbonamento piattaforma
 
 ## KPI da monitorare per misurare la performance del vostro chatbot
 
 ### KPI di performance operativa
 
-**Tasso di risoluzione autonoma (Containment Rate)**Definizione: % delle conversazioni interamente gestite dal bot senza intervento umano. Benchmark 2026: 50-75% per un chatbot ben configurato in una PMI svizzera. Segnale d'allarme: sotto il 30%, il bot non apporta abbastanza valore.
+**Tasso di risoluzione autonoma (Containment Rate)**
+Definizione: % delle conversazioni interamente gestite dal bot senza intervento umano. Benchmark 2026: 50-75% per un chatbot ben configurato in una PMI svizzera. Segnale d'allarme: sotto il 30%, il bot non apporta abbastanza valore.
 
-**Tempo di prima risposta**Definizione: tempo medio tra la prima domanda dell'utente e la risposta del bot. Obiettivo: meno di 5 secondi (idealmente meno di 2 secondi).
+**Tempo di prima risposta**
+Definizione: tempo medio tra la prima domanda dell'utente e la risposta del bot. Obiettivo: meno di 5 secondi (idealmente meno di 2 secondi).
 
-**Tasso di escalation verso un umano**Definizione: % di conversazioni trasferite a un operatore umano. Benchmark: 20-40% è normale e sano. Un tasso troppo basso suggerisce che il bot gestisce casi che dovrebbe trasferire.
+**Tasso di escalation verso un umano**
+Definizione: % di conversazioni trasferite a un operatore umano. Benchmark: 20-40% è normale e sano. Un tasso troppo basso suggerisce che il bot gestisce casi che dovrebbe trasferire.
 
-**Durata media della conversazione**Definizione: tempo medio trascorso da un utente in una conversazione. Riferimento: varia a seconda del caso d'uso, ma una tendenza al ribasso (a parità di domande) indica un miglioramento dell'efficienza.
+**Durata media della conversazione**
+Definizione: tempo medio trascorso da un utente in una conversazione. Riferimento: varia a seconda del caso d'uso, ma una tendenza al ribasso (a parità di domande) indica un miglioramento dell'efficienza.
 
 ### KPI di soddisfazione del cliente
 
-**CSAT post-conversazione (Customer Satisfaction Score)**Implementate una valutazione perimetro personalizzato. Obiettivo minimo: 3,8/5.
+**CSAT post-conversazione (Customer Satisfaction Score)**
+Implementate una valutazione da 1 a 5 alla fine di ogni conversazione bot. Obiettivo minimo: 3,8/5.
 
-**NPS globale del servizio clienti**Confrontate l'NPS prima e dopo l'implementazione del chatbot. Un buon chatbot migliora l'NPS di 8-20 punti in 12 mesi.
+**NPS globale del servizio clienti**
+Confrontate l'NPS prima e dopo l'implementazione del chatbot. Un buon chatbot migliora l'NPS di 8-20 punti in 12 mesi.
 
-**Tasso di abbandono della conversazione**Definizione: % di utenti che abbandonano la conversazione senza una risposta soddisfacente. Benchmark: sotto il 15%.
+**Tasso di abbandono della conversazione**
+Definizione: % di utenti che abbandonano la conversazione senza una risposta soddisfacente. Benchmark: sotto il 15%.
 
 ### KPI di business
 
-**Costo per interazione**Formula: (Costo mensile del chatbot + tempo umano dedicato) / numero di interazioni Confrontate con il costo di un'interazione umana (in Svizzera: 8-perimetro personalizzato a seconda del settore).
+**Costo per interazione**
+Formula: (Costo mensile del chatbot + tempo umano dedicato) / numero di interazioni Confrontate con il costo di un'interazione umana (in Svizzera: 8-perimetro personalizzato a seconda del settore).
 
-**Tasso di conversione (per chatbot commerciali)**% di conversazioni bot che hanno portato a una prenotazione, un acquisto o una richiesta di preventivo.
+**Tasso di conversione (per chatbot commerciali)**
+% di conversazioni bot che hanno portato a una prenotazione, un acquisto o una richiesta di preventivo.
 
-**Volume di ticket evitati**Confronto del numero di ticket di supporto prima e dopo l'implementazione.
+**Volume di ticket evitati**
+Confronto del numero di ticket di supporto prima e dopo l'implementazione.
 
 ## Errori frequenti da evitare durante l'implementazione
 
-**Errore 1: Implementare senza una base di conoscenze strutturata.**Un chatbot IA generativa senza dati di qualità inventa risposte ("allucinazioni"). Investite nella qualità del vostro corpus prima di tutto.
+**Errore 1: Implementare senza una base di conoscenze strutturata.** Un chatbot IA generativa senza dati di qualità inventa risposte ("allucinazioni"). Investite nella qualità del vostro corpus prima di tutto.
 
-**Errore 2: Non prevedere l'escalation umana.**Un chatbot senza una via d'uscita verso un umano frustra gli utenti e danneggia l'immagine del marchio. Sempre avere un pulsante "parla con un consulente" visibile.
+**Errore 2: Non prevedere l'escalation umana.** Un chatbot senza una via d'uscita verso un umano frustra gli utenti e danneggia l'immagine del marchio. Sempre avere un pulsante "parla con un consulente" visibile.
 
-**Errore 3: Ignorare la versione mobile.**In Svizzera, oltre il 65% delle interazioni di servizio clienti avviene su mobile. Testate sempre l'esperienza su smartphone prima di qualsiasi implementazione.
+**Errore 3: Ignorare la versione mobile.** In Svizzera, oltre il 65% delle interazioni di servizio clienti avviene su mobile. Testate sempre l'esperienza su smartphone prima di qualsiasi implementazione.
 
-**Errore 4: Dimenticare le lingue.**Una PMI svizzera attiva in più cantoni deve assolutamente testare la qualità delle risposte in tedesco, francese e, se necessario, in italiano. Alcune piattaforme sono nettamente meno performanti in una lingua specifica.
+**Errore 4: Dimenticare le lingue.** Una PMI svizzera attiva in più cantoni deve assolutamente testare la qualità delle risposte in tedesco, francese e, se necessario, in italiano. Alcune piattaforme sono nettamente meno performanti in una lingua specifica.
 
-**Errore 5: Trascurare la manutenzione.**Un chatbot configurato una volta e mai aggiornato diventa rapidamente problematico: informazioni obsolete, domande non coperte, performance degradate.
+**Errore 5: Trascurare la manutenzione.** Un chatbot configurato una volta e mai aggiornato diventa rapidamente problematico: informazioni obsolete, domande non coperte, performance degradate.
 
-**Errore 6: Sottovalutare la comunicazione interna.**I vostri team devono sapere che il chatbot esiste, cosa fa e cosa non fa. Collaboratori che contraddicono il bot nelle loro risposte creano un'esperienza cliente confusa.
+**Errore 6: Sottovalutare la comunicazione interna.** I vostri team devono sapere che il chatbot esiste, cosa fa e cosa non fa. Collaboratori che contraddicono il bot nelle loro risposte creano un'esperienza cliente confusa.
 
 ## Riepilogo del budget: comment cadrer davvero un chatbot in Svizzera
 
@@ -363,11 +373,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

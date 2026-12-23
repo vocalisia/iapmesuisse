@@ -8,59 +8,59 @@ Source: https://iapmesuisse.ch/fr/blog/ia-fintech-services-financiers-suisse-202
 
 ## IA pour les fintech et services financiers suisses: guide 2026
 
-La Suisse est la**3e place financière mondiale**. Zurich et Genève accueillent des centaines de fintechs et des milliers de gérants de fortune indépendants. En 2026, l'IA redessine le secteur financier suisse à toutes les échelles, des grandes banques aux gérants de patrimoine indépendants de 5 personnes.
+La Suisse est la **3e place financière mondiale**. Zurich et Genève accueillent des centaines de fintechs et des milliers de gérants de fortune indépendants. En 2026, l'IA redessine le secteur financier suisse à toutes les échelles, des grandes banques aux gérants de patrimoine indépendants de 5 personnes.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Cinq applications IA à fort impact dans la finance suisse
 
 ### Credit scoring et gestion du risque
 
-Les modèles IA intègrent des centaines de variables (données de bureau de crédit, comportement bancaire, données sectorielles) pour évaluer la solvabilité avec une précision**20 à 40 % supérieure**aux scores FICO classiques. Pour les fintechs de crédit suisses, c'est un avantage concurrentiel direct.
+Les modèles IA intègrent des centaines de variables (données de bureau de crédit, comportement bancaire, données sectorielles) pour évaluer la solvabilité avec une précision **20 à 40 % supérieure** aux scores FICO classiques. Pour les fintechs de crédit suisses, c'est un avantage concurrentiel direct.
 
 ### Détection de fraude en temps réel
 
-Chaque transaction est analysée par un modèle IA qui détecte les anomalies (montant, géolocalisation, fréquence, pattern) et déclenche une alerte ou un blocage en moins de 50 ms. Les fintechs utilisant l'IA réduisent leur taux de fraude de**50 à 70 %**.
+Chaque transaction est analysée par un modèle IA qui détecte les anomalies (montant, géolocalisation, fréquence, pattern) et déclenche une alerte ou un blocage en moins de 50 ms. Les fintechs utilisant l'IA réduisent leur taux de fraude de **50 à 70 %**.
 
 ### Conseil financier automatisé (robo-advisor)
 
-Des plateformes comme**True Wealth**ou**Selma Finance**(suisses) utilisent l'IA pour proposer une allocation de portefeuille personnalisée selon le profil de risque, les objectifs et l'horizon du client. Accessible à partir de cadrage personnalisé là où la gestion privée classique exige cadrage personnalisé+.
+Des plateformes comme **True Wealth** ou **Selma Finance** (suisses) utilisent l'IA pour proposer une allocation de portefeuille personnalisée selon le profil de risque, les objectifs et l'horizon du client. Accessible à partir de cadrage personnalisé là où la gestion privée classique exige cadrage personnalisé+.
 
 ### Conformité FINMA et réglementation automatisée (RegTech)
 
-L'IA surveille en continu les transactions pour détecter les signes de blanchiment (AML), de financement du terrorisme (CFT), de manipulation de marché et de délit d'initié. Rapport automatique au MROS pour les cas suspects. Économie estimée:**-60 % du temps de compliance officer**.
+L'IA surveille en continu les transactions pour détecter les signes de blanchiment (AML), de financement du terrorisme (CFT), de manipulation de marché et de délit d'initié. Rapport automatique au MROS pour les cas suspects. Économie estimée: **-60 % du temps de compliance officer**.
 
 ### Reporting client et ESG automatisé
 
-L'IA génère les rapports de portefeuille trimestriels, les analyses de performance, les explications de frais et les rapports ESG — en FR/DE/IT/EN, personnalisés par client. Gain:**80 % du temps rédactionnel compliance**.
+L'IA génère les rapports de portefeuille trimestriels, les analyses de performance, les explications de frais et les rapports ESG — en FR/DE/IT/EN, personnalisés par client. Gain: **80 % du temps rédactionnel compliance**.
 
 ## 2. Conformité FINMA pour les solutions IA
 
 La FINMA a publié en 2025 des directives sur l'utilisation de l'IA dans les services financiers. Points clés:
 
-- **Explicabilité**: toute décision de crédit ou de refus doit pouvoir être expliquée au client.
+- **Explicabilité** : toute décision de crédit ou de refus doit pouvoir être expliquée au client.
 
-- **Gouvernance**: un responsable humain identifié pour chaque système IA en production.
+- **Gouvernance** : un responsable humain identifié pour chaque système IA en production.
 
-- **Backtesting**: les modèles IA doivent être testés sur des données historiques et monitorer en production.
+- **Backtesting** : les modèles IA doivent être testés sur des données historiques et monitorer en production.
 
-- **Externalisation**: si l'IA est hébergée chez un tiers, les exigences d'externalisation FINMA s'appliquent (Circ.-FINMA 2023/1).
+- **Externalisation** : si l'IA est hébergée chez un tiers, les exigences d'externalisation FINMA s'appliquent (Circ.-FINMA 2023/1).
 
-Voir aussi[DPO et nLPD face à l'IA: obligations pratiques](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+Voir aussi [DPO et nLPD face à l'IA: obligations pratiques](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 3. Hébergement et souveraineté pour les services financiers
 
-Pour les gérants de fortune indépendants:**n8n auto-hébergé Infomaniak + Mistral EU**= conformité maximale. Pour les fintechs avec gros volumes:**Azure Suisse Nord**(Zürich) ou**UBS Key4 data**pour les données les plus sensibles.
+Pour les gérants de fortune indépendants: **n8n auto-hébergé Infomaniak + Mistral EU** = conformité maximale. Pour les fintechs avec gros volumes: **Azure Suisse Nord** (Zürich) ou **UBS Key4 data** pour les données les plus sensibles.
 
 ## 4. ROI pour un gérant de fortune indépendant (5 personnes)
 
-- Reporting clients automatisé (-80 %):**-15h/mois/gestionnaire**.
+- Reporting clients automatisé (-80 %): **-15h/mois/gestionnaire**.
 
-- Conformité AML automatisée:**-40 % du temps compliance**.
+- Conformité AML automatisée: **-40 % du temps compliance**.
 
-- Conseil portefeuille IA (self-service): capacité d'accepter**+30 % de clients**sans augmenter l'effectif.
+- Conseil portefeuille IA (self-service): capacité d'accepter **+30 % de clients** sans augmenter l'effectif.
 
-- **ROI: positif dès le mois 6**pour un GFI actif.
+- **ROI: positif dès le mois 6** pour un GFI actif.
 
 ## Pour aller plus loin
 
@@ -86,11 +86,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -156,7 +156,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

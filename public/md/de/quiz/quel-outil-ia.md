@@ -1,6 +1,6 @@
-# Quel outil IA est fait pour vous ? | IAPME Suisse
+# Welches KI-Tool passt zu Ihnen? Quiz | IAPME Suisse
 
-> Quiz interactif pour identifier l’outil IA le plus adapté à votre profil professionnel et à vos besoins.
+> Interaktives Quiz: Finden Sie heraus, welches KI-Tool zu Ihrem Beruf und Ihren Bedürfnissen passt.
 
 Source: https://iapmesuisse.ch/de/quiz/quel-outil-ia
 

@@ -40,13 +40,13 @@ Modern AI HR systems go beyond searching for keywords in a CV. They use natural 
 
 Specifically, an AI parsing engine will:
 
-- **Extract**structured information from the CV (education, experiences, durations, skills, languages) regardless of its format — PDF, Word, LinkedIn export.
+- **Extract** structured information from the CV (education, experiences, durations, skills, languages) regardless of its format — PDF, Word, LinkedIn export.
 
-- **Normalize**this data to make it comparable across candidates.
+- **Normalize** this data to make it comparable across candidates.
 
-- **Score**each profile against a grid of criteria defined by the recruiter, weighting priority elements.
+- **Score** each profile against a grid of criteria defined by the recruiter, weighting priority elements.
 
-- **Rank**applications from most to least relevant, with explicit scores and readable justifications.
+- **Rank** applications from most to least relevant, with explicit scores and readable justifications.
 
 This approach allows processing 200 applications in less than 3 minutes, with absolute consistency in applying criteria.
 
@@ -65,9 +65,16 @@ An ATS (Applicant Tracking System) is software for managing applications. Next-g
 ### Overview of Solutions Suitable for Swiss SMEs
 
 **Workday Recruiting (SME Module)**
-Since 2025, Workday has offered a modular solution accessible to companies with at least 50 employees. The AI module analyzes applications, generates comparison reports, and suggests personalized interview questions.**Teamtailor**
-Very popular among European SMEs with 20 to 300 employees, Teamtailor integrates AI scoring for applications, visual pipeline management, and automated candidate communication features. The platform complies with GDPR (and by extension, aligns with Swiss nLPD requirements).**Recruitee**
-A Dutch solution well-established in French-speaking Switzerland, Recruitee offers AI-driven CV screening, structured interview templates, and native integration with LinkedIn and Swiss job boards (jobs.ch, JobScout24).**SmartRecruiters**
+
+Since 2025, Workday has offered a modular solution accessible to companies with at least 50 employees. The AI module analyzes applications, generates comparison reports, and suggests personalized interview questions.
+**Teamtailor**
+
+Very popular among European SMEs with 20 to 300 employees, Teamtailor integrates AI scoring for applications, visual pipeline management, and automated candidate communication features. The platform complies with GDPR (and by extension, aligns with Swiss nLPD requirements).
+**Recruitee**
+
+A Dutch solution well-established in French-speaking Switzerland, Recruitee offers AI-driven CV screening, structured interview templates, and native integration with LinkedIn and Swiss job boards (jobs.ch, JobScout24).
+**SmartRecruiters**
+
 Targeting mid-market companies, SmartRecruiters provides an ecosystem of AI partners (assessment, background check, video interview) and a multilingual interface. Suitable for Swiss SMEs with international teams. Deployment scope should be checked directly with the provider.
 
 **Specialized Complementary Tools**
@@ -105,18 +112,23 @@ The revised Swiss Federal Data Protection Act (nLPD), effective since September 
 ### Key Obligations
 
 **Information and Transparency**
-Candidates must be informed, before or at the time of collection, that their data will be processed by automated systems, for what purposes, and for how long. This information must be included in the company's privacy policy and accessible from the application form. For a complete overview of the legal framework, read our article on[nLPD and AI obligations for Swiss SMEs](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme).
+
+Candidates must be informed, before or at the time of collection, that their data will be processed by automated systems, for what purposes, and for how long. This information must be included in the company's privacy policy and accessible from the application form. For a complete overview of the legal framework, read our article on [nLPD and AI obligations for Swiss SMEs](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme).
 
 **Right to Object to Automated Decisions**
+
 The nLPD, aligned with the European GDPR, stipulates that any decision significantly impacting an individual cannot rely solely on automated processing. A human must intervene in the final decision. In practice: AI can score and rank candidates, but the final rejection must be validated — or at least reviewed — by a human recruiter.
 
 **Limited Retention Period**
+
 Data from unsuccessful applications must be deleted within a reasonable timeframe — typically 6 months after the process ends. Some ATS allow automatic deletion configurations.
 
 **Data Transfers Outside Switzerland**
+
 If your ATS hosts data on servers outside Switzerland or the EU/EEA, ensure the destination country offers adequate protection (list established by the FDPIC — Federal Data Protection and Information Commissioner). Most ATS providers now offer hosting options in Europe or Switzerland.
 
 **Sensitive Data**
+
 The nLPD prohibits processing sensitive data (ethnic origin, political opinions, health status, biometrics) without explicit consent. Some AI video analysis tools process facial data that may be considered biometric — caution is advised.
 
 ### nLPD Checklist for Your AI Recruitment Process
@@ -142,22 +154,26 @@ According to a Glassdoor study (2024), companies with structured onboarding proc
 ### What AI Brings to SME Onboarding in Switzerland
 
 **Personalized Pathways**
+
 AI onboarding tools (Enboarder, Donut, or modules integrated into HRIS like Personio) enable personalized integration pathways based on role, experience level, and employee location (important for SMEs with teams in Zurich, Geneva, and Lugano simultaneously).
 
 **Administrative Automation**
+
 Electronic contract signing, mandatory document collection (work permits, AHV, bank details), IT access configuration — all can be orchestrated by automated workflows triggered upon offer acceptance. This reduces repetitive HR administration and improves consistency.
 
 **Internal HR Chatbots**
+
 AI assistants available 24/7 answer frequent questions from new hires: leave policies, reimbursements, internal regulations, useful contacts. This reduces HR team workload and improves employee experience.
 
 **Integration Monitoring**
+
 Automated surveys at milestones (Day 7, Day 30, Day 60, Day 90) detect early signs of disengagement or dissatisfaction. AI analyzes responses and alerts the manager if a departure risk is identified.
 
 ## Concrete Use Cases in Switzerland
 
-### Case 1: Tech SME in Zurich — Reducing Recruitment Time custom project scope
+### Case 1: Tech SME in Zurich — Reducing Recruitment Time from 60 to 28 Days
 
-A SaaS startup with 45 employees based in Zurich (HR-tech sector) struggled to recruit backend developers. After adopting Teamtailor with LinkedIn and GitHub integration, it automated candidate scoring by weighting open-source contributions, listed technical skills, and experience coherence. Result: recruitment time reduced custom project scope, and matching quality improved (manager satisfaction rate at 3 months increased custom project scope).
+A SaaS startup with 45 employees based in Zurich (HR-tech sector) struggled to recruit backend developers. After adopting Teamtailor with LinkedIn and GitHub integration, it automated candidate scoring by weighting open-source contributions, listed technical skills, and experience coherence. Result: recruitment time reduced from 60 to 28 days, and matching quality improved (manager satisfaction rate at 3 months increased from 65% to 87%).
 
 ### Case 2: Healthcare Company in Vaud — Managing Seasonal Application Peaks
 
@@ -187,7 +203,7 @@ Have your candidate privacy policy validated by a lawyer specializing in Swiss d
 
 ### Step 5: Train Your HR Teams
 
-AI doesn’t replace recruiters: it frees them from low-value tasks, enabling focus on human relationships. A 1-2 day training session is usually sufficient to master the main functions of a modern ATS. For a structured AI training plan, consult our guide on[AI training for Swiss SMEs](https://iapmesuisse.ch/fr/blog/formation-ia-pme-suisse-2026).
+AI doesn’t replace recruiters: it frees them from low-value tasks, enabling focus on human relationships. A 1-2 day training session is usually sufficient to master the main functions of a modern ATS. For a structured AI training plan, consult our guide on [AI training for Swiss SMEs](https://iapmesuisse.ch/fr/blog/formation-ia-pme-suisse-2026).
 
 ## Conclusion: AI in HR, a Sustainable Competitive Advantage for Swiss SMEs
 
@@ -217,11 +233,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

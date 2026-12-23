@@ -1,6 +1,6 @@
 # Artificial Intelligence for SMEs in French-speaking Switzerland: Practical Guide 2026
 
-> How can SMEs in French-speaking Switzerland adopt artificial intelligence? Concrete tools, actual costs in custom project scope, use cases by sector, and a roadmap to get started.
+> How can SMEs in French-speaking Switzerland adopt artificial intelligence? Concrete tools, actual costs in CHF, use cases by sector, and a roadmap to get started.
 
 Source: https://iapmesuisse.ch/en/blog/intelligence-artificielle-pme-suisse-romande
 
@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/en/blog/intelligence-artificielle-pme-suisse-roma
 
 ## Artificial Intelligence for SMEs in French-speaking Switzerland: Practical Guide 2026
 
-**French-speaking Switzerland**is home to over 35,000 SMEs spread across the cantons of Geneva, Vaud, Valais, Fribourg, Neuchâtel, and Jura. These businesses share a common context: a multilingual market, skilled but expensive workforce, increased international competition, and growing pressure on margins. Artificial intelligence directly addresses several of these challenges — provided it is adopted in a structured manner.
+**French-speaking Switzerland** is home to over 35,000 SMEs spread across the cantons of Geneva, Vaud, Valais, Fribourg, Neuchâtel, and Jura. These businesses share a common context: a multilingual market, skilled but expensive workforce, increased international competition, and growing pressure on margins. Artificial intelligence directly addresses several of these challenges — provided it is adopted in a structured manner.
 
 This guide is designed for SME leaders and managers in French-speaking Switzerland who want to understand concretely what AI can (and cannot) do for them, without technical jargon.
 
@@ -155,8 +155,9 @@ For an SME in French-speaking Switzerland with 15 employees and an AI budget of 
 
 - Automated marketing (equivalent to 0.3 FTE): ~custom project scope
 
-**Net Monthly ROI:**8,500 - 1,500 = custom project scope
-**Annualized ROI:**~470%
+**Net Monthly ROI:** 8,500 - 1,500 = custom project scope
+
+**Annualized ROI:** ~470%
 
 These figures are conservative and based on observed cases. Companies with high volumes of customer interactions (HoReCa, services) often report higher ROIs.
 
@@ -216,7 +217,7 @@ In practice for SMEs in French-speaking Switzerland: ensure your AI providers ho
 
 SMEs in French-speaking Switzerland have everything they need to make the most of artificial intelligence: a culture of excellence, proximity to Europe's top universities, and a diverse economic fabric rich in use cases. The time to act is now.
 
-For personalized support tailored to your sector and canton, visit[iapmesuisse.ch](https://iapmesuisse.ch/en).
+For personalized support tailored to your sector and canton, visit [iapmesuisse.ch](https://iapmesuisse.ch/en).
 
 ## Method and reliability
 
@@ -230,11 +231,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

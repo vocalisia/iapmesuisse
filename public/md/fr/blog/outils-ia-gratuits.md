@@ -14,31 +14,31 @@ L'un des préjugés les plus tenaces sur l'intelligence artificielle, c'est qu'e
 
 La version gratuite de ChatGPT donne accès à un modèle de langage capable de rédiger des textes, répondre à des questions, traduire et résumer des documents. Pour une PME, c'est un couteau suisse numérique qui couvre un large éventail de besoins, de la rédaction d'e-mails à la préparation de présentations.
 
-**Idéal pour**: communication, brainstorming, traduction multilingue.
+**Idéal pour** : communication, brainstorming, traduction multilingue.
 
 ## 2. Canva (avec fonctions IA) — Design graphique
 
 Canva propose un plan gratuit qui intègre désormais des fonctionnalités d'IA: génération d'images, suppression d'arrière-plans, suggestions de mise en page. Pour une PME sans graphiste, c'est le moyen le plus rapide de créer des visuels professionnels pour les réseaux sociaux, les flyers ou les présentations.
 
-**Idéal pour**: marketing visuel, réseaux sociaux, supports de vente.
+**Idéal pour** : marketing visuel, réseaux sociaux, supports de vente.
 
 ## 3. Notion AI — Organisation et gestion de projet
 
 Notion offre un espace de travail collaboratif avec des fonctions IA intégrées pour résumer des notes, générer des plans d'action et organiser l'information. La version gratuite convient parfaitement à une petite équipe qui souhaite centraliser sa documentation.
 
-**Idéal pour**: gestion de projet, documentation interne, prise de notes structurée.
+**Idéal pour** : gestion de projet, documentation interne, prise de notes structurée.
 
 ## 4. Google Gemini — Recherche et analyse
 
 L'assistant IA de Google est accessible gratuitement et excelle dans la recherche d'informations actualisées, la synthèse de données et l'analyse de tendances. Il est particulièrement utile pour la veille concurrentielle et la recherche de marché.
 
-**Idéal pour**: veille stratégique, recherche d'informations, analyse de données.
+**Idéal pour** : veille stratégique, recherche d'informations, analyse de données.
 
 ## 5. Otter.ai — Transcription automatique
 
 Otter.ai transcrit automatiquement vos réunions et appels téléphoniques en texte. La version gratuite offre 300 minutes de transcription par mois, ce qui suffit largement pour la plupart des PME. Plus besoin de prendre des notes manuellement pendant les réunions.
 
-**Idéal pour**: comptes rendus de réunions, interviews, documentation de processus.
+**Idéal pour** : comptes rendus de réunions, interviews, documentation de processus.
 
 ## Comparatif détaillé des plans gratuits en 2026
 
@@ -61,15 +61,15 @@ Pour une PME suisse de moins de 10 personnes, une combinaison ChatGPT gratuit + 
 
 Le mode mixte n'est pas neutre. Il impose des contraintes que les PME doivent comprendre avant de structurer leurs processus dessus:
 
-- **Quotas variables et imprévisibles**: ChatGPT et Claude réduisent leurs quotas gratuits aux heures de pointe sans préavis. Un workflow critique reposant sur un quota gratuit peut tomber en panne en pleine journée.
+- **Quotas variables et imprévisibles** : ChatGPT et Claude réduisent leurs quotas gratuits aux heures de pointe sans préavis. Un workflow critique reposant sur un quota gratuit peut tomber en panne en pleine journée.
 
-- **Pas d'engagement contractuel**: aucun SLA, aucune garantie de disponibilité, aucun support. Pour un usage productif, c'est un risque majeur.
+- **Pas d'engagement contractuel** : aucun SLA, aucune garantie de disponibilité, aucun support. Pour un usage productif, c'est un risque majeur.
 
-- **Données utilisées pour l'entraînement**: par défaut, ChatGPT (gratuit), Gemini (gratuit) et Mistral Le Chat (gratuit) peuvent réutiliser vos prompts pour améliorer leurs modèles. Les versions payantes Team/Pro/Enterprise désactivent cette pratique par défaut.
+- **Données utilisées pour l'entraînement** : par défaut, ChatGPT (gratuit), Gemini (gratuit) et Mistral Le Chat (gratuit) peuvent réutiliser vos prompts pour améliorer leurs modèles. Les versions payantes Team/Pro/Enterprise désactivent cette pratique par défaut.
 
-- **Fonctionnalités bridées**: la version gratuite de Notion AI plafonne à 20 réponses, Otter limite à 30 minutes par enregistrement, Canva n'autorise que 50 générations Magic Studio par mois.
+- **Fonctionnalités bridées** : la version gratuite de Notion AI plafonne à 20 réponses, Otter limite à 30 minutes par enregistrement, Canva n'autorise que 50 générations Magic Studio par mois.
 
-- **Absence d'audit trail**: impossible de tracer qui a utilisé l'outil, pour quoi, et avec quelles données. Pour un secteur réglementé (finance, santé, juridique), c'est rédhibitoire.
+- **Absence d'audit trail** : impossible de tracer qui a utilisé l'outil, pour quoi, et avec quelles données. Pour un secteur réglementé (finance, santé, juridique), c'est rédhibitoire.
 
 Le seuil typique de bascule vers du payant se situe vers 5 à 10 utilisateurs réguliers, ou dès qu'un processus métier dépend de l'outil.
 
@@ -77,17 +77,17 @@ Le seuil typique de bascule vers du payant se situe vers 5 à 10 utilisateurs r�
 
 Pour les PME particulièrement attentives à la souveraineté des données, plusieurs alternatives ancrées en Suisse ou en Europe méritent attention:
 
-- **Mistral AI (France)**: modèles ouverts (Mistral 7B, Mixtral, Mistral Large 2) hébergeables localement, plateforme cloud Le Chat avec serveurs en UE. Conformité RGPD et nLPD facilitée. Détails sur[mistral.ai](https://mistral.ai/).
+- **Mistral AI (France)** : modèles ouverts (Mistral 7B, Mixtral, Mistral Large 2) hébergeables localement, plateforme cloud Le Chat avec serveurs en UE. Conformité RGPD et nLPD facilitée. Détails sur [mistral.ai](https://mistral.ai/).
 
-- **Aleph Alpha (Allemagne)**: LLM Luminous orienté entreprise, serveurs en UE, certifié BSI C5. cadrage personnalisé à l'usage, plus cher que les concurrents américains mais souveraineté garantie.
+- **Aleph Alpha (Allemagne)** : LLM Luminous orienté entreprise, serveurs en UE, certifié BSI C5. cadrage personnalisé à l'usage, plus cher que les concurrents américains mais souveraineté garantie.
 
-- **Infomaniak kSuite et kChat**: suite collaborative complète hébergée en Suisse (data centers à Genève), avec messagerie, drive, vidéoconférence. À partir de cadrage personnalisé/utilisateur/mois.
+- **Infomaniak kSuite et kChat** : suite collaborative complète hébergée en Suisse (data centers à Genève), avec messagerie, drive, vidéoconférence. À partir de cadrage personnalisé/utilisateur/mois.
 
-- **Threema Work**: messagerie professionnelle suisse chiffrée, alternative à WhatsApp Business, à partir de cadrage personnalisé/utilisateur/mois.
+- **Threema Work** : messagerie professionnelle suisse chiffrée, alternative à WhatsApp Business, à partir de cadrage personnalisé/utilisateur/mois.
 
-- **Proton Business**: suite (Mail, Drive, Calendar) avec chiffrement de bout en bout, hébergement suisse à Genève. Plan Business à environ cadrage personnalisé/utilisateur/mois.
+- **Proton Business** : suite (Mail, Drive, Calendar) avec chiffrement de bout en bout, hébergement suisse à Genève. Plan Business à environ cadrage personnalisé/utilisateur/mois.
 
-- **Swisscom AI Tools**: Swisscom propose désormais des solutions IA pour PME, avec hébergement en Suisse et conformité aux exigences FINMA pour les clients du secteur financier.
+- **Swisscom AI Tools** : Swisscom propose désormais des solutions IA pour PME, avec hébergement en Suisse et conformité aux exigences FINMA pour les clients du secteur financier.
 
 Ces solutions ne sont pas toutes gratuites, mais elles offrent souvent un essai de 14 à 30 jours et un rapport cadrage personnalisé/conformité supérieur aux acteurs américains pour les usages sensibles.
 
@@ -95,57 +95,57 @@ Ces solutions ne sont pas toutes gratuites, mais elles offrent souvent un essai 
 
 La question de l'hébergement géographique est centrale en Suisse. Voici la réalité de chaque outil mentionné:
 
-- **ChatGPT (OpenAI)**: serveurs aux États-Unis par défaut. Une option Data Residency Europe est disponible pour les comptes Enterprise (UE Irlande), et Azure OpenAI Service propose des régions Switzerland North (Zurich) et Switzerland West (Genève).
+- **ChatGPT (OpenAI)** : serveurs aux États-Unis par défaut. Une option Data Residency Europe est disponible pour les comptes Enterprise (UE Irlande), et Azure OpenAI Service propose des régions Switzerland North (Zurich) et Switzerland West (Genève).
 
-- **Claude (Anthropic)**: serveurs aux États-Unis. Disponible sur AWS Bedrock région Zurich (eu-central-2) pour les déploiements souverains.
+- **Claude (Anthropic)** : serveurs aux États-Unis. Disponible sur AWS Bedrock région Zurich (eu-central-2) pour les déploiements souverains.
 
-- **Gemini (Google)**: serveurs Google Cloud, possibilité de choisir la région europe-west6 (Zurich) via Vertex AI pour les usages entreprise.
+- **Gemini (Google)** : serveurs Google Cloud, possibilité de choisir la région europe-west6 (Zurich) via Vertex AI pour les usages entreprise.
 
-- **Mistral Le Chat**: hébergement chez Scaleway en France (UE).
+- **Mistral Le Chat** : hébergement chez Scaleway en France (UE).
 
-- **Canva, Notion, Otter**: serveurs principalement aux États-Unis, transferts couverts par des Standard Contractual Clauses.
+- **Canva, Notion, Otter** : serveurs principalement aux États-Unis, transferts couverts par des Standard Contractual Clauses.
 
-Pour les données personnelles ou couvertes par le secret professionnel, le[PFPDT](https://www.edoeb.admin.ch/)recommande explicitement de privilégier les solutions hébergées en Suisse ou dans des pays bénéficiant d'une décision d'adéquation. L'UE est reconnue adéquate, les États-Unis le sont sous conditions strictes (Data Privacy Framework).
+Pour les données personnelles ou couvertes par le secret professionnel, le [PFPDT](https://www.edoeb.admin.ch/) recommande explicitement de privilégier les solutions hébergées en Suisse ou dans des pays bénéficiant d'une décision d'adéquation. L'UE est reconnue adéquate, les États-Unis le sont sous conditions strictes (Data Privacy Framework).
 
 ## nLPD et RGPD: quelles différences pour vos outils IA?
 
 Beaucoup de PME suisses confondent nLPD et RGPD. Les deux régimes coexistent et s'appliquent souvent simultanément:
 
-- **nLPD (Suisse)**: en vigueur depuis le 1er septembre 2023, applicable à toute entreprise traitant des données de personnes en Suisse. Sanctions personnelles pouvant atteindre cadrage personnalisé pour les responsables.
+- **nLPD (Suisse)** : en vigueur depuis le 1er septembre 2023, applicable à toute entreprise traitant des données de personnes en Suisse. Sanctions personnelles pouvant atteindre cadrage personnalisé pour les responsables.
 
-- **RGPD (UE)**: applicable dès qu'une PME suisse traite des données de résidents européens (clients, prospects, fournisseurs). Sanctions jusqu'à 4 % du chiffre d'affaires mondial.
+- **RGPD (UE)** : applicable dès qu'une PME suisse traite des données de résidents européens (clients, prospects, fournisseurs). Sanctions jusqu'à 4 % du chiffre d'affaires mondial.
 
 Concrètement, pour le choix d'un outil IA:
 
-- Vérifier que le fournisseur propose un**DPA (Data Processing Agreement)**signable, idéalement bilingue.
+- Vérifier que le fournisseur propose un **DPA (Data Processing Agreement)** signable, idéalement bilingue.
 
-- S'assurer que les**sous-traitants ultérieurs**sont listés et acceptés.
+- S'assurer que les **sous-traitants ultérieurs** sont listés et acceptés.
 
-- Documenter dans son**registre des traitements**chaque outil IA utilisé et les catégories de données qui y transitent.
+- Documenter dans son **registre des traitements** chaque outil IA utilisé et les catégories de données qui y transitent.
 
-- Désactiver systématiquement l'**utilisation des données pour l'entraînement**dans les paramètres de l'outil.
+- Désactiver systématiquement l'**utilisation des données pour l'entraînement** dans les paramètres de l'outil.
 
-- Former les équipes à ne**jamais saisir de données sensibles**dans les versions gratuites grand public.
+- Former les équipes à ne **jamais saisir de données sensibles** dans les versions gratuites grand public.
 
-Pour structurer cette démarche, nos[services IA](https://iapmesuisse.ch/fr/services)incluent un volet conformité spécifique au cadre helvétique, avec génération automatisée du registre des traitements et matrice de risques par outil.
+Pour structurer cette démarche, nos [services IA](https://iapmesuisse.ch/fr/services) incluent un volet conformité spécifique au cadre helvétique, avec génération automatisée du registre des traitements et matrice de risques par outil.
 
 ## Construire une stack IA gratuite cohérente pour PME
 
 Plutôt que d'empiler les outils gratuits sans logique, une PME gagne à construire une stack cohérente. Notre recommandation pour une PME romande de 5 à 15 personnes:
 
-- **Communication et rédaction**: ChatGPT gratuit ou Mistral Le Chat (souverain UE)
+- **Communication et rédaction** : ChatGPT gratuit ou Mistral Le Chat (souverain UE)
 
-- **Recherche et veille**: Perplexity gratuit + Gemini gratuit
+- **Recherche et veille** : Perplexity gratuit + Gemini gratuit
 
-- **Visuel et design**: Canva gratuit
+- **Visuel et design** : Canva gratuit
 
-- **Réunions et transcription**: Otter.ai gratuit (en visant les 300 minutes mensuelles)
+- **Réunions et transcription** : Otter.ai gratuit (en visant les 300 minutes mensuelles)
 
-- **Documentation interne**: Notion gratuit (sans IA si quota dépassé)
+- **Documentation interne** : Notion gratuit (sans IA si quota dépassé)
 
-- **Traduction**: DeepL gratuit (alternative suisse hébergée à Cologne, qualité supérieure pour FR/DE/IT)
+- **Traduction** : DeepL gratuit (alternative suisse hébergée à Cologne, qualité supérieure pour FR/DE/IT)
 
-Cette stack zéro franc permet déjà de gagner 5 à 10 heures par collaborateur et par semaine. Une fois les processus stabilisés, le passage à une stack payante (15 à cadrage personnalisé par utilisateur et par mois) débloque les fonctionnalités entreprise (DPA, audit, SSO, support). Pour cadrer cette montée en compétences, nos[programmes de formation IA pour PME suisses](https://iapmesuisse.ch/fr/formation-ia-pme)en deux jours combinent pratique des outils et conformité nLPD.
+Cette stack zéro franc permet déjà de gagner 5 à 10 heures par collaborateur et par semaine. Une fois les processus stabilisés, le passage à une stack payante (15 à cadrage personnalisé par utilisateur et par mois) débloque les fonctionnalités entreprise (DPA, audit, SSO, support). Pour cadrer cette montée en compétences, nos [programmes de formation IA pour PME suisses](https://iapmesuisse.ch/fr/formation-ia-pme) en deux jours combinent pratique des outils et conformité nLPD.
 
 ## Comment choisir?
 
@@ -169,11 +169,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -239,7 +239,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

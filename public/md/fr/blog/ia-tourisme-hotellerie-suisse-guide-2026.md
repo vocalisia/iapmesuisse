@@ -8,11 +8,11 @@ Source: https://iapmesuisse.ch/fr/blog/ia-tourisme-hotellerie-suisse-guide-2026
 
 ## IA pour le tourisme et l'hôtellerie suisses: guide complet 2026
 
-La Suisse accueille chaque année plus de**38 millions de nuitées**(OFS, 2025). Pourtant, la majorité des hôtels, stations de ski et offices du tourisme suisses gèrent encore leur relation client avec des processus manuels datant de 2015. L'intelligence artificielle change radicalement la donne en 2026: de la réservation au check-out, en passant par la fidélisation et le revenue management, l'IA est devenue un levier de compétitivité indispensable.
+La Suisse accueille chaque année plus de **38 millions de nuitées** (OFS, 2025). Pourtant, la majorité des hôtels, stations de ski et offices du tourisme suisses gèrent encore leur relation client avec des processus manuels datant de 2015. L'intelligence artificielle change radicalement la donne en 2026: de la réservation au check-out, en passant par la fidélisation et le revenue management, l'IA est devenue un levier de compétitivité indispensable.
 
 Ce guide s'adresse aux directions d'hôtels, gérants de stations touristiques et responsables digital des destinations alpines et lacustres suisses.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Les quatre piliers de l'IA dans le tourisme suisse
 
@@ -22,11 +22,11 @@ Le touriste suisse ou étranger qui visite votre site attendait en 2019 un formu
 
 ### Revenue management IA
 
-Les outils comme**RateGain**,**Atomize**ou**Duetto**utilisent des modèles prédictifs pour ajuster les cadrage personnalisé en temps réel selon la demande, la météo, les événements locaux et la concurrence. Pour un hôtel de 80 chambres en Valais, le gain de RevPAR (revenu par chambre disponible) varie entre**8 et 18 % par an**selon les saisons.
+Les outils comme **RateGain**, **Atomize** ou **Duetto** utilisent des modèles prédictifs pour ajuster les cadrage personnalisé en temps réel selon la demande, la météo, les événements locaux et la concurrence. Pour un hôtel de 80 chambres en Valais, le gain de RevPAR (revenu par chambre disponible) varie entre **8 et 18 % par an** selon les saisons.
 
 ### Personnalisation du séjour
 
-L'IA analyse le profil du voyageur (historique, préférences, langues, origine) pour personnaliser l'offre: choix de chambre proposé automatiquement, suggestions d'activités, upsell spa ou ski pass, menus adaptés. Ces personnalisations augmentent le revenu annexe de**12 à 22 % par séjour**.
+L'IA analyse le profil du voyageur (historique, préférences, langues, origine) pour personnaliser l'offre: choix de chambre proposé automatiquement, suggestions d'activités, upsell spa ou ski pass, menus adaptés. Ces personnalisations augmentent le revenu annexe de **12 à 22 % par séjour**.
 
 ### Automatisation des opérations
 
@@ -36,25 +36,25 @@ Gestion des stocks de linge, maintenance prédictive, optimisation du planning d
 
 ### Hôtel 4 étoiles à Crans-Montana
 
-Chatbot IA WhatsApp + site web (FR/DE/EN): qualification des demandes de réservation, confirmation automatique, rappel J-1, questions fréquentes (accès, parking, ski), suggestions d'activités personnalisées. Résultat:**-35 % d'appels téléphoniques entrants, +18 % de satisfaction client**sur Google.
+Chatbot IA WhatsApp + site web (FR/DE/EN): qualification des demandes de réservation, confirmation automatique, rappel J-1, questions fréquentes (accès, parking, ski), suggestions d'activités personnalisées. Résultat: **-35 % d'appels téléphoniques entrants, +18 % de satisfaction client** sur Google.
 
 ### Station de ski en Graubünden
 
-Revenue management IA intégré avec le PMS (Property Management System): ajustement tarifaire dynamique tous les 2 heures, blocage automatique des dates de forte demande, promotion automatique en période creuse. Résultat:**+12 % de RevPAR**sur la saison.
+Revenue management IA intégré avec le PMS (Property Management System): ajustement tarifaire dynamique tous les 2 heures, blocage automatique des dates de forte demande, promotion automatique en période creuse. Résultat: **+12 % de RevPAR** sur la saison.
 
 ### Office du tourisme en Valais
 
-Agent IA multilingue sur le site de l'OT: réponses aux 200 questions fréquentes (randonnées, transports, restaurants, logements), envoi automatique de fiches PDF personnalisées selon l'itinéraire souhaité, intégration avec le système de réservation des activités. Résultat:**1 ETP économisé**à l'accueil, réorienté vers l'accueil physique.
+Agent IA multilingue sur le site de l'OT: réponses aux 200 questions fréquentes (randonnées, transports, restaurants, logements), envoi automatique de fiches PDF personnalisées selon l'itinéraire souhaité, intégration avec le système de réservation des activités. Résultat: **1 ETP économisé** à l'accueil, réorienté vers l'accueil physique.
 
 ## 3. Conformité nLPD dans le secteur touristique
 
 Les données collectées par un hôtel sont nombreuses et sensibles: préférences alimentaires, origine nationale, modes de paiement, profil de voyageur. Trois règles clés:
 
-- **Consentement clair**: lors de la réservation, informer le client que ses données sont traitées par des outils IA.
+- **Consentement clair** : lors de la réservation, informer le client que ses données sont traitées par des outils IA.
 
-- **Hébergement UE/CH**: CRM, chatbot et outils d'analyse doivent idéalement être hébergés en Suisse ou en UE.
+- **Hébergement UE/CH** : CRM, chatbot et outils d'analyse doivent idéalement être hébergés en Suisse ou en UE.
 
-- **Droit à l'oubli**: mettre en place une procédure simple pour effacer les données d'un client à sa demande.
+- **Droit à l'oubli** : mettre en place une procédure simple pour effacer les données d'un client à sa demande.
 
 ## 4. Outils IA recommandés pour l'hôtellerie suisse
 
@@ -75,7 +75,7 @@ Les données collectées par un hôtel sont nombreuses et sensibles: préférenc
 
 - Automatisation post-séjour: +22 % d'avis Google en 6 mois.
 
-- **ROI total estimé à 18 mois**: très favorable selon notre méthode[ROI IA PME suisse](https://iapmesuisse.ch/fr/blog/roi-intelligence-artificielle-pme-suisse).
+- **ROI total estimé à 18 mois** : très favorable selon notre méthode [ROI IA PME suisse](https://iapmesuisse.ch/fr/blog/roi-intelligence-artificielle-pme-suisse).
 
 ## 6. Par où commencer?
 
@@ -87,7 +87,7 @@ Les données collectées par un hôtel sont nombreuses et sensibles: préférenc
 
 - Mesure ROI à 6 mois.
 
-Voir aussi[Agents IA autonomes pour PME suisses](https://iapmesuisse.ch/fr/blog/agents-ia-autonomes-pme-suisse-2026)et[Automatisation WhatsApp Business avec IA](https://iapmesuisse.ch/fr/blog/automatisation-whatsapp-business-ia-pme-suisse).
+Voir aussi [Agents IA autonomes pour PME suisses](https://iapmesuisse.ch/fr/blog/agents-ia-autonomes-pme-suisse-2026) et [Automatisation WhatsApp Business avec IA](https://iapmesuisse.ch/fr/blog/automatisation-whatsapp-business-ia-pme-suisse).
 
 ## Pour aller plus loin
 
@@ -113,11 +113,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -183,7 +183,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

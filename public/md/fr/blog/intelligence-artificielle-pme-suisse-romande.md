@@ -1,6 +1,6 @@
 # Intelligence artificielle pour les PME de Suisse romande: guide pratique 2026
 
-> Comment les PME de Suisse romande peuvent adopter l'intelligence artificielle? Outils concrets, coûts réels en cadrage personnalisé, cas d'usage par secteur et feuille de route pour démarrer.
+> Comment les PME de Suisse romande peuvent adopter l'intelligence artificielle? Outils concrets, coûts réels en CHF, cas d'usage par secteur et feuille de route pour démarrer.
 
 Source: https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisse-romande
 
@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisse-roma
 
 ## Intelligence artificielle pour les PME de Suisse romande: guide pratique 2026
 
-La**Suisse romande**compte plus de 35 000 PME réparties dans les cantons de Genève, Vaud, Valais, Fribourg, Neuchâtel et Jura. Ces entreprises partagent un contexte commun: marché plurilingue, main-d'œuvre qualifiée mais coûteuse, concurrence internationale accrue, et pression croissante sur les marges. L'intelligence artificielle répond directement à plusieurs de ces défis — à condition de l'adopter de manière structurée.
+La **Suisse romande** compte plus de 35 000 PME réparties dans les cantons de Genève, Vaud, Valais, Fribourg, Neuchâtel et Jura. Ces entreprises partagent un contexte commun: marché plurilingue, main-d'œuvre qualifiée mais coûteuse, concurrence internationale accrue, et pression croissante sur les marges. L'intelligence artificielle répond directement à plusieurs de ces défis — à condition de l'adopter de manière structurée.
 
 Ce guide est conçu pour les dirigeants et responsables de PME romandes qui veulent comprendre concrètement ce que l'IA peut (et ne peut pas) faire pour eux, sans jargon technique.
 
@@ -60,13 +60,13 @@ En Suisse romande, où la disponibilité et la réactivité sont des critères d
 
 Les PME romandes souffrent souvent d'un marketing insuffisant, non par manque de volonté, mais par manque de temps et de ressources. L'IA change l'équation:
 
-- **Contenu**: articles de blog, posts LinkedIn, newsletters, descriptions produits — générés en fraction du temps manuel
+- **Contenu** : articles de blog, posts LinkedIn, newsletters, descriptions produits — générés en fraction du temps manuel
 
-- **Email marketing**: personnalisation à grande échelle, séquences automatisées, tests A/B constants
+- **Email marketing** : personnalisation à grande échelle, séquences automatisées, tests A/B constants
 
-- **Prospection**: identification des leads, qualification automatique, prise de contact multicanal
+- **Prospection** : identification des leads, qualification automatique, prise de contact multicanal
 
-- **Analyse**: insights sur les performances, recommandations d'optimisation en temps réel
+- **Analyse** : insights sur les performances, recommandations d'optimisation en temps réel
 
 ### Aide à la décision
 
@@ -155,7 +155,8 @@ Pour une PME romande de 15 personnes avec un budget IA de cadrage personnalisé:
 
 - Marketing automatisé (équivalent 0,3 ETP): ~cadrage personnalisé
 
-**ROI mensuel net:**8 500 - 1 500 = cadrage personnalisé**ROI annualisé:**~470 %
+**ROI mensuel net:** 8 500 - 1 500 = cadrage personnalisé
+**ROI annualisé:** ~470 %
 
 Ces chiffres sont conservateurs et basés sur des cas observés. Les entreprises avec un fort volume d'interactions clients (HoReCa, services) affichent souvent des ROI supérieurs.
 
@@ -215,7 +216,7 @@ En pratique pour les PME romandes: vérifiez que vos fournisseurs IA hébergent 
 
 Les PME de Suisse romande ont tout ce qu'il faut pour tirer le meilleur parti de l'intelligence artificielle: culture de l'excellence, proximité avec les meilleures hautes écoles d'Europe, et un tissu économique diversifié riche en cas d'usage. Le moment d'agir est maintenant.
 
-Pour un accompagnement personnalisé adapté à votre secteur et votre canton, consultez[iapmesuisse.ch](https://iapmesuisse.ch/fr).
+Pour un accompagnement personnalisé adapté à votre secteur et votre canton, consultez [iapmesuisse.ch](https://iapmesuisse.ch/fr).
 
 ## Méthode et fiabilité
 
@@ -229,11 +230,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -299,7 +300,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

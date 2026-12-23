@@ -1,6 +1,6 @@
 # KI-Schulungen für Führungskräfte: Wo anfangen?
 
-> Umfassender Leitfaden zu KI-Schulungen für Führungskräfte von Schweizer KMU: verfügbare Programme, individueller Projektumfang in individueller Projektumfang, Formate, Dauer und Tipps zur Auswahl der passenden Schulung.
+> Umfassender Leitfaden zu KI-Schulungen für Führungskräfte von Schweizer KMU: verfügbare Programme, Kosten in CHF, Formate, Dauer und Tipps zur Auswahl der passenden Schulung.
 
 Source: https://iapmesuisse.ch/de/blog/formation-ia-dirigeants
 
@@ -10,7 +10,7 @@ Source: https://iapmesuisse.ch/de/blog/formation-ia-dirigeants
 
 Die Frage stellt sich nicht mehr: Führungskräfte von KMU müssen die Grundlagen der Künstlichen Intelligenz (KI) verstehen. Nicht, um selbst zu KI-Ingenieuren zu werden, sondern um fundierte Entscheidungen zu treffen, Chancen zu bewerten, Risiken vorherzusehen und die Transformation ihres Unternehmens zu begleiten.
 
-Angesichts der Vielzahl an Schulungsangeboten – von Online-Kursen für individueller Projektumfang bis hin zu Executive-Programmen für individueller Projektumfang – ist es jedoch schwierig, sich zu orientieren. Dieser Artikel hilft Ihnen, die passende KI-Schulung für Ihr Profil, Ihr Niveau und Ihre Ziele zu finden.
+Angesichts der Vielzahl an Schulungsangeboten – von kurzen Online-Kursen bis hin zu mehrwöchigen Executive-Programmen – ist es jedoch schwierig, sich zu orientieren. Dieser Artikel hilft Ihnen, die passende KI-Schulung für Ihr Profil, Ihr Niveau und Ihre Ziele zu finden.
 
 ## Warum Führungskräfte sich mit KI auskennen müssen
 
@@ -20,7 +20,7 @@ Im Jahr 2026 planen 45 % der Schweizer KMU, ihre Investitionen in KI zu erhöhen
 
 ### Ein Governance-Faktor
 
-Das[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)(neues Datenschutzgesetz) verpflichtet Führungskräfte zur persönlichen Verantwortung bei der Datenverwaltung. Mit KI erweitert sich diese Verantwortung auf algorithmische Entscheidungen, mögliche Verzerrungen und ethische Implikationen. Eine ungeschulte Führungskraft setzt sich rechtlichen und reputationsbezogenen Risiken aus.
+Das [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme) (neues Datenschutzgesetz) verpflichtet Führungskräfte zur persönlichen Verantwortung bei der Datenverwaltung. Mit KI erweitert sich diese Verantwortung auf algorithmische Entscheidungen, mögliche Verzerrungen und ethische Implikationen. Eine ungeschulte Führungskraft setzt sich rechtlichen und reputationsbezogenen Risiken aus.
 
 ### Ein Leadership-Faktor
 
@@ -102,31 +102,31 @@ Mitarbeitende beobachten ihre Führung. Eine Führungskraft, die KI versteht, si
 
 ### Kurzschulungen (1–3 Tage)
 
-| Schulung | Anbieter | Dauer | Preis (individueller Projektumfang) | Format |
-| --- | --- | --- | --- | --- |
-| KI für Entscheidungsträger | HES-SO | 2 Tage | 1'800 | Präsenz |
-| Einführung in KI für KMU | EPFL Extension School | 3 Tage | 2'400 | Hybrid |
-| KI und digitale Transformation | IMD Lausanne | 2 Tage | 3'500 | Präsenz |
-| KI-Leadership | Handelskammer VD | 1 Tag | 890 | Präsenz |
-| Praktischer KI-Workshop | Swiss AI Academy | 1 Tag | 650 | Präsenz |
+| Schulung | Anbieter | Dauer | Format |
+| --- | --- | --- | --- |
+| KI für Entscheidungsträger | HES-SO | 2 Tage | Präsenz |
+| Einführung in KI für KMU | EPFL Extension School | 3 Tage | Hybrid |
+| KI und digitale Transformation | IMD Lausanne | 2 Tage | Präsenz |
+| KI-Leadership | Handelskammer VD | 1 Tag | Präsenz |
+| Praktischer KI-Workshop | Swiss AI Academy | 1 Tag | Präsenz |
 
 ### Zertifizierte Schulungen (4–12 Wochen)
 
-| Schulung | Anbieter | Dauer | Preis (individueller Projektumfang) | Format |
-| --- | --- | --- | --- | --- |
-| CAS in Künstlicher Intelligenz | Universität Genf | 12 Wochen | 8'500 | Hybrid |
-| CAS Digital Business Transformation | HEG Genf | 10 Wochen | 7'200 | Hybrid |
-| Certificate in AI Strategy | EPFL | 8 Wochen | 5'800 | Online |
-| Diploma AI for Business Leaders | ETH Zürich | 6 Wochen | 6'500 | Hybrid |
+| Schulung | Anbieter | Dauer | Format |
+| --- | --- | --- | --- |
+| CAS in Künstlicher Intelligenz | Universität Genf | 12 Wochen | Hybrid |
+| CAS Digital Business Transformation | HEG Genf | 10 Wochen | Hybrid |
+| Certificate in AI Strategy | EPFL | 8 Wochen | Online |
+| Diploma AI for Business Leaders | ETH Zürich | 6 Wochen | Hybrid |
 
 ### Online-Schulungen
 
-| Schulung | Plattform | Dauer | Preis (individueller Projektumfang) | Sprache |
-| --- | --- | --- | --- | --- |
-| AI for Business | Coursera (Wharton) | 16 Stunden | 80 | Englisch (untertitelt) |
-| KI für Manager | OpenClassrooms | 20 Stunden | Kostenlos | Französisch |
-| Generative AI for Business Leaders | LinkedIn Learning | 8 Stunden | 30/Monat | Englisch |
-| Prompt Engineering Masterclass | Udemy | 12 Stunden | 50 | Französisch |
+| Schulung | Plattform | Dauer | Sprache |
+| --- | --- | --- | --- |
+| AI for Business | Coursera (Wharton) | 16 Stunden | Englisch (untertitelt) |
+| KI für Manager | OpenClassrooms | 20 Stunden | Französisch |
+| Generative AI for Business Leaders | LinkedIn Learning | 8 Stunden | Englisch |
+| Prompt Engineering Masterclass | Udemy | 12 Stunden | Französisch |
 
 ## Wie wählt man die richtige Schulung aus?
 
@@ -157,7 +157,7 @@ Wenn Sie die Mehrheit mit "Nein" beantworten: Beginnen Sie mit Stufe 1. Wenn Sie
 
 - **Verfügbarkeit**: Ein CAS über 12 Wochen erfordert etwa 8 bis 10 Stunden pro Woche. Stellen Sie sicher, dass Sie diese Zeit freimachen können.
 
-- **Budget**: Neben den direkten individueller Projektumfang berücksichtigen Sie die Opportunitätskosten (Zeit in der Schulung statt im Management). Einige Schulungen sind für[kantonale Förderungen](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse)qualifiziert.
+- **Budget**: Neben den direkten Kosten berücksichtigen Sie die Opportunitätskosten (Zeit in der Schulung statt im Management). Einige Schulungen sind für [kantonale Förderungen](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse) qualifiziert.
 
 - **Format**: Präsenz fördert Networking und praktisches Lernen; Online bietet mehr Flexibilität.
 
@@ -245,21 +245,21 @@ Wenn wir das perfekte Schulungsprogramm für eine Schweizer KMU-Führungskraft e
 
 - Individueller Aktionsplan: Die ersten 90 Tage
 
-**Geschätzte individueller Projektumfang für ein solches Programm**: 3'500–individueller Projektumfang, eine Investition, die sich schnell durch die Qualität der daraus resultierenden Entscheidungen amortisiert.
+**Aufwand für ein solches Programm**: überschaubar im Verhältnis zu den Entscheidungen, die davon abhängen. Die Investition amortisiert sich schnell durch deren Qualität.
 
 ## Teams schulen: Der nächste Schritt
 
 Die Schulung der Führungskraft ist nur der Anfang. Damit KI greifbare Ergebnisse liefert, müssen alle Mitarbeitenden eingebunden werden:
 
-- **Allgemeine Sensibilisierung**(2 Stunden): für alle Mitarbeitenden
+- **Allgemeine Sensibilisierung** (2 Stunden): für alle Mitarbeitenden
 
-- **Fachspezifische Schulung**(1–2 Tage): angepasst an jede Abteilung (Vertrieb, Marketing, HR, Finanzen)
+- **Fachspezifische Schulung** (1–2 Tage): angepasst an jede Abteilung (Vertrieb, Marketing, HR, Finanzen)
 
-- **Fortgeschrittene Schulung**(3–5 Tage): für KI-Referenten und Power-User
+- **Fortgeschrittene Schulung** (3–5 Tage): für KI-Referenten und Power-User
 
 - **Praxisgemeinschaft**: monatliche Sitzungen zum Erfahrungsaustausch
 
-**Budget für Team-Schulungen**: Rechnen Sie mit 500 bis individueller Projektumfang pro Mitarbeitenden für ein vollständiges Sensibilisierungs- und Fachschulungsprogramm.
+**Budget für Team-Schulungen**: Planen Sie pro Mitarbeitenden ein eigenes Budget für ein vollständiges Sensibilisierungs- und Fachschulungsprogramm ein, abgestuft nach Rolle.
 
 ## Fehler bei der Schulung vermeiden
 
@@ -279,11 +279,11 @@ Die Schulung zu KI für Führungskräfte ist kein Luxus, sondern eine strategisc
 
 Wichtig ist nicht, von Anfang an perfekt zu sein, sondern anzufangen, zu experimentieren und kontinuierlich zu lernen. Führungskräfte, die heute diesen Lernprozess starten, werden ihre Unternehmen mit Zuversicht durch die nächste Dekade führen.
 
-**Möchten Sie ein maßgeschneidertes Schulungsprogramm für Ihr Führungsteam?**[Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact)und erhalten Sie einen Vorschlag für ein Programm, das auf Ihr Niveau und Ihre Ziele zugeschnitten ist.
+**Möchten Sie ein maßgeschneidertes Schulungsprogramm für Ihr Führungsteam?** [Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact) und erhalten Sie einen Vorschlag für ein Programm, das auf Ihr Niveau und Ihre Ziele zugeschnitten ist.
 
 ### Verwandte Artikel
 
-- [Künstliche Intelligenz für Schweizer KMU: umfassender Leitfaden 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026)— Leitartikel
+- [Künstliche Intelligenz für Schweizer KMU: umfassender Leitfaden 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026) — Leitartikel
 
 - [Die getesteten und bewährten KI-Tools für Schweizer KMU](https://iapmesuisse.ch/fr/blog/outils-ia-pme-suisses)
 
@@ -292,6 +292,10 @@ Wichtig ist nicht, von Anfang an perfekt zu sein, sondern anzufangen, zu experim
 ### Externe Ressource
 
 - [EPFL Extension School — KI-Schulungen](https://www.extensionschool.ch/)
+
+## Weiterführender Leitfaden
+
+Lernziele, Formate und Erfolgsmessung für Führungskräfte und Teams beschreibt der [Leitfaden zur KI-Weiterbildung für KMU](https://iapmesuisse.ch/de/blog/ki-weiterbildung-kmu-fuehrungskraefte-leitfaden-2026).
 
 ## Methode und Verlässlichkeit
 
@@ -305,11 +309,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

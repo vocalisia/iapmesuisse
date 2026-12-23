@@ -42,18 +42,6 @@ Automatic creation and optimization of your Google Ads and Meta Ads campaigns.
 
 Anticipate trends, identify opportunities and make data-driven decisions.
 
--70%
-
-time spent on marketing
-
-+180%
-
-average engagement
-
--45%
-
-customer acquisition cost
-
 ## Tailored to Your Industry
 
 ### E-Commerce

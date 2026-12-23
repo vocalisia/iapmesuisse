@@ -38,7 +38,7 @@ Die aktuellen großen Sprachmodelle (LLMs) sind von Natur aus mehrsprachig. Sie 
 
 Der mehrsprachige Sprachassistent ist wahrscheinlich die unmittelbar nützlichste Anwendung für Schweizer KMU. Stellen Sie sich eine Anwaltskanzlei in Biel vor, einer offiziell zweisprachigen Stadt (Französisch-Deutsch). Jeder Anruf kann in einer der beiden Sprachen oder sogar auf Englisch von internationalen Kunden erfolgen. Ein KI-Sprachassistent erkennt automatisch die Sprache des Anrufers in den ersten Sekunden des Gesprächs und führt die Unterhaltung in dieser Sprache fort, ohne menschliches Eingreifen.
 
-Lösungen wie[Vocalis, speziell für den mehrsprachigen Schweizer Markt entwickelt](https://www.vocalis.pro/), ermöglichen es KMU, einen telefonischen Empfangsdienst bereitzustellen, der Gespräche in Französisch, Deutsch, Italienisch und Englisch führen kann. Der Assistent vereinbart Termine, beantwortet häufige Fragen, qualifiziert potenzielle Kunden und leitet komplexe Anfragen an die richtige Ansprechperson weiter – und das alles in der Sprache des Kunden.
+Lösungen wie [Vocalis, speziell für den mehrsprachigen Schweizer Markt entwickelt](https://www.vocalis.pro/), ermöglichen es KMU, einen telefonischen Empfangsdienst bereitzustellen, der Gespräche in Französisch, Deutsch, Italienisch und Englisch führen kann. Der Assistent vereinbart Termine, beantwortet häufige Fragen, qualifiziert potenzielle Kunden und leitet komplexe Anfragen an die richtige Ansprechperson weiter – und das alles in der Sprache des Kunden.
 
 Die Ergebnisse sind beeindruckend. Eine Marktstudie unter 200 Schweizer KMU, die einen mehrsprachigen Sprachassistenten eingeführt haben, zeigt:
 
@@ -54,15 +54,15 @@ Die Erstellung von Inhalten – sei es für Webseiten, Blogartikel, Produktbesch
 
 Mehrsprachige KI reduziert diese individueller Projektumfang und Zeitaufwände erheblich. Der typische Prozess im Jahr 2026 sieht wie folgt aus:
 
-- **Erstellung des Originalinhalts**in der Hauptsprache des Unternehmens.
+- **Erstellung des Originalinhalts** in der Hauptsprache des Unternehmens.
 
-- **Automatische Übersetzung durch KI**in die anderen Sprachen, unter Berücksichtigung von Kontext, Ton und kulturellen Besonderheiten.
+- **Automatische Übersetzung durch KI** in die anderen Sprachen, unter Berücksichtigung von Kontext, Ton und kulturellen Besonderheiten.
 
 - **Leichte menschliche Überarbeitung**, um technische Begriffe, Eigennamen und kulturelle Nuancen zu überprüfen.
 
-- **Simultane Veröffentlichung**in allen Sprachen.
+- **Simultane Veröffentlichung** in allen Sprachen.
 
-Dieser Prozess reduziert die Lokalisierungskosten um 60 bis 80 % und die Veröffentlichungszeit von mehreren Wochen auf wenige Stunden. Schweizer Unternehmen, die regelmäßig Inhalte veröffentlichen, wie[Tesla-Mag.ch, das Tesla- und KI-News für ein französischsprachiges Publikum abdeckt](https://tesla-mag.ch/), zeigen, wie wichtig qualitativ hochwertige Inhalte sind, die auf die jeweilige Sprachregion zugeschnitten sind.
+Dieser Prozess reduziert die Lokalisierungskosten um 60 bis 80 % und die Veröffentlichungszeit von mehreren Wochen auf wenige Stunden. Schweizer Unternehmen, die regelmäßig Inhalte veröffentlichen, wie [Tesla-Mag.ch, das Tesla- und KI-News für ein französischsprachiges Publikum abdeckt](https://tesla-mag.ch/), zeigen, wie wichtig qualitativ hochwertige Inhalte sind, die auf die jeweilige Sprachregion zugeschnitten sind.
 
 ### Mehrsprachige Chatbots und Kundenservice
 
@@ -190,11 +190,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

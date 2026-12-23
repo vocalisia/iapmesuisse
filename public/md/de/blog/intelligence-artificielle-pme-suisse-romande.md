@@ -1,6 +1,6 @@
 # Künstliche Intelligenz für Schweizer KMU: Praxisleitfaden 2026
 
-> Wie können Schweizer KMU künstliche Intelligenz einführen? Konkrete Tools, reale individueller Projektumfang in individueller Projektumfang, Anwendungsfälle nach Branche und Fahrplan für den Einstieg.
+> Wie können Schweizer KMU künstliche Intelligenz einführen? Konkrete Tools, reale Kosten in CHF, Anwendungsfälle nach Branche und Fahrplan für den Einstieg.
 
 Source: https://iapmesuisse.ch/de/blog/intelligence-artificielle-pme-suisse-romande
 
@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/de/blog/intelligence-artificielle-pme-suisse-roma
 
 ## Künstliche Intelligenz für Schweizer KMU: Praxisleitfaden 2026
 
-Die**Schweiz**zählt über 35'000 KMU in den Kantonen Genf, Waadt, Wallis, Freiburg, Neuenburg und Jura. Diese Unternehmen teilen gemeinsame Herausforderungen: mehrsprachige Märkte, qualifizierte, aber teure Arbeitskräfte, zunehmender internationaler Wettbewerb und steigender Druck auf die Margen. Künstliche Intelligenz bietet Lösungen für viele dieser Herausforderungen – vorausgesetzt, sie wird strukturiert eingeführt.
+Die **Schweiz** zählt über 35'000 KMU in den Kantonen Genf, Waadt, Wallis, Freiburg, Neuenburg und Jura. Diese Unternehmen teilen gemeinsame Herausforderungen: mehrsprachige Märkte, qualifizierte, aber teure Arbeitskräfte, zunehmender internationaler Wettbewerb und steigender Druck auf die Margen. Künstliche Intelligenz bietet Lösungen für viele dieser Herausforderungen – vorausgesetzt, sie wird strukturiert eingeführt.
 
 Dieser Leitfaden richtet sich an Geschäftsführer und Verantwortliche von Schweizer KMU, die konkret verstehen möchten, was KI für sie leisten kann (und was nicht), ohne dabei in technisches Fachjargon abzutauchen.
 
@@ -155,8 +155,9 @@ Für ein Schweizer KMU mit 15 Mitarbeitenden und einem KI-Budget von individuell
 
 - Automatisiertes Marketing (entspricht 0,3 FTE): ~individueller Projektumfang/Monat
 
-**Netto-ROI pro Monat:**8'500 - 1'500 = individueller Projektumfang
-**Annualisierter ROI:**~470 %
+**Netto-ROI pro Monat:** 8'500 - 1'500 = individueller Projektumfang
+
+**Annualisierter ROI:** ~470 %
 
 Diese Zahlen sind konservativ und basieren auf beobachteten Fällen. Unternehmen mit hohem Kundeninteraktionsvolumen (HoReCa, Dienstleistungen) erzielen oft noch höhere ROIs.
 
@@ -216,7 +217,7 @@ Für Schweizer KMU bedeutet dies: Stellen Sie sicher, dass Ihre KI-Anbieter Date
 
 Schweizer KMU haben alles, was nötig ist, um das Beste aus künstlicher Intelligenz herauszuholen: eine Kultur der Exzellenz, Nähe zu den besten Hochschulen Europas und eine vielfältige Wirtschaftsstruktur mit zahlreichen Anwendungsfällen. Der Zeitpunkt zum Handeln ist jetzt.
 
-Für eine individuelle Beratung, die auf Ihren Sektor und Kanton abgestimmt ist, besuchen Sie[iapmesuisse.ch](https://iapmesuisse.ch/de).
+Für eine individuelle Beratung, die auf Ihren Sektor und Kanton abgestimmt ist, besuchen Sie [iapmesuisse.ch](https://iapmesuisse.ch/de).
 
 ## Methode und Verlässlichkeit
 
@@ -230,11 +231,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

@@ -14,13 +14,13 @@ The good news: today's AI tools are specifically designed to enable companies wi
 
 Before diving into tools, let's discuss the context. Swiss SMEs successfully transitioning to AI in 2026 share several traits:
 
-- They**started small**: one tool, one process, one pilot team.
+- They **started small**: one tool, one process, one pilot team.
 
-- They**measured from the outset**: KPIs defined before deployment, not after.
+- They **measured from the outset**: KPIs defined before deployment, not after.
 
-- They**trained their employees**before rolling out tools.
+- They **trained their employees** before rolling out tools.
 
-- They**chose solutions compliant with GDPR**and aligned with the nLPD (Swiss Federal Act on Data Protection).
+- They **chose solutions compliant with GDPR** and aligned with the nLPD (Swiss Federal Act on Data Protection).
 
 The myth of the "grand digital transformation project" has caused significant setbacks for SMEs. In 2026, the approaches that work are pragmatic, incremental, and ROI-focused.
 
@@ -44,17 +44,17 @@ Modern AI lead generation platforms enable:
 
 - Personalization and automation of multi-channel prospecting sequences (email, LinkedIn, phone).
 
-For SMEs looking to go further, specialized platforms offer a comprehensive approach that integrates AI at every stage of the prospecting pipeline, from identifying leads to automated qualification. According to the[Federal Statistical Office](https://www.bfs.admin.ch/bfs/en/home.html), SMEs represent 99.7% of Switzerland's economic fabric—a fertile ground for these innovations.
+For SMEs looking to go further, specialized platforms offer a comprehensive approach that integrates AI at every stage of the prospecting pipeline, from identifying leads to automated qualification. According to the [Federal Statistical Office](https://www.bfs.admin.ch/bfs/en/home.html), SMEs represent 99.7% of Switzerland's economic fabric—a fertile ground for these innovations.
 
 ### Observed Results
 
 Swiss SMEs that have adopted AI lead generation tools report on average:
 
-- **-60% time**spent on manual prospecting.
+- **-60% time** spent on manual prospecting.
 
-- **+35% qualified leads**processed per salesperson.
+- **+35% qualified leads** processed per salesperson.
 
-- **ROI**visible within 2 to 4 months of deployment.
+- **ROI** visible within 2 to 4 months of deployment.
 
 ## Pillar 2: AI-Driven SEO
 
@@ -66,17 +66,17 @@ Despite the rise of AI assistants (ChatGPT, Perplexity, Claude), traditional sea
 
 ### What AI Brings to SME SEO
 
-- **Continuous auditing**of the website with real-time detection of technical issues.
+- **Continuous auditing** of the website with real-time detection of technical issues.
 
-- **Semantic analysis**of existing content and identification of gaps compared to competitors.
+- **Semantic analysis** of existing content and identification of gaps compared to competitors.
 
-- **Generation of editorial briefs**optimized for target search intents.
+- **Generation of editorial briefs** optimized for target search intents.
 
-- **Automated position tracking**with alerts for significant variations.
+- **Automated position tracking** with alerts for significant variations.
 
-- **Multilingual optimization**simplified for DE, FR, and IT markets.
+- **Multilingual optimization** simplified for DE, FR, and IT markets.
 
-A platform like[SEO-True](https://seo-true.com/)enables Swiss SMEs to industrialize their SEO content production without compromising quality. The tool is particularly suited for small marketing teams that need to maximize the impact of every action.
+A platform like [SEO-True](https://seo-true.com/) enables Swiss SMEs to industrialize their SEO content production without compromising quality. The tool is particularly suited for small marketing teams that need to maximize the impact of every action.
 
 ### Caution: Content Quality Remains Paramount
 
@@ -98,7 +98,7 @@ AI voice technology is arguably the AI component that surprises SME leaders the 
 
 Several platforms now allow businesses to create and deploy AI voice solutions without requiring advanced technical skills. The interface is accessible to SMEs without dedicated developers.
 
-For SMEs looking to understand the full range of possibilities offered by AI voice in a business context, specialized resources provide comprehensive documentation on technical architectures, sector-specific use cases, and best implementation practices. The[Swiss Confederation's official AI guide](https://www.bakom.admin.ch/bakom/en/homepage/digital-and-internet/swiss-digital-strategy/artificial-intelligence.html)outlines ethical principles applicable to Swiss businesses.
+For SMEs looking to understand the full range of possibilities offered by AI voice in a business context, specialized resources provide comprehensive documentation on technical architectures, sector-specific use cases, and best implementation practices. The [Swiss Confederation's official AI guide](https://www.bakom.admin.ch/en/artificial-intelligence) outlines ethical principles applicable to Swiss businesses.
 
 ## Pillar 4: AI Training for Teams
 
@@ -116,7 +116,7 @@ In an SME, every employee wears multiple hats. It’s challenging to allocate ti
 
 **Module 3 — Strategy and Governance (half-day for managers)**: Manage an AI transition, measure ROI, define internal usage rules, and handle risks (confidentiality, bias, quality).
 
-At[iapmesuisse.ch](https://iapmesuisse.ch/en), we offer these programs tailored specifically for Swiss SMEs, in French, German, and English, with examples from representative sectors of the Swiss economy (industry, B2B services, retail, healthcare).
+At [iapmesuisse.ch](https://iapmesuisse.ch/en), we offer these programs tailored specifically for Swiss SMEs, in French, German, and English, with examples from representative sectors of the Swiss economy (industry, B2B services, retail, healthcare).
 
 ## Building Your AI Stack in 3 Phases
 
@@ -181,11 +181,11 @@ These questions are not optional. A data breach can trigger remediation work, in
 
 Here are the platforms we recommend for Swiss SMEs building their AI stack in 2026:
 
-- [Federal Office of Communications (BAKOM)](https://www.bakom.admin.ch/bakom/en/homepage/digital-and-internet/swiss-digital-strategy/artificial-intelligence.html)— Swiss AI strategy and ethical framework.
+- [Federal Office of Communications (BAKOM)](https://www.bakom.admin.ch/en/artificial-intelligence) — Swiss AI strategy and ethical framework.
 
-- [SEO-True](https://seo-true.com/)— AI SEO platform for marketing teams.
+- [SEO-True](https://seo-true.com/) — AI SEO platform for marketing teams.
 
-- [Federal Data Protection and Information Commissioner (FDPIC)](https://www.edoeb.admin.ch/edoeb/en/home.html)— nLPD and AI guide for Swiss businesses.
+- [Federal Data Protection and Information Commissioner (FDPIC)](https://www.edoeb.admin.ch/edoeb/en/home.html) — nLPD and AI guide for Swiss businesses.
 
 ## Conclusion
 
@@ -207,11 +207,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

@@ -10,7 +10,7 @@ Source: https://iapmesuisse.ch/it/blog/ia-crm-hubspot-salesforce-pme-suisse-2026
 
 Il CRM è il cuore pulsante di ogni PMI commerciale. Nel 2026, i principali CRM (HubSpot, Salesforce, Pipedrive) integrano funzionalità IA native che moltiplicano la produttività commerciale — a condizione di attivarle e configurarle correttamente per il mercato svizzero. Le PMI che non sfruttano queste funzionalità lasciano sul tavolo opportunità concrete di crescita misurabili in decine di migliaia di franchi ogni anno.
 
-> Per il contesto generale, consultare la[guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale, consultare la [guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Le funzionalità IA native di ciascun CRM
 
@@ -40,7 +40,7 @@ Il CRM è il cuore pulsante di ogni PMI commerciale. Nel 2026, i principali CRM 
 
 ### Pipedrive AI
 
-- **Assistenza alla redazione**di email e note integrate direttamente nella pipeline commerciale.
+- **Assistenza alla redazione** di email e note integrate direttamente nella pipeline commerciale.
 
 - **Report IA**: analisi automatica delle performance della pipeline con identificazione dei colli di bottiglia.
 
@@ -56,23 +56,23 @@ Per le PMI svizzere che utilizzano Bexio come ERP e HubSpot come CRM, n8n orches
 
 - Ordine Bexio firmato → aggiornamento deal HubSpot + notifica al team commerciale via Slack o email.
 
-- Cliente Bexio inattivo perimetro personalizzato.
+- Cliente Bexio inattivo da 90 giorni → creazione di un'attività di riattivazione in HubSpot con template di email personalizzato.
 
 - Fattura scaduta in Bexio → task urgente nel CRM per il commerciale responsabile.
 
 Questo ecosistema integrato elimina la doppia immissione dei dati e garantisce che ogni informazione commerciale sia sempre aggiornata in entrambi i sistemi.
 
-Vedi[n8n self-hosted per PMI svizzere](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd)e[Integrazione Bexio + IA](https://iapmesuisse.ch/fr/blog/integration-bexio-ia-pme-suisse-guide-2026).
+Vedi [n8n self-hosted per PMI svizzere](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd) e [Integrazione Bexio + IA](https://iapmesuisse.ch/fr/blog/integration-bexio-ia-pme-suisse-guide-2026).
 
 ## 3. ROI per una PMI B2B svizzera con CRM IA
 
-- Lead scoring (+30 % di conversione commerciale su 100 trattative/anno a perimetro personalizzato di valore medio):**+perimetro personalizzatono**.
+- Lead scoring (+30 % di conversione commerciale su 100 trattative/anno a perimetro personalizzato di valore medio): **+perimetro personalizzatono**.
 
-- Risparmio di tempo commerciale (email automatizzate, note IA):**-5h/settimana/commerciale**.
+- Risparmio di tempo commerciale (email automatizzate, note IA): **-5h/settimana/commerciale**.
 
 - Previsione vendite precisa: migliore allocazione delle risorse e decisioni di assunzione più informate.
 
-- Riduzione del churn grazie agli alert proattivi: recupero stimato di**5-8 clienti/anno**che altrimenti si sarebbero persi in silenzio.
+- Riduzione del churn grazie agli alert proattivi: recupero stimato di **5-8 clienti/anno** che altrimenti si sarebbero persi in silenzio.
 
 - **ROI: molto significativo, spesso il miglior investimento IA per le PMI B2B**.
 
@@ -80,15 +80,15 @@ Vedi[n8n self-hosted per PMI svizzere](https://iapmesuisse.ch/fr/blog/n8n-auto-h
 
 ### Caso 1 — Azienda di servizi IT, Canton Ginevra, 14 persone
 
-Una PMI IT ginevrina specializzata in consulenza cloud B2B utilizzava Salesforce senza funzionalità IA attive. Dopo l'attivazione di Einstein Lead Scoring e Opportunity Insights, il team commerciale di 3 persone ha potuto identificare con precisione le trattative a rischio e concentrare l'attenzione sui lead con punteggio più alto. In 6 mesi, il tasso di conversione è passato dal 14 % al 21 %. Su un fatturato pipeline di perimetro personalizzato milioni, questo ha generato**perimetro personalizzato di ricavi aggiuntivi**senza aumentare l'organico.
+Una PMI IT ginevrina specializzata in consulenza cloud B2B utilizzava Salesforce senza funzionalità IA attive. Dopo l'attivazione di Einstein Lead Scoring e Opportunity Insights, il team commerciale di 3 persone ha potuto identificare con precisione le trattative a rischio e concentrare l'attenzione sui lead con punteggio più alto. In 6 mesi, il tasso di conversione è passato dal 14 % al 21 %. Su un fatturato pipeline di perimetro personalizzato milioni, questo ha generato **perimetro personalizzato di ricavi aggiuntivi** senza aumentare l'organico.
 
 ### Caso 2 — Distributore industriale, Canton Zurigo, 22 persone
 
-Un distributore di componenti industriali zurighese usava HubSpot ma non sfruttava l'AI forecasting. Il reparto commerciale lavorava su previsioni manuali aggiornate una volta al mese, spesso imprecise. Dopo l'attivazione dell'AI forecasting e l'integrazione con Bexio via n8n, le previsioni mensili hanno raggiunto una precisione del 91 % (vs. 67 % precedente). La pianificazione degli acquisti è migliorata, riducendo le scorte in eccesso di**perimetro personalizzato**e le rotture di stock del 60 %.
+Un distributore di componenti industriali zurighese usava HubSpot ma non sfruttava l'AI forecasting. Il reparto commerciale lavorava su previsioni manuali aggiornate una volta al mese, spesso imprecise. Dopo l'attivazione dell'AI forecasting e l'integrazione con Bexio via n8n, le previsioni mensili hanno raggiunto una precisione del 91 % (vs. 67 % precedente). La pianificazione degli acquisti è migliorata, riducendo le scorte in eccesso di **perimetro personalizzato** e le rotture di stock del 60 %.
 
 ### Caso 3 — Studio di consulenza, Canton Ticino, 8 persone
 
-Un piccolo studio di consulenza manageriale ticinese ha implementato Pipedrive AI con automazione delle email di follow-up tramite n8n. Prima, i commerciali inviavano email di follow-up manualmente e spesso dimenticavano i contatti meno attivi. Con il sistema IA, ogni lead riceve automaticamente una sequenza di follow-up personalizzata. Il tasso di risposta è aumentato del 38 % e lo studio ha recuperato**12 trattative abbandonate**nel primo trimestre, per un valore totale di**perimetro personalizzato**.
+Un piccolo studio di consulenza manageriale ticinese ha implementato Pipedrive AI con automazione delle email di follow-up tramite n8n. Prima, i commerciali inviavano email di follow-up manualmente e spesso dimenticavano i contatti meno attivi. Con il sistema IA, ogni lead riceve automaticamente una sequenza di follow-up personalizzata. Il tasso di risposta è aumentato del 38 % e lo studio ha recuperato **12 trattative abbandonate** nel primo trimestre, per un valore totale di **perimetro personalizzato**.
 
 ## 5. FAQ — Domande frequenti sul CRM IA per PMI svizzere
 
@@ -106,7 +106,7 @@ Il fattore critico è la formazione pratica e la dimostrazione di valore immedia
 
 [Vedi anche: IA per la generazione di lead B2B in Svizzera](https://iapmesuisse.ch/fr/blog/generation-leads-b2b-suisse-ia)
 
-Pronto a trasformare la tua PMI con l'IA?[Contatta i nostri esperti per un audit gratuito di 30 minuti](https://iapmesuisse.ch/it/contact).
+Pronto a trasformare la tua PMI con l'IA? [Contatta i nostri esperti per un audit gratuito di 30 minuti](https://iapmesuisse.ch/it/contact).
 
 ## Per approfondire
 
@@ -132,11 +132,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

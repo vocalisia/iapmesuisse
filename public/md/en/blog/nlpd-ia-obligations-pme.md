@@ -88,7 +88,7 @@ In practice, if your AI system automatically rejects a job application, denies a
 
 ## Penalties for non-compliance
 
-The nLPD provides for criminal penalties of up to**custom project scope**for responsible individuals. Unlike the GDPR, it is not the companies but the individuals (executives, IT managers) who are personally targeted.
+The nLPD provides for criminal penalties of up to **custom project scope** for responsible individuals. Unlike the GDPR, it is not the companies but the individuals (executives, IT managers) who are personally targeted.
 
 The most common violations related to AI include:
 
@@ -170,11 +170,11 @@ nLPD compliance in the context of AI projects is not optional for Swiss SMEs: it
 
 The key is not to wait for an incident to act. A proactive, structured approach proportionate to your company's size will allow you to fully leverage AI while respecting the rights of your clients, employees, and partners.
 
-**Want to evaluate the nLPD compliance of your AI projects?**[Request your free audit](https://iapmesuisse.ch/en/contact)and receive a personalized diagnosis within 48 hours.
+**Want to evaluate the nLPD compliance of your AI projects?** [Request your free audit](https://iapmesuisse.ch/en/contact) and receive a personalized diagnosis within 48 hours.
 
 ### Related articles
 
-- [Artificial Intelligence for Swiss SMEs: Complete Guide 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026)— Pillar article
+- [Artificial Intelligence for Swiss SMEs: Complete Guide 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026) — Pillar article
 
 - [AI Audit: Assessing your SME's digital maturity](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)
 
@@ -196,11 +196,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

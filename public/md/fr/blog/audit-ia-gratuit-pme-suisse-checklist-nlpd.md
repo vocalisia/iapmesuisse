@@ -8,23 +8,23 @@ Source: https://iapmesuisse.ch/fr/blog/audit-ia-gratuit-pme-suisse-checklist-nlp
 
 ## Audit IA gratuit PME suisse · Checklist nLPD + AI Act 2026
 
-Vous dirigez une PME romande, alémanique ou tessinoise et entendez parler d'IA partout sans savoir par où commencer? Un audit IA gratuit n'est pas un argument marketing, c'est un livrable concret: 30 à 60 minutes pour cartographier vos processus, identifier 5 quick-wins, estimer un ROI, et vérifier votre conformité**nLPD**et**AI Act**. Ce guide montre exactement ce que cela contient, les étapes à suivre, et la checklist 12 points que vous pouvez utiliser dès aujourd'hui.
+Vous dirigez une PME romande, alémanique ou tessinoise et entendez parler d'IA partout sans savoir par où commencer? Un audit IA gratuit n'est pas un argument marketing, c'est un livrable concret: 30 à 60 minutes pour cartographier vos processus, identifier 5 quick-wins, estimer un ROI, et vérifier votre conformité **nLPD** et **AI Act**. Ce guide montre exactement ce que cela contient, les étapes à suivre, et la checklist 12 points que vous pouvez utiliser dès aujourd'hui.
 
 ## Pourquoi un audit IA gratuit (et pas juste une démo)
 
-Une démo vous montre un outil. Un audit IA examine**votre**entreprise: workflow, volumes, conformité, équipe, données. La différence est cardinale en 2026: avec l'**AI Act européen**qui s'applique extraterritorialement aux PME suisses servant des clients UE, et la**nLPD**entrée en vigueur en septembre 2023, choisir un outil IA sans audit revient à signer un contrat sans le lire.
+Une démo vous montre un outil. Un audit IA examine **votre** entreprise: workflow, volumes, conformité, équipe, données. La différence est cardinale en 2026: avec l'**AI Act européen** qui s'applique extraterritorialement aux PME suisses servant des clients UE, et la **nLPD** entrée en vigueur en septembre 2023, choisir un outil IA sans audit revient à signer un contrat sans le lire.
 
 Concrètement, un audit IA gratuit sérieux livre:
 
-- **Cartographie processus**: 5 à 10 processus mesurés en heures/semaine
+- **Cartographie processus** : 5 à 10 processus mesurés en heures/semaine
 
-- **5 quick-wins**: automatisations à fort ROI réalisables en moins de 4 semaines
+- **5 quick-wins** : automatisations à fort ROI réalisables en moins de 4 semaines
 
-- **Score de maturité IA**sur 100 (équipe, données, processus, gouvernance)
+- **Score de maturité IA** sur 100 (équipe, données, processus, gouvernance)
 
-- **Roadmap 90 jours**priorisée par ROI/effort
+- **Roadmap 90 jours** priorisée par ROI/effort
 
-- **Note conformité nLPD + AI Act**par cas d'usage identifié
+- **Note conformité nLPD + AI Act** par cas d'usage identifié
 
 ## Les 12 points de la checklist nLPD + AI Act 2026
 
@@ -45,7 +45,7 @@ Avant tout audit, vous pouvez auto-évaluer votre maturité avec ces 12 points. 
 | 11 | Mécanisme de notification de violation de données 72h | ✓ | — |
 | 12 | Logs d'utilisation IA conservés 6 mois minimum | — | ✓ |
 
-Cette checklist est volontairement minimale: la nLPD impose 25+ obligations détaillées dans notre[guide nLPD pour PME](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme).
+Cette checklist est volontairement minimale: la nLPD impose 25+ obligations détaillées dans notre [guide nLPD pour PME](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme).
 
 ## Les 5 quick-wins IA les plus fréquents en PME suisse
 
@@ -53,15 +53,15 @@ L'audit en débusque toujours, mais voici ceux qu'on retrouve dans 80% des cabin
 
 ### 1. Rédaction de comptes-rendus, devis et rapports
 
-Gain typique:**60 à 70%**de temps de rédaction. Outils: ChatGPT Team, Microsoft Copilot, Claude Pro. Coût: 18 à cadrage personnalisé/utilisateur/mois.
+Gain typique: **60 à 70%** de temps de rédaction. Outils: ChatGPT Team, Microsoft Copilot, Claude Pro. Coût: 18 à cadrage personnalisé/utilisateur/mois.
 
 ### 2. Pré-traitement des emails entrants
 
-Tri, classification, suggestion de réponses, extraction d'informations clés. Gain:**40 à 50%**de temps en boîte mail. Compatible nLPD avec Microsoft 365 hébergé en Suisse ou UE.
+Tri, classification, suggestion de réponses, extraction d'informations clés. Gain: **40 à 50%** de temps en boîte mail. Compatible nLPD avec Microsoft 365 hébergé en Suisse ou UE.
 
 ### 3. Automatisation de la prospection B2B
 
-Enrichissement de leads, scoring, séquences personnalisées. Outils: Apollo + Lemlist + Make. Attention: l'**AI Act**classe la prospection automatisée à profilage en risque limité (transparence obligatoire).
+Enrichissement de leads, scoring, séquences personnalisées. Outils: Apollo + Lemlist + Make. Attention: l'**AI Act** classe la prospection automatisée à profilage en risque limité (transparence obligatoire).
 
 ### 4. Service client multilingue 24/7
 
@@ -69,7 +69,7 @@ Chatbots spécialisés FAQ + transfert humain. Gain: 30 à 50% des tickets nivea
 
 ### 5. Aide à la décision en comptabilité
 
-Catégorisation automatique des écritures, détection d'anomalies, pré-saisie. Voir notre cas concret dans[études de cas PME romandes](https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia).
+Catégorisation automatique des écritures, détection d'anomalies, pré-saisie. Voir notre cas concret dans [études de cas PME romandes](https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia).
 
 ## Le déroulé concret d'un audit IA gratuit IAPME Suisse
 
@@ -81,11 +81,11 @@ Catégorisation automatique des écritures, détection d'anomalies, pré-saisie.
 | 4. Restitution | 30 min | 5 quick-wins priorisés + ROI estimé |
 | 5. Roadmap 90 jours | inclus | Plan d'action avec cadrage personnalisé |
 
-Le rapport final indique pour chaque quick-win: effort (jours/h), coût (cadrage personnalisé), ROI estimé (cadrage personnalisé/an), niveau de conformité nLPD + AI Act, et risque résiduel. Pas de jargon, pas de buzzwords, des chiffres. Réservez votre[audit gratuit en ligne](https://iapmesuisse.ch/fr/contact).
+Le rapport final indique pour chaque quick-win: effort (jours/h), coût (cadrage personnalisé), ROI estimé (cadrage personnalisé/an), niveau de conformité nLPD + AI Act, et risque résiduel. Pas de jargon, pas de buzzwords, des chiffres. Réservez votre [audit gratuit en ligne](https://iapmesuisse.ch/fr/contact).
 
 ## Audit IA gratuit vs audit payant: quand passer à l'étape suivante
 
-L'audit gratuit pose les fondations. Un audit approfondi (audit IA Express, à partir de cadrage personnalisé, voir[page consulting](https://iapmesuisse.ch/fr/consulting)) ajoute:
+L'audit gratuit pose les fondations. Un audit approfondi (audit IA Express, à partir de cadrage personnalisé, voir [page consulting](https://iapmesuisse.ch/fr/consulting)) ajoute:
 
 - Interviews 5 à 8 collaborateurs par fonction
 
@@ -103,15 +103,15 @@ Pour la plupart des PME de 5 à 25 employés, l'audit gratuit suffit à lancer 2
 
 Au fil des audits, certains schémas reviennent dans les PME romandes et alémaniques:
 
-- **Shadow IT IA généralisé**: 60 à 80% des collaborateurs utilisent ChatGPT gratuit avec des données clients (violation nLPD art. 8)
+- **Shadow IT IA généralisé** : 60 à 80% des collaborateurs utilisent ChatGPT gratuit avec des données clients (violation nLPD art. 8)
 
-- **Sous-traitants non contractualisés**: aucun contrat de traitement avec OpenAI, Microsoft, Anthropic
+- **Sous-traitants non contractualisés** : aucun contrat de traitement avec OpenAI, Microsoft, Anthropic
 
-- **Quick-wins déjà à portée**: 1 à 2 automatisations à -50% de temps réalisables en 2 semaines, ignorées
+- **Quick-wins déjà à portée** : 1 à 2 automatisations à -50% de temps réalisables en 2 semaines, ignorées
 
-- **Surinvestissement en outils**: 5 à 8 abonnements IA cumulés alors que 2 suffiraient
+- **Surinvestissement en outils** : 5 à 8 abonnements IA cumulés alors que 2 suffiraient
 
-- **Aucune formation**: adoption à 15-20% au lieu de 70% potentiel (voir[formation IA dirigeants](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants))
+- **Aucune formation** : adoption à 15-20% au lieu de 70% potentiel (voir [formation IA dirigeants](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants))
 
 ## FAQ
 
@@ -135,7 +135,7 @@ NDA disponible sur demande. Aucune donnée client réelle n'est analysée pendan
 
 Spécialisation PME suisses 5-50 employés, multilingue FR/DE/IT/EN, ancrage local Sion VS, vocabulaire opérationnel pas corporate. Et c'est gratuit.
 
-Vous souhaitez chiffrer le potentiel IA de votre PME en 30 minutes?[Réservez votre audit IA gratuit](https://iapmesuisse.ch/fr/contact). Vous pouvez aussi tester votre niveau via le[quiz de maturité IA](https://iapmesuisse.ch/fr/quiz/maturite-ia)en ligne avant l'appel.
+Vous souhaitez chiffrer le potentiel IA de votre PME en 30 minutes? [Réservez votre audit IA gratuit](https://iapmesuisse.ch/fr/contact). Vous pouvez aussi tester votre niveau via le [quiz de maturité IA](https://iapmesuisse.ch/fr/quiz/maturite-ia) en ligne avant l'appel.
 
 ## Méthode et fiabilité
 
@@ -149,11 +149,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -219,7 +219,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

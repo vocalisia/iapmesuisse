@@ -16,19 +16,23 @@ La Suisse se distingue de ses voisins européens par la qualité de ses institut
 
 ### Les principales institutions
 
-**HES-SO (Haute École Spécialisée de Suisse occidentale)**La HES-SO couvre les cantons de Genève, Vaud, Fribourg, Valais, Neuchâtel, Berne et Jura. Elle propose des formations continues IA à travers ses différentes écoles membres (HEIG-VD, HES-SO Valais-Wallis, HESGE): certificats de formation continue (CAS), programmes courts et workshops. L'orientation est clairement appliquée — études de cas réels, projets en entreprise, intervenants issus du terrain.
+**HES-SO (Haute École Spécialisée de Suisse occidentale)**
+La HES-SO couvre les cantons de Genève, Vaud, Fribourg, Valais, Neuchâtel, Berne et Jura. Elle propose des formations continues IA à travers ses différentes écoles membres (HEIG-VD, HES-SO Valais-Wallis, HESGE): certificats de formation continue (CAS), programmes courts et workshops. L'orientation est clairement appliquée — études de cas réels, projets en entreprise, intervenants issus du terrain.
 
-**EPFL Extension School**L'École Polytechnique Fédérale de Lausanne propose des programmes en ligne et en présentiel sur l'IA appliquée, le machine learning et la data science. Les programmes s'adressent à des profils techniques mais aussi à des managers souhaitant comprendre les fondements pour mieux piloter des projets IA. Disponibles en anglais principalement, avec des adaptations en français.
+**EPFL Extension School**
+L'École Polytechnique Fédérale de Lausanne propose des programmes en ligne et en présentiel sur l'IA appliquée, le machine learning et la data science. Les programmes s'adressent à des profils techniques mais aussi à des managers souhaitant comprendre les fondements pour mieux piloter des projets IA. Disponibles en anglais principalement, avec des adaptations en français.
 
-**ZHAW School of Management and Law (Suisse alémanique)**La ZHAW de Winterthour propose des CAS et MAS (Master of Advanced Studies) en Digital Business et KI für Unternehmen. Les programmes intègrent des composantes pratiques spécifiques au tissu économique alémanique. Langue d'enseignement: allemand, parfois bilingue.
+**ZHAW School of Management and Law (Suisse alémanique)**
+La ZHAW de Winterthour propose des CAS et MAS (Master of Advanced Studies) en Digital Business et KI für Unternehmen. Les programmes intègrent des composantes pratiques spécifiques au tissu économique alémanique. Langue d'enseignement: allemand, parfois bilingue.
 
-**IAE Genève / Uni Genève**Des modules de formation continue en IA pour les décideurs, orientés stratégie plutôt que technique.
+**IAE Genève / Uni Genève**
+Des modules de formation continue en IA pour les décideurs, orientés stratégie plutôt que technique.
 
 ## Formation en ligne vs workshops en présentiel: que choisir?
 
 ### Formation en ligne
 
-**Avantages**:
+**Avantages** :
 
 - Flexibilité totale (accessible entre 20h et 22h, depuis un train entre Lausanne et Berne).
 
@@ -38,7 +42,7 @@ La Suisse se distingue de ses voisins européens par la qualité de ses institut
 
 - Idéale pour les fondamentaux théoriques.
 
-**Limites**:
+**Limites** :
 
 - Taux de complétion faible (les plateformes MOOC affichent 5 à 15 % de complétion).
 
@@ -50,7 +54,7 @@ La Suisse se distingue de ses voisins européens par la qualité de ses institut
 
 ### Workshops en présentiel
 
-**Avantages**:
+**Avantages** :
 
 - Adaptation immédiate au contexte de l'entreprise.
 
@@ -62,7 +66,7 @@ La Suisse se distingue de ses voisins européens par la qualité de ses institut
 
 - Possibilité d'inclure un accompagnement post-formation.
 
-**Limites**:
+**Limites** :
 
 - Coût plus élevé (logistique, intervenant en présentiel).
 
@@ -70,7 +74,7 @@ La Suisse se distingue de ses voisins européens par la qualité de ses institut
 
 - La qualité dépend fortement de l'intervenant.
 
-**Recommandation pour une PME**: combiner un socle théorique en ligne (fondamentaux IA, 4 à 8h) avec un workshop pratique en présentiel (demi-journée à 2 jours) centré sur les cas d'usage spécifiques à l'entreprise. Ce format hybride optimise coût et taux d'application.
+**Recommandation pour une PME** : combiner un socle théorique en ligne (fondamentaux IA, 4 à 8h) avec un workshop pratique en présentiel (demi-journée à 2 jours) centré sur les cas d'usage spécifiques à l'entreprise. Ce format hybride optimise coût et taux d'application.
 
 ## Contenu type d'un programme de formation IA pour PME
 
@@ -140,19 +144,19 @@ L'objectif est l'adoption réelle dans les tâches quotidiennes. La formation do
 
 - Désigner un "champion IA" interne qui soutient les collègues après la formation.
 
-Pour voir notre offre dédiée, consultez notre[programme de formation IA pour PME](https://iapmesuisse.ch/fr/formation-ia-pme).
+Pour voir notre offre dédiée, consultez notre [programme de formation IA pour PME](https://iapmesuisse.ch/fr/formation-ia-pme).
 
 ## Certifications IA en Suisse
 
 Plusieurs certifications reconnues sont accessibles en Suisse:
 
-- **CAS HES-SO en IA appliquée**: 15 ECTS, ~4 mois, ~cadrage personnalisé-7 000. Reconnu dans le tissu économique romand.
+- **CAS HES-SO en IA appliquée** : 15 ECTS, ~4 mois, ~cadrage personnalisé-7 000. Reconnu dans le tissu économique romand.
 
-- **EPFL Certificate in AI**: programme modulaire, sessions intensives, cadrage personnalisé-8 000 selon le parcours.
+- **EPFL Certificate in AI** : programme modulaire, sessions intensives, cadrage personnalisé-8 000 selon le parcours.
 
-- **Google Cloud Professional AI**et**Microsoft Azure AI**: certifications internationales, moins contextualisées mais reconnues pour les profils techniques.
+- **Google Cloud Professional AI** et **Microsoft Azure AI** : certifications internationales, moins contextualisées mais reconnues pour les profils techniques.
 
-- **ZHAW CAS AI Management**: pour les managers alémaniques, ~cadrage personnalisé
+- **ZHAW CAS AI Management** : pour les managers alémaniques, ~cadrage personnalisé
 
 Pour la plupart des PME, une certification formelle n'est pas l'objectif premier: l'adoption et l'application pratique comptent davantage. La certification est pertinente pour les profils qui souhaitent évoluer vers un rôle IA dédié.
 
@@ -160,25 +164,25 @@ Pour la plupart des PME, une certification formelle n'est pas l'objectif premier
 
 Investir dans la formation IA a un retour mesurable:
 
-- Un collaborateur formé au prompt engineering gagne en moyenne**1 à 3h par jour**sur ses tâches de rédaction, analyse et communication.
+- Un collaborateur formé au prompt engineering gagne en moyenne **1 à 3h par jour** sur ses tâches de rédaction, analyse et communication.
 
-- Une équipe de 10 personnes formée =**10 à 30h/semaine récupérées**pour des tâches à valeur ajoutée.
+- Une équipe de 10 personnes formée = **10 à 30h/semaine récupérées** pour des tâches à valeur ajoutée.
 
-- Le taux d'adoption des outils IA est**3 à 5 fois plus élevé**dans les équipes formées vs non formées.
+- Le taux d'adoption des outils IA est **3 à 5 fois plus élevé** dans les équipes formées vs non formées.
 
 - La résistance au changement — premier obstacle à l'adoption IA — est réduite de 60 % par une formation adaptée.
 
-Pour compléter votre lecture, consultez notre article sur la[formation IA pour dirigeants](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants).
+Pour compléter votre lecture, consultez notre article sur la [formation IA pour dirigeants](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants).
 
 ## Par où commencer pour une PME romande?
 
-**Étape 1**: Diagnostic des besoins — quels processus veut-on améliorer? Qui sera concerné?
+**Étape 1** : Diagnostic des besoins — quels processus veut-on améliorer? Qui sera concerné?
 
-**Étape 2**: Session découverte dirigeant (4h) pour aligner la vision stratégique.
+**Étape 2** : Session découverte dirigeant (4h) pour aligner la vision stratégique.
 
-**Étape 3**: Workshop opérationnel pour les équipes concernées (1 journée).
+**Étape 3** : Workshop opérationnel pour les équipes concernées (1 journée).
 
-**Étape 4**: Suivi à 30 jours avec le formateur pour lever les blocages.
+**Étape 4** : Suivi à 30 jours avec le formateur pour lever les blocages.
 
 Cette séquence permet d'obtenir des résultats visibles en 6 à 8 semaines, sans engagement sur un programme long et coûteux.
 
@@ -212,11 +216,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -282,7 +286,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

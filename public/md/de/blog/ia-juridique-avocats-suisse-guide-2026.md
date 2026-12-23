@@ -8,11 +8,11 @@ Source: https://iapmesuisse.ch/de/blog/ia-juridique-avocats-suisse-guide-2026
 
 ## KI Anwaltskanzlei Schweiz: nDSG, Verträge, Recherche
 
-**Kurzantwort:**KI hilft Schweizer Kanzleien vor allem bei Rechtsrecherche, Vertragsentwürfen, Due Diligence, Fristenkontrolle und regulatorischem Monitoring. Der Nutzen entsteht nur, wenn Berufsgeheimnis, nDSG, Hosting, menschliche Prüfung und klare Freigabeprozesse von Beginn an geregelt sind.
+**Kurzantwort:** KI hilft Schweizer Kanzleien vor allem bei Rechtsrecherche, Vertragsentwürfen, Due Diligence, Fristenkontrolle und regulatorischem Monitoring. Der Nutzen entsteht nur, wenn Berufsgeheimnis, nDSG, Hosting, menschliche Prüfung und klare Freigabeprozesse von Beginn an geregelt sind.
 
 Schweizer Anwaltskanzleien stehen 2026 unter dreifachem Druck: anspruchsvollere Mandanten, Konkurrenz durch LegalTech-Anbieter und ein Mangel an qualifizierten Mitarbeitenden. KI ist keine Bedrohung für den Berufsstand. Sie ist ein Werkzeug, um repetitive Vorarbeit zu beschleunigen und menschliche Expertise auf Analyse, Strategie und Mandantenführung zu konzentrieren.
 
-> Für den allgemeinen Kontext:[Pillar-Guide zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse)
+> Für den allgemeinen Kontext: [Pillar-Guide zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse)
 
 ## 1. Fünf KI-Anwendungen mit hoher Wirkung in einer Schweizer Kanzlei
 
@@ -48,7 +48,7 @@ Die KI liefert Entwürfe. Die Anwältin bzw. der Anwalt bleibt verantwortlich f�
 
 ### Empfohlene Architektur
 
-Für Kanzleien mit sensiblen institutionellen Mandanten empfiehlt sich eine Architektur mit klarer Datensouveränität, getrennten Mandantenräumen, Protokollierung und nachvollziehbaren Löschfristen. Siehe[n8n self-hosted für Schweizer KMU](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+Für Kanzleien mit sensiblen institutionellen Mandanten empfiehlt sich eine Architektur mit klarer Datensouveränität, getrennten Mandantenräumen, Protokollierung und nachvollziehbaren Löschfristen. Siehe [n8n self-hosted für Schweizer KMU](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ## 3. Empfohlene KI-Werkzeuge für Schweizer Kanzleien
 
@@ -78,11 +78,11 @@ Der ROI sollte nicht als pauschaler Betrag betrachtet werden. Entscheidend ist, 
 
 ## Fragen, die Kanzleien vor dem Start klären sollten
 
-**Dürfen Mandantendaten in das Tool eingegeben werden?**Nur wenn Vertrag, Hosting, Zweckbindung und Löschung geklärt sind. Für sensible Mandate sollte mit anonymisierten Daten oder geschlossenen Systemen gearbeitet werden.
+**Dürfen Mandantendaten in das Tool eingegeben werden?** Nur wenn Vertrag, Hosting, Zweckbindung und Löschung geklärt sind. Für sensible Mandate sollte mit anonymisierten Daten oder geschlossenen Systemen gearbeitet werden.
 
-**Kann KI juristische Beratung ersetzen?**Nein. KI kann vorbereiten, strukturieren und prüfen helfen. Die rechtliche Würdigung und Verantwortung bleiben bei der Kanzlei.
+**Kann KI juristische Beratung ersetzen?** Nein. KI kann vorbereiten, strukturieren und prüfen helfen. Die rechtliche Würdigung und Verantwortung bleiben bei der Kanzlei.
 
-**Welcher Startpunkt ist am sichersten?**Interne Wissenssuche, Vertrags-Checklisten, Recherche-Zusammenfassungen und nicht vertrauliche Vorlagen sind meist bessere erste Schritte als vollautomatisierte Mandantenkommunikation.
+**Welcher Startpunkt ist am sichersten?** Interne Wissenssuche, Vertrags-Checklisten, Recherche-Zusammenfassungen und nicht vertrauliche Vorlagen sind meist bessere erste Schritte als vollautomatisierte Mandantenkommunikation.
 
 ## Weiterführende Ressourcen
 
@@ -108,7 +108,7 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 

@@ -10,13 +10,13 @@ Source: https://iapmesuisse.ch/de/blog/ia-traduction-interpretation-suisse-2026
 
 Mehrsprachigkeit ist gleichzeitig die DNA und die grösste Herausforderung jedes Schweizer KMU. Ein Walliser Unternehmen muss mit seinen Kunden, Partnern und Mitarbeitenden auf Französisch, Deutsch, Englisch — und manchmal auf Italienisch — kommunizieren. Im Jahr 2026 macht KI diese Herausforderung beherrschbar, ohne ein ganzes Team an Übersetzerinnen und Übersetzern zu benötigen.
 
-> Für den allgemeinen Kontext siehe den[Pillar-Guide zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext siehe den [Pillar-Guide zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Überblick über KI-Übersetzungstools für Schweizer KMU
 
 ### DeepL Pro
 
-Der Standard für Schweizer KMU: native Übersetzungsqualität für FR/DE/IT/EN, Integration in Word/PowerPoint/PDF, REST-API, Glossarmodus zur Beibehaltung von Fachbegriffen. EU-Rechenzentrum (Köln).**Empfohlen als erster Ansatz**.
+Der Standard für Schweizer KMU: native Übersetzungsqualität für FR/DE/IT/EN, Integration in Word/PowerPoint/PDF, REST-API, Glossarmodus zur Beibehaltung von Fachbegriffen. EU-Rechenzentrum (Köln). **Empfohlen als erster Ansatz**.
 
 ### Claude und GPT-4 für kontextbezogene Übersetzungen
 
@@ -54,7 +54,7 @@ Ein typischer Workflow:
 
 - Nach Freigabe automatische Veröffentlichung auf der Website oder im CRM.
 
-Siehe[Make vs n8n vs Zapier: Vergleich für Schweizer KMU](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
+Siehe [Make vs n8n vs Zapier: Vergleich für Schweizer KMU](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
 
 ## 4. Regulierte Übersetzungen: Vorsichtsmassnahmen
 
@@ -66,7 +66,7 @@ Bei bestimmten Dokumenten (Verträge, Rechtsdokumente, Beipackzettel) muss die K
 
 - Humanübersetzung: individueller Projektumfang/Wort = individueller Projektumfang/Monat.
 
-- DeepL Pro-Übersetzung + menschliche Revision (20 %): individueller Projektumfang/Monat + 4h × individueller Projektumfang/h =**individueller Projektumfang/Monat**.
+- DeepL Pro-Übersetzung + menschliche Revision (20 %): individueller Projektumfang/Monat + 4h × individueller Projektumfang/h = **individueller Projektumfang/Monat**.
 
 - **Einsparung: individueller Projektumfang/Monat, d.h. individueller Projektumfang/Jahr**.
 
@@ -94,11 +94,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

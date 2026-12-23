@@ -8,11 +8,11 @@ Source: https://iapmesuisse.ch/en/blog/automatisation-emails-ia-pme-suisse-guide
 
 ## AI email automation for Swiss SMEs: complete guide 2026
 
-Email remains the**number-one digital communication channel**in Swiss business in 2026. An SME with 25 employees receives an average of**180 to 350 inbound emails per day**, of which 30 to 50% require a reply. This is precisely where AI can deliver the fastest and most visible productivity gains for a Swiss SME.
+Email remains the **number-one digital communication channel** in Swiss business in 2026. An SME with 25 employees receives an average of **180 to 350 inbound emails per day**, of which 30 to 50% require a reply. This is precisely where AI can deliver the fastest and most visible productivity gains for a Swiss SME.
 
 The challenge is not simply volume. In Switzerland, SMEs routinely handle correspondence in three or four languages — French, German, Italian, and English — which multiplies the cognitive load on employees who must switch languages, maintain tone consistency, and ensure no message falls through the cracks. AI-powered email automation addresses all three problems simultaneously.
 
-> For the general context:[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For the general context: [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. The 4 levels of AI email automation
 
@@ -32,25 +32,25 @@ The AI replies autonomously to simple, well-defined cases (appointment confirmat
 
 The AI handles a complete multi-email exchange without human intervention. Reserved for AI-mature SMEs with well-established processes, clear escalation rules, and experience operating Levels 1 through 3 successfully.
 
-For businesses starting out,**Level 1 or 2**is almost always the right approach.
+For businesses starting out, **Level 1 or 2** is almost always the right approach.
 
 ## 2. Recommended architecture for a Swiss SME
 
-- **Professional messaging**(Microsoft 365 or Google Workspace).
+- **Professional messaging** (Microsoft 365 or Google Workspace).
 
-- **Connector**(Microsoft Graph API or Gmail API via n8n, Make).
+- **Connector** (Microsoft Graph API or Gmail API via n8n, Make).
 
-- **Orchestrator**(n8n self-hosted at Infomaniak or Make EU).
+- **Orchestrator** (n8n self-hosted at Infomaniak or Make EU).
 
-- **LLM**(Mistral, Claude, GPT-4 depending on data sensitivity).
+- **LLM** (Mistral, Claude, GPT-4 depending on data sensitivity).
 
-- **CRM or knowledge base**(HubSpot, Bexio, internal base).
+- **CRM or knowledge base** (HubSpot, Bexio, internal base).
 
 The choice of LLM matters significantly in Switzerland. For emails containing personal data — client names, financial details, health information — a model that does not use your data for training is essential. Claude (Anthropic) and Mistral both offer enterprise agreements that guarantee this; OpenAI's business tier does as well. For maximum data sovereignty, self-hosted open-source models (Mistral 7B on Infomaniak GPU instances) are increasingly viable for SMEs with moderate volumes.
 
 ## 3. Seven proven use cases in Swiss SMEs
 
-- **Unsolicited job applications**(HR): -80% administrative HR time. The AI categorises, sends an acknowledgement, and routes qualified profiles to the hiring manager.
+- **Unsolicited job applications** (HR): -80% administrative HR time. The AI categorises, sends an acknowledgement, and routes qualified profiles to the hiring manager.
 
 - **Quote requests**: +30% converted leads, because no lead slips through the cracks. The AI immediately acknowledges receipt, extracts key requirements, and drafts a pre-qualification reply.
 
@@ -62,7 +62,7 @@ The choice of LLM matters significantly in Switzerland. For emails containing pe
 
 - **Competitive monitoring**: 3 hours/week saved for marketing. Newsletter and press digests are summarised automatically and routed to the relevant team member.
 
-- **Absence management**(HR): fewer back-and-forth exchanges for leave requests. The AI extracts dates, checks team calendars, and drafts a confirmation or escalation.
+- **Absence management** (HR): fewer back-and-forth exchanges for leave requests. The AI extracts dates, checks team calendars, and drafts a confirmation or escalation.
 
 ## 4. Swiss FADP compliance for email automation
 
@@ -92,23 +92,26 @@ At Swiss labour market rates, 6 hours saved per week per employee represents sig
 
 - Gmail + n8n self-hosted + Mistral Le Chat.
 
-See also:[Free AI tools for Swiss SMEs: top 15](https://iapmesuisse.ch/fr/blog/outils-ia-gratuits-pme-suisse-top-15-2026).
+See also: [Free AI tools for Swiss SMEs: top 15](https://iapmesuisse.ch/fr/blog/outils-ia-gratuits-pme-suisse-top-15-2026).
 
 ## Three Swiss SME Success Stories
 
-**A Neuchâtel-based engineering consultancy (18 employees)**implemented Level 2 email automation for its inbound quote pipeline using n8n and Claude. The AI extracted project specifications from emails, drafted a pre-qualification response, and routed the lead to the appropriate project manager. Result: quote response time dropped custom project scope, and converted leads increased by 28%, generating an estimated custom project scope in additional annual revenue.
+**A Neuchâtel-based engineering consultancy (18 employees)** implemented Level 2 email automation for its inbound quote pipeline using n8n and Claude. The AI extracted project specifications from emails, drafted a pre-qualification response, and routed the lead to the appropriate project manager. Result: quote response time dropped from 3 days to under 4 hours, and converted leads increased by 28%, generating an estimated custom project scope in additional annual revenue.
 
-**A Bern-based HR services firm (31 employees)**automated its candidate acknowledgement and pre-screening workflow. Over 200 unsolicited applications per month were automatically categorised, acknowledged in the applicant's language (FR/DE/EN), and scored against job requirements. HR staff reclaimed approximately 12 hours per week, equivalent to custom project scope per year in recovered time.
+**A Bern-based HR services firm (31 employees)** automated its candidate acknowledgement and pre-screening workflow. Over 200 unsolicited applications per month were automatically categorised, acknowledged in the applicant's language (FR/DE/EN), and scored against job requirements. HR staff reclaimed approximately 12 hours per week, equivalent to custom project scope per year in recovered time.
 
-**A Ticino-based e-commerce retailer (8 employees)**deployed Level 3 automation for order status enquiries and return requests — their two highest-volume support categories. The AI handled 73% of these queries autonomously in Italian, French, and German. Support staff ticket load dropped by 45%, and the team redirected that capacity to proactive customer outreach, resulting in a 19% increase in repeat purchase rate.
+**A Ticino-based e-commerce retailer (8 employees)** deployed Level 3 automation for order status enquiries and return requests — their two highest-volume support categories. The AI handled 73% of these queries autonomously in Italian, French, and German. Support staff ticket load dropped by 45%, and the team redirected that capacity to proactive customer outreach, resulting in a 19% increase in repeat purchase rate.
 
 ## FAQ: AI Email Automation for Swiss SMEs
 
-**Q: Will AI-generated email replies seem impersonal to our clients?**Not if configured correctly. The key is to prime the AI with your brand voice: provide examples of your best human-written emails, define the tone (formal, warm, concise), and specify any phrases or formulations you want to avoid. When trained on your own communication style, AI drafts are typically indistinguishable from human-written replies — and often more consistent in tone than replies written by multiple different team members under time pressure.
+**Q: Will AI-generated email replies seem impersonal to our clients?**
+Not if configured correctly. The key is to prime the AI with your brand voice: provide examples of your best human-written emails, define the tone (formal, warm, concise), and specify any phrases or formulations you want to avoid. When trained on your own communication style, AI drafts are typically indistinguishable from human-written replies — and often more consistent in tone than replies written by multiple different team members under time pressure.
 
-**Q: What happens when the AI does not know how to answer an email?**Every properly designed email automation workflow includes explicit escalation rules. When the AI's confidence score falls below a threshold — or when the email contains keywords flagging complexity, legal content, or client complaints — it routes the message directly to a human inbox with a brief summary of the context. The human then takes over without the client ever knowing an AI was involved.
+**Q: What happens when the AI does not know how to answer an email?**
+Every properly designed email automation workflow includes explicit escalation rules. When the AI's confidence score falls below a threshold — or when the email contains keywords flagging complexity, legal content, or client complaints — it routes the message directly to a human inbox with a brief summary of the context. The human then takes over without the client ever knowing an AI was involved.
 
-**Q: How do we handle multilingual emails — French, German, Italian — in one automation?**Modern LLMs (Claude, Mistral, GPT-4) handle all three Swiss national languages natively. The AI auto-detects the language of the inbound email and replies in the same language, with no configuration required per language. For SMEs serving all linguistic regions of Switzerland, this is one of the most immediately valuable capabilities: one automation workflow handles FR, DE, and IT without separate setups or translation steps.
+**Q: How do we handle multilingual emails — French, German, Italian — in one automation?**
+Modern LLMs (Claude, Mistral, GPT-4) handle all three Swiss national languages natively. The AI auto-detects the language of the inbound email and replies in the same language, with no configuration required per language. For SMEs serving all linguistic regions of Switzerland, this is one of the most immediately valuable capabilities: one automation workflow handles FR, DE, and IT without separate setups or translation steps.
 
 [Voir aussi: AI-powered WhatsApp Business automation for Swiss SMEs](https://iapmesuisse.ch/en/blog/automatisation-whatsapp-business-ia-pme-suisse)
 
@@ -124,7 +127,7 @@ See also:[Free AI tools for Swiss SMEs: top 15](https://iapmesuisse.ch/fr/blog/o
 
 - [Free AI audit](https://iapmesuisse.ch/fr/contact)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Method and reliability
 
@@ -138,11 +141,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

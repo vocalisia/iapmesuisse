@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/en/blog/ia-sap-erp-pme-suisse-guide-2026
 
 ## AI for Swiss ERP Systems (SAP, Abacus, ProConcept): SME Guide 2026
 
-More than**40% of Swiss SMEs with 20 to 250 employees**use an ERP system (Abacus, SAP Business One, ProConcept, Sage 200, Microsoft Dynamics). These central systems hold the majority of operational data. Augmenting them with AI is one of the highest-ROI paths in 2026.
+More than **40% of Swiss SMEs with 20 to 250 employees** use an ERP system (Abacus, SAP Business One, ProConcept, Sage 200, Microsoft Dynamics). These central systems hold the majority of operational data. Augmenting them with AI is one of the highest-ROI paths in 2026.
 
-> For general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Four Ways to Augment Your ERP with AI
 
@@ -20,25 +20,25 @@ An LLM indexes your ERP data (orders, stock, customers, finances) and answers qu
 
 ### Demand Forecasting and Intelligent Replenishment
 
-AI analyses sales data from the ERP, integrates external data (weather, events, seasons) and produces demand forecasts per product reference. Result: fewer stockouts, less overstock. Swiss manufacturers and distributors operating with complex seasonal demand patterns — ski equipment, agricultural inputs, construction materials — see the most dramatic improvements, with forecast accuracy improvements of 25 to 40% over traditional moving-average methods. See[AI for Swiss logistics](https://iapmesuisse.ch/fr/blog/ia-logistique-supply-chain-suisse-2026).
+AI analyses sales data from the ERP, integrates external data (weather, events, seasons) and produces demand forecasts per product reference. Result: fewer stockouts, less overstock. Swiss manufacturers and distributors operating with complex seasonal demand patterns — ski equipment, agricultural inputs, construction materials — see the most dramatic improvements, with forecast accuracy improvements of 25 to 40% over traditional moving-average methods. See [AI for Swiss logistics](https://iapmesuisse.ch/fr/blog/ia-logistique-supply-chain-suisse-2026).
 
 ### ERP Process Automation via n8n
 
-n8n connects to your ERP's API and automates: purchase order creation triggered by stock level, customer notifications on order status, ERP ↔ CRM synchronisation, periodic report generation. Swiss SMEs running n8n self-hosted on Swiss infrastructure benefit from both workflow flexibility and FADP compliance — data never leaves the country during processing. See[self-hosted n8n for Swiss SMEs](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+n8n connects to your ERP's API and automates: purchase order creation triggered by stock level, customer notifications on order status, ERP ↔ CRM synchronisation, periodic report generation. Swiss SMEs running n8n self-hosted on Swiss infrastructure benefit from both workflow flexibility and FADP compliance — data never leaves the country during processing. See [self-hosted n8n for Swiss SMEs](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ### Bexio + ERP Integration
 
-For SMEs migrating from Bexio to a more powerful ERP, or running both in parallel, AI orchestrates data synchronisation. This eliminates the manual reconciliation that typically consumes 3 to 6 hours per week in finance teams managing dual systems. See[Bexio + AI integration](https://iapmesuisse.ch/fr/blog/integration-bexio-ia-pme-suisse-guide-2026).
+For SMEs migrating from Bexio to a more powerful ERP, or running both in parallel, AI orchestrates data synchronisation. This eliminates the manual reconciliation that typically consumes 3 to 6 hours per week in finance teams managing dual systems. See [Bexio + AI integration](https://iapmesuisse.ch/fr/blog/integration-bexio-ia-pme-suisse-guide-2026).
 
 ## 2. SAP Business One and AI in Switzerland
 
-SAP Business One is used by thousands of Swiss SMEs (20 to 200 employees). SAP launched**SAP Business AI**in 2024: native predictive modules for supply chain, treasury and customer service management. Swiss SAP partners now offer implementations with integrated AI.
+SAP Business One is used by thousands of Swiss SMEs (20 to 200 employees). SAP launched **SAP Business AI** in 2024: native predictive modules for supply chain, treasury and customer service management. Swiss SAP partners now offer implementations with integrated AI.
 
-For German-speaking Swiss SMEs, partners such as**Swissadvisors**,**NetSuite by Oracle**or**Solvaxis**offer AI modules specific to the Swiss market (QR invoice, Swiss VAT, pension fund declarations). These localised implementations are critical — generic SAP AI modules often require significant configuration work to handle Switzerland's unique payroll, VAT, and regulatory reporting requirements.
+For German-speaking Swiss SMEs, partners such as **Swissadvisors**, **NetSuite by Oracle** or **Solvaxis** offer AI modules specific to the Swiss market (QR invoice, Swiss VAT, pension fund declarations). These localised implementations are critical — generic SAP AI modules often require significant configuration work to handle Switzerland's unique payroll, VAT, and regulatory reporting requirements.
 
 ## 3. Abacus and AI in Switzerland
 
-**Abacus Business Software**is the leading ERP for Swiss SMEs, with more than 60,000 installations. Abacus launched its AI module in 2025:
+**Abacus Business Software** is the leading ERP for Swiss SMEs, with more than 60,000 installations. Abacus launched its AI module in 2025:
 
 - Accounting AI: automatic account suggestion for each entry.
 
@@ -62,11 +62,11 @@ SMEs in the financial, healthcare, or legal sectors face additional obligations.
 
 ## 5. ROI for a 50-Employee Industrial SME
 
-- ERP chatbot (management queries): -3h/week management × custom project scope/h × 50 weeks =**custom project scope**.
+- ERP chatbot (management queries): -3h/week management × custom project scope/h × 50 weeks = **custom project scope**.
 
-- Demand forecasting (-20% overstock on custom project scope of inventory):**+custom project scope**of freed capital.
+- Demand forecasting (-20% overstock on custom project scope of inventory): **+custom project scope** of freed capital.
 
-- ERP workflow automation: -8h/week administration =**custom project scope**.
+- ERP workflow automation: -8h/week administration = **custom project scope**.
 
 - **Total ROI: very significant from year one**.
 
@@ -82,7 +82,7 @@ A 40-person building materials distributor operating across the Mittelland regio
 
 ### IT Services SME in Geneva — Reporting Time Reduced by 75%
 
-A Geneva-based IT services company with 55 employees implemented an AI copilot layer on their ProConcept ERP. Department heads shifted from waiting 48 hours for scheduled reports to querying live data in natural language. Monthly close preparation time dropped custom project scope. The CFO estimated a custom project scope annual saving in finance team time, with the additional benefit of faster commercial decisions driven by real-time margin visibility.
+A Geneva-based IT services company with 55 employees implemented an AI copilot layer on their ProConcept ERP. Department heads shifted from waiting 48 hours for scheduled reports to querying live data in natural language. Monthly close preparation time dropped from 3 days to 6 hours. The CFO estimated a custom project scope annual saving in finance team time, with the additional benefit of faster commercial decisions driven by real-time margin visibility.
 
 ## FAQ
 
@@ -100,7 +100,7 @@ AI models are only as reliable as the data they ingest. Common issues in Swiss S
 
 [See also: AI in Switzerland: 2025 State of Affairs](https://iapmesuisse.ch/en/blog/ia-suisse-2025)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further Reading
 
@@ -126,11 +126,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

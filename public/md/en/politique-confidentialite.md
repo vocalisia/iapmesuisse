@@ -33,7 +33,7 @@ Under the nFADP, you have the right to access, rectification, deletion, data por
 
 ## Cookies
 
-This site uses only technically necessary cookies. No tracking or advertising cookies are used.
+This site uses technically necessary cookies and Google Analytics to measure its audience. This measurement is active by default; you can decline it in the banner shown on your first visit. To change your mind later, clear the site data in your browser and the banner will appear again. No advertising cookies are used.
 
 ## Data transfer
 

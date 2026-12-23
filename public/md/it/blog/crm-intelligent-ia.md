@@ -18,15 +18,15 @@ Un CRM intelligente non si limita a memorizzare i contatti: prevede opportunità
 
 Un CRM tradizionale gestisce i contatti, traccia le interazioni e organizza il pipeline commerciale. Un CRM intelligente aggiunge uno strato di intelligenza artificiale che:
 
-- **Analizza**automaticamente i dati dei clienti per estrarre insight
+- **Analizza** automaticamente i dati dei clienti per estrarre insight
 
-- **Prevede**i comportamenti d'acquisto e i rischi di perdita
+- **Prevede** i comportamenti d'acquisto e i rischi di perdita
 
-- **Raccomanda**le azioni più pertinenti per ogni prospect o cliente
+- **Raccomanda** le azioni più pertinenti per ogni prospect o cliente
 
-- **Automatizza**le attività commerciali a basso valore aggiunto
+- **Automatizza** le attività commerciali a basso valore aggiunto
 
-- **Impara**continuamente per migliorare le sue previsioni
+- **Impara** continuamente per migliorare le sue previsioni
 
 ### Le funzionalità IA di un CRM moderno
 
@@ -65,7 +65,7 @@ Un CRM tradizionale gestisce i contatti, traccia le interazioni e organizza il p
 
 - Enterprise: perimetro personalizzato (IA avanzata, analytics predittiva)
 
-**Il nostro parere**: miglior rapporto accessibilità/potenza per le PMI perimetro personalizzato. L'interfaccia è intuitiva, la documentazione in italiano è eccellente e le funzionalità IA migliorano rapidamente.
+**Il nostro parere**: miglior rapporto accessibilità/potenza per le PMI da 5 a 80 collaboratori. L'interfaccia è intuitiva, la documentazione in italiano è eccellente e le funzionalità IA migliorano rapidamente.
 
 ### Salesforce Einstein
 
@@ -115,7 +115,7 @@ Un CRM tradizionale gestisce i contatti, traccia le interazioni e organizza il p
 
 - Enterprise: perimetro personalizzato per utente
 
-**Il nostro parere**: eccellente per team commerciali perimetro personalizzato. L'IA è meno sofisticata rispetto a HubSpot o Salesforce ma sufficiente per le esigenze comuni.
+**Il nostro parere**: eccellente per team commerciali da 3 a 15 persone che cercano un CRM efficace senza complessità. L'IA è meno sofisticata rispetto a HubSpot o Salesforce ma sufficiente per le esigenze comuni.
 
 ### Zoho CRM con Zia
 
@@ -163,13 +163,13 @@ Ogni obiettivo orienterà la scelta dello strumento e delle sue funzionalità IA
 
 L'IA di un CRM è valida quanto i dati che le vengono forniti. Prima di ogni implementazione:
 
-- **Pulite**la vostra base di contatti (duplicati, dati obsoleti, errori)
+- **Pulite** la vostra base di contatti (duplicati, dati obsoleti, errori)
 
-- **Arricchite**le schede clienti (settore, dimensione, cronologia acquisti)
+- **Arricchite** le schede clienti (settore, dimensione, cronologia acquisti)
 
-- **Standardizzate**i campi e i processi di inserimento
+- **Standardizzate** i campi e i processi di inserimento
 
-- **Storificate**le interazioni passate (email, chiamate, riunioni)
+- **Storificate** le interazioni passate (email, chiamate, riunioni)
 
 **Regola d'oro**: un minimo di 6 mesi di cronologia e 500 contatti qualificati è necessario affinché l'IA produca previsioni affidabili.
 
@@ -181,7 +181,7 @@ L'IA di un CRM è valida quanto i dati che le vengono forniti. Prima di ogni imp
 
 - Attivazione delle funzionalità IA (scoring, predizione, automazione)
 
-- Integrazione con gli strumenti esistenti (email, telefonia,[contabilità](https://iapmesuisse.ch/it/blog/automatiser-comptabilite-ia), sito web)
+- Integrazione con gli strumenti esistenti (email, telefonia, [contabilità](https://iapmesuisse.ch/it/blog/automatiser-comptabilite-ia), sito web)
 
 - Migrazione dei dati
 
@@ -283,13 +283,13 @@ Un CRM intelligente raggiunge il massimo potenziale quando è connesso agli altr
 
 Il CRM intelligente non è più un lusso riservato alle grandi aziende: è uno strumento accessibile e redditizio per le PMI svizzere che desiderano strutturare il proprio approccio commerciale, migliorare il tasso di conversione e fidelizzare i clienti.
 
-L'investimento, tipicamente tra 10'000 e perimetro personalizzato il primo anno per una PMI perimetro personalizzato, si ripaga in 6-12 mesi grazie all'aumento delle vendite e alla riduzione del tempo commerciale non produttivo.
+L'investimento, tipicamente tra 10'000 e perimetro personalizzato il primo anno per una PMI da 10 a 50 collaboratori, si ripaga in 6-12 mesi grazie all'aumento delle vendite e alla riduzione del tempo commerciale non produttivo.
 
-**Pronti a trasformare il vostro approccio commerciale?**[Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact)e individuate il CRM intelligente adatto alla vostra PMI.
+**Pronti a trasformare il vostro approccio commerciale?** [Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact) e individuate il CRM intelligente adatto alla vostra PMI.
 
 ### Articoli correlati
 
-- [Automazione dei processi con IA: guida pratica per PMI svizzere](https://iapmesuisse.ch/it/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Articolo pilastro
+- [Automazione dei processi con IA: guida pratica per PMI svizzere](https://iapmesuisse.ch/it/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Articolo pilastro
 
 - [Marketing automatizzato con IA per PMI svizzere](https://iapmesuisse.ch/it/blog/marketing-automatise-ia-pme)
 
@@ -311,11 +311,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

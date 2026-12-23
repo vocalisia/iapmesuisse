@@ -1,6 +1,6 @@
 # Études de cas: PME romandes transformées par l'IA
 
-> 6 études de cas détaillées de PME romandes ayant intégré l'intelligence artificielle avec succès: secteurs, solutions déployées, investissements en cadrage personnalisé et résultats mesurés.
+> 6 études de cas détaillées de PME romandes ayant intégré l'intelligence artificielle avec succès: secteurs, solutions déployées, investissements en CHF et résultats mesurés.
 
 Source: https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia
 
@@ -16,7 +16,10 @@ Cet article présente six études de cas détaillées de PME romandes ayant fran
 
 ### Contexte
 
-**Entreprise**: fiduciaire indépendante, Lausanne (VD)**Effectif**: 12 collaborateurs**Chiffre d'affaires**: cadrage personnalisé**Problématique**: surcharge de travail récurrente lors des clôtures, taux d'erreurs en hausse, difficulté à recruter des comptables qualifiés
+**Entreprise** : fiduciaire indépendante, Lausanne (VD)
+**Effectif** : 12 collaborateurs
+**Chiffre d'affaires** : cadrage personnalisé
+**Problématique** : surcharge de travail récurrente lors des clôtures, taux d'erreurs en hausse, difficulté à recruter des comptables qualifiés
 
 ### Situation avant l'IA
 
@@ -32,7 +35,7 @@ Cet article présente six études de cas détaillées de PME romandes ayant fran
 
 ### Solution déployée
 
-- [Bexio Pro](https://iapmesuisse.ch/fr/blog/automatiser-comptabilite-ia)avec modules OCR avancés
+- [Bexio Pro](https://iapmesuisse.ch/fr/blog/automatiser-comptabilite-ia) avec modules OCR avancés
 
 - Yokoy pour la gestion des notes de frais clients
 
@@ -72,7 +75,10 @@ La résistance initiale de l'équipe a été le principal défi. L'implication d
 
 ### Contexte
 
-**Entreprise**: agence immobilière, Genève (GE)**Effectif**: 8 collaborateurs dont 5 agents**Chiffre d'affaires**: cadrage personnalisé**Problématique**: 40 % des appels téléphoniques non répondus, perte de mandats au profit de concurrents plus réactifs
+**Entreprise** : agence immobilière, Genève (GE)
+**Effectif** : 8 collaborateurs dont 5 agents
+**Chiffre d'affaires** : cadrage personnalisé
+**Problématique** : 40 % des appels téléphoniques non répondus, perte de mandats au profit de concurrents plus réactifs
 
 ### Situation avant l'IA
 
@@ -88,9 +94,9 @@ La résistance initiale de l'équipe a été le principal défi. L'implication d
 
 ### Solution déployée
 
-- [IA vocale Vocalis AI](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique)pour l'accueil téléphonique 24/7
+- [IA vocale Vocalis AI](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique) pour l'accueil téléphonique 24/7
 
-- HubSpot CRM avec[scoring IA](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
+- HubSpot CRM avec [scoring IA](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
 
 - Automatisation de la prise de rendez-vous visite
 
@@ -131,7 +137,10 @@ Le facteur le plus impactant n'a pas été la technologie elle-même, mais l'él
 
 ### Contexte
 
-**Entreprise**: fabricant de composants mécaniques, Yverdon-les-Bains (VD)**Effectif**: 65 collaborateurs**Chiffre d'affaires**: cadrage personnalisé**Problématique**: pannes machines non anticipées entraînant des arrêts de production coûteux
+**Entreprise** : fabricant de composants mécaniques, Yverdon-les-Bains (VD)
+**Effectif** : 65 collaborateurs
+**Chiffre d'affaires** : cadrage personnalisé
+**Problématique** : pannes machines non anticipées entraînant des arrêts de production coûteux
 
 ### Situation avant l'IA
 
@@ -188,7 +197,10 @@ Le projet a nécessité 6 mois de collecte de données avant que les modèles pr
 
 ### Contexte
 
-**Entreprise**: cabinet dentaire (2 praticiens), Neuchâtel (NE)**Effectif**: 6 personnes (2 dentistes, 3 assistantes, 1 secrétaire)**Chiffre d'affaires**: cadrage personnalisé**Problématique**: secrétaire débordée par les appels, taux de no-show élevé, gestion administrative chronophage
+**Entreprise** : cabinet dentaire (2 praticiens), Neuchâtel (NE)
+**Effectif** : 6 personnes (2 dentistes, 3 assistantes, 1 secrétaire)
+**Chiffre d'affaires** : cadrage personnalisé
+**Problématique** : secrétaire débordée par les appels, taux de no-show élevé, gestion administrative chronophage
 
 ### Situation avant l'IA
 
@@ -247,7 +259,10 @@ Les patients ont très bien accepté l'assistant vocal, contrairement aux craint
 
 ### Contexte
 
-**Entreprise**: boutique en ligne de produits artisanaux suisses, Fribourg (FR)**Effectif**: 4 collaborateurs**Chiffre d'affaires**: cadrage personnalisé**Problématique**: stagnation du chiffre d'affaires, coût d'acquisition client en hausse, marketing artisanal
+**Entreprise** : boutique en ligne de produits artisanaux suisses, Fribourg (FR)
+**Effectif** : 4 collaborateurs
+**Chiffre d'affaires** : cadrage personnalisé
+**Problématique** : stagnation du chiffre d'affaires, coût d'acquisition client en hausse, marketing artisanal
 
 ### Situation avant l'IA
 
@@ -263,7 +278,7 @@ Les patients ont très bien accepté l'assistant vocal, contrairement aux craint
 
 ### Solution déployée
 
-- [Marketing automatisé](https://iapmesuisse.ch/fr/blog/marketing-automatise-ia-pme): Brevo pour l'emailing IA
+- [Marketing automatisé](https://iapmesuisse.ch/fr/blog/marketing-automatise-ia-pme) : Brevo pour l'emailing IA
 
 - Contenu SEO assisté par IA (8 articles/mois)
 
@@ -305,7 +320,10 @@ Le SEO assisté par IA a été le levier le plus rentable à moyen terme. Les ar
 
 ### Contexte
 
-**Entreprise**: bureau d'architectes, Sion (VS)**Effectif**: 18 collaborateurs**Chiffre d'affaires**: cadrage personnalisé**Problématique**: dépassements de délais fréquents, administratif lourd, gestion des appels d'offres chronophage
+**Entreprise** : bureau d'architectes, Sion (VS)
+**Effectif** : 18 collaborateurs
+**Chiffre d'affaires** : cadrage personnalisé
+**Problématique** : dépassements de délais fréquents, administratif lourd, gestion des appels d'offres chronophage
 
 ### Situation avant l'IA
 
@@ -370,7 +388,8 @@ Microsoft Copilot a été adopté très rapidement car il s'intègre dans les ou
 | Ajuster en continu sur la base des données | 6/6 |
 | Commencer petit avant d'élargir | 5/6 |
 
-**ROI moyen des 6 cas**: 640 %**Délai moyen de rentabilisation**: 5.5 mois
+**ROI moyen des 6 cas** : 640 %
+**Délai moyen de rentabilisation** : 5.5 mois
 
 ## Conclusion
 
@@ -378,11 +397,11 @@ Ces six études de cas démontrent que l'IA n'est pas réservée aux start-ups t
 
 Le dénominateur commun de ces succès n'est ni la technologie ni le budget, mais la démarche: partir d'un problème réel, choisir une solution adaptée, accompagner les équipes et mesurer les résultats. Votre PME peut suivre le même chemin.
 
-**Prêt à écrire votre propre étude de cas?**[Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact)et identifiez les opportunités IA concrètes pour votre entreprise.
+**Prêt à écrire votre propre étude de cas?** [Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact) et identifiez les opportunités IA concrètes pour votre entreprise.
 
 ### Articles connexes
 
-- [Transformation digitale IA des PME romandes](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Article pilier
+- [Transformation digitale IA des PME romandes](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Article pilier
 
 - [Budget IA pour PME suisse: de 500 à cadrage personnalisé](https://iapmesuisse.ch/fr/contact)
 
@@ -404,11 +423,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -474,7 +493,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

@@ -26,7 +26,7 @@ La Svizzera è particolarmente ben posizionata per sviluppare un'IA sovrana graz
 
 - **Infrastruttura**: centri dati in Svizzera che offrono i più alti standard di sicurezza
 
-- **Quadro normativo**: la[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)e la tradizione svizzera di protezione dei dati costituiscono un vantaggio competitivo
+- **Quadro normativo**: la [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme) e la tradizione svizzera di protezione dei dati costituiscono un vantaggio competitivo
 
 - **Investimenti**: il Consiglio federale ha annunciato un programma di perimetro personalizzato per l'IA sovrana nel periodo 2026-2030
 
@@ -86,7 +86,7 @@ L'IA non si limita più al testo. I modelli multimodali combinano testo, immagin
 
 - **Ispezione visiva**: controllo qualità automatizzato tramite visione artificiale nell'industria
 
-- **Comunicazione arricchita**:[IA vocale](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique)capace di comprendere il contesto visivo ed emozionale
+- **Comunicazione arricchita**: [IA vocale](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique) capace di comprendere il contesto visivo ed emozionale
 
 **Orizzonte**: integrazione comune negli strumenti aziendali entro il 2027-2028.
 
@@ -188,7 +188,7 @@ Secondo le stime di SECO e OCSE, il 25-35% delle attività professionali in Sviz
 
 ### Implicazioni per le PMI
 
-- Necessità di investire nella[formazione continua](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants)dei collaboratori
+- Necessità di investire nella [formazione continua](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants) dei collaboratori
 
 - Ridefinizione dei ruoli e delle competenze richieste
 
@@ -264,7 +264,7 @@ L'ecosistema IA svizzero si sta strutturando e consolidando:
 
 - **[Partnership](https://iapmesuisse.ch/fr/blog/partenaires-ia-suisse-romande)**: crescente collaborazione tra scuole superiori, start-up e aziende consolidate
 
-- **Eventi**: moltiplicazione di[conferenze e meet-up](https://iapmesuisse.ch/fr/blog/evenements-ia-suisse-2026)dedicati
+- **Eventi**: moltiplicazione di [conferenze e meet-up](https://iapmesuisse.ch/fr/blog/evenements-ia-suisse-2026) dedicati
 
 ### La posizione unica della Svizzera
 
@@ -286,33 +286,33 @@ La Svizzera dispone di vantaggi unici per diventare un leader mondiale nell'IA r
 
 ### Azioni immediate (2026)
 
-- **Effettuare un[audit di maturità IA](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)**per conoscere il proprio punto di partenza
+- **Effettuare un [audit di maturità IA](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)** per conoscere il proprio punto di partenza
 
-- **Formare la direzione**sui fondamentali dell'IA
+- **Formare la direzione** sui fondamentali dell'IA
 
-- **Avviare un primo progetto pilota**su un caso d'uso ad alto ROI
+- **Avviare un primo progetto pilota** su un caso d'uso ad alto ROI
 
-- **Adeguarsi**alle pratiche conformi alla nLPD
+- **Adeguarsi** alle pratiche conformi alla nLPD
 
 ### Azioni a medio termine (2027-2028)
 
-- **Ampliare il deployment**dell'IA ai processi chiave
+- **Ampliare il deployment** dell'IA ai processi chiave
 
-- **Investire nella formazione**continua dei team
+- **Investire nella formazione** continua dei team
 
-- **Costruire una cultura data**all'interno dell'azienda
+- **Costruire una cultura data** all'interno dell'azienda
 
-- **Valutare le soluzioni IA sovrane**svizzere emergenti
+- **Valutare le soluzioni IA sovrane** svizzere emergenti
 
 ### Azioni strategiche (2029-2030)
 
-- **Integrare l'IA**nella strategia aziendale a tutti i livelli
+- **Integrare l'IA** nella strategia aziendale a tutti i livelli
 
-- **Sviluppare vantaggi competitivi**basati sull'IA
+- **Sviluppare vantaggi competitivi** basati sull'IA
 
-- **Ripensare i modelli di business**alla luce degli agenti autonomi
+- **Ripensare i modelli di business** alla luce degli agenti autonomi
 
-- **Anticipare le evoluzioni normative**e prepararsi
+- **Anticipare le evoluzioni normative** e prepararsi
 
 ## Conclusione
 
@@ -322,11 +322,11 @@ La Svizzera dispone di tutti i vantaggi per essere all'avanguardia nell'IA respo
 
 Il futuro dell'IA in Svizzera si scrive oggi. E si scrive anche nelle PMI.
 
-**Vuoi anticipare e preparare la tua PMI alle evoluzioni dell'IA?**[Richiedi il tuo audit gratuito](https://iapmesuisse.ch/it/contact)e costruisci la tua roadmap IA per gli anni a venire.
+**Vuoi anticipare e preparare la tua PMI alle evoluzioni dell'IA?** [Richiedi il tuo audit gratuito](https://iapmesuisse.ch/it/contact) e costruisci la tua roadmap IA per gli anni a venire.
 
 ### Articoli correlati
 
-- [Trasformazione digitale IA delle PMI ticinesi e svizzere](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Articolo pilastro
+- [Trasformazione digitale IA delle PMI ticinesi e svizzere](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Articolo pilastro
 
 - [Eventi IA in Svizzera: agenda 2026](https://iapmesuisse.ch/fr/blog/evenements-ia-suisse-2026)
 
@@ -348,11 +348,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

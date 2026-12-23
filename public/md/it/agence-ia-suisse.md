@@ -58,7 +58,7 @@ Prima di iniziare, chiarite risultati misurabili, deliverable, responsabilità e
 
 La domanda non è "chi è migliore?" ma "quale modello corrisponde al vostro progetto?"
 
-| Critère | Agence IA | Consultant IA |
+| Criterio | Agenzia IA | Consulente IA |
 | --- | --- | --- |
 | Portata del progetto | Progetti complessi multi-processo | Progetti mirati, 2–5 processi |
 | Interlocutori | Team dedicato (PM + esperti) | Interlocutore unico, molto disponibile |
@@ -71,11 +71,11 @@ Per una PMI della Svizzera romanda o zurighese di 10–30 dipendenti che desider
 
 ## Focus Losanna e Ginevra: il mercato delle agenzie IA in Svizzera romanda
 
-### Lausanne / Losanna
+### Losanna
 
 Losanna è diventata un hub IA di riferimento nel mondo francofono, grazie all'EPFL, al suo ecosistema di startup deeptech e alla presenza di multinazionali. Le PMI losannesi operano in un mercato altamente competitivo — ospitalità di lusso, medtech, finanza privata, logistica.
 
-### Genève / Ginevra / Geneva
+### Ginevra
 
 Ginevra concentra le sedi delle grandi organizzazioni internazionali (ONU, OMS, CICR) che creano un effetto traino sull'ecosistema PMI locale. Le PMI ginevrini operano in un contesto molto internazionale con elevate esigenze di riservatezza (finanza privata, diritto, diplomazia).
 

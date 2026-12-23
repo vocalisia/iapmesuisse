@@ -8,17 +8,17 @@ Source: https://iapmesuisse.ch/fr/blog/formation-ia-equipes-pme-suisse-pratique-
 
 ## Former vos équipes à l'IA en PME suisse: guide pratique 2026
 
-La**formation IA pour PME suisse**est devenue un enjeu stratégique. Ce n'est plus une option pour les dirigeants qui veulent garder leur compétitivité — c'est une priorité opérationnelle.
+La **formation IA pour PME suisse** est devenue un enjeu stratégique. Ce n'est plus une option pour les dirigeants qui veulent garder leur compétitivité — c'est une priorité opérationnelle.
 
 Pourtant, la formation IA pour les équipes de PME est différente de celle des grandes entreprises. Les budgets sont plus serrés, les équipes sont polyvalentes, et le temps de formation doit être rentabilisé rapidement.
 
-> Ce guide complète le[programme d'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse). Lisez-le pour comprendre le contexte stratégique avant de former vos équipes.
+> Ce guide complète le [programme d'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse). Lisez-le pour comprendre le contexte stratégique avant de former vos équipes.
 
 ## Pourquoi la formation IA est différente en PME suisse
 
 ### Contrainte 1: Le temps
 
-Dans une grande entreprise, un employé peut suivre 2 jours de formation sans que ça affecte les opérations. Dans une PME de 15 personnes, c'est impossible. La**formation doit s'intégrer dans le flux de travail**, pas s'y ajouter.
+Dans une grande entreprise, un employé peut suivre 2 jours de formation sans que ça affecte les opérations. Dans une PME de 15 personnes, c'est impossible. La **formation doit s'intégrer dans le flux de travail**, pas s'y ajouter.
 
 ### Contrainte 2: La diversité des profils
 
@@ -36,7 +36,7 @@ La résistance à l'IA dans les équipes vient souvent d'une crainte: "Cette tec
 
 ### Module 1: Comprendre l'IA (pour tout le monde) — 2h
 
-**Objectif**: démystifier l'IA et créer un socle commun de compréhension.
+**Objectif** : démystifier l'IA et créer un socle commun de compréhension.
 
 Contenu:
 
@@ -52,7 +52,7 @@ Format recommandé: atelier en groupe, 2 heures, avec exemples pratiques live.
 
 ### Module 2: Utiliser l'IA au quotidien (pour les non-techniciens) — 4h
 
-**Objectif**: maîtriser les outils IA pour les tâches du quotidien.
+**Objectif** : maîtriser les outils IA pour les tâches du quotidien.
 
 Contenu:
 
@@ -68,7 +68,7 @@ Format: atelier pratique sur ordinateur, 4h, avec exercices sur les vrais docume
 
 ### Module 3: Automatiser ses tâches (pour les responsables et chefs de projet) — 8h
 
-**Objectif**: identifier et mettre en place des automations simples sans coder.
+**Objectif** : identifier et mettre en place des automations simples sans coder.
 
 Contenu:
 
@@ -84,7 +84,7 @@ Format: atelier sur 2 demi-journées, avec un projet concret à réaliser.
 
 ### Module 4: Gouvernance IA pour dirigeants — 2h
 
-**Objectif**: structurer la politique IA de l'entreprise.
+**Objectif** : structurer la politique IA de l'entreprise.
 
 Contenu:
 
@@ -102,21 +102,21 @@ Format: séance individuelle ou petite équipe dirigeante.
 
 ### Formations institutionnelles suisses
 
-- **Swiss AI Center**: ressources et formations pour PME, présence à Zurich et Genève
+- **Swiss AI Center** : ressources et formations pour PME, présence à Zurich et Genève
 
-- **EPFL Extension School**: cours en ligne en français et anglais, orientation technique
+- **EPFL Extension School** : cours en ligne en français et anglais, orientation technique
 
-- **HES-SO**: formations continues pour PME romandes, certains programmes subventionnés
+- **HES-SO** : formations continues pour PME romandes, certains programmes subventionnés
 
-- **Innosuisse**: peut cofinancer des projets d'innovation IA pour PME suisses
+- **Innosuisse** : peut cofinancer des projets d'innovation IA pour PME suisses
 
 ### Plateformes en ligne accessibles
 
-- **Coursera**(en français): cours IA générative pour non-techniciens
+- **Coursera** (en français): cours IA générative pour non-techniciens
 
-- **DeepLearning.AI**: cours gratuits en anglais, niveau débutant à intermédiaire
+- **DeepLearning.AI** : cours gratuits en anglais, niveau débutant à intermédiaire
 
-- **YouTube**: chaînes en français sur l'IA appliquée aux PME
+- **YouTube** : chaînes en français sur l'IA appliquée aux PME
 
 ### Accompagnement par des agences suisses
 
@@ -199,11 +199,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -269,7 +269,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

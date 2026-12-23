@@ -10,21 +10,21 @@ Source: https://iapmesuisse.ch/de/blog/ia-rh-recrutement-automatise-suisse-2026
 
 Die HR-Funktion gehört zu den am stärksten durch KI transformierten Bereichen im Jahr 2026. Für ein Schweizer KMU mit 20 bis 200 Mitarbeitenden, wo HR oft von einer einzigen Person oder einem kleinen Team übernommen wird, setzt KI erhebliche Stunden frei und verbessert die Qualität von Recruiting- und Personalentwicklungsentscheidungen.
 
-> Allgemeinen Kontext finden Sie im[Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Allgemeinen Kontext finden Sie im [Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Sechs KI-Anwendungen im Schweizer HR
 
 ### CV-Sichtung und -Analyse
 
-Die KI liest jeden Lebenslauf, extrahiert die wesentlichen Kompetenzen, vergleicht sie mit dem Anforderungsprofil und erstellt einen Relevanz-Score. Für eine Stelle mit 200 Bewerbungen sinkt die Vorauswahlzeit von**40 Stunden auf 3 Stunden**bei einer False-Negative-Rate von unter 5 %.
+Die KI liest jeden Lebenslauf, extrahiert die wesentlichen Kompetenzen, vergleicht sie mit dem Anforderungsprofil und erstellt einen Relevanz-Score. Für eine Stelle mit 200 Bewerbungen sinkt die Vorauswahlzeit von **40 Stunden auf 3 Stunden** bei einer False-Negative-Rate von unter 5 %.
 
 ### KI-Videogespräche
 
-Tools wie**HireVue**oder**Paradox (Olivia)**ermöglichen asynchrone Gespräche: Die Bewerberin oder der Bewerber beantwortet vordefinierte Videofragen, die KI analysiert die Antworten (Inhalt, Kohärenz, Struktur), der Recruiter sichtet nur die besten Profile. Gewinn:**-60 % Gesprächszeit**.
+Tools wie **HireVue** oder **Paradox (Olivia)** ermöglichen asynchrone Gespräche: Die Bewerberin oder der Bewerber beantwortet vordefinierte Videofragen, die KI analysiert die Antworten (Inhalt, Kohärenz, Struktur), der Recruiter sichtet nur die besten Profile. Gewinn: **-60 % Gesprächszeit**.
 
 ### Automatisiertes Onboarding
 
-Die KI koordiniert den Integrationsprozess: Versand der zu unterzeichnenden Dokumente (Qualifizierte elektronische Signatur Schweiz), Zugang zu Pflichtschulungen, automatische Check-ins an Tag 7/30/90, interne FAQ rund um die Uhr in DE/FR/IT abrufbar. Der neue Mitarbeitende fühlt sich begleitet, HR spart**5 bis 10 Stunden**pro Neueintritt.
+Die KI koordiniert den Integrationsprozess: Versand der zu unterzeichnenden Dokumente (Qualifizierte elektronische Signatur Schweiz), Zugang zu Pflichtschulungen, automatische Check-ins an Tag 7/30/90, interne FAQ rund um die Uhr in DE/FR/IT abrufbar. Der neue Mitarbeitende fühlt sich begleitet, HR spart **5 bis 10 Stunden** pro Neueintritt.
 
 ### Abwesenheits- und Zeitmanagement
 
@@ -42,7 +42,7 @@ Die KI analysiert schwache Signale (Nutzungshäufigkeit der Tools, Verspätungen
 
 HR-Daten gehören zu den sensibelsten Daten, die ein KMU verarbeitet. Spezifische Pflichten:
 
-- **DSFA obligatorisch**bei jeder automatisierten Verarbeitung, die eine Einstellungs-, Beförderungs- oder Entlassungsentscheidung beeinflusst.
+- **DSFA obligatorisch** bei jeder automatisierten Verarbeitung, die eine Einstellungs-, Beförderungs- oder Entlassungsentscheidung beeinflusst.
 
 - **Transparenz**: Die Bewerberin oder der Bewerber muss informiert werden, dass eine KI an der Bewertung beteiligt ist.
 
@@ -62,11 +62,11 @@ HR-Daten gehören zu den sensibelsten Daten, die ein KMU verarbeitet. Spezifisch
 
 ## 4. ROI für ein Schweizer KMU mit 50 Mitarbeitenden
 
-- CV-Sichtung (3 Rekrutierungen/Jahr × -37 Std.):**-111 Std./Jahr**.
+- CV-Sichtung (3 Rekrutierungen/Jahr × -37 Std.): **-111 Std./Jahr**.
 
-- KI-Onboarding (5 Neueintritte/Jahr × -8 Std.):**-40 Std./Jahr**.
+- KI-Onboarding (5 Neueintritte/Jahr × -8 Std.): **-40 Std./Jahr**.
 
-- Automatisiertes Abwesenheitsmanagement:**-3 Std./Woche**= -150 Std./Jahr.
+- Automatisiertes Abwesenheitsmanagement: **-3 Std./Woche** = -150 Std./Jahr.
 
 - **Gesamt: ~300 Std./Jahr**, entsprechend einem 15 % Vollzeitäquivalent HR, das für die Personalentwicklung umgelenkt wird.
 
@@ -86,7 +86,8 @@ HR-Daten gehören zu den sensibelsten Daten, die ein KMU verarbeitet. Spezifisch
 
 ## Pour aller plus loin
 
-- [für die Berufsbildung und Lehre der Schweiz](https://iapmesuisse.ch/de/blog/ia-formation-apprentissage-suisse-2026){/* cocon-links:end */}
+- [für die Berufsbildung und Lehre der Schweiz](https://iapmesuisse.ch/de/blog/ia-formation-apprentissage-suisse-2026)
+{/* cocon-links:end */}
 
 ## Methode und Verlässlichkeit
 
@@ -100,11 +101,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

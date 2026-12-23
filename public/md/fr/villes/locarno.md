@@ -110,7 +110,7 @@ IAPME Suisse propose à Locarno : audit IA gratuit, formation équipes (ChatGPT,
 
 Comment cadrer un projet IA pour une PME de Locarno ?
 
-L'audit initial fournit un rapport de cadrage. Les missions d'accompagnement demarrent par un quick-win priorise, puis un plan d'action personnalise selon le canton, le secteur et le niveau de maturite.
+L'audit initial fournit un rapport de cadrage. Les missions d'accompagnement démarrent par un quick-win priorisé, puis un plan d'action personnalisé selon le canton, le secteur et le niveau de maturité.
 
 Travaillez-vous avec l'écosystème innovation de Locarno ?
 
@@ -118,7 +118,7 @@ Oui. Nous collaborons avec les acteurs locaux : Locarno Film Festival · Clinica
 
 Quelles aides cantonales pour un projet IA à Locarno (canton de Tessin) ?
 
-Des programmes cantonaux et nationaux peuvent soutenir certains projets d'innovation. Nous aidons a identifier les pistes pertinentes selon le canton, le secteur et le niveau de maturite.
+Des programmes cantonaux et nationaux peuvent soutenir certains projets d'innovation. Nous aidons à identifier les pistes pertinentes selon le canton, le secteur et le niveau de maturité.
 
 ## Ressources liées
 

@@ -24,7 +24,7 @@ La maggior parte delle PMI svizzere non dispone delle seguenti competenze:
 
 - **UX/UI per l'IA**: progettazione di interfacce utente per strumenti IA
 
-- **Conformità IA**: competenza legale sulla[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)e sull'AI Act
+- **Conformità IA**: competenza legale sulla [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme) e sull'AI Act
 
 - **Gestione del cambiamento**: supporto ai team nella trasformazione
 
@@ -56,7 +56,7 @@ Richiedete sistematicamente:
 
 - Nomi di clienti svizzeri che potete contattare
 
-- [Casi studio documentati](https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia)con risultati concreti
+- [Casi studio documentati](https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia) con risultati concreti
 
 - Dimensione delle aziende seguite (un fornitore abituato a grandi imprese potrebbe non essere adatto a una PMI di 15 persone)
 
@@ -64,7 +64,7 @@ Richiedete sistematicamente:
 
 Un buon partner IA segue un approccio strutturato:
 
-- Diagnosi e[audit preliminare](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)
+- Diagnosi e [audit preliminare](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)
 
 - Identificazione e priorizzazione dei casi d'uso
 
@@ -78,7 +78,7 @@ Diffidate dei fornitori che propongono direttamente una soluzione senza una fase
 
 ### 4. Trasparenza tariffaria
 
-I perimetro personalizzato devono essere chiari e prevedibili:
+I costi devono essere chiari e prevedibili:
 
 - Preventivo dettagliato con voci identificate
 
@@ -86,7 +86,7 @@ I perimetro personalizzato devono essere chiari e prevedibili:
 
 - Condizioni di modifica durante il progetto
 
-- Assenza di perimetro personalizzato nascosti (manutenzione, aggiornamenti, formazione)
+- Assenza di costi nascosti (manutenzione, aggiornamenti, formazione)
 
 ### 5. Indipendenza tecnologica
 
@@ -147,7 +147,7 @@ Il vostro partner deve:
 
 ### Scuole universitarie e laboratori
 
-Le scuole universitarie svizzere sono partner preziosi per progetti IA innovativi, specialmente nell'ambito delle[sovvenzioni Innosuisse](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse):
+Le scuole universitarie svizzere sono partner preziosi per progetti IA innovativi, specialmente nell'ambito delle [sovvenzioni Innosuisse](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse):
 
 | Istituzione | Laboratorio/Centro | Specialità |
 | --- | --- | --- |
@@ -158,7 +158,7 @@ Le scuole universitarie svizzere sono partner preziosi per progetti IA innovativ
 | HEG Ginevra | Digital Lab | Trasformazione digitale PMI |
 | HEIG-VD | Istituto IESE | Sistemi embedded intelligenti |
 
-**Vantaggio**: i progetti in collaborazione con una scuola universitaria possono beneficiare di sovvenzioni Innosuisse che coprono il 100% dei perimetro personalizzato del partner accademico.
+**Vantaggio**: i progetti in collaborazione con una scuola universitaria possono beneficiare di sovvenzioni Innosuisse che coprono il 100% dei costi del partner accademico.
 
 ### Organizzazioni di supporto e accompagnamento
 
@@ -241,16 +241,16 @@ Il contratto con un partner IA deve coprire:
 
 ## Budget tipo per un accompagnamento IA
 
-| Tipo di accompagnamento | Durata | Budget (perimetro personalizzato) |
+| Tipo di accompagnamento | Durata | Livello di investimento |
 | --- | --- | --- |
-| Consulenza strategica IA | 2-5 giorni | 3'000 – 10'000 |
-| Audit e roadmap | 5-10 giorni | 8'000 – 20'000 |
-| POC / Prototipo | 4-8 settimane | 15'000 – 40'000 |
-| Integrazione soluzione SaaS | 2-6 settimane | 5'000 – 25'000 |
-| Sviluppo IA su misura | 3-6 mesi | 50'000 – 200'000 |
-| Supporto al cambiamento | 3-12 mesi | 10'000 – 40'000 |
+| Consulenza strategica IA | 2-5 giorni | Limitato |
+| Audit e roadmap | 5-10 giorni | Medio |
+| POC / Prototipo | 4-8 settimane | Elevato |
+| Integrazione soluzione SaaS | 2-6 settimane | Medio |
+| Sviluppo IA su misura | 3-6 mesi | Molto elevato |
+| Supporto al cambiamento | 3-12 mesi | Da medio a elevato |
 
-**Tariffa giornaliera media nella Svizzera italiana**: 1'200 – perimetro personalizzato a seconda del livello di competenza e seniority del consulente.
+**Tariffa giornaliera nella Svizzera italiana**: varia secondo il livello di competenza e la seniority del consulente.
 
 ## Segnali d'allarme
 
@@ -260,7 +260,7 @@ Diffidate dei partner che:
 
 - **Vendono prima di capire**: una proposta senza fase di diagnosi è sospetta
 
-- **Sono opachi sui prezzi**: i perimetro personalizzato devono essere trasparenti e prevedibili
+- **Sono opachi sui prezzi**: i costi devono essere trasparenti e prevedibili
 
 - **Non hanno referenze in Svizzera**: il contesto svizzero ha specificità uniche
 
@@ -276,15 +276,15 @@ La scelta di un partner IA è una decisione strategica che influenzerà direttam
 
 Prendete il tempo necessario per selezionare con rigore, richiedete referenze verificabili e strutturate la relazione con un contratto chiaro. Un buon partner IA non si limita a fornire una soluzione tecnica: vi supporta nella trasformazione della vostra azienda e vi rende progressivamente autonomi.
 
-**Avete bisogno di essere indirizzati verso il partner IA giusto per il vostro progetto?**[Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact)e ricevete raccomandazioni di partner adatti al vostro settore e budget.
+**Avete bisogno di essere indirizzati verso il partner IA giusto per il vostro progetto?** [Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact) e ricevete raccomandazioni di partner adatti al vostro settore e budget.
 
 ### Articoli correlati
 
-- [Trasformazione digitale IA delle PMI svizzere](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Articolo pilastro
+- [Trasformazione digitale IA delle PMI svizzere](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Articolo pilastro
 
 - [Casi studio: PMI svizzere trasformate dall'IA](https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia)
 
-- [Budget IA per PMI svizzere: perimetro personalizzato](https://iapmesuisse.ch/fr/contact)
+- [Budget IA per PMI svizzere: come dimensionarlo](https://iapmesuisse.ch/fr/contact)
 
 ### Risorsa esterna
 
@@ -302,11 +302,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

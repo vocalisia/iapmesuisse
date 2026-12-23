@@ -26,7 +26,7 @@ Die Schweiz ist besonders gut positioniert, um eine souveräne KI zu entwickeln,
 
 - **Infrastruktur**: Rechenzentren in der Schweiz bieten höchste Sicherheitsstandards.
 
-- **Regulatorischem Rahmen**: Das[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)und die Schweizer Tradition des Datenschutzes sind ein Wettbewerbsvorteil.
+- **Regulatorischem Rahmen**: Das [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme) und die Schweizer Tradition des Datenschutzes sind ein Wettbewerbsvorteil.
 
 - **Investitionen**: Der Bundesrat hat ein Programm von 500 Mio. individueller Projektumfang für souveräne KI für den Zeitraum 2026-2030 angekündigt.
 
@@ -86,7 +86,7 @@ KI beschränkt sich nicht mehr nur auf Text. Multimodale Modelle kombinieren Tex
 
 - **Visuelle Inspektion**: Automatisierte Qualitätskontrolle durch Computer Vision in der Industrie.
 
-- **Erweiterte Kommunikation**:[KI-gestützte Sprachtechnologie](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique), die visuelle und emotionale Kontexte versteht.
+- **Erweiterte Kommunikation**: [KI-gestützte Sprachtechnologie](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique), die visuelle und emotionale Kontexte versteht.
 
 **Zeithorizont**: Integration in gängige Geschäftstools bis 2027-2028.
 
@@ -188,7 +188,7 @@ Laut Schätzungen von SECO und OECD werden 25 bis 35 % der beruflichen Aufgaben 
 
 ### Auswirkungen auf KMU
 
-- Notwendigkeit, in die[Weiterbildung](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants)der Mitarbeitenden zu investieren.
+- Notwendigkeit, in die [Weiterbildung](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants) der Mitarbeitenden zu investieren.
 
 - Neudefinition von Stellen und erwarteten Kompetenzen.
 
@@ -264,7 +264,7 @@ Das Schweizer KI-Ökosystem strukturiert und konsolidiert sich:
 
 - **[Partnerschaften](https://iapmesuisse.ch/fr/blog/partenaires-ia-suisse-romande)**: Wachsende Zusammenarbeit zwischen Hochschulen, Start-ups und etablierten Unternehmen.
 
-- **Veranstaltungen**: Zunahme von[Konferenzen und Meetups](https://iapmesuisse.ch/fr/blog/evenements-ia-suisse-2026)rund um KI.
+- **Veranstaltungen**: Zunahme von [Konferenzen und Meetups](https://iapmesuisse.ch/fr/blog/evenements-ia-suisse-2026) rund um KI.
 
 ### Die einzigartige Position der Schweiz
 
@@ -286,33 +286,33 @@ Die Schweiz verfügt über einzigartige Vorteile, um ein weltweit führender Anb
 
 ### Sofortige Maßnahmen (2026)
 
-- **Durchführung eines[KI-Reifeaudits](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)**, um den Ausgangspunkt zu bestimmen.
+- **Durchführung eines [KI-Reifeaudits](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)**, um den Ausgangspunkt zu bestimmen.
 
-- **Schulung der Geschäftsleitung**zu den Grundlagen der KI.
+- **Schulung der Geschäftsleitung** zu den Grundlagen der KI.
 
-- **Start eines ersten Pilotprojekts**mit einem Anwendungsfall mit hohem ROI.
+- **Start eines ersten Pilotprojekts** mit einem Anwendungsfall mit hohem ROI.
 
-- **Anpassung der Praktiken**an das nLPD.
+- **Anpassung der Praktiken** an das nLPD.
 
 ### Mittelfristige Maßnahmen (2027-2028)
 
-- **Erweiterung der KI-Einführung**auf Schlüsselprozesse.
+- **Erweiterung der KI-Einführung** auf Schlüsselprozesse.
 
-- **Investition in kontinuierliche Weiterbildung**der Teams.
+- **Investition in kontinuierliche Weiterbildung** der Teams.
 
-- **Aufbau einer Datenkultur**innerhalb des Unternehmens.
+- **Aufbau einer Datenkultur** innerhalb des Unternehmens.
 
 - **Bewertung aufkommender souveräner Schweizer KI-Lösungen**.
 
 ### Strategische Maßnahmen (2029-2030)
 
-- **Integration der KI**in die Unternehmensstrategie auf allen Ebenen.
+- **Integration der KI** in die Unternehmensstrategie auf allen Ebenen.
 
-- **Entwicklung von Wettbewerbsvorteilen**basierend auf KI.
+- **Entwicklung von Wettbewerbsvorteilen** basierend auf KI.
 
-- **Neugestaltung von Geschäftsmodellen**unter Berücksichtigung autonomer Agenten.
+- **Neugestaltung von Geschäftsmodellen** unter Berücksichtigung autonomer Agenten.
 
-- **Antizipation regulatorischer Entwicklungen**und Vorbereitung darauf.
+- **Antizipation regulatorischer Entwicklungen** und Vorbereitung darauf.
 
 ## Fazit
 
@@ -322,11 +322,11 @@ Die Schweiz hat alle Voraussetzungen, um an der Spitze verantwortungsvoller und 
 
 Die Zukunft der KI in der Schweiz wird heute geschrieben. Und sie wird auch in den KMU geschrieben.
 
-**Möchten Sie Ihre KMU auf die Entwicklungen der KI vorbereiten?**[Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact)und erstellen Sie Ihre KI-Roadmap für die kommenden Jahre.
+**Möchten Sie Ihre KMU auf die Entwicklungen der KI vorbereiten?** [Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact) und erstellen Sie Ihre KI-Roadmap für die kommenden Jahre.
 
 ### Verwandte Artikel
 
-- [Digitale Transformation durch KI für Schweizer KMU](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Leitartikel
+- [Digitale Transformation durch KI für Schweizer KMU](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Leitartikel
 
 - [KI-Veranstaltungen in der Schweiz: Agenda 2026](https://iapmesuisse.ch/fr/blog/evenements-ia-suisse-2026)
 
@@ -348,11 +348,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

@@ -12,7 +12,7 @@ Réactiver un client ne veut pas dire relancer toutes les personnes dont la dern
 
 L’intelligence artificielle peut aider à remettre de l’ordre dans un historique: résumer les derniers échanges, relever une échéance, distinguer une information confirmée d’une hypothèse et préparer un brouillon. Elle ne doit pas décider seule qu’un client est « perdu », qu’il faut le solliciter, ni envoyer des messages à partir d’un simple statut inactif. La relation, le canal et le contenu restent sous contrôle humain.
 
-> **Réponse courte:**une réactivation client utile commence par une revue de contexte, puis une action personnalisée et vérifiable. L’IA sert à préparer la décision; elle ne remplace ni la permission de contacter ni la qualité de l’échange.
+> **Réponse courte:** une réactivation client utile commence par une revue de contexte, puis une action personnalisée et vérifiable. L’IA sert à préparer la décision; elle ne remplace ni la permission de contacter ni la qualité de l’échange.
 
 ## Pourquoi les listes de clients inactifs trompent souvent
 
@@ -20,7 +20,7 @@ Une liste « sans activité depuis longtemps » mélange des situations qui n’
 
 Le bon objectif n’est donc pas de faire diminuer un nombre de fiches inactives. Il est de retrouver les dossiers pour lesquels une nouvelle conversation est légitime et peut rendre service. Pour chaque fiche, l’équipe doit pouvoir expliquer: ce qui a été acheté ou discuté, quand, avec qui, par quel canal, quelle suite avait été convenue et quelle information rend une reprise pertinente aujourd’hui.
 
-Cette logique s’inscrit dans le fonctionnement d’un CRM propre. Le guide[automatisation commerciale PME suisse](https://iapmesuisse.ch/fr/blog/automatisation-ventes-prospection-suisse)explique comment relier une demande, un propriétaire et une prochaine action. Cette page se concentre sur le portefeuille existant: clients actuels, anciens clients et projets reportés.
+Cette logique s’inscrit dans le fonctionnement d’un CRM propre. Le guide [automatisation commerciale PME suisse](https://iapmesuisse.ch/fr/blog/automatisation-ventes-prospection-suisse) explique comment relier une demande, un propriétaire et une prochaine action. Cette page se concentre sur le portefeuille existant: clients actuels, anciens clients et projets reportés.
 
 ## Distinguer les quatre situations avant toute action
 
@@ -44,11 +44,11 @@ Une opposition, une demande d’effacement, une erreur de contact ou une absence
 
 ## Les règles suisses à intégrer avant de brancher un outil
 
-Un dispositif de réactivation traite des données personnelles: identité, coordonnées, historique commercial, préférences de contact et parfois commentaires internes. Le[PFPDT rappelle les règles de la publicité et du marketing](https://www.edoeb.admin.ch/fr/publicite-et-marketing): l’envoi de publicité par courrier électronique suppose en principe un consentement explicite préalable. Une exception peut viser les clients auxquels une entreprise propose ses propres produits ou services similaires, à condition qu’un moyen simple et gratuit de s’opposer aux messages soit disponible. Chaque communication doit également identifier l’expéditeur.
+Un dispositif de réactivation traite des données personnelles: identité, coordonnées, historique commercial, préférences de contact et parfois commentaires internes. Le [PFPDT rappelle les règles de la publicité et du marketing](https://www.edoeb.admin.ch/fr/publicite-et-marketing) : l’envoi de publicité par courrier électronique suppose en principe un consentement explicite préalable. Une exception peut viser les clients auxquels une entreprise propose ses propres produits ou services similaires, à condition qu’un moyen simple et gratuit de s’opposer aux messages soit disponible. Chaque communication doit également identifier l’expéditeur.
 
 Cette règle n’est pas un détail juridique à ajouter après coup. Elle détermine la conception même du CRM. Une fiche de contact doit conserver l’origine de la relation, le canal autorisé, les oppositions et la raison de chaque reprise. Si l’équipe ne peut pas expliquer pourquoi elle contacte la personne et sur quel canal, elle doit vérifier avant d’envoyer.
 
-Le[Portail PME du SECO](https://www.kmu.admin.ch/fr/protection-des-donnees)rappelle que toutes les entreprises traitant des données personnelles en Suisse sont concernées par le cadre de protection des données. Une PME doit notamment identifier ce qu’elle collecte, pourquoi, qui y accède, quels prestataires traitent ces données et combien de temps elles sont conservées. La[FAQ du PFPDT](https://www.edoeb.admin.ch/fr/faq-protection-des-donnees)détaille les informations à prévoir dans un registre des traitements lorsque celui-ci est requis.
+Le [Portail PME du SECO](https://www.kmu.admin.ch/fr/protection-des-donnees) rappelle que toutes les entreprises traitant des données personnelles en Suisse sont concernées par le cadre de protection des données. Une PME doit notamment identifier ce qu’elle collecte, pourquoi, qui y accède, quels prestataires traitent ces données et combien de temps elles sont conservées. La [FAQ du PFPDT](https://www.edoeb.admin.ch/fr/faq-protection-des-donnees) détaille les informations à prévoir dans un registre des traitements lorsque celui-ci est requis.
 
 Dans la pratique, évitez de transférer sans limite des notes de rendez-vous, documents clients ou informations sensibles vers un outil de rédaction. Testez avec des données minimisées, désactivez les champs inutiles et gardez une procédure pour retirer une donnée, corriger une fiche ou stopper une automatisation.
 
@@ -224,7 +224,7 @@ Après le premier test, relisez régulièrement un échantillon de dossiers: rep
 
 ## Passer d’une liste inactive à un portefeuille suivi
 
-Le but d’une réactivation responsable n’est pas de remplir des calendriers. C’est de donner à chaque client une reprise de contact qui a un sens, ou de respecter la décision de ne pas en avoir. Si votre équipe veut identifier le premier flux à remettre en ordre, demandez un[audit de trente minutes](https://iapmesuisse.ch/fr/contact). Vous repartirez avec un scénario prioritaire, des données à protéger et une prochaine étape praticable.
+Le but d’une réactivation responsable n’est pas de remplir des calendriers. C’est de donner à chaque client une reprise de contact qui a un sens, ou de respecter la décision de ne pas en avoir. Si votre équipe veut identifier le premier flux à remettre en ordre, demandez un [audit de trente minutes](https://iapmesuisse.ch/fr/contact). Vous repartirez avec un scénario prioritaire, des données à protéger et une prochaine étape praticable.
 
 ## Méthode et fiabilité
 
@@ -238,11 +238,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -308,7 +308,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

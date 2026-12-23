@@ -20,55 +20,55 @@ Innosuisse est le principal organe fédéral de soutien à l'innovation pour les
 
 #### Chèques d'innovation
 
-- **Montant**: jusqu'à cadrage personnalisé
+- **Montant** : jusqu'à cadrage personnalisé
 
-- **Objet**: financer une étude de faisabilité ou un prototype en collaboration avec une haute école
+- **Objet** : financer une étude de faisabilité ou un prototype en collaboration avec une haute école
 
-- **Conditions**: PME suisse, projet innovant, collaboration avec un partenaire académique accrédité
+- **Conditions** : PME suisse, projet innovant, collaboration avec un partenaire académique accrédité
 
-- **Taux de couverture**: 100 % des coûts du partenaire académique
+- **Taux de couverture** : 100 % des coûts du partenaire académique
 
-- **Délai de traitement**: 4 à 6 semaines
+- **Délai de traitement** : 4 à 6 semaines
 
-- **Comment postuler**: demande en ligne sur le site d'Innosuisse
+- **Comment postuler** : demande en ligne sur le site d'Innosuisse
 
-**Pertinence pour l'IA**: excellent pour financer un[audit de maturité IA](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)ou une étude de faisabilité en partenariat avec une HES.
+**Pertinence pour l'IA** : excellent pour financer un [audit de maturité IA](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme) ou une étude de faisabilité en partenariat avec une HES.
 
 #### Projets d'innovation
 
-- **Montant**: variable, souvent 100'000 – cadrage personnalisé pour la part recherche
+- **Montant** : variable, souvent 100'000 – cadrage personnalisé pour la part recherche
 
-- **Objet**: projets de R&D collaboratifs entre entreprises et institutions académiques
+- **Objet** : projets de R&D collaboratifs entre entreprises et institutions académiques
 
-- **Conditions**: partenariat avec une haute école suisse, contribution propre de l'entreprise
+- **Conditions** : partenariat avec une haute école suisse, contribution propre de l'entreprise
 
-- **Taux de couverture**: Innosuisse finance le partenaire académique; l'entreprise finance sa propre contribution
+- **Taux de couverture** : Innosuisse finance le partenaire académique; l'entreprise finance sa propre contribution
 
-- **Délai de traitement**: 3 à 6 mois
+- **Délai de traitement** : 3 à 6 mois
 
-**Pertinence pour l'IA**: adapté aux projets IA ambitieux nécessitant un développement sur mesure (maintenance prédictive, analytics avancée).
+**Pertinence pour l'IA** : adapté aux projets IA ambitieux nécessitant un développement sur mesure (maintenance prédictive, analytics avancée).
 
 #### Coaching Innosuisse
 
-- **Montant**: le coaching est subventionné, coût résiduel pour la PME d'environ cadrage personnalisé/heure
+- **Montant** : le coaching est subventionné, coût résiduel pour la PME d'environ cadrage personnalisé/heure
 
-- **Objet**: accompagnement stratégique par un coach accrédité sur la stratégie d'innovation
+- **Objet** : accompagnement stratégique par un coach accrédité sur la stratégie d'innovation
 
-- **Durée**: jusqu'à 100 heures sur 12 mois
+- **Durée** : jusqu'à 100 heures sur 12 mois
 
-- **Conditions**: PME suisse avec un potentiel d'innovation
+- **Conditions** : PME suisse avec un potentiel d'innovation
 
-**Pertinence pour l'IA**: idéal pour définir une stratégie IA avec un accompagnement expert à coût réduit.
+**Pertinence pour l'IA** : idéal pour définir une stratégie IA avec un accompagnement expert à coût réduit.
 
 ### Digitalswitzerland — Programme Boost PME Digital
 
-- **Montant**: subvention partielle (30-50 % selon le programme)
+- **Montant** : subvention partielle (30-50 % selon le programme)
 
-- **Objet**: accompagnement à la transformation digitale des PME
+- **Objet** : accompagnement à la transformation digitale des PME
 
-- **Format**: programme de 3 à 6 mois avec coaching, ateliers et mise en oeuvre
+- **Format** : programme de 3 à 6 mois avec coaching, ateliers et mise en oeuvre
 
-- **Coût pour la PME**: 2'000 – cadrage personnalisé (après subvention)
+- **Coût pour la PME** : 2'000 – cadrage personnalisé (après subvention)
 
 ### SECO — Secrétariat d'État à l'économie
 
@@ -93,7 +93,7 @@ Les cantons romands proposent chacun des programmes spécifiques. Voici un panor
 | Fondation pour l'innovation technologique (FIT) | 100'000 – 500'000 | Prêts à taux préférentiel |
 | Chèques numériques VD | 5'000 – 15'000 | Digitalisation PME |
 
-**Contact**: Innovaud ([www.innovaud.ch](http://www.innovaud.ch/))
+**Contact** : Innovaud ([www.innovaud.ch](http://www.innovaud.ch/))
 
 ### Canton de Genève
 
@@ -104,7 +104,7 @@ Les cantons romands proposent chacun des programmes spécifiques. Voici un panor
 | Promotion économique — Aide à la création | Variable | Projets créateurs d'emploi |
 | Swiss Innovation Park Biel/Bienne (antenne GE) | Hébergement + coaching | Incubation projets IA |
 
-**Contact**: FONGIT ([www.fongit.ch](http://www.fongit.ch/))
+**Contact** : FONGIT ([www.fongit.ch](http://www.fongit.ch/))
 
 ### Canton du Valais
 
@@ -114,7 +114,7 @@ Les cantons romands proposent chacun des programmes spécifiques. Voici un panor
 | CimArk | Variable | Accompagnement PME industrielles |
 | IdeArk | Coaching + espace | Incubation de projets innovants |
 
-**Contact**: The Ark ([www.theark.ch](http://www.theark.ch/))
+**Contact** : The Ark ([www.theark.ch](http://www.theark.ch/))
 
 ### Canton de Fribourg
 
@@ -124,7 +124,7 @@ Les cantons romands proposent chacun des programmes spécifiques. Voici un panor
 | Fri Up | Coaching + réseau | Accompagnement start-ups/PME |
 | Bluefactory Innovation Quarter | Espace + accompagnement | Incubation projets innovants |
 
-**Contact**: Promotion économique Fribourg
+**Contact** : Promotion économique Fribourg
 
 ### Canton de Neuchâtel
 
@@ -145,21 +145,21 @@ Les cantons romands proposent chacun des programmes spécifiques. Voici un panor
 
 ### Industrie et production
 
-- **Swissmem**(association de l'industrie des machines): programmes de digitalisation industrielle, formation, networking
+- **Swissmem** (association de l'industrie des machines): programmes de digitalisation industrielle, formation, networking
 
-- **Industrie 2025**: initiative pour la transformation digitale de l'industrie suisse, guides et programmes d'accompagnement
+- **Industrie 2025** : initiative pour la transformation digitale de l'industrie suisse, guides et programmes d'accompagnement
 
 ### Commerce de détail
 
-- **Swiss Retail Federation**: programmes de formation et d'accompagnement au e-commerce et à la digitalisation des points de vente
+- **Swiss Retail Federation** : programmes de formation et d'accompagnement au e-commerce et à la digitalisation des points de vente
 
 ### Santé
 
-- **eHealth Suisse**: cadre et soutien pour la digitalisation du secteur de la santé, incluant les applications IA
+- **eHealth Suisse** : cadre et soutien pour la digitalisation du secteur de la santé, incluant les applications IA
 
 ### Construction
 
-- **Bâtir digital Suisse**: programme de transformation numérique pour le secteur de la construction
+- **Bâtir digital Suisse** : programme de transformation numérique pour le secteur de la construction
 
 ## Les avantages fiscaux
 
@@ -167,7 +167,7 @@ Au-delà des subventions directes, les PME suisses bénéficient de plusieurs av
 
 ### Déduction des investissements
 
-Les investissements en transformation numérique (logiciels, matériel, conseil, formation) sont déductibles du bénéfice imposable. Selon le canton et le taux d'imposition, cela représente une économie de**15 à 25 %**du montant investi.
+Les investissements en transformation numérique (logiciels, matériel, conseil, formation) sont déductibles du bénéfice imposable. Selon le canton et le taux d'imposition, cela représente une économie de **15 à 25 %** du montant investi.
 
 ### Amortissement accéléré
 
@@ -185,7 +185,7 @@ Pour les projets IA impliquant un développement propriétaire, le régime de la
 | Fribourg | 50 % | 90 % |
 | Neuchâtel | 50 % | 90 % |
 
-**Conseil**: consultez votre fiduciaire pour optimiser la structuration fiscale de vos investissements IA. Les économies fiscales peuvent couvrir 15 à 30 % du[budget total d'un projet IA](https://iapmesuisse.ch/fr/contact).
+**Conseil** : consultez votre fiduciaire pour optimiser la structuration fiscale de vos investissements IA. Les économies fiscales peuvent couvrir 15 à 30 % du [budget total d'un projet IA](https://iapmesuisse.ch/fr/contact).
 
 ## Financements bancaires et alternatifs
 
@@ -193,11 +193,11 @@ Pour les projets IA impliquant un développement propriétaire, le régime de la
 
 Les banques cantonales proposent des conditions préférentielles pour les projets de digitalisation:
 
-- **BCV (Vaud)**: ligne de crédit "Innovation PME"
+- **BCV (Vaud)** : ligne de crédit "Innovation PME"
 
-- **BCGE (Genève)**: financement de projets technologiques
+- **BCGE (Genève)** : financement de projets technologiques
 
-- **BCVs (Valais)**: prêts à taux préférentiel pour l'innovation
+- **BCVs (Valais)** : prêts à taux préférentiel pour l'innovation
 
 ### Cautionnement suisse
 
@@ -223,7 +223,7 @@ Un dossier de demande de subvention doit inclure:
 
 - Analyse de marché et positionnement concurrentiel
 
-- [Budget détaillé](https://iapmesuisse.ch/fr/contact)avec sources de financement
+- [Budget détaillé](https://iapmesuisse.ch/fr/contact) avec sources de financement
 
 - Planning de mise en oeuvre
 
@@ -249,7 +249,7 @@ Il est souvent possible de combiner plusieurs sources de financement: subvention
 
 ## Exemple de montage financier optimisé
 
-**Projet**: déploiement d'un CRM intelligent + IA vocale pour une PME vaudoise de 25 collaborateurs
+**Projet** : déploiement d'un CRM intelligent + IA vocale pour une PME vaudoise de 25 collaborateurs
 
 | Poste | Montant brut (cadrage personnalisé) |
 | --- | --- |
@@ -265,7 +265,7 @@ Il est souvent possible de combiner plusieurs sources de financement: subvention
 | Déduction fiscale (~20 %) | -5'000 |
 | Coût net pour la PME | 20'000 |
 
-**Économie réalisée**: cadrage personnalisé, soit 47 % du coût total.
+**Économie réalisée** : cadrage personnalisé, soit 47 % du coût total.
 
 ## Conclusion
 
@@ -273,11 +273,11 @@ Les aides à la digitalisation et à l'IA en Suisse sont nombreuses, variées et
 
 La démarche demande un effort de recherche et de préparation, mais cet effort est largement récompensé. Chaque franc de subvention obtenu est un franc qui peut être réinvesti dans la croissance de votre entreprise.
 
-**Besoin d'aide pour identifier les subventions adaptées à votre projet?**[Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact)et recevez un plan de financement personnalisé.
+**Besoin d'aide pour identifier les subventions adaptées à votre projet?** [Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact) et recevez un plan de financement personnalisé.
 
 ### Articles connexes
 
-- [Transformation digitale IA des PME romandes](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Article pilier
+- [Transformation digitale IA des PME romandes](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Article pilier
 
 - [Budget IA pour PME suisse: de 500 à cadrage personnalisé](https://iapmesuisse.ch/fr/contact)
 
@@ -299,11 +299,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -369,7 +369,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

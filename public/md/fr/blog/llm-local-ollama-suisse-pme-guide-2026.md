@@ -8,19 +8,19 @@ Source: https://iapmesuisse.ch/fr/blog/llm-local-ollama-suisse-pme-guide-2026
 
 ## Ollama et LLM locaux pour PME suisses: IA sans cloud, sans coût
 
-**Ollama**est un outil open-source qui permet de faire tourner des modèles de langage (LLM) directement sur votre ordinateur ou serveur, sans API cloud, sans abonnement mensuel et sans que vos données quittent votre infrastructure. En 2026, cette approche est devenue accessible aux PME suisses grâce à la démocratisation des GPU abordables et à l'émergence de modèles compacts très performants.
+**Ollama** est un outil open-source qui permet de faire tourner des modèles de langage (LLM) directement sur votre ordinateur ou serveur, sans API cloud, sans abonnement mensuel et sans que vos données quittent votre infrastructure. En 2026, cette approche est devenue accessible aux PME suisses grâce à la démocratisation des GPU abordables et à l'émergence de modèles compacts très performants.
 
 C'est la réponse définitive aux contraintes nLPD les plus strictes: zéro transfert de données, zéro dépendance fournisseur, coût marginal nul à l'utilisation.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Ce qu'Ollama permet concrètement
 
 Ollama simplifie l'installation et l'utilisation de LLM open-source en une commande. Une fois installé, vous pouvez:
 
-- Lancer un chat local en ligne de commande:`ollama run mistral`.
+- Lancer un chat local en ligne de commande: `ollama run mistral`.
 
-- Exposer une API REST compatible OpenAI sur`localhost:11434`— intégrable dans n8n, LangChain, vos scripts Python.
+- Exposer une API REST compatible OpenAI sur `localhost:11434` — intégrable dans n8n, LangChain, vos scripts Python.
 
 - Gérer plusieurs modèles simultanément et les switcher en quelques secondes.
 
@@ -68,13 +68,13 @@ Le meilleur modèle français disponible localement. Comparable à Claude Sonnet
 
 Ollama expose une API compatible OpenAI. Pour l'intégrer dans n8n:
 
-- Nœud HTTP Request vers`http://localhost:11434/api/generate`.
+- Nœud HTTP Request vers `http://localhost:11434/api/generate`.
 
-- Ou nœud OpenAI de n8n en changeant le base URL vers`http://localhost:11434/v1`.
+- Ou nœud OpenAI de n8n en changeant le base URL vers `http://localhost:11434/v1`.
 
-Résultat: vos workflows d'automatisation (relances clients, génération de contenu, analyse de documents) tournent**entièrement en local**, sans coût d'API et sans transfert de données.
+Résultat: vos workflows d'automatisation (relances clients, génération de contenu, analyse de documents) tournent **entièrement en local**, sans coût d'API et sans transfert de données.
 
-Voir[n8n auto-hébergé pour PME suisses](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd)et[Make vs n8n vs Zapier](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
+Voir [n8n auto-hébergé pour PME suisses](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd) et [Make vs n8n vs Zapier](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
 
 ## 5. Cas d'usage locaux haute valeur pour PME suisse
 
@@ -92,23 +92,23 @@ Ollama + LangChain + votre documentation PDF interne = chatbot RH, chatbot quali
 
 ## 6. Limites d'Ollama pour une PME
 
-- **Pas de garantie de performance sur les modèles légers**: Mistral 7B fait des erreurs factuelles que Claude 4 évite. Pour les décisions critiques, garder la validation humaine.
+- **Pas de garantie de performance sur les modèles légers** : Mistral 7B fait des erreurs factuelles que Claude 4 évite. Pour les décisions critiques, garder la validation humaine.
 
-- **Consommation électrique**: un serveur GPU 24/7 consomme 200 à 500W. À intégrer dans le calcul TCO.
+- **Consommation électrique** : un serveur GPU 24/7 consomme 200 à 500W. À intégrer dans le calcul TCO.
 
-- **Mise à jour manuelle**des modèles: pas de mise à jour automatique comme avec une API cloud.
+- **Mise à jour manuelle** des modèles: pas de mise à jour automatique comme avec une API cloud.
 
-- **Multimodal limité**: vision et audio moins accessibles en local qu'en cloud.
+- **Multimodal limité** : vision et audio moins accessibles en local qu'en cloud.
 
 ## 7. Comparaison coût: Ollama local vs API cloud
 
 Pour 1 million de tokens de traitement par mois:
 
-- **API Mistral (cloud)**: environ cadrage personnalisé à cadrage personnalisé selon le modèle.
+- **API Mistral (cloud)** : environ cadrage personnalisé à cadrage personnalisé selon le modèle.
 
-- **Ollama local (serveur amorti)**: coût électrique ≈ cadrage personnalisé à cadrage personnalisé
+- **Ollama local (serveur amorti)** : coût électrique ≈ cadrage personnalisé à cadrage personnalisé
 
-Pour les PME générant des volumes importants (analyse de gros fichiers, génération de contenu quotidienne), l'amortissement du matériel est atteint en**6 à 18 mois**.
+Pour les PME générant des volumes importants (analyse de gros fichiers, génération de contenu quotidienne), l'amortissement du matériel est atteint en **6 à 18 mois**.
 
 ## Pour aller plus loin
 
@@ -134,11 +134,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -204,7 +204,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

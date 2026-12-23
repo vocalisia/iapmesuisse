@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/en/blog/copilot-microsoft-365-pme-suisse-guide-20
 
 ## Microsoft Copilot for Swiss SMEs: complete guide and Swiss FADP compliance
 
-**Microsoft Copilot**has become in 2026 the first gateway to artificial intelligence for tens of thousands of Swiss SMEs already equipped with Microsoft 365. Its promise is clear: integrate AI into Word, Excel, Outlook, Teams and SharePoint without changing tools or heavily retraining teams. For a Swiss SME manager who already spends the day inside Office apps, Copilot represents the lowest-friction entry point into practical AI — no new platform to learn, no IT project to greenlight, no data migration to manage.
+**Microsoft Copilot** has become in 2026 the first gateway to artificial intelligence for tens of thousands of Swiss SMEs already equipped with Microsoft 365. Its promise is clear: integrate AI into Word, Excel, Outlook, Teams and SharePoint without changing tools or heavily retraining teams. For a Swiss SME manager who already spends the day inside Office apps, Copilot represents the lowest-friction entry point into practical AI — no new platform to learn, no IT project to greenlight, no data migration to manage.
 
-> For the general context:[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For the general context: [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. The three Copilot versions
 
@@ -24,13 +24,13 @@ Paid version, limited integration in personal Office apps. No B2B data guarantee
 
 ### Copilot for Microsoft 365 (Business)
 
-The professional version. Full integration in Word, Excel, Outlook, Teams, PowerPoint, OneNote, SharePoint. Data stays within your tenant, not used for public model training.**This is the version**relevant for a Swiss SME. All subsequent guidance refers to this tier.
+The professional version. Full integration in Word, Excel, Outlook, Teams, PowerPoint, OneNote, SharePoint. Data stays within your tenant, not used for public model training. **This is the version** relevant for a Swiss SME. All subsequent guidance refers to this tier.
 
 ## 2. Swiss FADP compliance: what to check in your tenant
 
 Deploying Copilot without verifying your tenant configuration can create compliance exposure under the nFADP. Three checks are non-negotiable before go-live:
 
-- **Tenant region**: Must be set to**Europe**(DE, NL, CH). Check at: M365 Admin Center → Settings → Org Settings → Data location. If your tenant was provisioned before 2020, the region may default to the US.
+- **Tenant region**: Must be set to **Europe** (DE, NL, CH). Check at: M365 Admin Center → Settings → Org Settings → Data location. If your tenant was provisioned before 2020, the region may default to the US.
 
 - **EU Data Boundary**: Microsoft completed its EU Data Boundary in 2024 — all customer data and telemetry stays in the EU. Verify that your subscription is explicitly enrolled in this programme via the Microsoft admin portal.
 
@@ -40,9 +40,9 @@ A fourth step that many Swiss SMEs overlook: run a SharePoint permissions audit 
 
 ## 3. Concrete use cases in Swiss SMEs
 
-- **Teams meeting summary**: Copilot transcribes, identifies decisions, generates minutes.**30–45 minutes saved per meeting**. For an SME holding 15 meetings per week, this is 8–11 hours of administrative work eliminated weekly.
+- **Teams meeting summary**: Copilot transcribes, identifies decisions, generates minutes. **30–45 minutes saved per meeting**. For an SME holding 15 meetings per week, this is 8–11 hours of administrative work eliminated weekly.
 
-- **Outlook email drafts**: draft reply to client emails in the tone and language you specify.**+25–40% productivity**for email-heavy roles such as account managers, executive assistants, and customer service staff.
+- **Outlook email drafts**: draft reply to client emails in the tone and language you specify. **+25–40% productivity** for email-heavy roles such as account managers, executive assistants, and customer service staff.
 
 - **Excel analysis without formulas**: "Give me gross margin per client this year vs. last year." Democratises data analysis — a salesperson can run profitability queries that previously required the controller's involvement.
 
@@ -62,7 +62,7 @@ A fourth step that many Swiss SMEs overlook: run a SharePoint permissions audit 
 
 ## 5. Common mistakes to avoid
 
-- **Activating Copilot without a prior SharePoint audit**creates data exposure risk. Users can suddenly ask Copilot to summarise documents they technically had access to but never knew existed.
+- **Activating Copilot without a prior SharePoint audit** creates data exposure risk. Users can suddenly ask Copilot to summarise documents they technically had access to but never knew existed.
 
 - **Underestimating training**: without structured adoption support, 60% of users stop using Copilot after 3 months. A two-hour kickoff session per team and department-specific prompt guides dramatically improve sustained usage.
 
@@ -98,7 +98,7 @@ Copilot for Microsoft 365 requires a qualifying base licence: Microsoft 365 Busi
 
 [See also: AI and Data Analysis for Swiss SMEs — Turning Your Numbers into Decisions](https://iapmesuisse.ch/en/blog/ia-analyse-donnees-pme-suisse-guide-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Method and reliability
 
@@ -112,11 +112,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

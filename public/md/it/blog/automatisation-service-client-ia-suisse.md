@@ -32,17 +32,17 @@ Diversi gruppi medici della Svizzera romanda hanno adottato assistenti vocali IA
 
 Le esperienze dopo sei mesi di utilizzo rivelano dati significativi:
 
-- **Tasso di risposta alle chiamate:**passato dal 67% al 99% grazie alla disponibilità 24 ore su 24 dell'assistente.
+- **Tasso di risposta alle chiamate:** passato dal 67% al 99% grazie alla disponibilità 24 ore su 24 dell'assistente.
 
-- **Tempo medio di attesa:**ridotto perimetro personalizzato.
+- **Tempo medio di attesa:** ridotto da 3 minuti e 40 secondi a meno di 10 secondi.
 
-- **Tasso di no-show:**diminuito del 22% grazie ai promemoria automatici via SMS e WhatsApp.
+- **Tasso di no-show:** diminuito del 22% grazie ai promemoria automatici via SMS e WhatsApp.
 
-- **Soddisfazione del personale:**in netto aumento, con i segretari medici che possono dedicarsi all'accoglienza fisica e alle attività amministrative complesse.
+- **Soddisfazione del personale:** in netto aumento, con i segretari medici che possono dedicarsi all'accoglienza fisica e alle attività amministrative complesse.
 
-- **Soddisfazione dei pazienti:**il punteggio NPS (Net Promoter Score) è aumentato in media di 12 punti.
+- **Soddisfazione dei pazienti:** il punteggio NPS (Net Promoter Score) è aumentato in media di 12 punti.
 
-La chiave del successo risiede nella qualità della comprensione linguistica dell'assistente. I pazienti si esprimono in modo vario («vorrei vedere il dottore», «ho bisogno di un appuntamento urgente», «il Dr. Muller è disponibile giovedì?»), e l'IA deve interpretare correttamente ogni formulazione. Soluzioni come[Vocalis, specializzata nell'IA vocale per il mercato svizzero](https://www.vocalis.pro/), hanno sviluppato modelli linguistici adattati alle specificità del francese della Svizzera romanda.
+La chiave del successo risiede nella qualità della comprensione linguistica dell'assistente. I pazienti si esprimono in modo vario («vorrei vedere il dottore», «ho bisogno di un appuntamento urgente», «il Dr. Muller è disponibile giovedì?»), e l'IA deve interpretare correttamente ogni formulazione. Soluzioni come [Vocalis, specializzata nell'IA vocale per il mercato svizzero](https://www.vocalis.pro/), hanno sviluppato modelli linguistici adattati alle specificità del francese della Svizzera romanda.
 
 ## Settore immobiliare: qualificare i potenziali clienti senza impegnare gli agenti
 
@@ -60,15 +60,15 @@ L'agenzia ha adottato un sistema di IA che combina chatbot sul sito web, assiste
 
 Dopo quattro mesi di implementazione:
 
-- **Tempo di gestione per richiesta:**ridotto perimetro personalizzato).
+- **Tempo di gestione per richiesta:** ridotto da 12 minuti a 3 minuti in media (la maggior parte delle richieste viene gestita interamente dall'IA).
 
-- **Tasso di conversione visita/candidatura:**aumentato del 28%, poiché i potenziali clienti visitano solo gli immobili che corrispondono realmente ai loro criteri.
+- **Tasso di conversione visita/candidatura:** aumentato del 28%, poiché i potenziali clienti visitano solo gli immobili che corrispondono realmente ai loro criteri.
 
-- **Visite "fantasma":**ridotte del 40% grazie alle conferme e ai promemoria automatici.
+- **Visite "fantasma":** ridotte del 40% grazie alle conferme e ai promemoria automatici.
 
-- **Volume di richieste gestite:**moltiplicato per 2,5 senza ulteriori assunzioni.
+- **Volume di richieste gestite:** moltiplicato per 2,5 senza ulteriori assunzioni.
 
-- **Copertura oraria:**le richieste serali e del fine settimana, che rappresentano il 35% del volume totale, vengono ora gestite immediatamente.
+- **Copertura oraria:** le richieste serali e del fine settimana, che rappresentano il 35% del volume totale, vengono ora gestite immediatamente.
 
 Uno degli agenti dell'agenzia riassume la situazione: «Prima passavo le mattine al telefono a ripetere sempre le stesse informazioni. Oggi mi concentro sulle visite, le negoziazioni e il consiglio personalizzato. L'IA non mi ha sostituito, mi ha liberato.»
 
@@ -84,21 +84,21 @@ Un concessionario multimarca nel Canton Vaud gestisce contemporaneamente richies
 
 Il concessionario ha integrato un assistente vocale IA come primo punto di contatto per il centralino telefonico, completato da un chatbot sul sito web e un canale WhatsApp. L'IA gestisce la selezione delle chiamate, la prenotazione di appuntamenti per test drive e manutenzione, e risponde alle domande ricorrenti sui modelli, i prezzi e i tempi di consegna. Per le domande tecniche complesse o le negoziazioni commerciali, la chiamata viene trasferita a un consulente umano con un riepilogo contestuale della conversazione.
 
-Il settore automobilistico è un terreno particolarmente fertile per l'IA, come documentato regolarmente da[Tesla-Mag.ch nelle sue analisi sull'intelligenza artificiale applicata all'industria automobilistica](https://tesla-mag.ch/). Le innovazioni di Tesla nel servizio clienti automatizzato, in particolare la gestione degli appuntamenti di manutenzione tramite app, ispirano molti concessionari svizzeri.
+Il settore automobilistico è un terreno particolarmente fertile per l'IA, come documentato regolarmente da [Tesla-Mag.ch nelle sue analisi sull'intelligenza artificiale applicata all'industria automobilistica](https://tesla-mag.ch/). Le innovazioni di Tesla nel servizio clienti automatizzato, in particolare la gestione degli appuntamenti di manutenzione tramite app, ispirano molti concessionari svizzeri.
 
 ### I risultati osservati
 
 In un periodo di sei mesi:
 
-- **Chiamate gestite senza intervento umano:**62% del volume totale.
+- **Chiamate gestite senza intervento umano:** 62% del volume totale.
 
-- **Prenotazione automatizzata di appuntamenti:**l'85% degli appuntamenti di manutenzione viene ora pianificato dall'IA.
+- **Prenotazione automatizzata di appuntamenti:** l'85% degli appuntamenti di manutenzione viene ora pianificato dall'IA.
 
-- **Riduzione del tempo di attesa:**da una media di 2 minuti e 15 secondi a meno di 15 secondi.
+- **Riduzione del tempo di attesa:** da una media di 2 minuti e 15 secondi a meno di 15 secondi.
 
-- **Aumento dei test drive pianificati:**+35%, grazie alla disponibilità 24 ore su 24 del servizio di prenotazione.
+- **Aumento dei test drive pianificati:** +35%, grazie alla disponibilità 24 ore su 24 del servizio di prenotazione.
 
-- **Risparmio annuale stimato:**circa perimetro personalizzato in perimetro personalizzato di personale riassegnato a compiti commerciali.
+- **Risparmio annuale stimato:** circa perimetro personalizzato in perimetro personalizzato di personale riassegnato a compiti commerciali.
 
 ## Commercio ed e-commerce: l'IA come vantaggio competitivo
 
@@ -148,9 +148,9 @@ La questione finanziaria è centrale per le PMI svizzere. Ecco gli ordini di gra
 
 L'investimento iniziale per implementare una soluzione di IA per il servizio clienti varia in base alla complessità del progetto:
 
-- **Soluzione standard:**2'000-perimetro personalizzato per la configurazione, personalizzazione e integrazione con gli strumenti esistenti.
+- **Soluzione standard:** 2'000-perimetro personalizzato per la configurazione, personalizzazione e integrazione con gli strumenti esistenti.
 
-- **Soluzione su misura:**10'000-perimetro personalizzato per uno sviluppo adattato a processi aziendali specifici.
+- **Soluzione su misura:** 10'000-perimetro personalizzato per uno sviluppo adattato a processi aziendali specifici.
 
 ### perimetro personalizzato ricorrenti
 
@@ -166,7 +166,7 @@ Il mercato svizzero delle soluzioni di IA per il servizio clienti si è notevolm
 
 ### Soluzioni specializzate per la voce
 
-Per l'automatizzazione delle interazioni telefoniche, soluzioni come[Vocalis](https://www.vocalis.pro/)offrono assistenti vocali progettati specificamente per il mercato svizzero, con una comprensione nativa del francese, del tedesco e dell'italiano, e un'integrazione con gli strumenti aziendali comuni in Svizzera.
+Per l'automatizzazione delle interazioni telefoniche, soluzioni come [Vocalis](https://www.vocalis.pro/) offrono assistenti vocali progettati specificamente per il mercato svizzero, con una comprensione nativa del francese, del tedesco e dell'italiano, e un'integrazione con gli strumenti aziendali comuni in Svizzera.
 
 ### Piattaforme di chatbot
 
@@ -212,11 +212,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

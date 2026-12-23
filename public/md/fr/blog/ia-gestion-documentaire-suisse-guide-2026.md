@@ -8,15 +8,15 @@ Source: https://iapmesuisse.ch/fr/blog/ia-gestion-documentaire-suisse-guide-2026
 
 ## IA et gestion documentaire pour PME suisses: zéro papier en 2026
 
-Une PME suisse de 30 personnes génère en moyenne**2 500 documents par mois**: factures, contrats, courriers, fiches techniques, rapports, formulaires. Sans système intelligent, retrouver un document précis prend**7 à 15 minutes**en moyenne. Multipliez par 5 recherches par personne par jour: c'est une heure perdue chaque jour, soit 25 heures par employé par mois.
+Une PME suisse de 30 personnes génère en moyenne **2 500 documents par mois** : factures, contrats, courriers, fiches techniques, rapports, formulaires. Sans système intelligent, retrouver un document précis prend **7 à 15 minutes** en moyenne. Multipliez par 5 recherches par personne par jour: c'est une heure perdue chaque jour, soit 25 heures par employé par mois.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. La gestion documentaire IA en quatre modules
 
 ### OCR intelligent
 
-L'IA lit les documents scanné ou photo (mobile), extrait les informations clés selon le type de document (facture, contrat, rapport), les structure en données exploitables et les indexe automatiquement. Précision sur documents suisses standards:**> 96 %**.
+L'IA lit les documents scanné ou photo (mobile), extrait les informations clés selon le type de document (facture, contrat, rapport), les structure en données exploitables et les indexe automatiquement. Précision sur documents suisses standards: **> 96 %**.
 
 ### Classification automatique
 
@@ -34,13 +34,13 @@ L'IA orchestre le workflow de validation: document généré → envoi pour rév
 
 Le droit suisse reconnaît trois niveaux de signature électronique (SCSE):
 
-- **SES**(Simple Electronic Signature): clic de validation, courriel de confirmation. Suffisant pour la plupart des documents internes.
+- **SES** (Simple Electronic Signature): clic de validation, courriel de confirmation. Suffisant pour la plupart des documents internes.
 
-- **AES**(Advanced Electronic Signature): identification renforcée. Suffisant pour contrats commerciaux standards.
+- **AES** (Advanced Electronic Signature): identification renforcée. Suffisant pour contrats commerciaux standards.
 
-- **QES**(Qualified Electronic Signature): identifiée avec certification SuisseID. Équivalente à la signature manuscrite, requise pour actes notariés, testaments, etc.
+- **QES** (Qualified Electronic Signature): identifiée avec certification SuisseID. Équivalente à la signature manuscrite, requise pour actes notariés, testaments, etc.
 
-Des outils comme**DocuSign**(EU datacenter),**PrivaSphere**(CH) ou**SwissSign**(CH) couvrent les trois niveaux.
+Des outils comme **DocuSign** (EU datacenter), **PrivaSphere** (CH) ou **SwissSign** (CH) couvrent les trois niveaux.
 
 ## 3. Systèmes de gestion documentaire IA pour PME suisses
 
@@ -54,23 +54,23 @@ Des outils comme**DocuSign**(EU datacenter),**PrivaSphere**(CH) ou**SwissSign**(
 
 ## 4. Conformité nLPD pour la gestion documentaire
 
-- **Durée de conservation**: définir par type de document (factures = 10 ans CO, contrats de travail = durée contrat + 5 ans, etc.).
+- **Durée de conservation** : définir par type de document (factures = 10 ans CO, contrats de travail = durée contrat + 5 ans, etc.).
 
-- **Suppression automatique**: l'IA peut automatiser la suppression des documents arrivant à échéance légale.
+- **Suppression automatique** : l'IA peut automatiser la suppression des documents arrivant à échéance légale.
 
-- **Accès restreint**: les documents contenant des données personnelles sensibles doivent être accessibles uniquement aux personnes habilitées.
+- **Accès restreint** : les documents contenant des données personnelles sensibles doivent être accessibles uniquement aux personnes habilitées.
 
-- **Audit trail**: chaque accès, modification ou suppression doit être journalisé.
+- **Audit trail** : chaque accès, modification ou suppression doit être journalisé.
 
-Voir[DPO et nLPD face à l'IA](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+Voir [DPO et nLPD face à l'IA](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 5. ROI pour une PME de 20 personnes
 
-- Recherche documentaire: -30 min/personne/jour × 20 × 250 jours =**-2 500h/an**.
+- Recherche documentaire: -30 min/personne/jour × 20 × 250 jours = **-2 500h/an**.
 
-- À cadrage personnalisé/h moyen:**cadrage personnalisé**de temps récupéré.
+- À cadrage personnalisé/h moyen: **cadrage personnalisé** de temps récupéré.
 
-- Classement automatique: -1h/personne/semaine × 20 × 50 =**-1 000h/an supplémentaires**.
+- Classement automatique: -1h/personne/semaine × 20 × 50 = **-1 000h/an supplémentaires**.
 
 - **ROI exceptionnel**, parmi les plus élevés de tous les projets IA pour PME.
 
@@ -98,11 +98,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -168,7 +168,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

@@ -12,7 +12,7 @@ Artificial intelligence is no longer a future technology. It is a competitive ad
 
 According to the latest data from the Federal Statistical Office (FSO), 34% of Swiss SMEs with 10 to 249 employees were using at least one AI tool in their operations in 2025. This figure conceals a starker reality: the top 15% most advanced SMEs concentrate the bulk of productivity gains, while the remaining 85% are accumulating growing disadvantages.
 
-> This guide is aimed at executives and managers. For technical aspects, see our[AI strategy guide for Swiss SMEs](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026)and our[consulting page](https://iapmesuisse.ch/fr/consulting).
+> This guide is aimed at executives and managers. For technical aspects, see our [AI strategy guide for Swiss SMEs](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026) and our [consulting page](https://iapmesuisse.ch/fr/consulting).
 
 ## Why AI Creates a Structural Competitive Advantage
 
@@ -20,21 +20,24 @@ The AI advantage is not linear — it is exponential. An SME that automates 30% 
 
 Three mechanisms reinforce this structural advantage:
 
-**1. The Data Learning Curve**The more an SME uses AI, the better its models become with its own data. A Geneva-based financial services firm that has been using an AI-powered CRM for 18 months has a sales forecasting model that a competitor starting today cannot replicate.
+**1. The Data Learning Curve**
+The more an SME uses AI, the better its models become with its own data. A Geneva-based financial services firm that has been using an AI-powered CRM for 18 months has a sales forecasting model that a competitor starting today cannot replicate.
 
-**2. The Internal Network Effect**AI adopted by one department spreads naturally to others. The marketing team that automates content creation inspires HR to automate CV screening, which inspires accounting to automate invoice processing. Each adoption accelerates the next.
+**2. The Internal Network Effect**
+AI adopted by one department spreads naturally to others. The marketing team that automates content creation inspires HR to automate CV screening, which inspires accounting to automate invoice processing. Each adoption accelerates the next.
 
-**3. Differentiated Human Capital**Employees trained in AI become strategic assets. They attract similar talent, reduce departures to less technologically advanced competitors, and create an innovation culture that is difficult to replicate.
+**3. Differentiated Human Capital**
+Employees trained in AI become strategic assets. They attract similar talent, reduce departures to less technologically advanced competitors, and create an innovation culture that is difficult to replicate.
 
 ## What Swiss Data Shows
 
 Available studies on the Swiss market converge on consistent findings:
 
-- **+23% productivity increase**for SMEs implementing AI in at least 3 business processes (source: Digitalswitzerland study 2025)
+- **+23% productivity increase** for SMEs implementing AI in at least 3 business processes (source: Digitalswitzerland study 2025)
 
-- **-18% operating costs**for SMEs using process automation (RPA + AI) on administrative tasks
+- **-18% operating costs** for SMEs using process automation (RPA + AI) on administrative tasks
 
-- **+31% customer satisfaction**in SMEs deploying an AI first-line chatbot
+- **+31% customer satisfaction** in SMEs deploying an AI first-line chatbot
 
 - **Average time to measurable results**: 4 to 6 months post-implementation
 
@@ -66,7 +69,7 @@ Before deploying anything, executives themselves must understand AI. Not in its 
 
 Recommended training for Swiss executives:
 
-- **Internal seminars**(1 day) with an AI consultant to demystify the tools
+- **Internal seminars** (1 day) with an AI consultant to demystify the tools
 
 - **Sector benchmark**: analyse what your top 3 competitors are doing with AI
 
@@ -110,19 +113,19 @@ Key competencies to develop in your middle managers:
 
 **Applied nFADP compliance**: which data can be sent to external AI tools, which must stay local or on Swiss sovereign solutions.
 
-> For a structured training programme, consult our[AI training for SMEs page](https://iapmesuisse.ch/fr/formation-ia-pme).
+> For a structured training programme, consult our [AI training for SMEs page](https://iapmesuisse.ch/fr/formation-ia-pme).
 
 ## The 5 Mistakes Swiss Executives Must Avoid
 
-- **Waiting for the technology to be perfect**: it never will be. SMEs that wait are losing competitive ground they cannot recover.
+**Waiting for the technology to be perfect**: it never will be. SMEs that wait are losing competitive ground they cannot recover.
 
-- **Delegating entirely to IT**: AI adoption is a strategic project, not an IT project. The executive must be an active sponsor.
+**Delegating entirely to IT**: AI adoption is a strategic project, not an IT project. The executive must be an active sponsor.
 
-- **Copying large enterprise solutions**: SAP AI, Salesforce Einstein are often oversized and underperforming for SMEs. Targeted, well-scoped tools deliver better results.
+**Copying large enterprise solutions**: SAP AI, Salesforce Einstein are often oversized and underperforming for SMEs. Targeted, well-scoped tools deliver better results.
 
-- **Neglecting training**: an AI tool that isn't mastered is useless. Plan training as a core part of implementation, not as an afterthought.
+**Neglecting training**: an AI tool that isn't mastered is useless. Plan training as a core part of implementation, not as an afterthought.
 
-- **Ignoring the nFADP**: sending client or confidential data to AI tools without prior legal analysis exposes the company to sanctions and significant reputational risks.
+**Ignoring the nFADP**: sending client or confidential data to AI tools without prior legal analysis exposes the company to sanctions and significant reputational risks.
 
 ## Further Reading
 
@@ -154,11 +157,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

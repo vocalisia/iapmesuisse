@@ -10,21 +10,21 @@ Source: https://iapmesuisse.ch/en/blog/ia-immobilier-suisse-agence-guide-2026
 
 The Swiss real estate market is one of Europe's tightest: low vacancy rate (0.9% in 2025), custom project scope per sqm among the highest in the world, strict regulation (Lex Koller, agricultural zones). In this context, agencies and developers adopting AI in 2026 gain a decisive competitive edge.
 
-> For the general context:[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For the general context: [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Five AI applications in Swiss real estate
 
 ### Automated Valuation Model (AVM)
 
-AVM models such as**CIFI, PriceHubble**estimate property value in under 30 seconds. Accuracy: ±8 to 12% on the Swiss market. For agencies, this is a client-facing tool: being able to show a seller an AI-generated market estimate in the first meeting — backed by comparable transactions and market trend data — establishes credibility and shortens the mandate negotiation.
+AVM models such as **CIFI, PriceHubble** estimate property value in under 30 seconds. Accuracy: ±8 to 12% on the Swiss market. For agencies, this is a client-facing tool: being able to show a seller an AI-generated market estimate in the first meeting — backed by comparable transactions and market trend data — establishes credibility and shortens the mandate negotiation.
 
 ### AI buyer-property matching
 
-The AI analyses active and passive search criteria and predicts which property is most likely to convert for each buyer. Agencies observe**+25% successful viewings**and**-30% pointless visits**. In a market where serious buyers are scarce and agent time is the binding constraint, filtering out poor-fit visits has an immediate impact on productivity and on the quality of the buyer relationship.
+The AI analyses active and passive search criteria and predicts which property is most likely to convert for each buyer. Agencies observe **+25% successful viewings** and **-30% pointless visits**. In a market where serious buyers are scarce and agent time is the binding constraint, filtering out poor-fit visits has an immediate impact on productivity and on the quality of the buyer relationship.
 
 ### Listing generation and translation
 
-Claude or GPT-4 generates professional listings in FR/DE/IT/EN from a simple description. For a Geneva agency:**2 to 4 hours saved per property**. Beyond the time saving, AI-generated listings consistently incorporate SEO keywords, comply with portal formatting requirements, and can be adapted for different channels (portal, agency website, social media, email) without additional effort.
+Claude or GPT-4 generates professional listings in FR/DE/IT/EN from a simple description. For a Geneva agency: **2 to 4 hours saved per property**. Beyond the time saving, AI-generated listings consistently incorporate SEO keywords, comply with portal formatting requirements, and can be adapted for different channels (portal, agency website, social media, email) without additional effort.
 
 ### 24/7 qualification chatbot
 
@@ -32,7 +32,7 @@ The AI receives contact requests, asks qualification questions (budget, financin
 
 ### AI document analysis
 
-Automatic extraction from land registry extracts, easements, zoning plans. For a developer managing 50 parallel files:**8 to 15 hours saved per week**. The risk reduction is equally significant: AI flags encumbrances, right-of-way restrictions, and planning constraints that might otherwise be noticed only at due diligence — after significant time and cost have been invested.
+Automatic extraction from land registry extracts, easements, zoning plans. For a developer managing 50 parallel files: **8 to 15 hours saved per week**. The risk reduction is equally significant: AI flags encumbrances, right-of-way restrictions, and planning constraints that might otherwise be noticed only at due diligence — after significant time and cost have been invested.
 
 ## 2. Swiss specifics
 
@@ -42,7 +42,7 @@ The AI can automatically qualify this criterion and direct foreign buyers to eli
 
 ### Swiss FADP
 
-Buyer and seller data is personal data. Swiss or EU hosting recommended, DPIA for high-risk processing. See[DPO and Swiss FADP in AI projects](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+Buyer and seller data is personal data. Swiss or EU hosting recommended, DPIA for high-risk processing. See [DPO and Swiss FADP in AI projects](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 Real estate transaction data is particularly sensitive: it reveals wealth levels, family situations, professional circumstances, and often nationality. Agencies handling this data with AI tools must document their processing basis, ensure data minimisation (collecting only what is needed for the transaction), and have a clear retention and deletion policy for files that do not result in a transaction.
 
@@ -58,7 +58,7 @@ Real estate transaction data is particularly sensitive: it reveals wealth levels
 
 ## 4. ROI for a 5-agent Romandy agency
 
-- Listing creation (-3h/property × 100 properties/year):**-300h/year**(~custom project scope).
+- Listing creation (-3h/property × 100 properties/year): **-300h/year** (~custom project scope).
 
 - Chatbot qualification: +20% successful appointments.
 
@@ -82,15 +82,18 @@ A Zurich-based commercial real estate firm specialising in office and light indu
 
 ## 6. FAQ: AI in Swiss Real Estate
 
-**Q: How accurate are AI property valuations in the Swiss market, and can I rely on them for client-facing estimates?**AI valuations (AVM) in Switzerland, using tools trained on Swiss transaction data such as PriceHubble or CIFI, achieve accuracy of ±8 to 12% on standard residential properties in urban markets. For atypical properties (historic buildings, rural land, large estates), accuracy decreases and agent judgment remains essential. The appropriate use of AVM is as a starting point for the valuation conversation — a data-backed reference — not as a replacement for a professional appraisal. Clients who receive an AVM-backed estimate alongside a clear explanation of its methodology tend to perceive it positively.
+**Q: How accurate are AI property valuations in the Swiss market, and can I rely on them for client-facing estimates?**
+AI valuations (AVM) in Switzerland, using tools trained on Swiss transaction data such as PriceHubble or CIFI, achieve accuracy of ±8 to 12% on standard residential properties in urban markets. For atypical properties (historic buildings, rural land, large estates), accuracy decreases and agent judgment remains essential. The appropriate use of AVM is as a starting point for the valuation conversation — a data-backed reference — not as a replacement for a professional appraisal. Clients who receive an AVM-backed estimate alongside a clear explanation of its methodology tend to perceive it positively.
 
-**Q: Does the AI chatbot work for Swiss-French and Swiss-German speaking buyers?**Yes. Modern chatbot platforms (Tidio, Intercom, custom Claude/GPT builds) support multilingual conversations with no configuration per language. The chatbot detects the buyer's language from their first message and responds accordingly. For Swiss agencies serving both language communities, a single chatbot deployment handles FR, DE, IT, and EN simultaneously — something that would require four separate human coverage arrangements to replicate.
+**Q: Does the AI chatbot work for Swiss-French and Swiss-German speaking buyers?**
+Yes. Modern chatbot platforms (Tidio, Intercom, custom Claude/GPT builds) support multilingual conversations with no configuration per language. The chatbot detects the buyer's language from their first message and responds accordingly. For Swiss agencies serving both language communities, a single chatbot deployment handles FR, DE, IT, and EN simultaneously — something that would require four separate human coverage arrangements to replicate.
 
-**Q: What data does the qualification chatbot collect, and how should it be handled under Swiss FADP?**A typical real estate qualification chatbot collects: name, contact information, property criteria (location, type, size, budget), financing status (cash or mortgage pre-approval), timeline, and in some cases nationality (for Lex Koller purposes). All of this is personal data under Swiss FADP. Best practice: store chatbot interactions in a Swiss or EU-hosted CRM, inform users at the start of the conversation that their data is collected for qualification purposes, and delete unqualified leads after 12 months. For nationality data collected for Lex Koller screening, document the legal basis (legitimate interest in qualifying buyers) in your ROPA.
+**Q: What data does the qualification chatbot collect, and how should it be handled under Swiss FADP?**
+A typical real estate qualification chatbot collects: name, contact information, property criteria (location, type, size, budget), financing status (cash or mortgage pre-approval), timeline, and in some cases nationality (for Lex Koller purposes). All of this is personal data under Swiss FADP. Best practice: store chatbot interactions in a Swiss or EU-hosted CRM, inform users at the start of the conversation that their data is collected for qualification purposes, and delete unqualified leads after 12 months. For nationality data collected for Lex Koller screening, document the legal basis (legitimate interest in qualifying buyers) in your ROPA.
 
 [See also: Industry 4.0 and AI for Swiss Industrial SMEs](https://iapmesuisse.ch/en/blog/ia-industrie-4-0-suisse-pme-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further reading
 
@@ -114,11 +117,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

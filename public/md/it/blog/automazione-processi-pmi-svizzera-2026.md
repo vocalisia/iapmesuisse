@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/it/blog/automazione-processi-pmi-svizzera-2026
 
 ## Automazione dei processi aziendali per PMI svizzere: guida pratica 2026
 
-L'automazione dei processi aziendali — conosciuta in tedesco come*Prozessautomatisierung*— è la trasformazione più concreta e misurabile che l'IA può portare a una PMI svizzera nel 2026. A differenza dei progetti IA ambiziosi che richiedono mesi di sviluppo, l'automazione dei processi produce risultati tangibili in 4-8 settimane, con un ROI che spesso supera il 300% nel primo anno.
+L'automazione dei processi aziendali — conosciuta in tedesco come *Prozessautomatisierung* — è la trasformazione più concreta e misurabile che l'IA può portare a una PMI svizzera nel 2026. A differenza dei progetti IA ambiziosi che richiedono mesi di sviluppo, l'automazione dei processi produce risultati tangibili in 4-8 settimane, con un ROI che spesso supera il 300% nel primo anno.
 
-> Per il quadro generale della trasformazione IA in Svizzera, consulta la nostra[guida pillar sull'automazione IA per PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il quadro generale della trasformazione IA in Svizzera, consulta la nostra [guida pillar sull'automazione IA per PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## Cos'è la Prozessautomatisierung per PMI?
 
@@ -79,55 +79,55 @@ Per i processi che richiedono di interagire con interfacce software esistenti (a
 
 ### Commercio e distribuzione
 
-**Processo 1: Elaborazione degli ordini**(guadagno medio: 8 ore/settimana)
+**Processo 1: Elaborazione degli ordini** (guadagno medio: 8 ore/settimana)
 
 - Ordine ricevuto → verifica scorte → conferma cliente → aggiornamento ERP → notifica logistica → tracciamento consegna
 
 - Strumenti: Make + API ERP (Bexio, SAP B1, Abacus)
 
-**Processo 2: Gestione dei resi**(guadagno medio: 4 ore/settimana)
+**Processo 2: Gestione dei resi** (guadagno medio: 4 ore/settimana)
 
 - Richiesta reso via e-mail → classificazione IA (difetto / errore ordine / insoddisfazione) → documento di reso automatico → rimborso automatico se < perimetro personalizzato → verifica umana se > perimetro personalizzato
 
-**Processo 3: Riordino predittivo**(guadagno: -20/30% sovrascorte)
+**Processo 3: Riordino predittivo** (guadagno: -20/30% sovrascorte)
 
 - Storico vendite → modello previsionale → ordine automatico se scorte < soglia → validazione umana se ordine > perimetro personalizzato
 
 ### Servizi professionali (fiduciarie, studi legali, consulenza)
 
-**Processo 1: Onboarding clienti**(guadagno: perimetro personalizzato)
+**Processo 1: Onboarding clienti** (guadagno: da 3 giorni a 2 ore)
 
 - Firma contratto DocuSign → creazione spazio cliente → invio checklist documenti → promemoria automatici → notifica consulente a dossier completo
 
-**Processo 2: Fatturazione mensile**(guadagno: 5-10 ore/mese)
+**Processo 2: Fatturazione mensile** (guadagno: 5-10 ore/mese)
 
 - Calcolo ore/attività dal CRM → generazione automatica fattura → invio PDF → sollecito automatico a +30 e +60 giorni → alert contabile se insoluto > 90 giorni
 
-**Processo 3: Monitoraggio normativo**(nuovo, basato su IA)
+**Processo 3: Monitoraggio normativo** (nuovo, basato su IA)
 
 - Abbonamento feed RSS / API normative (FINMA, SECO, UFSP) → classificazione IA per rilevanza settoriale → riassunto automatico → digest settimanale al team
 
 ### Industria e manifattura
 
-**Processo 1: Manutenzione predittiva**(guadagno: -30/50% fermi non pianificati)
+**Processo 1: Manutenzione predittiva** (guadagno: -30/50% fermi non pianificati)
 
 - Sensori IoT macchine → analisi IA dei pattern di anomalie → avviso preventivo → creazione automatica ordine di manutenzione nel CMMS → ordine ricambi se necessario
 
-**Processo 2: Controllo qualità**(guadagno: -20% tasso di difetti, -40% perimetro personalizzato ispezione)
+**Processo 2: Controllo qualità** (guadagno: -20% tasso di difetti, -40% perimetro personalizzato ispezione)
 
 - Telecamere sulla linea produttiva → visione artificiale IA → rilevamento difetti in tempo reale → scarto automatico pezzi difettosi → report qualità giornaliero automatizzato
 
-**Processo 3: Gestione preventivi complessi**(guadagno: tempi preventivo perimetro personalizzato)
+**Processo 3: Gestione preventivi complessi** (guadagno: tempi preventivo da 3 giorni a 4 ore)
 
 - Richiesta cliente → estrazione parametri IA → calcolo perimetro personalizzato materiali/tempo/margine → preventivo strutturato generato → invio cliente + aggiornamento CRM
 
 ### Sanità e medicina (conformità Swissmedic)
 
-**Processo 1: Gestione appuntamenti**(guadagno: -70% lavoro receptionist)
+**Processo 1: Gestione appuntamenti** (guadagno: -70% lavoro receptionist)
 
 - Richiesta appuntamento online → verifica disponibilità → conferma → promemoria G-1 e H-2 → dossier paziente preparato automaticamente
 
-**Processo 2: Fatturazione TARMED/TARCO**(guadagno: -60% errori di fatturazione)
+**Processo 2: Fatturazione TARMED/TARCO** (guadagno: -60% errori di fatturazione)
 
 - Prestazioni inserite → verifica codici TARMED con IA → generazione fattura conforme → trasmissione Tarmed/assicuratore → monitoraggio pagamenti
 
@@ -200,15 +200,15 @@ Avviare in produzione con monitoraggio attivo nelle prime 2 settimane. Misurare 
 
 Sulla base dei deployment osservati in diversi cantoni svizzeri nel 2025-2026, ecco la classifica dei primi progetti di automazione per frequenza:
 
-- **Instradamento e triage delle e-mail**(progetto di debutto più comune — basso rischio, risultato rapido)
+- **Instradamento e triage delle e-mail** (progetto di debutto più comune — basso rischio, risultato rapido)
 
-- **Generazione preventivi e fatture**(risparmio in perimetro personalizzato immediato e misurabile)
+- **Generazione preventivi e fatture** (risparmio in perimetro personalizzato immediato e misurabile)
 
-- **Sequenze di onboarding clienti**(impatto diretto sulla soddisfazione del cliente)
+- **Sequenze di onboarding clienti** (impatto diretto sulla soddisfazione del cliente)
 
-- **Arricchimento dati CRM**(aumento della produttività commerciale)
+- **Arricchimento dati CRM** (aumento della produttività commerciale)
 
-- **Elaborazione documenti contabili**(OCR + classificazione IA)
+- **Elaborazione documenti contabili** (OCR + classificazione IA)
 
 La logica è costante: si inizia dove il dolore è più visibile, si dimostra il ROI, poi si estende a processi più complessi.
 
@@ -242,11 +242,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

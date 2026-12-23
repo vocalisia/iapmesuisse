@@ -1,6 +1,6 @@
 # Make vs n8n vs Zapier: quel outil d'automatisation choisir pour une PME suisse en 2026
 
-> Comparatif Make, n8n et Zapier pour PME suisses: cadrage personnalisé cadrage personnalisé, conformité nLPD, hébergement souverain, intégrations bancaires Bexio, performances réelles. Le verdict pour 2026.
+> Comparatif Make, n8n et Zapier pour PME suisses: tarifs CHF, conformité nLPD, hébergement souverain, intégrations bancaires Bexio, performances réelles. Le verdict pour 2026.
 
 Source: https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026
 
@@ -8,11 +8,11 @@ Source: https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparat
 
 ## Make vs n8n vs Zapier: quel outil d'automatisation choisir pour une PME suisse en 2026
 
-Pour une PME suisse qui souhaite automatiser ses processus en 2026, trois noms reviennent systématiquement dans les comparatifs:**Make**(anciennement Integromat),**n8n**et**Zapier**. Ces plateformes promettent toutes la même chose — connecter vos outils (CRM, comptabilité, messagerie) sans écrire une ligne de code — mais leurs philosophies, leurs cadrage personnalisé et surtout leur compatibilité avec la**nLPD suisse**divergent radicalement.
+Pour une PME suisse qui souhaite automatiser ses processus en 2026, trois noms reviennent systématiquement dans les comparatifs: **Make** (anciennement Integromat), **n8n** et **Zapier**. Ces plateformes promettent toutes la même chose — connecter vos outils (CRM, comptabilité, messagerie) sans écrire une ligne de code — mais leurs philosophies, leurs cadrage personnalisé et surtout leur compatibilité avec la **nLPD suisse** divergent radicalement.
 
-Ce comparatif s'adresse aux dirigeants et responsables IT de PME romandes, alémaniques et tessinoises qui cherchent une décision claire et chiffrée. Nous avons testé les trois plateformes sur des cas d'usage typiquement suisses: intégration**Bexio**, accueil multilingue FR/DE/IT, hébergement souverain, et conformité à la loi fédérale sur la protection des données.
+Ce comparatif s'adresse aux dirigeants et responsables IT de PME romandes, alémaniques et tessinoises qui cherchent une décision claire et chiffrée. Nous avons testé les trois plateformes sur des cas d'usage typiquement suisses: intégration **Bexio**, accueil multilingue FR/DE/IT, hébergement souverain, et conformité à la loi fédérale sur la protection des données.
 
-> Pour le contexte général de l'automatisation par IA en Suisse, consultez le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général de l'automatisation par IA en Suisse, consultez le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Les trois plateformes en un coup d'œil
 
@@ -31,17 +31,17 @@ Ce comparatif s'adresse aux dirigeants et responsables IT de PME romandes, além
 
 ## 2. Make: le meilleur compromis pour une PME romande débutante
 
-**Make**est probablement la plateforme la plus accessible pour une PME suisse qui démarre son parcours d'automatisation. Son interface visuelle en mode « scénario » permet de cartographier les flux de données comme on dessinerait un organigramme. Pour un cabinet fiduciaire vaudois ou un commerce genevois, c'est souvent le premier pas vers l'automatisation IA.
+**Make** est probablement la plateforme la plus accessible pour une PME suisse qui démarre son parcours d'automatisation. Son interface visuelle en mode « scénario » permet de cartographier les flux de données comme on dessinerait un organigramme. Pour un cabinet fiduciaire vaudois ou un commerce genevois, c'est souvent le premier pas vers l'automatisation IA.
 
 ### Points forts pour la Suisse
 
-- **Hébergement UE**: tous les serveurs sont localisés à Francfort. Compatible avec la nLPD sans clause contractuelle complexe.
+- **Hébergement UE** : tous les serveurs sont localisés à Francfort. Compatible avec la nLPD sans clause contractuelle complexe.
 
-- **Connecteurs Bexio, ProffixPX et Mosaïk**: la communauté tchèque a développé plusieurs intégrations natives pour les logiciels comptables suisses.
+- **Connecteurs Bexio, ProffixPX et Mosaïk** : la communauté tchèque a développé plusieurs intégrations natives pour les logiciels comptables suisses.
 
-- **Tarification prévisible**: facturation à l'opération, pas par utilisateur. Une PME de 30 personnes paie le même cadrage personnalisé qu'une de 5 personnes pour le même volume d'automatisations.
+- **Tarification prévisible** : facturation à l'opération, pas par utilisateur. Une PME de 30 personnes paie le même cadrage personnalisé qu'une de 5 personnes pour le même volume d'automatisations.
 
-- **Support multilingue**: la plateforme est disponible en français, allemand et italien.
+- **Support multilingue** : la plateforme est disponible en français, allemand et italien.
 
 ### Limites
 
@@ -55,17 +55,17 @@ Une fiduciaire à Lausanne qui souhaite synchroniser ses scans de factures (OCR)
 
 ## 3. n8n: la souveraineté des données pour les PME exigeantes
 
-Si Make est le « Suisse-friendly »,**n8n est le « Suisse-souverain »**. Cette plateforme open-source allemande peut être**auto-hébergée chez Infomaniak ou Exoscale**, ce qui signifie que vos données ne quittent jamais le territoire helvétique. Pour un cabinet médical, une étude d'avocats ou une banque privée, c'est l'option de référence.
+Si Make est le « Suisse-friendly », **n8n est le « Suisse-souverain »**. Cette plateforme open-source allemande peut être **auto-hébergée chez Infomaniak ou Exoscale**, ce qui signifie que vos données ne quittent jamais le territoire helvétique. Pour un cabinet médical, une étude d'avocats ou une banque privée, c'est l'option de référence.
 
 ### Pourquoi n8n séduit les PME suisses en 2026
 
-- **Hébergement 100 % suisse possible**: Infomaniak propose un déploiement managé n8n à Genève. Exoscale héberge à Zurich et Genève.
+- **Hébergement 100 % suisse possible** : Infomaniak propose un déploiement managé n8n à Genève. Exoscale héberge à Zurich et Genève.
 
-- **Aucune limite d'opérations**: une fois auto-hébergé, vous payez uniquement le serveur (environ cadrage personnalisé à cadrage personnalisé selon la charge), peu importe le volume.
+- **Aucune limite d'opérations** : une fois auto-hébergé, vous payez uniquement le serveur (environ cadrage personnalisé à cadrage personnalisé selon la charge), peu importe le volume.
 
-- **Open-source AGPL**: code source auditable, pas de risque de fermeture commerciale brutale.
+- **Open-source AGPL** : code source auditable, pas de risque de fermeture commerciale brutale.
 
-- **Compatible AI Act européen**: la transparence du moteur d'exécution facilite la documentation réglementaire.
+- **Compatible AI Act européen** : la transparence du moteur d'exécution facilite la documentation réglementaire.
 
 ### Limites
 
@@ -79,15 +79,15 @@ Si Make est le « Suisse-friendly »,**n8n est le « Suisse-souverain »**. Cett
 
 Un cabinet médical zurichois qui traite des rendez-vous patients, synchronise les dossiers avec un logiciel de gestion médicale et envoie des rappels SMS. La sensibilité des données médicales rend impossible un cloud étranger; n8n auto-hébergé chez Infomaniak résout ce problème.
 
-Pour aller plus loin sur ce cas spécifique, lisez notre article[Automatiser sans cloud étranger: n8n auto-hébergé pour PME suisses](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+Pour aller plus loin sur ce cas spécifique, lisez notre article [Automatiser sans cloud étranger: n8n auto-hébergé pour PME suisses](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ## 4. Zapier: roi des connecteurs, mais attention au Cloud Act
 
-**Zapier**est le pionnier de l'automatisation no-code. Avec**plus de 6000 intégrations**, il bat largement Make et n8n en couverture brute. Si vous utilisez des outils américains de niche (Notion, Airtable, Linear, ClickUp, Loom), Zapier est souvent la solution la plus rapide à mettre en place.
+**Zapier** est le pionnier de l'automatisation no-code. Avec **plus de 6000 intégrations**, il bat largement Make et n8n en couverture brute. Si vous utilisez des outils américains de niche (Notion, Airtable, Linear, ClickUp, Loom), Zapier est souvent la solution la plus rapide à mettre en place.
 
 ### Le problème de fond pour la Suisse
 
-Zapier est une entreprise américaine, hébergée principalement aux États-Unis. En vertu du**Cloud Act américain (2018)**, les autorités fédérales américaines peuvent contraindre Zapier à divulguer des données, même si elles concernent des citoyens suisses. Ce risque n'est pas théorique: il bloque l'usage de Zapier pour tout traitement de données personnelles sensibles (santé, finance, identité).
+Zapier est une entreprise américaine, hébergée principalement aux États-Unis. En vertu du **Cloud Act américain (2018)**, les autorités fédérales américaines peuvent contraindre Zapier à divulguer des données, même si elles concernent des citoyens suisses. Ce risque n'est pas théorique: il bloque l'usage de Zapier pour tout traitement de données personnelles sensibles (santé, finance, identité).
 
 ### Pour qui Zapier reste pertinent
 
@@ -110,37 +110,37 @@ Zapier est une entreprise américaine, hébergée principalement aux États-Unis
 | Profil PME | Recommandation | Pourquoi |
 | --- | --- | --- |
 | TPE 1-10 employés, services généraux | Make | Simplicité, cadrage personnalisé linéaire, conformité UE suffisante |
-| PME 10-50, fiduciaire ou comptabilité | Make(puis migration n8n) | Bexio natif, ROI rapide |
+| PME 10-50, fiduciaire ou comptabilité | Make (puis migration n8n) | Bexio natif, ROI rapide |
 | PME médicale, juridique, bancaire | n8n auto-hébergé | Souveraineté totale, conformité maximale |
 | Startup tech B2B export US | Zapier | Couverture connecteurs, rapidité |
 | ETI 50-250 avec équipe IT | n8n cloud Infomaniak | Scalabilité, contrôle, coût marginal nul |
 | Restaurant, hôtel multilingue | Make + Vocalis | Multilinguisme natif, automatisation appels et e-mails |
 
-Pour mieux comprendre comment combiner ces outils avec un assistant vocal IA dans le contexte suisse, lisez notre[guide complet sur l'assistant vocal IA pour PME](https://iapmesuisse.ch/fr/blog/assistant-vocal-ia-pme-guide-complet).
+Pour mieux comprendre comment combiner ces outils avec un assistant vocal IA dans le contexte suisse, lisez notre [guide complet sur l'assistant vocal IA pour PME](https://iapmesuisse.ch/fr/blog/assistant-vocal-ia-pme-guide-complet).
 
 ## 6. Coût total de possession (TCO) sur 24 mois
 
 Comparaison pour une PME de 25 employés, 50 000 opérations/mois:
 
-- **Make Pro**: ~cadrage personnalisé × 24 =**cadrage personnalisé**(logiciel) + 0 hosting =**cadrage personnalisé total**
+- **Make Pro** : ~cadrage personnalisé × 24 = **cadrage personnalisé** (logiciel) + 0 hosting = **cadrage personnalisé total**
 
-- **n8n auto-hébergé**: cadrage personnalisé logiciel + cadrage personnalisé hosting × 24 =**cadrage personnalisé total**(+ cadrage personnalisé setup initial =**cadrage personnalisé**)
+- **n8n auto-hébergé** : cadrage personnalisé logiciel + cadrage personnalisé hosting × 24 = **cadrage personnalisé total** (+ cadrage personnalisé setup initial = **cadrage personnalisé**)
 
-- **Zapier Team**: ~cadrage personnalisé × 24 =**cadrage personnalisé**(sans coûts cachés de conformité Cloud Act)
+- **Zapier Team** : ~cadrage personnalisé × 24 = **cadrage personnalisé** (sans coûts cachés de conformité Cloud Act)
 
-Sur 24 mois,**n8n est le plus économique**dès la deuxième année. Make domine sur la première année grâce à l'absence de coût d'installation.
+Sur 24 mois, **n8n est le plus économique** dès la deuxième année. Make domine sur la première année grâce à l'absence de coût d'installation.
 
 ## 7. Comment choisir: la check-list en 5 questions
 
-- **Vos données sont-elles sensibles (santé, juridique, RH, finance)?**Oui → n8n auto-hébergé. Non → continuez.
+- **Vos données sont-elles sensibles (santé, juridique, RH, finance)?** Oui → n8n auto-hébergé. Non → continuez.
 
-- **Avez-vous un budget IT (interne ou partenaire) pour gérer un serveur?**Oui → n8n. Non → Make.
+- **Avez-vous un budget IT (interne ou partenaire) pour gérer un serveur?** Oui → n8n. Non → Make.
 
-- **Combien d'opérations par mois estimez-vous?**Plus de 100 000 → n8n. Sinon → Make ou Zapier.
+- **Combien d'opérations par mois estimez-vous?** Plus de 100 000 → n8n. Sinon → Make ou Zapier.
 
-- **Quels outils centraux dans votre stack?**Bexio, ProffixPX, Twint → Make ou n8n. Notion, Airtable, ClickUp → Zapier.
+- **Quels outils centraux dans votre stack?** Bexio, ProffixPX, Twint → Make ou n8n. Notion, Airtable, ClickUp → Zapier.
 
-- **Importance du multilinguisme FR/DE/IT?**Élevée → Make (interface) ou n8n (logique métier).
+- **Importance du multilinguisme FR/DE/IT?** Élevée → Make (interface) ou n8n (logique métier).
 
 ## 8. Migration: peut-on changer d'outil sans tout casser?
 
@@ -150,11 +150,11 @@ Pour une PME romande, le scénario typique est: démarrer avec Make pour valider
 
 ## 9. Conclusion: la recommandation IAPME Suisse
 
-Pour la majorité des PME suisses qui débutent en 2026,**Make est le meilleur point d'entrée**. La courbe d'apprentissage est plate, la conformité UE est suffisante pour 80 % des cas d'usage, et le ROI est mesurable en 30 à 60 jours.
+Pour la majorité des PME suisses qui débutent en 2026, **Make est le meilleur point d'entrée**. La courbe d'apprentissage est plate, la conformité UE est suffisante pour 80 % des cas d'usage, et le ROI est mesurable en 30 à 60 jours.
 
-Pour les PME manipulant des données sensibles ou qui souhaitent maîtriser totalement leur stack à long terme,**n8n auto-hébergé est l'investissement stratégique de 2026**. La souveraineté des données devient un argument commercial réel, en particulier face à des clients institutionnels suisses.
+Pour les PME manipulant des données sensibles ou qui souhaitent maîtriser totalement leur stack à long terme, **n8n auto-hébergé est l'investissement stratégique de 2026**. La souveraineté des données devient un argument commercial réel, en particulier face à des clients institutionnels suisses.
 
-**Zapier**reste un excellent outil pour des cas spécifiques (export US, connecteurs de niche) mais ne devrait jamais traiter de données personnelles suisses sensibles tant que la question du Cloud Act n'est pas tranchée par un accord intergouvernemental CH-USA.
+**Zapier** reste un excellent outil pour des cas spécifiques (export US, connecteurs de niche) mais ne devrait jamais traiter de données personnelles suisses sensibles tant que la question du Cloud Act n'est pas tranchée par un accord intergouvernemental CH-USA.
 
 ## Pour aller plus loin
 
@@ -184,11 +184,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -254,7 +254,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

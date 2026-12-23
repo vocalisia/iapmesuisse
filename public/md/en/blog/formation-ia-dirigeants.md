@@ -1,6 +1,6 @@
 # AI Training for Executives: Where to Start
 
-> Comprehensive guide to AI training for Swiss SME executives: available programs, costs in custom project scope, formats, durations, and advice on choosing the right training for your needs.
+> Comprehensive guide to AI training for Swiss SME executives: available programs, costs in CHF, formats, durations, and advice on choosing the right training for your needs.
 
 Source: https://iapmesuisse.ch/en/blog/formation-ia-dirigeants
 
@@ -20,7 +20,7 @@ By 2026, 45% of Swiss SMEs plan to increase their investments in AI. Executives 
 
 ### A Governance Challenge
 
-The[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)imposes personal responsibility on executives for data management. With AI, this responsibility extends to algorithmic decisions, potential biases, and ethical implications. An untrained executive exposes themselves to legal and reputational risks.
+The [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme) imposes personal responsibility on executives for data management. With AI, this responsibility extends to algorithmic decisions, potential biases, and ethical implications. An untrained executive exposes themselves to legal and reputational risks.
 
 ### A Leadership Challenge
 
@@ -157,7 +157,7 @@ If you answer "no" to most: start at Level 1. If you answer "yes" to all: aim di
 
 - **Availability**: A 12-week CAS requires about 8–10 hours per week. Ensure you can allocate this time.
 
-- **Budget**: Beyond direct costs, factor in opportunity costs (time spent in training instead of managing). Some programs qualify for[cantonal subsidies](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse).
+- **Budget**: Beyond direct costs, factor in opportunity costs (time spent in training instead of managing). Some programs qualify for [cantonal subsidies](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse).
 
 - **Format**: In-person fosters networking and hands-on learning; online offers more flexibility.
 
@@ -251,11 +251,11 @@ If we were to design the perfect training program for a Swiss SME executive, it 
 
 Executive training is just the starting point. For AI to deliver tangible results, all employees must be onboarded:
 
-- **General Awareness**(2 hours): for all employees
+- **General Awareness** (2 hours): for all employees
 
-- **Job-Specific Training**(1–2 days): tailored to each department (sales, marketing, HR, finance)
+- **Job-Specific Training** (1–2 days): tailored to each department (sales, marketing, HR, finance)
 
-- **Advanced Training**(3–5 days): for AI champions and power users
+- **Advanced Training** (3–5 days): for AI champions and power users
 
 - **Community of Practice**: monthly sessions for experience sharing
 
@@ -279,11 +279,11 @@ AI training for executives is not a luxury but a strategic investment whose retu
 
 The key is not to aim for perfection from the start but to begin, experiment, and learn continuously. Executives who commit to this learning journey today will be the ones confidently leading their companies into the next decade.
 
-**Would you like a tailored training program for your executive team?**[Request your free audit](https://iapmesuisse.ch/en/contact)and receive a program proposal adapted to your level and objectives.
+**Would you like a tailored training program for your executive team?** [Request your free audit](https://iapmesuisse.ch/en/contact) and receive a program proposal adapted to your level and objectives.
 
 ### Related Articles
 
-- [Artificial Intelligence for Swiss SMEs: Comprehensive Guide 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026)— Pillar article
+- [Artificial Intelligence for Swiss SMEs: Comprehensive Guide 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026) — Pillar article
 
 - [AI Tools Tested and Approved for Swiss SMEs](https://iapmesuisse.ch/fr/blog/outils-ia-pme-suisses)
 
@@ -305,11 +305,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

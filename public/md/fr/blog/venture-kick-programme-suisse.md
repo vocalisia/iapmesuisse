@@ -1,6 +1,6 @@
 # Venture Kick Suisse 2026: guide complet — comment candidater et maximiser vos chances
 
-> Venture Kick: tout ce que vous devez savoir sur ce programme de financement de startups suisses (cadrage personnalisé non dilutifs). Phases, critères, candidature, et comment l'IA vous donne un avantage.
+> Venture Kick: tout ce que vous devez savoir sur ce programme de financement de startups suisses (financement non dilutif). Phases, critères, candidature, et comment l'IA vous donne un avantage.
 
 Source: https://iapmesuisse.ch/fr/blog/venture-kick-programme-suisse
 
@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/fr/blog/venture-kick-programme-suisse
 
 ## Venture Kick Suisse: guide complet 2026
 
-**Venture Kick**est le programme d'amorçage le plus réputé de Suisse. Depuis 2007, il a financé plus de**860 startups**avec un total de**plus de 38 millions de cadrage personnalisé**distribués — sans prendre aucune part au capital. Ce guide détaille les trois phases du programme, les critères de sélection, la procédure de candidature complète, et comment l'intelligence artificielle peut significativement renforcer votre dossier.
+**Venture Kick** est le programme d'amorçage le plus réputé de Suisse. Depuis 2007, il a financé plus de **860 startups** avec un total de **plus de 38 millions de cadrage personnalisé** distribués — sans prendre aucune part au capital. Ce guide détaille les trois phases du programme, les critères de sélection, la procédure de candidature complète, et comment l'intelligence artificielle peut significativement renforcer votre dossier.
 
 ## Qu'est-ce que Venture Kick?
 
@@ -16,21 +16,21 @@ Venture Kick est une fondation privée suisse financée par des philanthropes et
 
 **Caractéristiques clés:**
 
-- **Non dilutif**: aucune prise de participation
+- **Non dilutif** : aucune prise de participation
 
-- **cadrage personnalisé maximum**sur trois phases
+- **cadrage personnalisé maximum** sur trois phases
 
-- **Ouvert aux startups issues des hautes écoles suisses**(ou avec un lien académique)
+- **Ouvert aux startups issues des hautes écoles suisses** (ou avec un lien académique)
 
-- **Deux cycles par année**: janvier et juin
+- **Deux cycles par année** : janvier et juin
 
-- **Candidature en continu**— on peut soumettre à n'importe quel moment
+- **Candidature en continu** — on peut soumettre à n'importe quel moment
 
 ## Les trois phases de Venture Kick
 
 ### Phase 1 — cadrage personnalisé (pitch de 10 minutes)
 
-La première phase est la porte d'entrée du programme. Vous présentez votre startup à un jury de 3 à 5 experts en**10 minutes**(7 minutes de présentation + 3 minutes de Q&R).
+La première phase est la porte d'entrée du programme. Vous présentez votre startup à un jury de 3 à 5 experts en **10 minutes** (7 minutes de présentation + 3 minutes de Q&R).
 
 **Ce que le jury évalue:**
 
@@ -42,7 +42,7 @@ La première phase est la porte d'entrée du programme. Vous présentez votre st
 
 - Clarté du problème résolu
 
-Les startups retenues reçoivent**cadrage personnalisé**et accèdent à la Phase 2. Le taux de sélection est d'environ**30–40 %**à ce stade.
+Les startups retenues reçoivent **cadrage personnalisé** et accèdent à la Phase 2. Le taux de sélection est d'environ **30–40 %** à ce stade.
 
 ### Phase 2 — cadrage personnalisé (validation du business model)
 
@@ -58,7 +58,7 @@ Sur 2 jours intensifs (Venture Kick Kicker), les équipes travaillent leur busin
 
 - Potentiel de levée de fonds suivante
 
-Les laureats reçoivent**cadrage personnalisé**supplémentaires (total: cadrage personnalisé) et sont invités en Phase 3.
+Les laureats reçoivent **cadrage personnalisé** supplémentaires (total: cadrage personnalisé) et sont invités en Phase 3.
 
 ### Phase 3 — cadrage personnalisé (accélération complète)
 
@@ -66,7 +66,7 @@ La Phase 3 est le cœur du programme: une semaine résidentielle intensive (Vent
 
 **Ce que vous obtenez:**
 
-- **cadrage personnalisé**en cash (total cumulé: cadrage personnalisé)
+- **cadrage personnalisé** en cash (total cumulé: cadrage personnalisé)
 
 - Accès au réseau Alumni Venture Kick (860+ fondateurs)
 
@@ -76,25 +76,25 @@ La Phase 3 est le cœur du programme: une semaine résidentielle intensive (Vent
 
 ## Critères d'éligibilité
 
-Pour candidater à Venture Kick, votre startup doit remplir**tous ces critères**:
+Pour candidater à Venture Kick, votre startup doit remplir **tous ces critères** :
 
-- **Origine académique**: la startup est issue d'une haute école suisse, ou au moins un des fondateurs a un lien académique avec une institution suisse (EPFL, ETH, UniGE, UniBE, FHNW, HES-SO, etc.)
+- **Origine académique** : la startup est issue d'une haute école suisse, ou au moins un des fondateurs a un lien académique avec une institution suisse (EPFL, ETH, UniGE, UniBE, FHNW, HES-SO, etc.)
 
-- **Moins de 3 ans**: la startup a été fondée il y a moins de 3 ans au moment de la candidature
+- **Moins de 3 ans** : la startup a été fondée il y a moins de 3 ans au moment de la candidature
 
-- **Innovation technologique**: le produit est basé sur une technologie innovante, pas uniquement un service ou un modèle commercial
+- **Innovation technologique** : le produit est basé sur une technologie innovante, pas uniquement un service ou un modèle commercial
 
-- **Potentiel de scalabilité**: le marché adressable doit être suffisamment large pour justifier une ambition de croissance internationale
+- **Potentiel de scalabilité** : le marché adressable doit être suffisamment large pour justifier une ambition de croissance internationale
 
-- **Siège en Suisse**: l'entreprise doit être domiciliée en Suisse (ou s'y engager avant le début du programme)
+- **Siège en Suisse** : l'entreprise doit être domiciliée en Suisse (ou s'y engager avant le début du programme)
 
-> **Note**: Les startups dans les domaines IA, deeptech, biotech, cleantech, medtech et fintech sont particulièrement bien représentées dans les cohortes Venture Kick.
+> **Note** : Les startups dans les domaines IA, deeptech, biotech, cleantech, medtech et fintech sont particulièrement bien représentées dans les cohortes Venture Kick.
 
 ## Comment candidater: étapes détaillées
 
 ### Étape 1 — Créer votre profil en ligne
 
-Rendez-vous sur[venturekick.ch](https://www.venturekick.ch/)et créez un compte startup. Le formulaire de candidature demande:
+Rendez-vous sur [venturekick.ch](https://www.venturekick.ch/) et créez un compte startup. Le formulaire de candidature demande:
 
 - Description du projet (500 mots max)
 
@@ -160,7 +160,7 @@ Les questions du jury Venture Kick sont relativement prévisibles. Un LLM peut g
 
 En 2026, présenter un produit intégrant l'IA n'est plus optionnel — c'est attendu. Les jurys évaluent votre capacité à exploiter l'IA pour accélérer la croissance sans augmentation proportionnelle des coûts. Montrez comment votre architecture IA permet la scalabilité.
 
-Notre équipe peut vous aider à intégrer des modules IA dans votre produit avant la candidature — voir notre[guide d'intégration IA pour startups suisses](https://iapmesuisse.ch/fr/blog/ia-innovation-startup-suisse-guide-2026).
+Notre équipe peut vous aider à intégrer des modules IA dans votre produit avant la candidature — voir notre [guide d'intégration IA pour startups suisses](https://iapmesuisse.ch/fr/blog/ia-innovation-startup-suisse-guide-2026).
 
 ## Statistiques Venture Kick 2026
 
@@ -177,13 +177,13 @@ Notre équipe peut vous aider à intégrer des modules IA dans votre produit ava
 
 Si votre startup ne remplit pas les critères d'éligibilité Venture Kick:
 
-- **[MassChallenge Suisse](https://iapmesuisse.ch/fr/blog/masschallenge-suisse-guide-2026)**— ouvert à toutes startups, sans lien académique requis
+- **[MassChallenge Suisse](https://iapmesuisse.ch/fr/blog/masschallenge-suisse-guide-2026)** — ouvert à toutes startups, sans lien académique requis
 
-- **[Innosuisse Startup Booster](https://iapmesuisse.ch/fr/blog/innovation-cheque-innosuisse-guide)**— coaching gratuit, pas de financement direct
+- **[Innosuisse Startup Booster](https://iapmesuisse.ch/fr/blog/innovation-cheque-innosuisse-guide)** — coaching gratuit, pas de financement direct
 
-- **[Accélérateurs sectoriels](https://iapmesuisse.ch/fr/blog/accelerateur-startup-suisse-2026)**— DayOne (healthtech), Dart Labs (deeptech), Kickstart (B2B)
+- **[Accélérateurs sectoriels](https://iapmesuisse.ch/fr/blog/accelerateur-startup-suisse-2026)** — DayOne (healthtech), Dart Labs (deeptech), Kickstart (B2B)
 
-- **[Aides cantonales à l'innovation](https://iapmesuisse.ch/fr/blog/aides-innovation-suisse-2026)**— subventions directes sans lien académique obligatoire
+- **[Aides cantonales à l'innovation](https://iapmesuisse.ch/fr/blog/aides-innovation-suisse-2026)** — subventions directes sans lien académique obligatoire
 
 ## Notre accompagnement pour les candidats Venture Kick
 
@@ -201,15 +201,20 @@ Chez IAP ME Suisse, nous avons accompagné des candidats Venture Kick sur:
 
 ## FAQ — Venture Kick Suisse
 
-**Venture Kick prend-il des parts dans ma startup?**Non. Venture Kick est entièrement non dilutif. Les cadrage personnalisé sont des cadrage personnalisé en espèces, sans contrepartie en equity. C'est ce qui en fait le programme d'amorçage le plus attractif de Suisse.
+**Venture Kick prend-il des parts dans ma startup?**
+Non. Venture Kick est entièrement non dilutif. Les cadrage personnalisé sont des cadrage personnalisé en espèces, sans contrepartie en equity. C'est ce qui en fait le programme d'amorçage le plus attractif de Suisse.
 
-**Peut-on candidater plusieurs fois à Venture Kick?**Oui. Si vous n'êtes pas sélectionné en Phase 1, vous pouvez recandidater au prochain cycle (6 mois plus tard) avec un dossier amélioré. Plusieurs startups ont été acceptées à leur deuxième ou troisième tentative.
+**Peut-on candidater plusieurs fois à Venture Kick?**
+Oui. Si vous n'êtes pas sélectionné en Phase 1, vous pouvez recandidater au prochain cycle (6 mois plus tard) avec un dossier amélioré. Plusieurs startups ont été acceptées à leur deuxième ou troisième tentative.
 
-**Faut-il avoir un prototype pour candidater?**Non obligatoirement, mais un MVP ou un proof-of-concept augmente significativement vos chances. Le jury Phase 1 évalue principalement la technologie et l'équipe, pas nécessairement un produit finalisé.
+**Faut-il avoir un prototype pour candidater?**
+Non obligatoirement, mais un MVP ou un proof-of-concept augmente significativement vos chances. Le jury Phase 1 évalue principalement la technologie et l'équipe, pas nécessairement un produit finalisé.
 
-**Peut-on cumuler Venture Kick avec d'autres financements?**Oui. Venture Kick est cumulable avec l'Innovationscheck InnoSuisse, les subventions cantonales, les aides EU Horizon Europe, et les levées de fonds privées. Il n'y a aucune clause d'exclusivité.
+**Peut-on cumuler Venture Kick avec d'autres financements?**
+Oui. Venture Kick est cumulable avec l'Innovationscheck InnoSuisse, les subventions cantonales, les aides EU Horizon Europe, et les levées de fonds privées. Il n'y a aucune clause d'exclusivité.
 
-**Quel secteur a le plus de chances à Venture Kick en 2026?**Les secteurs IA/deeptech, cleantech et healthtech dominent les cohortes récentes. Mais tout secteur est éligible si la technologie est vraiment innovante et protégeable (brevet, secret de fabrication, données propriétaires).
+**Quel secteur a le plus de chances à Venture Kick en 2026?**
+Les secteurs IA/deeptech, cleantech et healthtech dominent les cohortes récentes. Mais tout secteur est éligible si la technologie est vraiment innovante et protégeable (brevet, secret de fabrication, données propriétaires).
 
 ## Méthode et fiabilité
 
@@ -223,7 +228,7 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
@@ -293,7 +298,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

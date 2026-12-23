@@ -8,19 +8,19 @@ Source: https://iapmesuisse.ch/fr/blog/aides-innovation-suisse-2026
 
 ## Aides à l'innovation Suisse 2026
 
-La Suisse consacre plus de**3,1 % de son PIB à la recherche et développement**— l'un des taux les plus élevés au monde. Une part significative de ces investissements est accessible aux PME sous forme d'**aides à l'innovation**directes et indirectes. Ce guide recense l'ensemble des dispositifs disponibles en 2026, explique les conditions d'accès, et détaille les stratégies pour maximiser l'enveloppe totale mobilisable.
+La Suisse consacre plus de **3,1 % de son PIB à la recherche et développement** — l'un des taux les plus élevés au monde. Une part significative de ces investissements est accessible aux PME sous forme d'**aides à l'innovation** directes et indirectes. Ce guide recense l'ensemble des dispositifs disponibles en 2026, explique les conditions d'accès, et détaille les stratégies pour maximiser l'enveloppe totale mobilisable.
 
 ## Pourquoi les PME suisses sous-utilisent les aides à l'innovation
 
-Selon une étude de l'OCDE (2024), moins de**18 % des PME suisses éligibles**ont accès à au moins une forme d'aide publique à l'innovation. Les raisons principales:
+Selon une étude de l'OCDE (2024), moins de **18 % des PME suisses éligibles** ont accès à au moins une forme d'aide publique à l'innovation. Les raisons principales:
 
-- **Méconnaissance des dispositifs**: l'offre est fragmentée sur 26 cantons + niveau fédéral + EU
+- **Méconnaissance des dispositifs** : l'offre est fragmentée sur 26 cantons + niveau fédéral + EU
 
-- **Complexité administrative**: dossiers techniques détaillés, partenaires académiques requis
+- **Complexité administrative** : dossiers techniques détaillés, partenaires académiques requis
 
-- **Perception de non-éligibilité**: les PME pensent souvent que ces aides s'adressent aux grandes entreprises
+- **Perception de non-éligibilité** : les PME pensent souvent que ces aides s'adressent aux grandes entreprises
 
-- **Manque de temps**: préparer un dossier InnoSuisse prend 20–50 heures
+- **Manque de temps** : préparer un dossier InnoSuisse prend 20–50 heures
 
 Ce guide vise à corriger cela.
 
@@ -30,9 +30,9 @@ Ce guide vise à corriger cela.
 
 #### 1. Innovationscheck InnoSuisse
 
-**Le plus accessible**pour démarrer.
+**Le plus accessible** pour démarrer.
 
-- Montant:**cadrage personnalisé**(standard) /**cadrage personnalisé**(étendu)
+- Montant: une version **standard** et une version **étendue**, plafonds à vérifier auprès d'Innosuisse
 
 - Pour: étude de faisabilité ou PoC avec une haute école suisse
 
@@ -42,13 +42,13 @@ Ce guide vise à corriger cela.
 
 - Éligibilité: toute PME suisse (moins de 250 employés) avec un projet innovant
 
-> Idéal pour financer une étude de faisabilité sur l'implémentation IA dans votre PME.[Guide complet Innovationscheck](https://iapmesuisse.ch/fr/blog/innovation-cheque-innosuisse-guide)
+> Idéal pour financer une étude de faisabilité sur l'implémentation IA dans votre PME. [Guide complet Innovationscheck](https://iapmesuisse.ch/fr/blog/innovation-cheque-innosuisse-guide)
 
 #### 2. Projet d'innovation InnoSuisse (R&D)
 
-**Le plus généreux**pour les projets structurés.
+**Le plus généreux** pour les projets structurés.
 
-- Montant: jusqu'à**50 % des coûts de recherche**, max ~cadrage personnalisé
+- Montant: jusqu'à **50 % des coûts de recherche**, selon le projet
 
 - Pour: projets R&D de 12–36 mois avec partenaire académique
 
@@ -58,9 +58,9 @@ Ce guide vise à corriger cela.
 
 #### 3. Coaching Innovation InnoSuisse
 
-**Le plus stratégique**pour structurer votre démarche.
+**Le plus stratégique** pour structurer votre démarche.
 
-- Valeur: jusqu'à**cadrage personnalisé**(coaching pris en charge)
+- Valeur: un coaching **pris en charge**, dans la limite d'un plafond
 
 - Pour: accompagnement entrepreneurial sur stratégie, financement, internationalisation
 
@@ -72,7 +72,7 @@ Ce guide vise à corriger cela.
 
 Pour les jeunes entreprises innovantes (moins de 5 ans).
 
-- Programme de**80 heures**de coaching entrepreneurial intensif
+- Programme de **80 heures** de coaching entrepreneurial intensif
 
 - Gratuit, mais sélectif (dossier de candidature + entretien)
 
@@ -80,70 +80,70 @@ Pour les jeunes entreprises innovantes (moins de 5 ans).
 
 ### B. Crédit d'impôt R&D (loi fédérale)
 
-**Depuis 2020**, les entreprises qui réalisent des travaux R&D en Suisse bénéficient d'une déduction fiscale de**150 %**de leurs dépenses de personnel R&D (vs 100 % standard).
+**Depuis 2020**, les entreprises qui réalisent des travaux R&D en Suisse bénéficient d'une déduction fiscale de **150 %** de leurs dépenses de personnel R&D (vs 100 % standard).
 
 **Calcul:**
 
-- cadrage personnalisé de salaires R&D → déduction de cadrage personnalisé
+- Les salaires R&D sont déductibles à **150 %** de leur montant
 
-- Économie d'impôt effective: cadrage personnalisé à cadrage personnalisé selon taux cantonal (12–22%)
+- L'économie d'impôt effective dépend du taux cantonal (12–22 %)
 
-**Conditions:**travaux R&D réalisés en Suisse, documentation précise des activités (cahier de recherche, relevés temps).
+**Conditions:** travaux R&D réalisés en Suisse, documentation précise des activités (cahier de recherche, relevés temps).
 
 ### C. Aides cantonales principales
 
-| Canton | Programme | Montant max | Type |
-| --- | --- | --- | --- |
-| Vaud | PME Numériques | cadrage personnalisé | Subvention directe |
-| Vaud | Innovative Vaud | cadrage personnalisé | Prêt/subvention |
-| Genève | Genève Numérique | Variable | Accompagnement + aide |
-| Genève | OPI prêt innovation | cadrage personnalisé | Prêt à taux réduit |
-| Zurich | Digitalisierungsbonus | cadrage personnalisé | Subvention |
-| Berne | BEF Innovation | cadrage personnalisé | Subvention |
-| Valais | Wallis Digital | cadrage personnalisé | Subvention |
-| Fribourg | Fribourg Digital | cadrage personnalisé | Accompagnement |
-| Neuchâtel | Neuchâtel Innov. | cadrage personnalisé | Prêt |
-| Soleure | KMU Digital | cadrage personnalisé | Subvention |
+| Canton | Programme | Type |
+| --- | --- | --- |
+| Vaud | PME Numériques | Subvention directe |
+| Vaud | Innovative Vaud | Prêt/subvention |
+| Genève | Genève Numérique | Accompagnement + aide |
+| Genève | OPI prêt innovation | Prêt à taux réduit |
+| Zurich | Digitalisierungsbonus | Subvention |
+| Berne | BEF Innovation | Subvention |
+| Valais | Wallis Digital | Subvention |
+| Fribourg | Fribourg Digital | Accompagnement |
+| Neuchâtel | Neuchâtel Innov. | Prêt |
+| Soleure | KMU Digital | Subvention |
 
 ### D. Aides sectorielles spécialisées
 
 #### Aides MedTech / HealthTech
 
-- **Innosuisse + HUG/CHUV**: parcours accéléré pour les startups santé avec données cliniques
+- **Innosuisse + HUG/CHUV** : parcours accéléré pour les startups santé avec données cliniques
 
-- **Interpharma**: programme de soutien à l'innovation biotech/pharma
+- **Interpharma** : programme de soutien à l'innovation biotech/pharma
 
-- **DayOne Basel**: subventions + accès aux corporates pharma pour medtech accelerator Switzerland
+- **DayOne Basel** : subventions + accès aux corporates pharma pour medtech accelerator Switzerland
 
 #### Aides Cleantech / Environnement
 
-- **Fondation Mava**: projets à impact environnemental
+- **Fondation Mava** : projets à impact environnemental
 
-- **Cleantech Alps**: réseau alpin avec financement de pré-études
+- **Cleantech Alps** : réseau alpin avec financement de pré-études
 
-- **EnAW (Agence de l'énergie pour l'économie)**: aide à l'efficience énergétique
+- **EnAW (Agence de l'énergie pour l'économie)** : aide à l'efficience énergétique
 
 #### Aides IA / Digital
 
-- **Swiss AI Center (Sierre)**: projets IA avec HES-SO, accès à des GPU et à des experts IA
+- **Swiss AI Center (Sierre)** : projets IA avec HES-SO, accès à des GPU et à des experts IA
 
-- **IDIAP Research Institute**: partenariats pour projets NLP, computer vision, audio
+- **IDIAP Research Institute** : partenariats pour projets NLP, computer vision, audio
 
-- **SDSC (Swiss Data Science Center)**: data science pour PME avec EPFL/ETH
+- **SDSC (Swiss Data Science Center)** : data science pour PME avec EPFL/ETH
 
 #### Aides Fintech
 
-- **SIF (Secrétariat d'État aux questions financières)**: sandbox réglementaire pour fintech
+- **SIF (Secrétariat d'État aux questions financières)** : sandbox réglementaire pour fintech
 
-- **SwissFintech**: réseau et accès investisseurs fintech
+- **SwissFintech** : réseau et accès investisseurs fintech
 
-- **Fintech Valley Vaud**: programme d'accompagnement fintech romand
+- **Fintech Valley Vaud** : programme d'accompagnement fintech romand
 
 ### E. Aides européennes accessibles
 
 #### Eurostars (PME innovantes avec partenaires EU)
 
-- Financement de**50 % des coûts**du projet, max cadrage personnalisé
+- Financement de **50 % des coûts** du projet, dans la limite d'un plafond
 
 - Condition: collaboration avec au moins un partenaire dans un pays Eurostars
 
@@ -155,9 +155,9 @@ Pour les jeunes entreprises innovantes (moins de 5 ans).
 
 La Suisse a un accès partiel à l'EIC en 2026 (statut d'association en cours de négociation):
 
-- **EIC Pathfinder**: technologies émergentes, financement cadrage personnalisé–5 millions
+- **EIC Pathfinder** : technologies émergentes, financement de plusieurs millions
 
-- **EIC Transition**: mise à l'échelle, cadrage personnalisé–5 millions
+- **EIC Transition** : mise à l'échelle, financement de plusieurs millions
 
 #### Life Sciences Switzerland (lien EU)
 
@@ -165,24 +165,28 @@ Pour les entreprises biotech/medtech avec partenaires EU: Innovative Medicines I
 
 ### F. Fondations privées et philanthropiques
 
-| Fondation | Focus | Montant type |
-| --- | --- | --- |
-| Gebert Rüf | Science, technologie, spin-offs HE | cadrage personnalisé–500 000 |
-| Mercator Suisse | Education, intégration, changement climatique | Variable |
-| Avina | Durabilité, démocratie | cadrage personnalisé–200 000 |
-| Ernst Göhner | PME, culture, recherche | cadrage personnalisé–100 000 |
-| Sophie & Karl Binding | Bâle-Ville, culture, éducation | Variable |
-| Fondation BNP Paribas | IA, climat, inclusion | cadrage personnalisé–100 000 |
+| Fondation | Focus |
+| --- | --- |
+| Gebert Rüf | Science, technologie, spin-offs HE |
+| Mercator Suisse | Education, intégration, changement climatique |
+| Avina | Durabilité, démocratie |
+| Ernst Göhner | PME, culture, recherche |
+| Sophie & Karl Binding | Bâle-Ville, culture, éducation |
+| Fondation BNP Paribas | IA, climat, inclusion |
 
 ## Stratégie de cumul: maximiser l'enveloppe
 
-Les aides suisses à l'innovation sont**cumulables**à condition de ne pas financer deux fois la même dépense. Voici une stratégie en 5 étapes:
+Les aides suisses à l'innovation sont **cumulables** à condition de ne pas financer deux fois la même dépense. Voici une stratégie en 5 étapes:
 
 ```
-Mois 1–2 → Innovationscheck (cadrage personnalisé): valider la faisabilité IA Mois 2–4 → Aide cantonale (cadrage personnalisé–30 000): prototype + 1er client Mois 3–6 → Dossier Projet InnoSuisse R&D: financer le développement complet Mois 6+ → Coaching Innovation (cadrage personnalisé): structurer la croissance Continu → Crédit R&D 150%: optimisation fiscale sur toute la période
+Mois 1–2 → Innovationscheck: valider la faisabilité IA
+Mois 2–4 → Aide cantonale: prototype + 1er client
+Mois 3–6 → Dossier Projet InnoSuisse R&D: financer le développement complet
+Mois 6+ → Coaching Innovation: structurer la croissance
+Continu → Crédit R&D 150%: optimisation fiscale sur toute la période
 ```
 
-**Enveloppe totale potentielle sur 24 mois: cadrage personnalisé à cadrage personnalisé selon la taille et la nature du projet.**
+**L'enveloppe totale sur 24 mois varie fortement selon la taille et la nature du projet.**
 
 ## L'IA au service du montage des dossiers
 
@@ -212,27 +216,36 @@ Un agent IA peut surveiller en continu:
 
 Les projets d'implémentation IA (intégration LLMs, automatisation, analyse de données) sont éligibles à la quasi-totalité des aides listées dans ce guide. InnoSuisse finance spécifiquement:
 
-- Les projets de mise en œuvre d'IA dans des PME suisses en partenariat avec le**Swiss AI Center**(Sierre)
+- Les projets de mise en œuvre d'IA dans des PME suisses en partenariat avec le **Swiss AI Center** (Sierre)
 
-- Les projets de transformation numérique IA avec l'**IDIAP**(Martigny)
+- Les projets de transformation numérique IA avec l'**IDIAP** (Martigny)
 
-Notre équipe peut vous aider à monter un dossier InnoSuisse pour votre projet IA.[Audit gratuit 30 min](https://iapmesuisse.ch/fr/contact)
+Notre équipe peut vous aider à monter un dossier InnoSuisse pour votre projet IA. [Audit gratuit 30 min](https://iapmesuisse.ch/fr/contact)
 
 ## FAQ — Aides à l'innovation Suisse
 
-**Quelle est la première aide à demander pour une PME qui démarre un projet IA?**L'Innovationscheck InnoSuisse (cadrage personnalisé–15 000) est le point de départ idéal. Délai court (4–6 semaines), taux d'acceptation élevé (~85%), et il finance exactement le type d'étude de faisabilité nécessaire avant de s'engager dans un grand projet.
+**Quelle est la première aide à demander pour une PME qui démarre un projet IA?**
+L'Innovationscheck InnoSuisse est le point de départ idéal. Délai court (4–6 semaines), taux d'acceptation élevé (~85%), et il finance exactement le type d'étude de faisabilité nécessaire avant de s'engager dans un grand projet.
 
-**Peut-on cumuler une aide cantonale et une aide InnoSuisse?**Oui, dans la mesure où les aides ne financent pas les mêmes dépenses. Une aide cantonale pour les coûts de personnel internes et un Innovationscheck pour les coûts de la haute école sont tout à fait cumulables.
+**Peut-on cumuler une aide cantonale et une aide InnoSuisse?**
+Oui, dans la mesure où les aides ne financent pas les mêmes dépenses. Une aide cantonale pour les coûts de personnel internes et un Innovationscheck pour les coûts de la haute école sont tout à fait cumulables.
 
-**Les aides à l'innovation sont-elles remboursables?**Les subventions directes (InnoSuisse, la plupart des aides cantonales) ne sont pas remboursables. Les prêts innovation (OPI Genève, Neuchâtel) sont remboursables à taux réduit. Le crédit R&D est un avantage fiscal, pas une avance.
+**Les aides à l'innovation sont-elles remboursables?**
+Les subventions directes (InnoSuisse, la plupart des aides cantonales) ne sont pas remboursables. Les prêts innovation (OPI Genève, Neuchâtel) sont remboursables à taux réduit. Le crédit R&D est un avantage fiscal, pas une avance.
 
-**Combien de temps pour recevoir une aide InnoSuisse R&D après approbation?**Le versement se fait généralement par tranches liées à l'avancement du projet (rapport d'étape). La première tranche est disponible environ 3 mois après la signature de la convention.
+**Combien de temps pour recevoir une aide InnoSuisse R&D après approbation?**
+Le versement se fait généralement par tranches liées à l'avancement du projet (rapport d'étape). La première tranche est disponible environ 3 mois après la signature de la convention.
 
-**Faut-il un comptable spécialisé pour gérer les dossiers d'aides à l'innovation?**Ce n'est pas obligatoire mais fortement recommandé pour les projets InnoSuisse R&D (budgets complexes, obligations de reporting). Pour les Innovationschecks et aides cantonales simples, un bon dossier bien documenté suffit.
+**Faut-il un comptable spécialisé pour gérer les dossiers d'aides à l'innovation?**
+Ce n'est pas obligatoire mais fortement recommandé pour les projets InnoSuisse R&D (budgets complexes, obligations de reporting). Pour les Innovationschecks et aides cantonales simples, un bon dossier bien documenté suffit.
 
 ## Pour aller plus loin
 
-Pour approfondir ce sujet, consultez[Subventions PME Suisse 2026: guide complet des aides fédérales, cantonales et européennes](https://iapmesuisse.ch/fr/blog/subventions-pme-suisse-guide-2026).
+Pour approfondir ce sujet, consultez [Subventions PME Suisse 2026: guide complet des aides fédérales, cantonales et européennes](https://iapmesuisse.ch/fr/blog/subventions-pme-suisse-guide-2026).
+
+## Guide pilier associé
+
+Pour articuler aides fédérales, aides cantonales et partenaire de recherche, consultez le [guide pour financer un projet d'IA en Suisse](https://iapmesuisse.ch/fr/blog/financer-projet-ia-pme-suisse-aides-guide-pilier-2026).
 
 ## Méthode et fiabilité
 
@@ -246,11 +259,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -316,7 +329,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

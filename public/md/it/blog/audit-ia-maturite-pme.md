@@ -1,6 +1,6 @@
 # Audit IA: valutare la maturità digitale della vostra PMI
 
-> Come valutare la maturità IA della vostra PMI svizzera? Metodologia di audit completa, griglia di valutazione, perimetro personalizzato in perimetro personalizzato e piano d'azione concreto per progredire.
+> Come valutare la maturità IA della vostra PMI svizzera? Metodologia di audit completa, griglia di valutazione, costi in CHF e piano d'azione concreto per progredire.
 
 Source: https://iapmesuisse.ch/it/blog/audit-ia-maturite-pme
 
@@ -20,15 +20,15 @@ Secondo i dati di Digitalswitzerland, solo il 28% delle PMI svizzere ha formaliz
 
 L'audit IA consente di:
 
-- **Oggettivare**la situazione reale dell'azienda, al di là delle percezioni
+- **Oggettivare** la situazione reale dell'azienda, al di là delle percezioni
 
-- **Prioritizzare**gli investimenti in base al ritorno sull'investimento atteso
+- **Prioritizzare** gli investimenti in base al ritorno sull'investimento atteso
 
-- **Identificare**i prerequisiti mancanti (dati, competenze, infrastruttura)
+- **Identificare** i prerequisiti mancanti (dati, competenze, infrastruttura)
 
-- **Anticipare**i rischi legali, in particolare legati alla[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
+- **Anticipare** i rischi legali, in particolare legati alla [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
 
-- **Mobilitare**la direzione e i team attorno a una visione condivisa
+- **Mobilitare** la direzione e i team attorno a una visione condivisa
 
 ### I rischi di un'implementazione senza audit
 
@@ -82,7 +82,7 @@ Il fattore umano è spesso il più determinante nel successo di un progetto IA:
 
 - Esistono competenze interne nell'analisi dei dati?
 
-- La direzione ha seguito una[formazione IA](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants)?
+- La direzione ha seguito una [formazione IA](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants)?
 
 ### 4. Processi e automazione
 
@@ -110,7 +110,7 @@ Dimensione imprescindibile in Svizzera, valuta la capacità dell'azienda di util
 
 ## Griglia di valutazione della maturità IA
 
-Ogni dimensione è valutata su una scala perimetro personalizzato
+Ogni dimensione è valutata su una scala da 1 a 5:
 
 | Livello | Intitolazione | Descrizione |
 | --- | --- | --- |
@@ -120,7 +120,7 @@ Ogni dimensione è valutata su una scala perimetro personalizzato
 | 4 | Ottimizzato | IA integrata nei processi chiave, misurazione del ROI, competenze interne |
 | 5 | Innovativo | IA al centro della strategia, cultura data-driven, innovazione continua |
 
-**La maggior parte delle PMI svizzere si colloca tra i livelli 1 e 2.**Raggiungere il livello 3 rappresenta un obiettivo realistico a 12-18 mesi per la maggior parte delle aziende.
+**La maggior parte delle PMI svizzere si colloca tra i livelli 1 e 2.** Raggiungere il livello 3 rappresenta un obiettivo realistico a 12-18 mesi per la maggior parte delle aziende.
 
 ## Metodologia di audit in 4 fasi
 
@@ -176,7 +176,7 @@ L'ultima fase formalizza il piano d'azione:
 
 - Identificazione degli investimenti strutturali (12-24 mesi)
 
-- [Budget dettagliato](https://iapmesuisse.ch/fr/contact)per fase
+- [Budget dettagliato](https://iapmesuisse.ch/fr/contact) per fase
 
 **Consegna**: roadmap IA su 24 mesi con tappe, budget e indicatori di successo.
 
@@ -191,7 +191,7 @@ I prezzi variano in base alla dimensione dell'azienda e alla profondità dell'au
 | Audit completo | 50-250 collaboratori | 10-15 giorni | 12'000 – 25'000 |
 | Audit settoriale specializzato | Qualsiasi dimensione | 7-10 giorni | 8'000 – 18'000 |
 
-**Nota**: alcune[sovvenzioni cantonali e federali](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse)possono coprire fino al 50% del costo di un audit di maturità digitale. Informatevi presso la vostra camera di commercio cantonale.
+**Nota**: alcune [sovvenzioni cantonali e federali](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse) possono coprire fino al 50% del costo di un audit di maturità digitale. Informatevi presso la vostra camera di commercio cantonale.
 
 ## Errori frequenti da evitare
 
@@ -245,13 +245,13 @@ Per ottenere un primo quadro della vostra maturità IA, rispondete onestamente a
 
 Le PMI che hanno effettuato un audit IA strutturato registrano in media:
 
-- **30% di riduzione**del tempo dedicato alle attività amministrative entro 12 mesi
+- **30% di riduzione** del tempo dedicato alle attività amministrative entro 12 mesi
 
-- **25% di miglioramento**del tasso di conversione commerciale grazie a un CRM ottimizzato
+- **25% di miglioramento** del tasso di conversione commerciale grazie a un CRM ottimizzato
 
-- **40% di diminuzione**degli errori di inserimento e trattamento
+- **40% di diminuzione** degli errori di inserimento e trattamento
 
-- **ROI medio di 3,2x**sui progetti IA avviati dopo l'audit
+- **ROI medio di 3,2x** sui progetti IA avviati dopo l'audit
 
 Questi risultati, osservati in PMI svizzere di 10-100 collaboratori, dimostrano che l'investimento in un audit viene rapidamente ammortizzato.
 
@@ -261,11 +261,11 @@ L'audit IA rappresenta il primo passo indispensabile per qualsiasi iniziativa di
 
 In un mercato svizzero dove la concorrenza si intensifica e le aspettative dei clienti evolvono rapidamente, disporre di una diagnosi chiara della propria maturità digitale non è più un lusso, ma una necessità strategica.
 
-**Pronti a valutare la maturità IA della vostra PMI?**[Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact)e ricevete una diagnosi personalizzata con raccomandazioni concrete entro 48 ore.
+**Pronti a valutare la maturità IA della vostra PMI?** [Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact) e ricevete una diagnosi personalizzata con raccomandazioni concrete entro 48 ore.
 
 ### Articoli correlati
 
-- [Intelligenza artificiale per PMI svizzere: guida completa 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026)— Articolo pilastro
+- [Intelligenza artificiale per PMI svizzere: guida completa 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026) — Articolo pilastro
 
 - [Budget IA per PMI svizzera: perimetro personalizzato](https://iapmesuisse.ch/fr/contact)
 
@@ -287,11 +287,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

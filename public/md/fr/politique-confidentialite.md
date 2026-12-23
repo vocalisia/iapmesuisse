@@ -33,7 +33,7 @@ Conformément à la nLPD, vous disposez d'un droit d'accès, de rectification, d
 
 ## Cookies
 
-Ce site utilise uniquement des cookies techniques nécessaires au bon fonctionnement. Aucun cookie de tracking ou publicitaire n'est utilisé.
+Ce site utilise des cookies techniques nécessaires au bon fonctionnement et Google Analytics pour mesurer l'audience. Cette mesure est active par défaut ; vous pouvez la refuser dans le bandeau affiché lors de votre première visite. Pour changer d'avis ensuite, effacez les données du site dans votre navigateur : le bandeau s'affiche à nouveau. Aucun cookie publicitaire n'est utilisé.
 
 ## Transfert de données
 

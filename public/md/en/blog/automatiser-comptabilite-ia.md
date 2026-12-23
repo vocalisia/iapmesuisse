@@ -1,6 +1,6 @@
 # Automating Accounting with AI in Switzerland
 
-> How artificial intelligence is transforming accounting for Swiss SMEs: tools, invoice automation, VAT compliance, time savings, and costs in custom project scope.
+> How artificial intelligence is transforming accounting for Swiss SMEs: tools, invoice automation, VAT compliance, time savings, and costs in CHF.
 
 Source: https://iapmesuisse.ch/en/blog/automatiser-comptabilite-ia
 
@@ -16,7 +16,7 @@ Artificial intelligence now offers concrete solutions to automate a large part o
 
 ### A Concerning Observation
 
-According to a study by Fiduciaire Suisse (2025), Swiss SMEs spend an average of 15 to 25 hours per month on manual accounting tasks. For a company with 20 employees, this represents an annual cost of custom project scope to custom project scope in unproductive work time.
+According to a study by Fiduciaire Suisse (2025), Swiss SMEs spend an average of 15 to 25 hours per month on manual accounting tasks. For a company with 20 employees, this adds up to hundreds of hours of unproductive work each year.
 
 Data entry errors, missed reminders, and late VAT declarations add to this direct cost in the form of penalties, poorly managed cash flow, and decisions made based on incomplete data.
 
@@ -52,7 +52,7 @@ Bexio is the most widely used accounting solution by Swiss SMEs, and for good re
 
 - Direct integration with major Swiss banks
 
-**custom project scope**: custom project scope), custom project scope with advanced modules
+**Price**: monthly subscription (Pro plan), with advanced modules as an option
 
 **Our Opinion**: An essential base for Swiss SMEs with 1 to 50 employees. The OCR works well on standardized Swiss invoices (QR invoices) but still requires manual corrections for atypical documents.
 
@@ -70,7 +70,7 @@ Abacus is the go-to enterprise management software for medium to large Swiss SME
 
 - Controlling module with analytics
 
-**custom project scope**: On request, typically custom project scope – 800/month depending on modules
+**Price**: varies with the modules selected
 
 **Our Opinion**: A robust solution for SMEs with 30 to 250 employees and complex accounting needs.
 
@@ -88,7 +88,7 @@ Zurich-based startup specializing in the automated management of professional ex
 
 - Automated Swiss VAT compliance
 
-**custom project scope**: custom project scope
+**Price**: monthly subscription per user
 
 **Our Opinion**: Immediate ROI for SMEs whose employees regularly incur professional expenses. The tool learns from corrections and improves over time.
 
@@ -106,7 +106,7 @@ Accounto offers an innovative approach by combining software with AI-assisted fi
 
 - Real-time reporting
 
-**custom project scope**: custom project scope)
+**Price**: monthly subscription (including fiduciary service)
 
 **Our Opinion**: Excellent for micro-SMEs (1-10 people) looking to outsource their accounting while maintaining real-time visibility.
 
@@ -126,16 +126,16 @@ Before automating, precisely document your current processes:
 
 - How much time do you spend on bank reconciliations?
 
-An[AI maturity audit](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)can help identify potential gains.
+An [AI maturity audit](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme) can help identify potential gains.
 
 ### Step 2: Choose the Right Solution
 
-| SME Profile | Recommended Solution | Monthly Budget (custom project scope) |
+| SME Profile | Recommended Solution | Budget Level |
 | --- | --- | --- |
-| Independent / Micro-SME (1-5) | Accounto or Bexio Starter | 50 – 200 |
-| Small SME (5-20) | Bexio Pro + Yokoy | 100 – 300 |
-| Medium SME (20-80) | Bexio/Abacus + Yokoy + Make | 300 – 900 |
-| Structured SME (80-250) | Abacus + specialized modules | 500 – 1,500 |
+| Independent / Micro-SME (1-5) | Accounto or Bexio Starter | Low |
+| Small SME (5-20) | Bexio Pro + Yokoy | Low to moderate |
+| Medium SME (20-80) | Bexio/Abacus + Yokoy + Make | Moderate |
+| Structured SME (80-250) | Abacus + specialized modules | Higher |
 
 ### Step 3: Prepare Data Migration
 
@@ -150,7 +150,8 @@ Migrating to an automated system requires clean data:
 - Verifying VAT codes
 
 **Estimated Duration**: 2 to 5 days depending on complexity
-**Cost**: custom project scope – 5,000 (with fiduciary assistance)
+
+**Cost**: a one-off amount, with fiduciary assistance
 
 ### Step 4: Configure Automations
 
@@ -176,7 +177,7 @@ Even with an automated system, users need to understand:
 
 - When to intervene manually
 
-**Training Budget**: custom project scope – 2,000 depending on team size
+**Training Budget**: depends on team size
 
 ### Step 6: Measure and Optimize
 
@@ -210,11 +211,11 @@ After 3 months of operation, measure the results:
 
 **Investment:**
 
-- Initial setup: custom project scope
+- Initial setup: one-off project
 
-- Monthly subscriptions: custom project scope
+- Monthly subscriptions: software licences
 
-- Training: custom project scope
+- Training: team sessions
 
 **Results After 6 Months:**
 
@@ -286,13 +287,13 @@ Automating accounting with AI is no longer a futuristic project for Swiss SMEs: 
 
 The key to success lies in a gradual approach: start with the most repetitive tasks, measure results, and then expand automation step by step.
 
-**Ready to automate your accounting?**[Request your free audit](https://iapmesuisse.ch/en/contact)and identify the potential gains for your business.
+**Ready to automate your accounting?** [Request your free audit](https://iapmesuisse.ch/en/contact) and identify the potential gains for your business.
 
 ### Related Articles
 
-- [Process Automation with AI: A Practical Guide for Swiss SMEs](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Pillar article
+- [Process Automation with AI: A Practical Guide for Swiss SMEs](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Pillar article
 
-- [AI Budget for Swiss SMEs: custom project scope,000](https://iapmesuisse.ch/fr/contact)
+- [AI Budget for Swiss SMEs: how to size it](https://iapmesuisse.ch/fr/contact)
 
 - [Intelligent CRM: Boost Your Sales with AI](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
 
@@ -312,11 +313,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

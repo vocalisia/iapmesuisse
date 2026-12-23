@@ -22,13 +22,13 @@ La dépendance des entreprises européennes et suisses vis-à-vis des géants te
 
 La Suisse est particulièrement bien positionnée pour développer une IA souveraine grâce à:
 
-- **L'excellence académique**: EPFL, ETH Zürich, IDIAP et les HES disposent de compétences de classe mondiale
+- **L'excellence académique** : EPFL, ETH Zürich, IDIAP et les HES disposent de compétences de classe mondiale
 
-- **L'infrastructure**: des centres de données en Suisse offrant les plus hauts standards de sécurité
+- **L'infrastructure** : des centres de données en Suisse offrant les plus hauts standards de sécurité
 
-- **Le cadre réglementaire**: la[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)et la tradition suisse de protection des données constituent un avantage compétitif
+- **Le cadre réglementaire** : la [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme) et la tradition suisse de protection des données constituent un avantage compétitif
 
-- **Les investissements**: le Conseil fédéral a annoncé un programme de cadrage personnalisé pour l'IA souveraine sur la période 2026-2030
+- **Les investissements** : le Conseil fédéral a annoncé un programme de cadrage personnalisé pour l'IA souveraine sur la période 2026-2030
 
 ### Implications pour les PME
 
@@ -40,7 +40,7 @@ La Suisse est particulièrement bien positionnée pour développer une IA souver
 
 - Possibilité de faire tourner des modèles IA sur des données sensibles en toute sécurité
 
-**Horizon**: premières solutions IA souveraines suisses commercialement matures d'ici 2027-2028.
+**Horizon** : premières solutions IA souveraines suisses commercialement matures d'ici 2027-2028.
 
 ## Tendance 2: Les agents IA autonomes
 
@@ -70,7 +70,7 @@ Un agent IA pourra:
 
 - Évolution du rôle des collaborateurs vers la supervision et la stratégie
 
-**Horizon**: agents IA fiables pour les tâches administratives courantes d'ici 2027, pour les processus complexes d'ici 2029.
+**Horizon** : agents IA fiables pour les tâches administratives courantes d'ici 2027, pour les processus complexes d'ici 2029.
 
 ## Tendance 3: L'IA multimodale généralisée
 
@@ -80,15 +80,15 @@ L'IA ne se limite plus au texte. Les modèles multimodaux combinent texte, image
 
 ### Applications concrètes pour les PME
 
-- **Analyse de documents complexes**: extraction automatique d'informations à partir de plans, photos, PDF mixtes
+- **Analyse de documents complexes** : extraction automatique d'informations à partir de plans, photos, PDF mixtes
 
-- **Création de contenu multimédia**: génération de vidéos marketing, de présentations animées, de formations interactives
+- **Création de contenu multimédia** : génération de vidéos marketing, de présentations animées, de formations interactives
 
-- **Inspection visuelle**: contrôle qualité automatisé par vision artificielle dans l'industrie
+- **Inspection visuelle** : contrôle qualité automatisé par vision artificielle dans l'industrie
 
-- **Communication enrichie**:[IA vocale](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique)capable de comprendre le contexte visuel et émotionnel
+- **Communication enrichie** : [IA vocale](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique) capable de comprendre le contexte visuel et émotionnel
 
-**Horizon**: intégration courante dans les outils métier d'ici 2027-2028.
+**Horizon** : intégration courante dans les outils métier d'ici 2027-2028.
 
 ## Tendance 4: L'IA verte et responsable
 
@@ -98,13 +98,13 @@ L'entraînement et l'utilisation des grands modèles IA consomment des quantité
 
 ### Les évolutions attendues
 
-- **Modèles plus efficaces**: les small language models (SLM) offrent 80 % des performances des grands modèles pour une fraction de la consommation
+- **Modèles plus efficaces** : les small language models (SLM) offrent 80 % des performances des grands modèles pour une fraction de la consommation
 
-- **Inférence locale**: traitement des données directement sur l'appareil, sans recours au cloud
+- **Inférence locale** : traitement des données directement sur l'appareil, sans recours au cloud
 
-- **Centres de données verts**: la Suisse, avec son énergie hydroélectrique, est idéalement positionnée
+- **Centres de données verts** : la Suisse, avec son énergie hydroélectrique, est idéalement positionnée
 
-- **Labels et certifications**: émergence de standards de mesure de l'empreinte carbone de l'IA
+- **Labels et certifications** : émergence de standards de mesure de l'empreinte carbone de l'IA
 
 ### Implications pour les PME
 
@@ -116,7 +116,7 @@ L'entraînement et l'utilisation des grands modèles IA consomment des quantité
 
 - Réponse aux attentes croissantes des clients et partenaires en matière de durabilité
 
-**Horizon**: labels IA verte reconnus d'ici 2027, exigences réglementaires possibles d'ici 2029.
+**Horizon** : labels IA verte reconnus d'ici 2027, exigences réglementaires possibles d'ici 2029.
 
 ## Tendance 5: La réglementation européenne et suisse
 
@@ -126,13 +126,13 @@ L'AI Act européen, entré en application progressive depuis 2024, impose un cad
 
 ### Ce qui se prépare en Suisse
 
-- **Cadre fédéral IA**: le Conseil fédéral travaille sur un cadre réglementaire propre, attendu pour 2027-2028
+- **Cadre fédéral IA** : le Conseil fédéral travaille sur un cadre réglementaire propre, attendu pour 2027-2028
 
-- **Approche sectorielle**: des réglementations spécifiques sont envisagées pour la santé, la finance et l'administration
+- **Approche sectorielle** : des réglementations spécifiques sont envisagées pour la santé, la finance et l'administration
 
-- **Transparence algorithmique**: obligation croissante de documenter et d'expliquer les décisions IA
+- **Transparence algorithmique** : obligation croissante de documenter et d'expliquer les décisions IA
 
-- **Responsabilité**: clarification du régime de responsabilité en cas de dommage causé par un système IA
+- **Responsabilité** : clarification du régime de responsabilité en cas de dommage causé par un système IA
 
 ### Implications pour les PME
 
@@ -144,7 +144,7 @@ L'AI Act européen, entré en application progressive depuis 2024, impose un cad
 
 - Opportunité pour les prestataires suisses proposant des solutions "compliance by design"
 
-**Horizon**: premier cadre réglementaire suisse spécifique à l'IA d'ici 2028.
+**Horizon** : premier cadre réglementaire suisse spécifique à l'IA d'ici 2028.
 
 ## Tendance 6: L'IA au service de la relation client personnalisée
 
@@ -154,19 +154,19 @@ D'ici 2030, chaque interaction entre une entreprise et ses clients sera potentie
 
 ### Ce que cela implique
 
-- **[CRM prédictif](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)**: anticipation des besoins avant même que le client ne les exprime
+- **[CRM prédictif](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)** : anticipation des besoins avant même que le client ne les exprime
 
-- **Communication contextualisée**: le bon message, au bon moment, sur le bon canal
+- **Communication contextualisée** : le bon message, au bon moment, sur le bon canal
 
-- **Service client augmenté**: résolution instantanée de 80 % des demandes courantes
+- **Service client augmenté** : résolution instantanée de 80 % des demandes courantes
 
-- **Fidélisation proactive**: détection et prévention du churn avant qu'il ne se produise
+- **Fidélisation proactive** : détection et prévention du churn avant qu'il ne se produise
 
 ### Implications pour les PME
 
 Les PME suisses, réputées pour la qualité de leur relation client, peuvent renforcer cet avantage grâce à l'IA. Le défi sera de personnaliser sans envahir, d'automatiser sans déshumaniser — un équilibre que les PME sont souvent mieux placées que les grandes entreprises pour trouver.
 
-**Horizon**: hyper-personnalisation accessible aux PME d'ici 2027-2028.
+**Horizon** : hyper-personnalisation accessible aux PME d'ici 2027-2028.
 
 ## Tendance 7: L'IA et la transformation du travail
 
@@ -188,7 +188,7 @@ Selon les estimations du SECO et de l'OCDE, 25 à 35 % des tâches professionnel
 
 ### Implications pour les PME
 
-- Nécessité d'investir dans la[formation continue](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants)des collaborateurs
+- Nécessité d'investir dans la [formation continue](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants) des collaborateurs
 
 - Redéfinition des postes et des compétences attendues
 
@@ -196,7 +196,7 @@ Selon les estimations du SECO et de l'OCDE, 25 à 35 % des tâches professionnel
 
 - Enjeu d'attractivité: les talents veulent travailler avec des outils modernes
 
-**Horizon**: transformation visible des métiers d'ici 2027-2028, profonde d'ici 2030.
+**Horizon** : transformation visible des métiers d'ici 2027-2028, profonde d'ici 2030.
 
 ## Tendance 8: L'IA dans les chaînes d'approvisionnement
 
@@ -204,21 +204,21 @@ Selon les estimations du SECO et de l'OCDE, 25 à 35 % des tâches professionnel
 
 L'IA transformera la gestion des chaînes d'approvisionnement des PME suisses:
 
-- **Prévision de la demande**: anticipation fine des volumes de commandes
+- **Prévision de la demande** : anticipation fine des volumes de commandes
 
-- **Gestion des stocks**: optimisation automatique des niveaux de stock
+- **Gestion des stocks** : optimisation automatique des niveaux de stock
 
-- **Sélection des fournisseurs**: scoring intelligent et diversification automatique
+- **Sélection des fournisseurs** : scoring intelligent et diversification automatique
 
-- **Logistique prédictive**: optimisation des tournées et anticipation des retards
+- **Logistique prédictive** : optimisation des tournées et anticipation des retards
 
-- **Gestion des risques**: détection précoce des perturbations (géopolitiques, climatiques, sanitaires)
+- **Gestion des risques** : détection précoce des perturbations (géopolitiques, climatiques, sanitaires)
 
 ### Implications pour les PME
 
 Les PME industrielles, artisanales et de commerce sont directement concernées. Les gains potentiels sont considérables: réduction de 15 à 30 % des coûts de stock, amélioration de 20 % du taux de service, diminution de 25 % des ruptures.
 
-**Horizon**: solutions accessibles aux PME d'ici 2027-2028.
+**Horizon** : solutions accessibles aux PME d'ici 2027-2028.
 
 ## Tendance 9: L'IA et la cybersécurité
 
@@ -250,7 +250,7 @@ L'IA renforce à la fois les capacités de défense et les capacités d'attaque 
 
 La cybersécurité augmentée par l'IA deviendra une nécessité, pas un luxe. Les PME suisses, cibles de plus en plus fréquentes des cyberattaques, devront intégrer l'IA dans leur stratégie de sécurité.
 
-**Horizon**: solutions de cybersécurité IA accessibles aux PME d'ici 2027.
+**Horizon** : solutions de cybersécurité IA accessibles aux PME d'ici 2027.
 
 ## Tendance 10: L'écosystème IA suisse en consolidation
 
@@ -258,13 +258,13 @@ La cybersécurité augmentée par l'IA deviendra une nécessité, pas un luxe. L
 
 L'écosystème IA suisse se structure et se consolide:
 
-- **Clusters régionaux**: renforcement des pôles de compétences (EPFL/Lausanne, ETH/Zürich, IDIAP/Martigny)
+- **Clusters régionaux** : renforcement des pôles de compétences (EPFL/Lausanne, ETH/Zürich, IDIAP/Martigny)
 
-- **Investissements**: augmentation significative du capital-risque dans les start-ups IA suisses
+- **Investissements** : augmentation significative du capital-risque dans les start-ups IA suisses
 
-- **[Partenariats](https://iapmesuisse.ch/fr/blog/partenaires-ia-suisse-romande)**: collaboration croissante entre hautes écoles, start-ups et entreprises établies
+- **[Partenariats](https://iapmesuisse.ch/fr/blog/partenaires-ia-suisse-romande)** : collaboration croissante entre hautes écoles, start-ups et entreprises établies
 
-- **Événements**: multiplication des[conférences et meetups](https://iapmesuisse.ch/fr/blog/evenements-ia-suisse-2026)dédiés
+- **Événements** : multiplication des [conférences et meetups](https://iapmesuisse.ch/fr/blog/evenements-ia-suisse-2026) dédiés
 
 ### La position unique de la Suisse
 
@@ -286,33 +286,33 @@ La Suisse dispose d'atouts uniques pour devenir un leader mondial de l'IA respon
 
 ### Actions immédiates (2026)
 
-- **Réaliser un[audit de maturité IA](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)**pour connaître votre point de départ
+- **Réaliser un [audit de maturité IA](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)** pour connaître votre point de départ
 
-- **Former la direction**aux fondamentaux de l'IA
+- **Former la direction** aux fondamentaux de l'IA
 
-- **Lancer un premier projet pilote**sur un cas d'usage à fort ROI
+- **Lancer un premier projet pilote** sur un cas d'usage à fort ROI
 
-- **Mettre en conformité**vos pratiques avec la nLPD
+- **Mettre en conformité** vos pratiques avec la nLPD
 
 ### Actions à moyen terme (2027-2028)
 
-- **Élargir le déploiement**de l'IA aux processus clés
+- **Élargir le déploiement** de l'IA aux processus clés
 
-- **Investir dans la formation**continue des équipes
+- **Investir dans la formation** continue des équipes
 
-- **Construire une culture data**au sein de l'entreprise
+- **Construire une culture data** au sein de l'entreprise
 
-- **Évaluer les solutions IA souveraines**suisses émergeantes
+- **Évaluer les solutions IA souveraines** suisses émergeantes
 
 ### Actions stratégiques (2029-2030)
 
-- **Intégrer l'IA**dans la stratégie d'entreprise à tous les niveaux
+- **Intégrer l'IA** dans la stratégie d'entreprise à tous les niveaux
 
-- **Développer des avantages compétitifs**basés sur l'IA
+- **Développer des avantages compétitifs** basés sur l'IA
 
-- **Repenser les modèles d'affaires**à la lumière des agents autonomes
+- **Repenser les modèles d'affaires** à la lumière des agents autonomes
 
-- **Anticiper les évolutions réglementaires**et s'y préparer
+- **Anticiper les évolutions réglementaires** et s'y préparer
 
 ## Conclusion
 
@@ -322,11 +322,11 @@ La Suisse dispose de tous les atouts pour être à l'avant-garde de l'IA respons
 
 Le futur de l'IA en Suisse s'écrit aujourd'hui. Et il s'écrit aussi dans les PME.
 
-**Vous souhaitez anticiper et préparer votre PME aux évolutions de l'IA?**[Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact)et construisez votre feuille de route IA pour les années à venir.
+**Vous souhaitez anticiper et préparer votre PME aux évolutions de l'IA?** [Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact) et construisez votre feuille de route IA pour les années à venir.
 
 ### Articles connexes
 
-- [Transformation digitale IA des PME romandes](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Article pilier
+- [Transformation digitale IA des PME romandes](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Article pilier
 
 - [Événements IA en Suisse: agenda 2026](https://iapmesuisse.ch/fr/blog/evenements-ia-suisse-2026)
 
@@ -348,11 +348,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -418,7 +418,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

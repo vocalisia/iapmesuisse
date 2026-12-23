@@ -110,7 +110,7 @@ L'IA semplifica notevolmente la logistica del reclutamento:
 
 | Strumento | Funzionalità IA | Prezzo (perimetro personalizzato/mese) | Adatto CH |
 | --- | --- | --- | --- |
-| Factorial | Selezione CV, analytics HR, portale candidati | perimetro personalizzato.75/collaboratore | Sì |
+| Factorial | Selezione CV, analytics HR, portale candidati | perimetro personalizzato | Sì |
 | Personio | Matching IA, workflow automatizzati | perimetro personalizzato | Sì |
 | SmartRecruiters | Scoring IA, sourcing intelligente | Su richiesta (~500+) | Parziale |
 | Jobcloud (jobs.ch) | Matching IA nativo mercato svizzero | Su richiesta | Eccellente |
@@ -136,7 +136,7 @@ L'IA semplifica notevolmente la logistica del reclutamento:
 
 ### La nLPD e il reclutamento IA
 
-L'uso dell'IA nel reclutamento è un ambito particolarmente sensibile rispetto alla[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme). Diverse obbligazioni si applicano:
+L'uso dell'IA nel reclutamento è un ambito particolarmente sensibile rispetto alla [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme). Diverse obbligazioni si applicano:
 
 **Informazione ai candidati**: è necessario informare i candidati che la loro candidatura sarà analizzata da uno strumento IA. Questa informazione deve essere inclusa nell'offerta di lavoro o comunicata al momento della candidatura.
 
@@ -148,15 +148,15 @@ L'uso dell'IA nel reclutamento è un ambito particolarmente sensibile rispetto a
 
 ### Raccomandazioni pratiche
 
-- **Documentate**il vostro processo di reclutamento IA dall'inizio alla fine
+- **Documentate** il vostro processo di reclutamento IA dall'inizio alla fine
 
-- **Informate**sistematicamente i candidati sull'uso dell'IA
+- **Informate** sistematicamente i candidati sull'uso dell'IA
 
-- **Mantenete**un intervento umano in ogni fase decisionale
+- **Mantenete** un intervento umano in ogni fase decisionale
 
-- **Auditate**regolarmente i risultati dell'IA per rilevare bias
+- **Auditate** regolarmente i risultati dell'IA per rilevare bias
 
-- **Conservate**i dati dei candidati secondo i termini legali (eliminare dopo massimo 6 mesi se non selezionati, salvo consenso esplicito)
+- **Conservate** i dati dei candidati secondo i termini legali (eliminare dopo massimo 6 mesi se non selezionati, salvo consenso esplicito)
 
 ## Implementazione: piano in 4 fasi
 
@@ -264,11 +264,11 @@ L'IA nel reclutamento non è una moda passeggera: è un'evoluzione strutturale c
 
 L'essenziale è adottare un approccio etico, trasparente e conforme alla nLPD, posizionando l'IA come uno strumento di supporto decisionale e non come un sostituto del giudizio umano.
 
-**Volete modernizzare il vostro processo di reclutamento?**[Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact)e ricevete raccomandazioni adattate al vostro volume di reclutamento e budget.
+**Volete modernizzare il vostro processo di reclutamento?** [Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact) e ricevete raccomandazioni adattate al vostro volume di reclutamento e budget.
 
 ### Articoli correlati
 
-- [Automazione dei processi con IA: guida pratica per PMI svizzere](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Articolo pilastro
+- [Automazione dei processi con IA: guida pratica per PMI svizzere](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Articolo pilastro
 
 - [nLPD e IA: obblighi delle PMI svizzere](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
 
@@ -290,11 +290,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

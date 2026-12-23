@@ -1,6 +1,6 @@
 # KI und HR in der Schweiz: Revolution des Rekrutierungsprozesses für KMU im Jahr 2026
 
-> Fachkräftemangel, steigende HR-individueller Projektumfang, nLPD-Konformität: Erfahren Sie, wie KI den Rekrutierungsprozess für Schweizer KMU im Jahr 2026 transformiert – mit intelligenten ATS-Tools, automatisierter Auswahl und optimiertem Onboarding.
+> Fachkräftemangel, steigende HR-Kosten, nLPD-Konformität: Erfahren Sie, wie KI den Rekrutierungsprozess für Schweizer KMU im Jahr 2026 transformiert – mit intelligenten ATS-Tools, automatisierter Auswahl und optimiertem Onboarding.
 
 Source: https://iapmesuisse.ch/de/blog/ia-ressources-humaines-recrutement-pme-suisse
 
@@ -40,13 +40,13 @@ Moderne KI-Systeme im Bereich HR suchen nicht nur nach Schlüsselwörtern in ein
 
 Konkret führt eine KI-Parsing-Engine folgende Schritte aus:
 
-- **Extrahieren**von strukturierten Informationen aus dem Lebenslauf (Ausbildung, Erfahrungen, Zeiträume, Fähigkeiten, Sprachen), unabhängig vom Format – PDF, Word, LinkedIn-Export.
+- **Extrahieren** von strukturierten Informationen aus dem Lebenslauf (Ausbildung, Erfahrungen, Zeiträume, Fähigkeiten, Sprachen), unabhängig vom Format – PDF, Word, LinkedIn-Export.
 
-- **Normalisieren**dieser Daten, um sie zwischen Kandidaten vergleichbar zu machen.
+- **Normalisieren** dieser Daten, um sie zwischen Kandidaten vergleichbar zu machen.
 
-- **Scoring**jedes Profils anhand einer vom Recruiter definierten Kriterienliste, wobei priorisierte Elemente gewichtet werden.
+- **Scoring** jedes Profils anhand einer vom Recruiter definierten Kriterienliste, wobei priorisierte Elemente gewichtet werden.
 
-- **Klassifizieren**der Bewerbungen vom relevantesten bis zum am wenigsten relevanten, mit einem expliziten Score und lesbaren Begründungen.
+- **Klassifizieren** der Bewerbungen vom relevantesten bis zum am wenigsten relevanten, mit einem expliziten Score und lesbaren Begründungen.
 
 Dieser Ansatz ermöglicht die Bearbeitung von 200 Bewerbungen in weniger als 3 Minuten, mit absoluter Konsistenz bei der Anwendung der Kriterien.
 
@@ -65,15 +65,19 @@ Ein ATS (Applicant Tracking System) ist eine Software zur Verwaltung von Bewerbu
 ### Überblick über Lösungen für Schweizer KMU
 
 **Workday Recruiting (KMU-Modul)**
-Workday bietet seit 2025 ein modulares Angebot für Unternehmen individueller Projektumfang. Das KI-Modul analysiert Bewerbungen, erstellt Vergleichsberichte und schlägt personalisierte Interviewfragen vor. Preis: zwischen 8 und individueller Projektumfang pro Mitarbeitenden pro Monat. Verfügbar in Deutsch, Französisch und Italienisch – den drei Hauptsprachen für Schweizer KMU.
+
+Workday bietet seit 2025 ein modulares Angebot für Unternehmen ab 50 Mitarbeitenden. Das KI-Modul analysiert Bewerbungen, erstellt Vergleichsberichte und schlägt personalisierte Interviewfragen vor. Preis: zwischen 8 und individueller Projektumfang pro Mitarbeitenden pro Monat. Verfügbar in Deutsch, Französisch und Italienisch – den drei Hauptsprachen für Schweizer KMU.
 
 **Teamtailor**
+
 Sehr beliebt bei europäischen KMU mit 20 bis 300 Mitarbeitenden, integriert Teamtailor ein KI-Scoring von Bewerbungen, eine visuelle Pipeline-Verwaltung und Automatisierungsfunktionen für die Kommunikation mit Bewerbenden. Die Plattform ist RGPD-konform (und damit kompatibel mit den Anforderungen der Schweizer nLPD). Preis: individueller Projektumfang.
 
 **Recruitee**
+
 Die niederländische Lösung ist in der Westschweiz gut etabliert und bietet KI-gestützte Lebenslauf-Auswahl, strukturierte Interviewvorlagen und eine native Integration mit LinkedIn und Schweizer Jobbörsen (jobs.ch, JobScout24). Preis für KMU: 199 bis individueller Projektumfang/Monat je nach Volumen.
 
 **SmartRecruiters**
+
 Für den Mid-Market ausgerichtet, bietet SmartRecruiters ein Ökosystem von KI-Partnern (Assessment, Background-Check, Video-Interview) und eine mehrsprachige Benutzeroberfläche. Geeignet für Schweizer KMU mit internationalen Teams. Preis auf Anfrage.
 
 **Spezialisierte Zusatztools**
@@ -96,19 +100,19 @@ Eine Studie der Schweizerischen Gesellschaft für Human Resources Management (HR
 
 - **Führungspositionen**: zwischen 25.000 und individueller Projektumfang (mit Agentur)
 
-Diese individueller Projektumfang umfassen: interne HR-Zeit, Erstellung und Veröffentlichung von Anzeigen, Vorauswahl, Interviews, Tests, Referenzen, teilweise Integration. Um den ROI dieser Tools in Ihrem Kontext zu bewerten, lesen Sie unsere[Berechnungsmethode für den ROI von KI für Schweizer KMU](https://iapmesuisse.ch/fr/blog/roi-intelligence-artificielle-pme-suisse).
+Diese individueller Projektumfang umfassen: interne HR-Zeit, Erstellung und Veröffentlichung von Anzeigen, Vorauswahl, Interviews, Tests, Referenzen, teilweise Integration. Um den ROI dieser Tools in Ihrem Kontext zu bewerten, lesen Sie unsere [Berechnungsmethode für den ROI von KI für Schweizer KMU](https://iapmesuisse.ch/fr/blog/roi-intelligence-artificielle-pme-suisse).
 
 ### Messbare Auswirkungen von KI auf diese individueller Projektumfang
 
 Schweizer KMU, die 2024-2025 KI-gestützte ATS-Lösungen eingeführt haben, berichten von erheblichen Kosteneinsparungen:
 
-- **-40 % bis -60 %**bei der Zeit für die Vorauswahl (Quelle: interne Umfrage von Teamtailor bei 150 europäischen KMU, 2025)
+- **-40 % bis -60 %** bei der Zeit für die Vorauswahl (Quelle: interne Umfrage von Teamtailor bei 150 europäischen KMU, 2025)
 
-- **-30 %**bei der Gesamtdauer des Rekrutierungsprozesses (von durchschnittlich 45 Tagen auf 30 Tage)
+- **-30 %** bei der Gesamtdauer des Rekrutierungsprozesses (von durchschnittlich 45 Tagen auf 30 Tage)
 
-- **-25 %**beim Einsatz externer Rekrutierungsagenturen
+- **-25 %** beim Einsatz externer Rekrutierungsagenturen
 
-- **Reduktion von 35 %**bei der Frühfluktuation (Kandidaten, die innerhalb der ersten 6 Monate kündigen) dank besserer Profil-/Positionsübereinstimmung
+- **Reduktion von 35 %** bei der Frühfluktuation (Kandidaten, die innerhalb der ersten 6 Monate kündigen) dank besserer Profil-/Positionsübereinstimmung
 
 Konkretes Beispiel: Ein industrielles KMU mit 80 Mitarbeitenden in Schaffhausen hat seine durchschnittlichen Rekrutierungskosten von individueller Projektumfang auf individueller Projektumfang innerhalb von 18 Monaten nach Einführung eines KI-gestützten ATS gesenkt, was einer Einsparung von individueller Projektumfang bei den jährlichen Rekrutierungen entspricht.
 
@@ -121,18 +125,23 @@ Die revidierte Schweizer Datenschutzgesetzgebung (nLPD), die seit September 2023
 ### Die wichtigsten Verpflichtungen
 
 **Information und Transparenz**
-Bewerber müssen vor oder zum Zeitpunkt der Datenerhebung darüber informiert werden, dass ihre Daten durch automatisierte Systeme verarbeitet werden, zu welchem Zweck und wie lange. Diese Information muss in der Datenschutzrichtlinie des Unternehmens enthalten sein und über das Bewerbungsformular zugänglich sein. Für einen vollständigen Überblick über den rechtlichen Rahmen lesen Sie unseren Artikel über die[nLPD und die KI-Verpflichtungen für Schweizer KMU](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme).
+
+Bewerber müssen vor oder zum Zeitpunkt der Datenerhebung darüber informiert werden, dass ihre Daten durch automatisierte Systeme verarbeitet werden, zu welchem Zweck und wie lange. Diese Information muss in der Datenschutzrichtlinie des Unternehmens enthalten sein und über das Bewerbungsformular zugänglich sein. Für einen vollständigen Überblick über den rechtlichen Rahmen lesen Sie unseren Artikel über die [nLPD und die KI-Verpflichtungen für Schweizer KMU](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme).
 
 **Widerspruchsrecht gegen automatisierte Entscheidungen**
+
 Die nLPD, die sich an der europäischen DSGVO orientiert, sieht vor, dass jede Entscheidung mit erheblichen Auswirkungen auf eine Person nicht ausschließlich auf automatisierter Verarbeitung basieren darf. Ein Mensch muss in der Lage sein, in die endgültige Entscheidung einzugreifen. Konkret: Die KI kann Bewerbungen bewerten und klassifizieren, aber die endgültige Ablehnung muss vom Recruiter validiert oder zumindest überprüft werden.
 
 **Begrenzte Aufbewahrungsdauer**
+
 Nicht berücksichtigte Bewerberdaten müssen innerhalb eines angemessenen Zeitraums gelöscht werden – in der Regel 6 Monate nach Abschluss des Prozesses. Einige ATS ermöglichen die automatische Löschung.
 
 **Datenübertragung außerhalb der Schweiz**
+
 Wenn Ihr ATS die Daten auf Servern außerhalb der Schweiz oder außerhalb der EU/EEA speichert, müssen Sie sicherstellen, dass das Zielland ein angemessenes Schutzniveau bietet (Liste erstellt vom EDÖB – Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter). Die meisten ATS-Anbieter bieten mittlerweile Hosting-Optionen in Europa oder der Schweiz an.
 
 **Sensible Daten**
+
 Die nLPD verbietet die Verarbeitung sensibler Daten (ethnische Herkunft, politische Meinungen, Gesundheitszustand, Biometrie) ohne ausdrückliche Zustimmung. Einige KI-Videoanalyse-Tools verarbeiten Gesichtsdaten, die als biometrisch angesehen werden könnten – Vorsicht ist geboten.
 
 ### nLPD-Checklist für Ihren KI-Rekrutierungsprozess
@@ -158,15 +167,19 @@ Laut einer Glassdoor-Studie (2024) verbessern Unternehmen mit einem strukturiert
 ### Was KI zum Onboarding von Schweizer KMU beiträgt
 
 **Personalisierung des Prozesses**
+
 KI-Onboarding-Tools (Enboarder, Donut oder Module in HR-Systemen wie Personio) ermöglichen die Erstellung personalisierter Integrationsprozesse basierend auf Position, Erfahrungsniveau und Standort des Mitarbeitenden (wichtig für KMU mit Teams in Zürich, Genf und Lugano gleichzeitig).
 
 **Automatisierung administrativer Aufgaben**
+
 Die elektronische Unterzeichnung von Verträgen, die Sammlung obligatorischer Dokumente (Arbeitsbewilligung, AHV, Bankdaten), die Konfiguration von IT-Zugängen – all dies kann durch automatisierte Workflows orchestriert werden, die nach Annahme des Angebots ausgelöst werden. Geschätzte Einsparung: 8 bis 12 Stunden administrative HR-Arbeit pro Mitarbeitenden.
 
 **Interne HR-Chatbots**
+
 KI-Assistenten, die rund um die Uhr verfügbar sind, beantworten häufige Fragen neuer Mitarbeitender: Urlaub, Rückerstattungen, interne Vorschriften, wichtige Kontakte. Dies reduziert die Belastung der HR-Teams und verbessert die Mitarbeitenden-Erfahrung.
 
 **Integrationstracking**
+
 Automatisierte Umfragen zu den Meilensteinen Tag+7, Tag+30, Tag+60, Tag+90 ermöglichen die frühzeitige Erkennung von Abbruchsignalen oder Unzufriedenheit. Die KI analysiert die Antworten und alarmiert den Manager, wenn ein Abgangsrisiko identifiziert wird.
 
 ## Konkrete Anwendungsfälle in der Schweiz
@@ -203,7 +216,7 @@ Lassen Sie Ihre Datenschutzrichtlinie für Bewerber von einem auf Schweizer Date
 
 ### Schritt 5: Schulen Sie Ihr HR-Team
 
-KI ersetzt den Recruiter nicht: Sie entlastet ihn von Aufgaben mit geringem Mehrwert, damit er sich auf die menschliche Beziehung konzentrieren kann. Eine Schulung von 1 bis 2 Tagen reicht in der Regel aus, um die Hauptfunktionen eines modernen ATS zu beherrschen. Für einen strukturierten KI-Schulungsplan lesen Sie unseren Leitfaden zur[KI-Schulung für Schweizer KMU](https://iapmesuisse.ch/fr/blog/formation-ia-pme-suisse-2026).
+KI ersetzt den Recruiter nicht: Sie entlastet ihn von Aufgaben mit geringem Mehrwert, damit er sich auf die menschliche Beziehung konzentrieren kann. Eine Schulung von 1 bis 2 Tagen reicht in der Regel aus, um die Hauptfunktionen eines modernen ATS zu beherrschen. Für einen strukturierten KI-Schulungsplan lesen Sie unseren Leitfaden zur [KI-Schulung für Schweizer KMU](https://iapmesuisse.ch/fr/blog/formation-ia-pme-suisse-2026).
 
 ## Fazit: KI im HR-Bereich – ein nachhaltiger Wettbewerbsvorteil für Schweizer KMU
 
@@ -233,11 +246,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

@@ -24,11 +24,11 @@ L'Institut de recherche économique KOF de l'EPFZ estime que la pénurie de main
 
 Les processus RH classiques — publication d'annonces sur jobs.ch ou LinkedIn, lecture manuelle des CV, entretiens téléphoniques de présélection — souffrent de plusieurs biais structurels:
 
-- **Lenteur**: le traitement manuel d'un dossier de candidature prend entre 6 et 12 minutes en moyenne. Pour 200 candidatures reçues, c'est entre 20 et 40 heures de travail RH.
+- **Lenteur** : le traitement manuel d'un dossier de candidature prend entre 6 et 12 minutes en moyenne. Pour 200 candidatures reçues, c'est entre 20 et 40 heures de travail RH.
 
-- **Inconsistance**: les biais cognitifs (affinité de genre, discrimination d'origine, surpondération du nom de l'école) affectent 68 % des décisions de présélection selon une étude de l'Université de Genève (2024).
+- **Inconsistance** : les biais cognitifs (affinité de genre, discrimination d'origine, surpondération du nom de l'école) affectent 68 % des décisions de présélection selon une étude de l'Université de Genève (2024).
 
-- **Coût élevé**: faire appel à un cabinet de recrutement externe coûte entre 15 % et 25 % du salaire annuel brut du poste à pourvoir.
+- **Coût élevé** : faire appel à un cabinet de recrutement externe coûte entre 15 % et 25 % du salaire annuel brut du poste à pourvoir.
 
 L'IA RH s'attaque précisément à ces trois problèmes.
 
@@ -40,13 +40,13 @@ Les systèmes modernes d'IA RH ne se contentent pas de rechercher des mots-clés
 
 Concrètement, un moteur de parsing IA va:
 
-- **Extraire**automatiquement les informations structurées du CV (formation, expériences, durées, compétences, langues) quel que soit son format — PDF, Word, LinkedIn export.
+- **Extraire** automatiquement les informations structurées du CV (formation, expériences, durées, compétences, langues) quel que soit son format — PDF, Word, LinkedIn export.
 
-- **Normaliser**ces données pour les rendre comparables entre candidats.
+- **Normaliser** ces données pour les rendre comparables entre candidats.
 
-- **Scorer**chaque profil par rapport à une grille de critères définie par le recruteur, en pondérant les éléments prioritaires.
+- **Scorer** chaque profil par rapport à une grille de critères définie par le recruteur, en pondérant les éléments prioritaires.
 
-- **Classer**les candidatures du plus au moins pertinent, avec un score explicite et des justifications lisibles.
+- **Classer** les candidatures du plus au moins pertinent, avec un score explicite et des justifications lisibles.
 
 Cette approche permet de traiter 200 candidatures en moins de 3 minutes, avec une cohérence absolue dans l'application des critères.
 
@@ -64,21 +64,25 @@ Un ATS (Applicant Tracking System) est un logiciel de gestion des candidatures. 
 
 ### Panorama des solutions adaptées aux PME suisses
 
-**Workday Recruiting (module PME)**Workday propose depuis 2025 une offre modulaire accessible aux entreprises dès 50 collaborateurs. Le module IA analyse les candidatures, génère des rapports de comparaison et suggère des questions d'entretien personnalisées. cadrage personnalisé indicatif: entre 8 et cadrage personnalisé par collaborateur par mois. Disponible en allemand, français et italien — les trois langues nationales principales pour les PME suisses.
+**Workday Recruiting (module PME)**
+Workday propose depuis 2025 une offre modulaire accessible aux entreprises dès 50 collaborateurs. Le module IA analyse les candidatures, génère des rapports de comparaison et suggère des questions d'entretien personnalisées. cadrage personnalisé indicatif: entre 8 et cadrage personnalisé par collaborateur par mois. Disponible en allemand, français et italien — les trois langues nationales principales pour les PME suisses.
 
-**Teamtailor**Très populaire chez les PME européennes de 20 à 300 collaborateurs, Teamtailor intègre un scoring IA des candidatures, une gestion de pipeline visuelle et des fonctions d'automatisation des communications avec les candidats. La plateforme est conforme RGPD (et par extension compatible avec les exigences LPD suisse). cadrage personnalisé: à partir de cadrage personnalisé.
+**Teamtailor**
+Très populaire chez les PME européennes de 20 à 300 collaborateurs, Teamtailor intègre un scoring IA des candidatures, une gestion de pipeline visuelle et des fonctions d'automatisation des communications avec les candidats. La plateforme est conforme RGPD (et par extension compatible avec les exigences LPD suisse). cadrage personnalisé: à partir de cadrage personnalisé.
 
-**Recruitee**Solution néerlandaise bien implantée en Suisse romande, Recruitee propose un tri IA des CV, des modèles d'entretien structurés et une intégration native avec LinkedIn et les job boards suisses (jobs.ch, JobScout24). cadrage personnalisé PME: 199 à cadrage personnalisé selon volume.
+**Recruitee**
+Solution néerlandaise bien implantée en Suisse romande, Recruitee propose un tri IA des CV, des modèles d'entretien structurés et une intégration native avec LinkedIn et les job boards suisses (jobs.ch, JobScout24). cadrage personnalisé PME: 199 à cadrage personnalisé selon volume.
 
-**SmartRecruiters**Orienté mid-market, SmartRecruiters offre un écosystème de partenaires IA (assessment, background check, vidéo-entretien) et une interface multilingue. Adapté aux PME suisses avec des équipes internationales. cadrage personnalisé cadrage personnalisé.
+**SmartRecruiters**
+Orienté mid-market, SmartRecruiters offre un écosystème de partenaires IA (assessment, background check, vidéo-entretien) et une interface multilingue. Adapté aux PME suisses avec des équipes internationales. cadrage personnalisé cadrage personnalisé.
 
 **Outils spécialisés complémentaires**
 
-- **HireVue**: entretiens vidéo asynchrones avec analyse IA des réponses. Permet d'évaluer 10x plus de candidats en moins de temps.
+- **HireVue** : entretiens vidéo asynchrones avec analyse IA des réponses. Permet d'évaluer 10x plus de candidats en moins de temps.
 
-- **Pymetrics**: évaluation des aptitudes cognitives et comportementales via des mini-jeux IA. Utilisé notamment par des PME industrielles de la région bâloise.
+- **Pymetrics** : évaluation des aptitudes cognitives et comportementales via des mini-jeux IA. Utilisé notamment par des PME industrielles de la région bâloise.
 
-- **Textio**: optimisation IA des offres d'emploi pour maximiser leur attractivité et réduire les biais de genre dans la formulation.
+- **Textio** : optimisation IA des offres d'emploi pour maximiser leur attractivité et réduire les biais de genre dans la formulation.
 
 ## Coûts de recrutement avant/après IA: la réalité des chiffres
 
@@ -86,25 +90,25 @@ Un ATS (Applicant Tracking System) est un logiciel de gestion des candidatures. 
 
 Une étude de l'Association suisse pour la gestion des ressources humaines (HR Swiss, 2025) établit le coût total moyen d'un recrutement à:
 
-- **Poste technique (IT, ingénierie)**: entre 8 000 et cadrage personnalisé
+- **Poste technique (IT, ingénierie)** : entre 8 000 et cadrage personnalisé
 
-- **Poste administratif**: entre 4 000 et cadrage personnalisé
+- **Poste administratif** : entre 4 000 et cadrage personnalisé
 
-- **Poste de direction**: entre 25 000 et cadrage personnalisé (avec cabinet)
+- **Poste de direction** : entre 25 000 et cadrage personnalisé (avec cabinet)
 
-Ces coûts incluent: temps RH interne, rédaction et diffusion des annonces, présélection, entretiens, tests, références, intégration partielle. Pour évaluer le retour sur investissement de ces outils dans votre contexte, consultez notre[méthode de calcul du ROI de l'IA pour PME suisses](https://iapmesuisse.ch/fr/blog/roi-intelligence-artificielle-pme-suisse).
+Ces coûts incluent: temps RH interne, rédaction et diffusion des annonces, présélection, entretiens, tests, références, intégration partielle. Pour évaluer le retour sur investissement de ces outils dans votre contexte, consultez notre [méthode de calcul du ROI de l'IA pour PME suisses](https://iapmesuisse.ch/fr/blog/roi-intelligence-artificielle-pme-suisse).
 
 ### Impact mesurable de l'IA sur ces coûts
 
 Les PME suisses qui ont adopté des solutions ATS IA en 2024-2025 rapportent des réductions de coûts significatives:
 
-- **-40 % à -60 %**sur le temps de présélection (source: enquête interne Teamtailor auprès de 150 PME européennes, 2025)
+- **-40 % à -60 %** sur le temps de présélection (source: enquête interne Teamtailor auprès de 150 PME européennes, 2025)
 
-- **-30 %**sur la durée totale du processus de recrutement (de 45 jours à 30 jours en moyenne)
+- **-30 %** sur la durée totale du processus de recrutement (de 45 jours à 30 jours en moyenne)
 
-- **-25 %**sur le recours aux agences de recrutement externes
+- **-25 %** sur le recours aux agences de recrutement externes
 
-- **Réduction de 35 %**du taux de turnover précoce (candidats qui quittent dans les 6 premiers mois) grâce à un meilleur matching profil/poste
+- **Réduction de 35 %** du taux de turnover précoce (candidats qui quittent dans les 6 premiers mois) grâce à un meilleur matching profil/poste
 
 Exemple concret: une PME industrielle de 80 collaborateurs basée à Schaffhouse a réduit son coût moyen de recrutement de cadrage personnalisé à cadrage personnalisé en 18 mois après l'adoption d'un ATS IA, soit une économie de cadrage personnalisé sur l'ensemble de ses recrutements annuels.
 
@@ -116,15 +120,20 @@ La Loi fédérale sur la protection des données (LPD) révisée, en vigueur dep
 
 ### Les obligations clés
 
-**Information et transparence**Les candidats doivent être informés, avant ou au moment de la collecte, que leurs données seront traitées par des systèmes automatisés, à quelles fins, et pendant combien de temps. Cette information doit figurer dans la politique de confidentialité de l'entreprise et être accessible depuis le formulaire de candidature. Pour une vue complète du cadre légal, lisez notre article sur la[nLPD et les obligations IA des PME suisses](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme).
+**Information et transparence**
+Les candidats doivent être informés, avant ou au moment de la collecte, que leurs données seront traitées par des systèmes automatisés, à quelles fins, et pendant combien de temps. Cette information doit figurer dans la politique de confidentialité de l'entreprise et être accessible depuis le formulaire de candidature. Pour une vue complète du cadre légal, lisez notre article sur la [nLPD et les obligations IA des PME suisses](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme).
 
-**Droit d'opposition aux décisions automatisées**La LPD, alignée sur le RGPD européen, prévoit que toute décision ayant un impact significatif sur un individu ne peut reposer exclusivement sur un traitement automatisé. Un humain doit pouvoir intervenir dans la décision finale. Concrètement: l'IA peut scorer et classer les candidats, mais le rejet définitif doit être validé — ou au minimum examiné — par un recruteur humain.
+**Droit d'opposition aux décisions automatisées**
+La LPD, alignée sur le RGPD européen, prévoit que toute décision ayant un impact significatif sur un individu ne peut reposer exclusivement sur un traitement automatisé. Un humain doit pouvoir intervenir dans la décision finale. Concrètement: l'IA peut scorer et classer les candidats, mais le rejet définitif doit être validé — ou au minimum examiné — par un recruteur humain.
 
-**Durée de conservation limitée**Les données de candidature non retenues doivent être supprimées dans un délai raisonnable — généralement 6 mois après la fin du processus. Certains ATS permettent de configurer des suppressions automatiques.
+**Durée de conservation limitée**
+Les données de candidature non retenues doivent être supprimées dans un délai raisonnable — généralement 6 mois après la fin du processus. Certains ATS permettent de configurer des suppressions automatiques.
 
-**Transfert hors Suisse**Si votre ATS héberge les données sur des serveurs situés hors de Suisse ou hors UE/EEE, vous devez vous assurer que le pays de destination offre un niveau de protection adéquat (liste établie par le PFPDT — Préposé fédéral à la protection des données et à la transparence). Les principaux fournisseurs ATS proposent désormais des options d'hébergement en Europe ou en Suisse.
+**Transfert hors Suisse**
+Si votre ATS héberge les données sur des serveurs situés hors de Suisse ou hors UE/EEE, vous devez vous assurer que le pays de destination offre un niveau de protection adéquat (liste établie par le PFPDT — Préposé fédéral à la protection des données et à la transparence). Les principaux fournisseurs ATS proposent désormais des options d'hébergement en Europe ou en Suisse.
 
-**Données sensibles**La LPD interdit le traitement de données sensibles (origine ethnique, opinions politiques, état de santé, biométrie) sans consentement explicite. Certains outils d'analyse vidéo IA traitent des données faciales qui peuvent être considérées comme biométriques — prudence requise.
+**Données sensibles**
+La LPD interdit le traitement de données sensibles (origine ethnique, opinions politiques, état de santé, biométrie) sans consentement explicite. Certains outils d'analyse vidéo IA traitent des données faciales qui peuvent être considérées comme biométriques — prudence requise.
 
 ### Checklist LPD pour votre processus de recrutement IA
 
@@ -148,13 +157,17 @@ Selon une étude de Glassdoor (2024), les entreprises avec un processus d'onboar
 
 ### Ce que l'IA apporte à l'onboarding des PME suisses
 
-**Personnalisation du parcours**Les outils d'IA onboarding (Enboarder, Donut, ou les modules intégrés à des SIRH comme Personio) permettent de créer des parcours d'intégration personnalisés selon le poste, le niveau d'expérience et la localisation du collaborateur (important pour les PME avec des équipes à Zurich, Genève et Lugano simultanément).
+**Personnalisation du parcours**
+Les outils d'IA onboarding (Enboarder, Donut, ou les modules intégrés à des SIRH comme Personio) permettent de créer des parcours d'intégration personnalisés selon le poste, le niveau d'expérience et la localisation du collaborateur (important pour les PME avec des équipes à Zurich, Genève et Lugano simultanément).
 
-**Automatisation administrative**La signature électronique des contrats, la collecte des documents obligatoires (permis de travail, AVS, données bancaires), la configuration des accès IT — tout cela peut être orchestré par des workflows automatisés déclenchés dès l'acceptation de l'offre. Gain estimé: 8 à 12 heures de travail administratif RH par recrue.
+**Automatisation administrative**
+La signature électronique des contrats, la collecte des documents obligatoires (permis de travail, AVS, données bancaires), la configuration des accès IT — tout cela peut être orchestré par des workflows automatisés déclenchés dès l'acceptation de l'offre. Gain estimé: 8 à 12 heures de travail administratif RH par recrue.
 
-**Chatbots RH internes**Des assistants IA disponibles 24h/7j répondent aux questions fréquentes des nouveaux collaborateurs: congés, remboursements, règlement interne, contacts utiles. Cela réduit la charge des équipes RH et améliore l'expérience collaborateur.
+**Chatbots RH internes**
+Des assistants IA disponibles 24h/7j répondent aux questions fréquentes des nouveaux collaborateurs: congés, remboursements, règlement interne, contacts utiles. Cela réduit la charge des équipes RH et améliore l'expérience collaborateur.
 
-**Suivi de l'intégration**Des sondages automatisés aux jalons J+7, J+30, J+60, J+90 permettent de détecter précocement les signaux de décrochage ou d'insatisfaction. L'IA analyse les réponses et alerte le manager si un risque de départ est identifié.
+**Suivi de l'intégration**
+Des sondages automatisés aux jalons J+7, J+30, J+60, J+90 permettent de détecter précocement les signaux de décrochage ou d'insatisfaction. L'IA analyse les réponses et alerte le manager si un risque de départ est identifié.
 
 ## Cas d'usage concrets en Suisse
 
@@ -190,7 +203,7 @@ Faites valider votre politique de confidentialité candidats par un juriste spé
 
 ### Étape 5: Former vos équipes RH
 
-L'IA ne remplace pas le recruteur: elle le libère des tâches à faible valeur ajoutée pour lui permettre de se concentrer sur la relation humaine. Une formation de 1 à 2 jours suffit généralement pour maîtriser les fonctions principales d'un ATS moderne. Pour préparer un plan de formation IA structuré, consultez notre guide sur la[formation IA pour PME suisses](https://iapmesuisse.ch/fr/blog/formation-ia-pme-suisse-2026).
+L'IA ne remplace pas le recruteur: elle le libère des tâches à faible valeur ajoutée pour lui permettre de se concentrer sur la relation humaine. Une formation de 1 à 2 jours suffit généralement pour maîtriser les fonctions principales d'un ATS moderne. Pour préparer un plan de formation IA structuré, consultez notre guide sur la [formation IA pour PME suisses](https://iapmesuisse.ch/fr/blog/formation-ia-pme-suisse-2026).
 
 ## Conclusion: l'IA RH, un avantage concurrentiel durable pour les PME suisses
 
@@ -220,11 +233,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -290,7 +303,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

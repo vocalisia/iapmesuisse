@@ -32,7 +32,7 @@ Innosuisse isch s'Haubtorgan uf Bundesebene für d'Förderig vo Innovation für 
 
 - **Wie bewerbe**: Online-Antrag uf dr Website vo Innosuisse
 
-**Relevanz für KI**: Ideal für d'Finanzierig vo eme[KI-Reifegrad-Audit](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)oder e Machbarkeitsstudie in Partnerschaft mitere Fachhochschule.
+**Relevanz für KI**: Ideal für d'Finanzierig vo eme [KI-Reifegrad-Audit](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme) oder e Machbarkeitsstudie in Partnerschaft mitere Fachhochschule.
 
 #### Innovationsprojekte
 
@@ -145,7 +145,7 @@ D'Kantone in dr Romandie biete spezifischi Programm. E Übersicht pro Kanton:
 
 ### Industrie und Produktion
 
-- **Swissmem**(Verband vo dr Maschinenindustrie): Digitalisierig-Programm, Weiterbildung, Networking
+- **Swissmem** (Verband vo dr Maschinenindustrie): Digitalisierig-Programm, Weiterbildung, Networking
 
 - **Industrie 2025**: Initiative für d'digitale Transformation vo dr schweizerische Industrie, Leitfäde und Begleitigsprogramm
 
@@ -167,7 +167,7 @@ Nebst direkte Subventione chönd schwiizerische KMU mehri steuerlichi Vorteile f
 
 ### Abzüüg für Investitione
 
-Investitione in d'digitale Transformation (Software, Hardware, Beratung, Weiterbildung) sind vo dr steuerbarem Gewinn abziehbar. Je nach Kanton und Steuersatz chönnt das e Ersparnis vo**15 bis 25 %**vo dr investierte Summe bedeute.
+Investitione in d'digitale Transformation (Software, Hardware, Beratung, Weiterbildung) sind vo dr steuerbarem Gewinn abziehbar. Je nach Kanton und Steuersatz chönnt das e Ersparnis vo **15 bis 25 %** vo dr investierte Summe bedeute.
 
 ### Beschleunigti Abschrieb
 
@@ -185,7 +185,7 @@ Für KI-Projekte mit eigene Entwicklig chönd s'Patentbox-System (eiführt mit d
 | Freiburg | 50 % | 90 % |
 | Neuenburg | 50 % | 90 % |
 
-**Tipp**: Konsultiere dini Treuhänder, um d'steuerlichi Struktur vo dine KI-Investitione optimal z'gestalte. D'Steuerersparnis chönnti 15 bis 30 % vo de[gesamte Projektchoschte](https://iapmesuisse.ch/fr/contact)decke.
+**Tipp**: Konsultiere dini Treuhänder, um d'steuerlichi Struktur vo dine KI-Investitione optimal z'gestalte. D'Steuerersparnis chönnti 15 bis 30 % vo de [gesamte Projektchoschte](https://iapmesuisse.ch/fr/contact) decke.
 
 ## Bank- und alternative Finanzierig
 
@@ -223,7 +223,7 @@ E Subventionsantrag muess enthalte:
 
 - Marktanalys und Wettbewerbspositionierig
 
-- [Detailbudget](https://iapmesuisse.ch/fr/contact)mit Finanzierungsquelle
+- [Detailbudget](https://iapmesuisse.ch/fr/contact) mit Finanzierungsquelle
 
 - Umsetzigsplan
 
@@ -273,11 +273,11 @@ D'Subventione für d'Digitalisierig und KI in de Schwiiz sind zahlreich, vielfä
 
 D'Vorbereitig isch zwar ufwendig, aber dä Ufwand lohnt sich. Jede Subventionsfranken isch e Franken, wo wieder in d'Wachstum vo dr Unternehmig investiert werde cha.
 
-**Brauchsch Hilf, um d'richtige Subventione für dis Projekt z'finde?**[Fordere dini gratis Analyse aa](https://iapmesuisse.ch/de/contact)und erhalte e personalisierte Finanzierungsplan.
+**Brauchsch Hilf, um d'richtige Subventione für dis Projekt z'finde?** [Fordere dini gratis Analyse aa](https://iapmesuisse.ch/de/contact) und erhalte e personalisierte Finanzierungsplan.
 
 ### Verwandti Artikel
 
-- [Digitale Transformation und KI für KMU in dr Romandie](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)– Leitartikel
+- [Digitale Transformation und KI für KMU in dr Romandie](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) – Leitartikel
 
 - [Budget für KI-Projekte in de Schwiiz: vo 500 bis individueller Projektumfang](https://iapmesuisse.ch/fr/contact)
 
@@ -299,11 +299,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

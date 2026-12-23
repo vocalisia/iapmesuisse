@@ -1,6 +1,6 @@
 # Eventi IA in Svizzera: agenda 2026
 
-> Agenda completa degli eventi, conferenze e formazioni sull'IA in Svizzera per il 2026: date, luoghi, prezzi in perimetro personalizzato e consigli per scegliere gli eventi più rilevanti.
+> Agenda completa degli eventi, conferenze e formazioni sull'IA in Svizzera per il 2026: date, luoghi, prezzi in CHF e consigli per scegliere gli eventi più rilevanti.
 
 Source: https://iapmesuisse.ch/it/blog/evenements-ia-suisse-2026
 
@@ -172,7 +172,7 @@ Per un dirigente di PMI, partecipare agli eventi IA offre diversi vantaggi concr
 
 - **Pubblico target**: responsabili HR, dirigenti
 
-- **Perché partecipare**: le innovazioni IA nel[reclutamento](https://iapmesuisse.ch/fr/blog/ia-recrutement-suisse)e nella gestione HR vengono presentate. Gratuito e accessibile.
+- **Perché partecipare**: le innovazioni IA nel [reclutamento](https://iapmesuisse.ch/fr/blog/ia-recrutement-suisse) e nella gestione HR vengono presentate. Gratuito e accessibile.
 
 ### Digitaltag — Città multiple
 
@@ -217,7 +217,7 @@ Per un dirigente di PMI, partecipare agli eventi IA offre diversi vantaggi concr
 
 - **Definite i vostri obiettivi**: cosa cercate? Fornitori, idee, contatti?
 
-- **Identificate i relatori chiave**e preparate domande specifiche
+- **Identificate i relatori chiave** e preparate domande specifiche
 
 - **Pianificate la vostra agenda**: selezionate le sessioni e i workshop prioritari
 
@@ -225,23 +225,23 @@ Per un dirigente di PMI, partecipare agli eventi IA offre diversi vantaggi concr
 
 ### Durante l'evento
 
-- **Partecipate ai workshop pratici**piuttosto che alle keynote generiche
+- **Partecipate ai workshop pratici** piuttosto che alle keynote generiche
 
 - **Fate domande concrete**: "comment cadrer?", "Qual è il ROI per una PMI come la mia?"
 
-- **Scambiate i contatti**con 5-10 persone pertinenti
+- **Scambiate i contatti** con 5-10 persone pertinenti
 
 - **Prendete appunti strutturati**: idee, contatti, azioni da intraprendere
 
 ### Dopo l'evento
 
-- **Inviate un messaggio**a ogni contatto entro 48 ore
+- **Inviate un messaggio** a ogni contatto entro 48 ore
 
-- **Condividete gli apprendimenti**con il vostro team
+- **Condividete gli apprendimenti** con il vostro team
 
-- **Identificate 2-3 azioni concrete**da implementare entro un mese
+- **Identificate 2-3 azioni concrete** da implementare entro un mese
 
-- **Pianificate**il vostro prossimo evento
+- **Pianificate** il vostro prossimo evento
 
 ## Budget per eventi IA per una PMI
 
@@ -253,15 +253,15 @@ Per un dirigente di PMI, partecipare agli eventi IA offre diversi vantaggi concr
 | Meetup ed eventi gratuiti | 0 (solo tempo) |
 | Totale annuale | 4'500 – 11'000 |
 
-Questo budget rappresenta un investimento modesto rispetto al valore delle conoscenze acquisite, del network sviluppato e delle opportunità identificate. Alcune[sovvenzioni cantonali](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse)possono coprire parte di questi perimetro personalizzato per la formazione continua.
+Questo budget rappresenta un investimento modesto rispetto al valore delle conoscenze acquisite, del network sviluppato e delle opportunità identificate. Alcune [sovvenzioni cantonali](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse) possono coprire parte di questi perimetro personalizzato per la formazione continua.
 
 ## Gli eventi da non perdere in priorità
 
 Se dovete partecipare solo a tre eventi nel 2026, consigliamo:
 
-- **Digital Day Switzerland**(maggio): gratuito, accessibile, perfetto per iniziare
+- **Digital Day Switzerland** (maggio): gratuito, accessibile, perfetto per iniziare
 
-- **AI in Business Summit**(ottobre, Ginevra): il più orientato alle applicazioni concrete per le PMI
+- **AI in Business Summit** (ottobre, Ginevra): il più orientato alle applicazioni concrete per le PMI
 
 - **Un meetup mensile locale**: per costruire un network regolare nell'ecosistema IA romando
 
@@ -271,11 +271,11 @@ Per i dirigenti che desiderano approfondire, un programma di accompagnamento Inn
 
 L'ecosistema IA svizzero è ricco, dinamico e accessibile. Gli eventi elencati in questa agenda offrono ai dirigenti delle PMI della Svizzera italiana molteplici occasioni per formarsi, ispirarsi e stringere partnership strategiche. L'importante non è seguire tutto, ma impegnarsi regolarmente in questo ecosistema per rimanere informati e connessi.
 
-**Desiderate un supporto personalizzato per integrare l'IA nella vostra PMI?**[Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact)e ricevete raccomandazioni adattate alla vostra situazione.
+**Desiderate un supporto personalizzato per integrare l'IA nella vostra PMI?** [Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact) e ricevete raccomandazioni adattate alla vostra situazione.
 
 ### Articoli correlati
 
-- [Trasformazione digitale IA delle PMI romande](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Articolo pilastro
+- [Trasformazione digitale IA delle PMI romande](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Articolo pilastro
 
 - [Formazione IA per dirigenti: da dove iniziare](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants)
 
@@ -297,11 +297,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

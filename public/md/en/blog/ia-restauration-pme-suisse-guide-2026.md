@@ -8,19 +8,19 @@ Source: https://iapmesuisse.ch/en/blog/ia-restauration-pme-suisse-guide-2026
 
 ## AI for Swiss Restaurants and Cafés: Practical Guide 2026
 
-The Swiss restaurant industry faces a double structural pressure:**staff shortages**(custom project scope billion in lost revenue in 2024 according to GastroSuisse) and**cost inflation**(food, energy, wages). Artificial intelligence is not a silver bullet, but it frees up hours spent on administrative tasks and improves the customer relationship without replacing the essential: human hospitality.
+The Swiss restaurant industry faces a double structural pressure: **staff shortages** (custom project scope billion in lost revenue in 2024 according to GastroSuisse) and **cost inflation** (food, energy, wages). Artificial intelligence is not a silver bullet, but it frees up hours spent on administrative tasks and improves the customer relationship without replacing the essential: human hospitality.
 
-> For the general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/en/automatisation-ia-pme-suisse).
+> For the general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/en/automatisation-ia-pme-suisse).
 
 ## 1. Five AI Applications Tailored to Swiss Hospitality
 
 ### AI Reservation Handling and Phone Reception
 
-An AI voice agent handles reservation calls in FR/DE/IT/EN, checks availability, takes reservations, notes allergies and preferences, and sends an SMS confirmation. Available even during the lunch rush.**60 to 80% of incoming calls**handled without the floor manager. The system integrates directly with most Swiss reservation platforms, ensuring real-time availability without double-bookings or manual calendar reconciliation. See[AI Voice Assistant for SMEs](https://iapmesuisse.ch/en/blog/assistant-vocal-ia-pme-guide-complet).
+An AI voice agent handles reservation calls in FR/DE/IT/EN, checks availability, takes reservations, notes allergies and preferences, and sends an SMS confirmation. Available even during the lunch rush. **60 to 80% of incoming calls** handled without the floor manager. The system integrates directly with most Swiss reservation platforms, ensuring real-time availability without double-bookings or manual calendar reconciliation. See [AI Voice Assistant for SMEs](https://iapmesuisse.ch/en/blog/assistant-vocal-ia-pme-guide-complet).
 
 ### Stock Management and Supplier Orders
 
-AI analyses sales per dish, seasonality, and upcoming reservations, and automatically generates optimised supplier orders. Result:**20 to 30% less food waste**and improved gross margin. For a restaurant spending custom project scope per month on ingredients, a 25% waste reduction translates into roughly custom project scope saved annually — without changing menu or supplier relationships.
+AI analyses sales per dish, seasonality, and upcoming reservations, and automatically generates optimised supplier orders. Result: **20 to 30% less food waste** and improved gross margin. For a restaurant spending custom project scope per month on ingredients, a 25% waste reduction translates into roughly custom project scope saved annually — without changing menu or supplier relationships.
 
 ### Multilingual Menu and Description Generation
 
@@ -28,11 +28,11 @@ Claude or Mistral generates appetising and correctly translated dish description
 
 ### Automated Digital Marketing
 
-Scheduled Instagram posts with dish photos (generated or filtered), loyalty programme emails to regulars, SMS messages to fill seats on Tuesday evenings. Automated campaigns personalised by customer segment — families, business lunches, regular dinner customers — drive measurably higher open and reservation rates than generic blasts. See[AI for Digital Marketing](https://iapmesuisse.ch/en/blog/ia-marketing-digital-pme-suisse-2026).
+Scheduled Instagram posts with dish photos (generated or filtered), loyalty programme emails to regulars, SMS messages to fill seats on Tuesday evenings. Automated campaigns personalised by customer segment — families, business lunches, regular dinner customers — drive measurably higher open and reservation rates than generic blasts. See [AI for Digital Marketing](https://iapmesuisse.ch/en/blog/ia-marketing-digital-pme-suisse-2026).
 
 ### AI Review Analysis and Responses
 
-AI monitors Google Maps, TripAdvisor, and social media, drafts personalised responses to reviews (positive and negative), and identifies recurring trends in feedback.**+15% average rating**for establishments that have systematically responded to reviews. Beyond ratings, the sentiment analysis function highlights operational issues — slow service on Friday evenings, noise complaints in a specific seating area — before they compound into persistent reputation damage.
+AI monitors Google Maps, TripAdvisor, and social media, drafts personalised responses to reviews (positive and negative), and identifies recurring trends in feedback. **+15% average rating** for establishments that have systematically responded to reviews. Beyond ratings, the sentiment analysis function highlights operational issues — slow service on Friday evenings, noise complaints in a specific seating area — before they compound into persistent reputation damage.
 
 ## 2. AI POS and Restaurant Analytics
 
@@ -68,7 +68,7 @@ Results after 4 months:
 
 - Google rating: 4.2 → 4.6 (systematic AI responses).
 
-- **Owner's workload: -12 hrs/week**redirected towards direct customer relations.
+- **Owner's workload: -12 hrs/week** redirected towards direct customer relations.
 
 ## 4. Swiss FADP Compliance for the Restaurant Sector
 
@@ -82,9 +82,9 @@ Health data (food allergies) may be considered sensitive data depending on how i
 
 A 55-cover bistro near the Plainpalais in Geneva implemented an AI-driven inventory system integrated with their Lightspeed POS. By connecting sales velocity data to automated supplier orders, they reduced weekly food waste by 27%. On a custom project scope annual food cost, that represented custom project scope in direct savings — enough to fund a half-time front-of-house position the owner had been unable to justify before.
 
-### Italian Restaurant in Bern — Google Rating custom project scope.9 to 4.5
+### Italian Restaurant in Bern — Google Rating from 3.9 to 4.5
 
-A family-run Italian restaurant in central Bern had accumulated 340 unresponded Google reviews over three years. After deploying an AI review management tool, they responded to every new review within 4 hours and systematically worked through backlogged feedback over eight weeks. Within four months, their average rating climbed custom project scope.9 to 4.5 stars, and new customer foot traffic increased by an estimated 18% based on Google Maps analytics.
+A family-run Italian restaurant in central Bern had accumulated 340 unresponded Google reviews over three years. After deploying an AI review management tool, they responded to every new review within 4 hours and systematically worked through backlogged feedback over eight weeks. Within four months, their average rating climbed from 3.9 to 4.5 stars, and new customer foot traffic increased by an estimated 18% based on Google Maps analytics.
 
 ### Alpine Restaurant in Verbier — Seasonal Staffing Optimised, custom project scope Saved
 
@@ -106,7 +106,7 @@ It depends on the tool and configuration. Swiss restaurants must ensure that any
 
 [See also: AI for Swiss Tourism and Hospitality](https://iapmesuisse.ch/en/blog/ia-tourisme-hotellerie-suisse-guide-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further Reading
 
@@ -132,11 +132,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

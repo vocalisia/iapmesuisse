@@ -8,11 +8,11 @@ Source: https://iapmesuisse.ch/fr/blog/ia-marketing-digital-pme-suisse-2026
 
 ## Agent IA marketing pour PME suisse
 
-Un**agent IA marketing**aide une PME à organiser, préparer et améliorer ses actions marketing sans remplacer le jugement de l’équipe. Il transforme des informations déjà validées — offre, questions clients, rendez-vous, études de cas, pages de service et retours commerciaux — en propositions de contenus, séquences e-mail, plans de diffusion et éléments de suivi. Son objectif est d’éviter les actions isolées et les messages incohérents, pas de publier automatiquement partout.
+Un **agent IA marketing** aide une PME à organiser, préparer et améliorer ses actions marketing sans remplacer le jugement de l’équipe. Il transforme des informations déjà validées — offre, questions clients, rendez-vous, études de cas, pages de service et retours commerciaux — en propositions de contenus, séquences e-mail, plans de diffusion et éléments de suivi. Son objectif est d’éviter les actions isolées et les messages incohérents, pas de publier automatiquement partout.
 
 La différence avec un agent SEO est importante. L’agent marketing travaille la proposition de valeur, les canaux, la conversion et le passage vers les commerciaux. L’agent SEO travaille l’intention de recherche, les sources, la qualité éditoriale, le maillage et la visibilité organique. Les deux peuvent partager des contenus approuvés, mais ils ne répondent pas à la même question métier.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## Ce qu’un agent marketing fait réellement
 
@@ -46,7 +46,7 @@ Cet agent prépare des variantes par canal à partir d’un contenu approuvé, r
 
 La Suisse peut nécessiter plusieurs langues selon les marchés réellement visés. Un agent marketing aide à préparer une base de message, puis à relever ce qui doit changer: expression locale, exemple métier, appel à l’action, contraintes réglementaires, disponibilité du service et personne de contact. Une traduction automatique sans relecture peut déformer l’offre ou créer une promesse qui n’existe pas dans une autre région linguistique.
 
-Le workflow prudent est simple: brief approuvé, première adaptation, relecture par une personne qui connaît le marché et publication seulement après contrôle des liens, du ton et de la conformité. Le contenu SEO multilingue relève ensuite du[pilier SEO suisse](https://iapmesuisse.ch/fr/blog/seo-suisse-francophone-moteurs-ia-2026), qui traite l’intention de recherche et le maillage.
+Le workflow prudent est simple: brief approuvé, première adaptation, relecture par une personne qui connaît le marché et publication seulement après contrôle des liens, du ton et de la conformité. Le contenu SEO multilingue relève ensuite du [pilier SEO suisse](https://iapmesuisse.ch/fr/blog/seo-suisse-francophone-moteurs-ia-2026), qui traite l’intention de recherche et le maillage.
 
 ## Marketing, SEO et publicité: trois responsabilités distinctes
 
@@ -70,7 +70,7 @@ Dans la publicité, un agent créatif peut proposer des angles; un agent d’ana
 
 ## Données, confidentialité et sécurité
 
-Un agent marketing peut rencontrer des contacts, des préférences, des échanges commerciaux et des contenus sensibles. Il faut donc limiter les accès, documenter les connecteurs, définir la durée de conservation et vérifier les droits de chaque rôle. Le[PFPDT rappelle que le droit suisse de la protection des données s’applique aux traitements par IA](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees). Les bonnes pratiques de sécurité et de sensibilisation restent également essentielles; le[NCSC suisse](https://www.ncsc.admin.ch/ncsc/fr/home.html)constitue une référence utile.
+Un agent marketing peut rencontrer des contacts, des préférences, des échanges commerciaux et des contenus sensibles. Il faut donc limiter les accès, documenter les connecteurs, définir la durée de conservation et vérifier les droits de chaque rôle. Le [PFPDT rappelle que le droit suisse de la protection des données s’applique aux traitements par IA](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees). Les bonnes pratiques de sécurité et de sensibilisation restent également essentielles; le [NCSC suisse](https://www.ncsc.admin.ch/ncsc/fr/home.html) constitue une référence utile.
 
 ## Mesurer ce qui compte
 
@@ -90,7 +90,7 @@ Pas nécessairement. Un premier pilote peut utiliser une base de contenus approu
 
 ### Comment éviter un marketing générique généré par IA?
 
-En partant de preuves réelles: questions clients, processus, cas concrets, expertise d’équipe, limites et vocabulaire du secteur.[Google recommande un contenu utile, fiable et conçu pour les lecteurs](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), pas une production de volume sans valeur.
+En partant de preuves réelles: questions clients, processus, cas concrets, expertise d’équipe, limites et vocabulaire du secteur. [Google recommande un contenu utile, fiable et conçu pour les lecteurs](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), pas une production de volume sans valeur.
 
 ## Cas d’usage: du signal client à l’action utile
 
@@ -122,7 +122,7 @@ Les accès sont également limités. La personne qui prépare un calendrier édi
 
 ## Maillage de ce pilier
 
-Ce pilier marketing se relie au[pilier général des agents IA](https://iapmesuisse.ch/fr/blog/agent-ia-pme-suisse-guide-2026), à l’[agent IA vente et prospection](https://iapmesuisse.ch/fr/blog/agent-ia-vente-prospection-suisse), à l’[agent IA HubSpot](https://iapmesuisse.ch/fr/blog/agent-ia-hubspot-pme-suisse), au guide d’[automatisation e-mail](https://iapmesuisse.ch/fr/blog/automatisation-emails-ia-pme-suisse-guide-2026)et au[pilier SEO suisse](https://iapmesuisse.ch/fr/blog/seo-suisse-francophone-moteurs-ia-2026). Le premier répond à la question générale; les guides satellites répondent à une tâche précise. Cette séparation réduit le risque que plusieurs pages tentent de capter la même intention.
+Ce pilier marketing se relie au [pilier général des agents IA](https://iapmesuisse.ch/fr/blog/agent-ia-pme-suisse-guide-2026), à l’[agent IA vente et prospection](https://iapmesuisse.ch/fr/blog/agent-ia-vente-prospection-suisse), à l’[agent IA HubSpot](https://iapmesuisse.ch/fr/blog/agent-ia-hubspot-pme-suisse), au guide d’[automatisation e-mail](https://iapmesuisse.ch/fr/blog/automatisation-emails-ia-pme-suisse-guide-2026) et au [pilier SEO suisse](https://iapmesuisse.ch/fr/blog/seo-suisse-francophone-moteurs-ia-2026). Le premier répond à la question générale; les guides satellites répondent à une tâche précise. Cette séparation réduit le risque que plusieurs pages tentent de capter la même intention.
 
 ## Checklist avant mise en service
 
@@ -192,7 +192,7 @@ L’IA peut proposer un horaire d’envoi à tester selon les règles définies 
 
 ### Automation de séquences
 
-Make ou n8n orchestre des séquences d'e-mails déclenchées par les actions (téléchargement, visite page cadrage personnalisé, abandon panier) avec des contenus générés par IA. Voir[Automatisation des e-mails par IA](https://iapmesuisse.ch/fr/blog/automatisation-emails-ia-pme-suisse-guide-2026).
+Make ou n8n orchestre des séquences d'e-mails déclenchées par les actions (téléchargement, visite page cadrage personnalisé, abandon panier) avec des contenus générés par IA. Voir [Automatisation des e-mails par IA](https://iapmesuisse.ch/fr/blog/automatisation-emails-ia-pme-suisse-guide-2026).
 
 ## 5. Réseaux sociaux IA
 
@@ -214,11 +214,11 @@ L'IA surveille les mentions de votre marque et de vos concurrents en FR/DE/IT/EN
 
 ## 7. Exemple de calcul interne pour une PME suisse de 20 employés
 
-- Création de contenu: scénario de travail à vérifier,**-10 h/semaine × 50 semaines = -500 h/an**si les relevés internes confirment que les heures supprimées ne sont pas déplacées vers la relecture.
+- Création de contenu: scénario de travail à vérifier, **-10 h/semaine × 50 semaines = -500 h/an** si les relevés internes confirment que les heures supprimées ne sont pas déplacées vers la relecture.
 
-- Amélioration ROAS Google/Meta: scénario de calcul,**+20 % sur un budget de cadrage personnalisé = +cadrage personnalisé de valeur**, à comparer avec une période de référence et les changements de ciblage, d’offre ou de saisonnalité.
+- Amélioration ROAS Google/Meta: scénario de calcul, **+20 % sur un budget de cadrage personnalisé = +cadrage personnalisé de valeur**, à comparer avec une période de référence et les changements de ciblage, d’offre ou de saisonnalité.
 
-- E-mail automation: scénario de calcul,**+35 % de conversion de leads chauds = +cadrage personnalisé à cadrage personnalisé selon le secteur**, à remplacer par les données observées de l’entreprise avant toute présentation externe.
+- E-mail automation: scénario de calcul, **+35 % de conversion de leads chauds = +cadrage personnalisé à cadrage personnalisé selon le secteur**, à remplacer par les données observées de l’entreprise avant toute présentation externe.
 
 ## Pour aller plus loin
 
@@ -244,11 +244,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -314,7 +314,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

@@ -59,15 +59,15 @@ Pour une PME de 10–40 employés souhaitant automatiser 3–5 processus et form
 
 ## Conseil IA à Zurich, Bâle et en Suisse alémanique
 
-### Zurich / Zürich
+### Zurich
 
 Zurich concentre la majorité du marché suisse du conseil IA pour KMU. La forte densité de startups fintech, healthtech et medtech crée une concurrence intense — les PME zurichoises qui n'adoptent pas l'IA risquent de perdre en compétitivité face à des concurrents déjà augmentés. Les secteurs les plus demandeurs à Zurich : services financiers, immobilier, conseil juridique, médecine dentaire.
 
-### Basel / Bâle
+### Bâle
 
 Bâle présente un profil différent : domination de l'industrie pharmaceutique et chimique (Novartis, Roche) qui crée un effet d'entraînement sur les PME sous-traitantes et prestataires. Le conseil IA à Bâle se concentre souvent sur la conformité réglementaire (GxP, ISO, FDA) et l'automatisation des processus de documentation.
 
-### Deutschschweiz — St. Gallen, Luzern, Bern
+### Suisse alémanique — Saint-Gall, Lucerne, Berne
 
 En Suisse alémanique hors Zurich et Bâle (Saint-Gall, Lucerne, Berne, Winterthour), les PME artisanales et industrielles constituent le gros du marché. Les solutions IA les plus demandées : automatisation des devis, gestion des interventions terrain, communication multilingue avec la clientèle romande.
 

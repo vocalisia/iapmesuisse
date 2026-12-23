@@ -12,7 +12,7 @@ Une automatisation commerciale utile ne consiste pas à envoyer davantage de mes
 
 L’IA peut accélérer cette préparation: résumer une demande, relever les informations manquantes, proposer une réponse de brouillon, classer un dossier ou signaler un suivi oublié. Elle ne doit pas décider seule qui contacter, ce qu’il faut promettre ni si un échange commercial peut être relancé. Ces choix restent humains, car ils engagent la relation, la réputation et parfois des données personnelles.
 
-> **Réponse courte:**automatisez d’abord le passage « demande reçue → prochaine action attribuée ». Ajoutez l’IA seulement quand le processus, les données autorisées et la validation humaine sont explicitement définis.
+> **Réponse courte:** automatisez d’abord le passage « demande reçue → prochaine action attribuée ». Ajoutez l’IA seulement quand le processus, les données autorisées et la validation humaine sont explicitement définis.
 
 ## Le vrai problème: les demandes sans suite claire
 
@@ -50,7 +50,7 @@ La meilleure première automatisation n’est pas une séquence sortante. C’es
 
 Cette séquence rend les erreurs visibles. Si la même information manque toujours, le problème est le formulaire ou le script de qualification. Si les actions restent ouvertes, le problème est une règle d’attribution ou de capacité. Si les rendez-vous ne sont pas confirmés, le problème est la préparation de l’échange. L’outil n’est alors qu’un support d’observation.
 
-Pour cadrer les entrées et les sorties, commencez par notre[audit de workflow IA pour PME suisse](https://iapmesuisse.ch/fr/blog/audit-workflow-ia-pme-suisse). Lorsque le flux est stable, l’article sur l’agent IA commercial pour PME suisse romande explique où une assistance peut aider sans automatiser la relation.
+Pour cadrer les entrées et les sorties, commencez par notre [audit de workflow IA pour PME suisse](https://iapmesuisse.ch/fr/blog/audit-workflow-ia-pme-suisse). Lorsque le flux est stable, l’article sur l’agent IA commercial pour PME suisse romande explique où une assistance peut aider sans automatiser la relation.
 
 ## Ce que l’IA peut préparer, et ce qu’elle ne doit pas décider
 
@@ -72,11 +72,11 @@ Elle devient risquée lorsqu’elle publie, envoie ou décide à la place d’un
 
 ## Données et conformité: poser les garde-fous avant le branchement
 
-Un CRM commercial contient souvent des données personnelles: nom, coordonnées professionnelles, historique des échanges et parfois notes sensibles. Le[PFPDT rappelle les règles applicables à la publicité et au marketing](https://www.edoeb.admin.ch/fr/publicite-et-marketing): la publicité par courrier électronique suppose en principe un consentement explicite avant démarchage; l’exception client concerne des produits ou services similaires et exige un moyen simple de s’opposer aux sollicitations. Chaque message doit aussi identifier l’expéditeur.
+Un CRM commercial contient souvent des données personnelles: nom, coordonnées professionnelles, historique des échanges et parfois notes sensibles. Le [PFPDT rappelle les règles applicables à la publicité et au marketing](https://www.edoeb.admin.ch/fr/publicite-et-marketing) : la publicité par courrier électronique suppose en principe un consentement explicite avant démarchage; l’exception client concerne des produits ou services similaires et exige un moyen simple de s’opposer aux sollicitations. Chaque message doit aussi identifier l’expéditeur.
 
 Cela change la manière de concevoir une automatisation. Pour une demande reçue, conservez le motif, le canal choisi et les préférences exprimées. Pour un client existant, documentez la relation et la possibilité d’opposition. Pour la prospection, ne confondez pas une adresse accessible avec une permission de lancer une séquence d’e-mails de masse.
 
-Le[Portail PME du SECO](https://www.kmu.admin.ch/fr/protection-des-donnees)rappelle que les entreprises suisses, y compris les PME, sont concernées par les règles de protection des données. Avant de connecter un outil, documentez donc: la finalité, les données lues, les personnes qui y accèdent, les prestataires impliqués, la durée de conservation et la procédure en cas de demande d’accès, de correction ou d’opposition. La[FAQ du PFPDT](https://www.edoeb.admin.ch/fr/faq-protection-des-donnees)détaille notamment les éléments d’un registre des traitements lorsque celui-ci est requis.
+Le [Portail PME du SECO](https://www.kmu.admin.ch/fr/protection-des-donnees) rappelle que les entreprises suisses, y compris les PME, sont concernées par les règles de protection des données. Avant de connecter un outil, documentez donc: la finalité, les données lues, les personnes qui y accèdent, les prestataires impliqués, la durée de conservation et la procédure en cas de demande d’accès, de correction ou d’opposition. La [FAQ du PFPDT](https://www.edoeb.admin.ch/fr/faq-protection-des-donnees) détaille notamment les éléments d’un registre des traitements lorsque celui-ci est requis.
 
 Ne transférez pas automatiquement des notes d’appel, des contrats ou des dossiers clients vers un assistant IA sans avoir défini ce qui peut être traité. Utilisez des données minimisées lors des tests et retirez les informations inutiles au cas d’usage.
 
@@ -138,7 +138,7 @@ Avant de lancer un dispositif d’acquisition plus complexe, regardez les contac
 
 Séparez les dossiers actifs, les projets reportés et les contacts à ne plus solliciter. Cette distinction protège la réputation de la PME et évite que le CRM devienne une machine à insister.
 
-Pour structurer ce travail sur le portefeuille existant, lisez notre méthode de[réactivation des clients PME suisses avec l’IA](https://iapmesuisse.ch/fr/blog/reactivation-clients-pme-suisse-ia). Elle détaille la revue du contexte, les statuts de protection et les validations humaines avant toute reprise de contact.
+Pour structurer ce travail sur le portefeuille existant, lisez notre méthode de [réactivation des clients PME suisses avec l’IA](https://iapmesuisse.ch/fr/blog/reactivation-clients-pme-suisse-ia). Elle détaille la revue du contexte, les statuts de protection et les validations humaines avant toute reprise de contact.
 
 ## Testez le système avant de le généraliser
 
@@ -182,7 +182,7 @@ Quand elle réduit une tâche de préparation identifiable et reste vérifiable 
 
 ## Faire le premier diagnostic
 
-Une PME n’a pas besoin d’un « système IA » abstrait. Elle a besoin de savoir quelle demande se perd, où le contexte se casse et quelle action doit être rendue fiable. Si vous voulez cartographier un flux commercial, définir les garde-fous et tester un premier scénario, demandez un[audit de trente minutes](https://iapmesuisse.ch/fr/contact). L’objectif est de repartir avec un cas d’usage précis, pas avec une pile d’outils.
+Une PME n’a pas besoin d’un « système IA » abstrait. Elle a besoin de savoir quelle demande se perd, où le contexte se casse et quelle action doit être rendue fiable. Si vous voulez cartographier un flux commercial, définir les garde-fous et tester un premier scénario, demandez un [audit de trente minutes](https://iapmesuisse.ch/fr/contact). L’objectif est de repartir avec un cas d’usage précis, pas avec une pile d’outils.
 
 ## Désigner les rôles avant les intégrations
 
@@ -210,13 +210,13 @@ Pour les éviter, choisissez un cas d’usage limité, tenez une liste des donn�
 
 ## Plan de déploiement en quatre semaines
 
-**Semaine 1: observer.**Suivez quelques demandes réelles sans changer les outils. Notez où le contexte se perd, quels champs manquent et quelles actions sont oubliées.
+**Semaine 1: observer.** Suivez quelques demandes réelles sans changer les outils. Notez où le contexte se perd, quels champs manquent et quelles actions sont oubliées.
 
-**Semaine 2: définir.**Choisissez les statuts, les rôles, les règles de contact et la checklist de qualification. Faites relire ces règles par les commerciaux et la personne responsable des données.
+**Semaine 2: définir.** Choisissez les statuts, les rôles, les règles de contact et la checklist de qualification. Faites relire ces règles par les commerciaux et la personne responsable des données.
 
-**Semaine 3: tester.**Connectez le flux sur des cas fictifs ou un petit périmètre. Testez la création de fiche, l’attribution, les alertes, la synchronisation des oppositions et la réversibilité des actions.
+**Semaine 3: tester.** Connectez le flux sur des cas fictifs ou un petit périmètre. Testez la création de fiche, l’attribution, les alertes, la synchronisation des oppositions et la réversibilité des actions.
 
-**Semaine 4: ajuster.**Analysez les erreurs, simplifiez les champs inutiles et décidez si l’assistance IA apporte réellement une économie de préparation. Généralisez seulement après cette revue.
+**Semaine 4: ajuster.** Analysez les erreurs, simplifiez les champs inutiles et décidez si l’assistance IA apporte réellement une économie de préparation. Généralisez seulement après cette revue.
 
 Ce plan ne garantit pas un volume de ventes. Il donne une manière rigoureuse de vérifier si un système aide réellement l’équipe, sans mettre la relation client en pilote automatique.
 
@@ -256,11 +256,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -326,7 +326,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

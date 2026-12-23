@@ -38,7 +38,7 @@ Today’s large language models (LLMs) are inherently multilingual. They can dra
 
 Multilingual voice assistants are arguably the most immediately useful application for Swiss SMEs. Imagine a law firm in Biel/Bienne, an officially bilingual city (French-German). Each call could come in either language—or even in English for international clients. An AI voice assistant automatically detects the client’s language within the first few seconds of conversation and continues the exchange in that language without any human intervention.
 
-Solutions like[Vocalis, specifically designed for the multilingual Swiss market](https://www.vocalis.pro/), enable SMEs to deploy phone reception capable of handling conversations in French, German, Italian, and English. The assistant schedules appointments, answers FAQs, qualifies leads, and transfers complex requests to the appropriate contact—all in the client’s language.
+Solutions like [Vocalis, specifically designed for the multilingual Swiss market](https://www.vocalis.pro/), enable SMEs to deploy phone reception capable of handling conversations in French, German, Italian, and English. The assistant schedules appointments, answers FAQs, qualifies leads, and transfers complex requests to the appropriate contact—all in the client’s language.
 
 The results are tangible. A market study conducted with 200 Swiss SMEs that deployed multilingual voice assistants revealed:
 
@@ -46,7 +46,7 @@ The results are tangible. A market study conducted with 200 Swiss SMEs that depl
 
 - **Customer satisfaction rates increased by an average of 15 points**, primarily due to the ability to communicate in the client’s native language.
 
-- **Call handling volumes increased by 40%**without additional hiring.
+- **Call handling volumes increased by 40%** without additional hiring.
 
 ### Multilingual Content Creation
 
@@ -54,15 +54,15 @@ Content creation—whether for websites, blog articles, product descriptions, co
 
 Multilingual AI significantly reduces these costs and timelines. The typical process in 2026 is as follows:
 
-- **Draft the original content**in the company’s primary language.
+- **Draft the original content** in the company’s primary language.
 
-- **Automatic AI translation**into other languages, considering context, tone, and cultural specifics.
+- **Automatic AI translation** into other languages, considering context, tone, and cultural specifics.
 
-- **Light human revision**to verify technical terms, proper names, and cultural nuances.
+- **Light human revision** to verify technical terms, proper names, and cultural nuances.
 
-- **Simultaneous publication**in all languages.
+- **Simultaneous publication** in all languages.
 
-This process reduces localization costs by 60–80% and publication timelines from several weeks to just a few hours. Swiss companies that regularly publish content, such as[Tesla-Mag.ch, which covers Tesla and AI news for a francophone audience](https://tesla-mag.ch/), illustrate the importance of high-quality content tailored to linguistic audiences.
+This process reduces localization costs by 60–80% and publication timelines from several weeks to just a few hours. Swiss companies that regularly publish content, such as [Tesla-Mag.ch, which covers Tesla and AI news for a francophone audience](https://tesla-mag.ch/), illustrate the importance of high-quality content tailored to linguistic audiences.
 
 ### Multilingual Chatbots and Customer Service
 
@@ -190,11 +190,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

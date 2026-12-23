@@ -1,6 +1,6 @@
 # InnoSuisse pour PME suisses: guide complet 2026 — aides, instruments, démarches
 
-> InnoSuisse: Innovationscheck (cadrage personnalisé), Coaching Innovation (cadrage personnalisé), Projets R&D (cadrage personnalisé). Guide complet des aides InnoSuisse pour PME suisses avec EPFL, HES-SO et ETH. Démarches, délais, cas pratiques.
+> InnoSuisse: Innovationscheck, Coaching Innovation, Projets R&D. Guide complet des aides InnoSuisse pour PME suisses avec EPFL, HES-SO et ETH. Démarches, délais, cas pratiques.
 
 Source: https://iapmesuisse.ch/fr/blog/ecosysteme-innosuisse-epfl-heg-aides-pme
 
@@ -8,11 +8,11 @@ Source: https://iapmesuisse.ch/fr/blog/ecosysteme-innosuisse-epfl-heg-aides-pme
 
 ## InnoSuisse pour PME suisses: guide complet 2026
 
-La Suisse dispose d'un écosystème d'innovation parmi les plus denses au monde, mais les PME romandes en sous-utilisent largement les leviers. Entre**InnoSuisse**, les hautes écoles (**EPFL, ETH, HES-SO, HEG**), les programmes cantonaux et les fondations privées, une PME éligible peut mobiliser entre**15 000 et cadrage personnalisé d'aides directes**sur un projet d'intelligence artificielle. Ce guide cartographie les dispositifs réellement accessibles, les démarches et les délais.
+La Suisse dispose d'un écosystème d'innovation parmi les plus denses au monde, mais les PME romandes en sous-utilisent largement les leviers. Entre **InnoSuisse**, les hautes écoles (**EPFL, ETH, HES-SO, HEG**), les programmes cantonaux et les fondations privées, une PME éligible peut mobiliser entre **15 000 et cadrage personnalisé d'aides directes** sur un projet d'intelligence artificielle. Ce guide cartographie les dispositifs réellement accessibles, les démarches et les délais.
 
 ## InnoSuisse: le levier principal
 
-**InnoSuisse**(anciennement CTI) est l'agence fédérale pour la promotion de l'innovation. C'est le premier guichet pour les PME suisses qui lancent un projet IA, agroalimentaire, deep tech, cleantech ou medtech.
+**InnoSuisse** (anciennement CTI) est l'agence fédérale pour la promotion de l'innovation. C'est le premier guichet pour les PME suisses qui lancent un projet IA, agroalimentaire, deep tech, cleantech ou medtech.
 
 ### Les 4 instruments InnoSuisse les plus utilisés
 
@@ -23,7 +23,7 @@ La Suisse dispose d'un écosystème d'innovation parmi les plus denses au monde,
 | Projet d'innovation R&D | 50% du projet, jusqu'à cadrage personnalisé | 4-6 mois | Projet R&D avec haute école partenaire |
 | Mentorat international | Variable | 6-8 semaines | Expansion internationale ciblée |
 
-L'**Innovationscheck**est le premier pas le plus accessible: cadrage personnalisé utilisables uniquement avec une haute école suisse (EPFL, ETH, HES-SO, HE Arc, HEG, FHNW, etc.) pour une étude de faisabilité ou un proof of concept.
+L'**Innovationscheck** est le premier pas le plus accessible: cadrage personnalisé utilisables uniquement avec une haute école suisse (EPFL, ETH, HES-SO, HE Arc, HEG, FHNW, etc.) pour une étude de faisabilité ou un proof of concept.
 
 ### Conditions d'éligibilité PME
 
@@ -35,29 +35,33 @@ L'**Innovationscheck**est le premier pas le plus accessible: cadrage personnalis
 
 - Cofinancement minimum (généralement 50% du projet par la PME)
 
-Le projet doit avoir un partenaire académique. Pour les sujets IA, les partenaires les plus actifs sont:**HES-SO Swiss AI Center**(Sierre/Sion),**EPFL CIS**(Lausanne),**HEG Genève**,**HE Arc**(Neuchâtel),**FHNW**(Brugg/Olten). Voir notre[guide audit IA gratuit](https://iapmesuisse.ch/fr/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd)pour la première étape de cadrage.
+Le projet doit avoir un partenaire académique. Pour les sujets IA, les partenaires les plus actifs sont: **HES-SO Swiss AI Center** (Sierre/Sion), **EPFL CIS** (Lausanne), **HEG Genève**, **HE Arc** (Neuchâtel), **FHNW** (Brugg/Olten). Voir notre [guide audit IA gratuit](https://iapmesuisse.ch/fr/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd) pour la première étape de cadrage.
 
 ## EPFL et ETH: les portes d'entrée recherche
 
 ### EPFL (École polytechnique fédérale de Lausanne)
 
-**Contacts clés**: Centre IA EPFL (CIS), TIS (Technology Transfer), Innovation Park EPFL.**Modalités**: projet de master, thèse industrielle, partenariat de recherche, hébergement startup à l'Innovation Park.**Coût indicatif**: projet de master encadré 0-cadrage personnalisé (selon partenariat), thèse industrielle 60 000-cadrage personnalisé.
+**Contacts clés** : Centre IA EPFL (CIS), TIS (Technology Transfer), Innovation Park EPFL.
+**Modalités** : projet de master, thèse industrielle, partenariat de recherche, hébergement startup à l'Innovation Park.
+**Coût indicatif** : projet de master encadré 0-cadrage personnalisé (selon partenariat), thèse industrielle 60 000-cadrage personnalisé.
 
 ### ETH Zurich
 
-**Contacts clés**: ETH AI Center, ETH Industry Day, Pioneer Fellowship.**Modalités**: similaires à EPFL, orientation tech allemande/internationale.**Coût indicatif**: équivalent EPFL. Avantage: accès au réseau industriel alémanique.
+**Contacts clés** : ETH AI Center, ETH Industry Day, Pioneer Fellowship.
+**Modalités** : similaires à EPFL, orientation tech allemande/internationale.
+**Coût indicatif** : équivalent EPFL. Avantage: accès au réseau industriel alémanique.
 
 Pour une PME romande, EPFL est généralement le bon choix linguistique et géographique.
 
 ## HES-SO et HEG: la voie pragmatique pour PME
 
-Le réseau**HES-SO**(Haute École Spécialisée de Suisse occidentale) regroupe les hautes écoles appliquées des cantons romands. Pour les PME, l'avantage est triple:
+Le réseau **HES-SO** (Haute École Spécialisée de Suisse occidentale) regroupe les hautes écoles appliquées des cantons romands. Pour les PME, l'avantage est triple:
 
-- **Orientation appliquée**: projets opérationnels, pas pure recherche fondamentale
+- **Orientation appliquée** : projets opérationnels, pas pure recherche fondamentale
 
-- **Coût modéré**: 5 000 à cadrage personnalisé pour un mandat 2-4 mois
+- **Coût modéré** : 5 000 à cadrage personnalisé pour un mandat 2-4 mois
 
-- **Équipes étudiantes encadrées**: stages, projets de bachelor, projets de master
+- **Équipes étudiantes encadrées** : stages, projets de bachelor, projets de master
 
 ### Sites HES-SO les plus utilisés pour l'IA en PME
 
@@ -70,7 +74,7 @@ Le réseau**HES-SO**(Haute École Spécialisée de Suisse occidentale) regroupe 
 | HES-SO FR (Fribourg) | Energie + IA, agroalimentaire |
 | EHL (Lausanne) | IA hospitality |
 
-Voir aussi notre[page services par canton](https://iapmesuisse.ch/fr/cantons)pour la couverture géographique.
+Voir aussi notre [page services par canton](https://iapmesuisse.ch/fr/cantons) pour la couverture géographique.
 
 ## Aides cantonales spécifiques
 
@@ -86,7 +90,7 @@ Voir aussi notre[page services par canton](https://iapmesuisse.ch/fr/cantons)pou
 | Zurich | Innovation ZH | 10 000-150 000 |
 | Tessin | Fondazione Agire | 10 000-100 000 |
 
-Les aides cantonales sont**cumulables**avec InnoSuisse dans la limite de 50% du financement total du projet. Voir notre[comparatif cadrage personnalisé formation IA par canton](https://iapmesuisse.ch/fr/contact)pour le détail des aides à la formation.
+Les aides cantonales sont **cumulables** avec InnoSuisse dans la limite de 50% du financement total du projet. Voir notre [comparatif cadrage personnalisé formation IA par canton](https://iapmesuisse.ch/fr/contact) pour le détail des aides à la formation.
 
 ## Cas pratique: projet IA PME cadrage personnalisé
 
@@ -101,7 +105,7 @@ Voici un montage de financement type pour une PME romande de 15 personnes lança
 | Subvention sectorielle (selon secteur) | 5 000 | 6% | Optionnelle |
 | Total | 80 000 | 100% | |
 
-Le**net cash sortie PME = cadrage personnalisé**sur un projet à cadrage personnalisé de valeur. ROI typique: récupéré en 8-14 mois.
+Le **net cash sortie PME = cadrage personnalisé** sur un projet à cadrage personnalisé de valeur. ROI typique: récupéré en 8-14 mois.
 
 ## Démarches concrètes mois par mois
 
@@ -145,17 +149,17 @@ Le**net cash sortie PME = cadrage personnalisé**sur un projet à cadrage person
 
 ## Erreurs fréquentes des PME romandes
 
-- **Soumettre seul sans haute école**: InnoSuisse exige un partenaire académique. Sans partenaire, dossier refusé.
+- **Soumettre seul sans haute école** : InnoSuisse exige un partenaire académique. Sans partenaire, dossier refusé.
 
-- **Décrire un projet trop générique**: "On veut faire de l'IA" → refusé. Il faut un cas d'usage métier précis avec KPI.
+- **Décrire un projet trop générique** : "On veut faire de l'IA" → refusé. Il faut un cas d'usage métier précis avec KPI.
 
-- **Sous-estimer le temps de cadrage**: 70% des dossiers refusés le sont sur la qualité du cadrage initial.
+- **Sous-estimer le temps de cadrage** : 70% des dossiers refusés le sont sur la qualité du cadrage initial.
 
-- **Cumuler trop d'aides**: règles cumul max 50% (souvent confusion avec FNS qui a d'autres règles).
+- **Cumuler trop d'aides** : règles cumul max 50% (souvent confusion avec FNS qui a d'autres règles).
 
-- **Négliger la conformité**: un projet IA non conforme nLPD/AI Act peut perdre son financement à mi-parcours.
+- **Négliger la conformité** : un projet IA non conforme nLPD/AI Act peut perdre son financement à mi-parcours.
 
-Pour structurer le cadrage, voir notre[guide audit IA gratuit](https://iapmesuisse.ch/fr/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd)qui inclut une checklist de pré-éligibilité InnoSuisse.
+Pour structurer le cadrage, voir notre [guide audit IA gratuit](https://iapmesuisse.ch/fr/blog/audit-ia-gratuit-pme-suisse-checklist-nlpd) qui inclut une checklist de pré-éligibilité InnoSuisse.
 
 ## FAQ
 
@@ -173,29 +177,33 @@ Oui. Les banques cantonales (BCV, BCGe, BCN, BEKB) ont des lignes dédiées inno
 
 ### Une PME tessinoise est-elle éligible aux mêmes aides?
 
-Oui, intégralement. Fondazione Agire est l'interlocuteur cantonal principal. Voir[page Tessin](https://iapmesuisse.ch/fr/cantons/tessin).
+Oui, intégralement. Fondazione Agire est l'interlocuteur cantonal principal. Voir [page Tessin](https://iapmesuisse.ch/fr/cantons/tessin).
 
 ### Faut-il un consultant pour monter le dossier?
 
 Pas obligatoire mais le taux de succès passe de 20-30% (PME seule) à 60-70% avec accompagnement spécialisé. Compter 2 000-cadrage personnalisé de frais de montage selon complexité.
 
-Votre projet IA pourrait-il être éligible à InnoSuisse ou à une aide cantonale?[Réservez un audit IA gratuit](https://iapmesuisse.ch/fr/contact): 30 minutes pour cadrer le besoin et identifier les leviers de financement adaptés à votre PME. Voir aussi notre[comparatif AI Act](https://iapmesuisse.ch/fr/blog/ai-act-eu-pme-suisse-conformite-2026)pour anticiper les exigences réglementaires de votre projet.
+Votre projet IA pourrait-il être éligible à InnoSuisse ou à une aide cantonale? [Réservez un audit IA gratuit](https://iapmesuisse.ch/fr/contact) : 30 minutes pour cadrer le besoin et identifier les leviers de financement adaptés à votre PME. Voir aussi notre [comparatif AI Act](https://iapmesuisse.ch/fr/blog/ai-act-eu-pme-suisse-conformite-2026) pour anticiper les exigences réglementaires de votre projet.
 
 ## Articles connexes
 
-- [Chèque innovation InnoSuisse: guide complet](https://iapmesuisse.ch/fr/blog/innovation-cheque-innosuisse-guide)— étapes détaillées pour obtenir l'Innovationscheck
+- [Chèque innovation InnoSuisse: guide complet](https://iapmesuisse.ch/fr/blog/innovation-cheque-innosuisse-guide) — étapes détaillées pour obtenir l'Innovationscheck
 
-- [Coaching PME Suisse: InnoSuisse et IA](https://iapmesuisse.ch/fr/blog/coaching-pme-suisse-innovation-ia)— programme Coaching Innovation complet
+- [Coaching PME Suisse: InnoSuisse et IA](https://iapmesuisse.ch/fr/blog/coaching-pme-suisse-innovation-ia) — programme Coaching Innovation complet
 
-- [Aides à l'innovation Suisse 2026](https://iapmesuisse.ch/fr/blog/aides-innovation-suisse-2026)— toutes les sources fédérales, cantonales et européennes
+- [Aides à l'innovation Suisse 2026](https://iapmesuisse.ch/fr/blog/aides-innovation-suisse-2026) — toutes les sources fédérales, cantonales et européennes
 
-- [Financement innovation PME](https://iapmesuisse.ch/fr/blog/financement-innovation-pme-suisse-2026)— stratégie de cumul des financements
+- [Financement innovation PME](https://iapmesuisse.ch/fr/blog/financement-innovation-pme-suisse-2026) — stratégie de cumul des financements
 
-- [Accélérateurs startup Suisse](https://iapmesuisse.ch/fr/blog/accelerateur-startup-suisse-2026)— Venture Kick, MassChallenge, Kickstart
+- [Accélérateurs startup Suisse](https://iapmesuisse.ch/fr/blog/accelerateur-startup-suisse-2026) — Venture Kick, MassChallenge, Kickstart
 
 ## Pour aller plus loin
 
-Pour approfondir ce sujet, consultez[Subventions PME Suisse 2026: guide complet des aides fédérales, cantonales et européennes](https://iapmesuisse.ch/fr/blog/subventions-pme-suisse-guide-2026).
+Pour approfondir ce sujet, consultez [Subventions PME Suisse 2026: guide complet des aides fédérales, cantonales et européennes](https://iapmesuisse.ch/fr/blog/subventions-pme-suisse-guide-2026).
+
+## Guide pilier associé
+
+Pour articuler aides fédérales, aides cantonales et partenaire de recherche, consultez le [guide pour financer un projet d'IA en Suisse](https://iapmesuisse.ch/fr/blog/financer-projet-ia-pme-suisse-aides-guide-pilier-2026).
 
 ## Méthode et fiabilité
 
@@ -209,11 +217,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -279,7 +287,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

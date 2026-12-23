@@ -26,9 +26,9 @@ Switzerland is particularly well-positioned to develop sovereign AI thanks to:
 
 - **Infrastructure**: Swiss data centers offer the highest security standards.
 
-- **Regulatory framework**: The[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)and Switzerland's tradition of data protection provide a competitive edge.
+- **Regulatory framework**: The [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme) and Switzerland's tradition of data protection provide a competitive edge.
 
-- **Investments**: The Federal Council has announced a custom project scope program for sovereign AI custom project scope.
+- **Investments**: The Federal Council has announced a custom project scope program for sovereign AI from 2026 to 2030.
 
 ### Implications for SMEs
 
@@ -86,7 +86,7 @@ AI is no longer limited to text. Multimodal models combine text, images, audio, 
 
 - **Visual inspection**: Automated quality control using computer vision in industry.
 
-- **Enhanced communication**:[Voice AI](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique)capable of understanding visual and emotional context.
+- **Enhanced communication**: [Voice AI](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique) capable of understanding visual and emotional context.
 
 **Timeline**: Common integration into business tools by 2027-2028.
 
@@ -188,7 +188,7 @@ According to estimates from SECO and the OECD, 25 to 35% of professional tasks i
 
 ### Implications for SMEs
 
-- Need to invest in[continuous training](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants)for employees.
+- Need to invest in [continuous training](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants) for employees.
 
 - Redefinition of roles and expected skills.
 
@@ -264,7 +264,7 @@ The Swiss AI ecosystem is structuring and consolidating:
 
 - **[Partnerships](https://iapmesuisse.ch/fr/blog/partenaires-ia-suisse-romande)**: Growing collaboration between universities, startups, and established companies.
 
-- **Events**: Multiplication of[conferences and meetups](https://iapmesuisse.ch/fr/blog/evenements-ia-suisse-2026)dedicated to AI.
+- **Events**: Multiplication of [conferences and meetups](https://iapmesuisse.ch/fr/blog/evenements-ia-suisse-2026) dedicated to AI.
 
 ### Switzerland's Unique Position
 
@@ -286,33 +286,33 @@ Switzerland has unique assets to become a global leader in responsible AI:
 
 ### Immediate Actions (2026)
 
-- **Conduct an[AI maturity audit](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)**to assess your starting point.
+- **Conduct an [AI maturity audit](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)** to assess your starting point.
 
-- **Train leadership**on AI fundamentals.
+- **Train leadership** on AI fundamentals.
 
-- **Launch a pilot project**on a high-ROI use case.
+- **Launch a pilot project** on a high-ROI use case.
 
-- **Ensure compliance**with nLPD practices.
+- **Ensure compliance** with nLPD practices.
 
 ### Medium-Term Actions (2027-2028)
 
-- **Expand deployment**of AI to key processes.
+- **Expand deployment** of AI to key processes.
 
-- **Invest in continuous training**for teams.
+- **Invest in continuous training** for teams.
 
-- **Build a data culture**within the company.
+- **Build a data culture** within the company.
 
 - **Evaluate emerging Swiss sovereign AI solutions**.
 
 ### Strategic Actions (2029-2030)
 
-- **Integrate AI**into corporate strategy at all levels.
+- **Integrate AI** into corporate strategy at all levels.
 
-- **Develop competitive advantages**based on AI.
+- **Develop competitive advantages** based on AI.
 
-- **Rethink business models**in light of autonomous agents.
+- **Rethink business models** in light of autonomous agents.
 
-- **Anticipate regulatory developments**and prepare accordingly.
+- **Anticipate regulatory developments** and prepare accordingly.
 
 ## Conclusion
 
@@ -322,11 +322,11 @@ Switzerland has all the assets to be at the forefront of responsible and high-qu
 
 The future of AI in Switzerland is being written today. And it is being written in SMEs.
 
-**Want to anticipate and prepare your SME for AI developments?**[Request your free audit](https://iapmesuisse.ch/en/contact)and build your AI roadmap for the years ahead.
+**Want to anticipate and prepare your SME for AI developments?** [Request your free audit](https://iapmesuisse.ch/en/contact) and build your AI roadmap for the years ahead.
 
 ### Related Articles
 
-- [Digital Transformation with AI for Swiss SMEs](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Pillar article
+- [Digital Transformation with AI for Swiss SMEs](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Pillar article
 
 - [AI Events in Switzerland: 2026 Agenda](https://iapmesuisse.ch/fr/blog/evenements-ia-suisse-2026)
 
@@ -348,11 +348,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

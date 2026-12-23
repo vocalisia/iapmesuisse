@@ -8,15 +8,15 @@ Source: https://iapmesuisse.ch/en/blog/ia-gestion-documentaire-suisse-guide-2026
 
 ## AI and Document Management for Swiss SMEs: Going Paperless in 2026
 
-A Swiss SME with 30 employees generates on average**2,500 documents per month**: invoices, contracts, correspondence, technical data sheets, reports, forms. Without an intelligent system, finding a specific document takes**7 to 15 minutes**on average. Multiply by 5 searches per person per day: that is one hour lost each day, or 25 hours per employee per month.
+A Swiss SME with 30 employees generates on average **2,500 documents per month**: invoices, contracts, correspondence, technical data sheets, reports, forms. Without an intelligent system, finding a specific document takes **7 to 15 minutes** on average. Multiply by 5 searches per person per day: that is one hour lost each day, or 25 hours per employee per month.
 
-> For the general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For the general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. AI Document Management in Four Modules
 
 ### Intelligent OCR
 
-AI reads scanned or photographed documents (mobile), extracts key information according to document type (invoice, contract, report), structures it as actionable data and indexes it automatically. Accuracy on standard Swiss documents:**> 96%**.
+AI reads scanned or photographed documents (mobile), extracts key information according to document type (invoice, contract, report), structures it as actionable data and indexes it automatically. Accuracy on standard Swiss documents: **> 96%**.
 
 ### Automatic Classification
 
@@ -24,7 +24,7 @@ Every incoming document (by email, scan, upload) is automatically filed in the r
 
 ### Semantic Search
 
-Unlike classic keyword search, AI semantic search understands meaning: "Find all contracts with a penalty clause above custom project scope" — AI finds the relevant documents even if the exact search terms are not in the text.
+Unlike classic keyword search, AI semantic search understands meaning: "Find all contracts with a penalty clause above a set threshold" — AI finds the relevant documents even if the exact search terms are not in the text.
 
 ### Electronic Signature and Approval Workflows
 
@@ -34,13 +34,13 @@ AI orchestrates the validation workflow: document generated → sent for review 
 
 Swiss law recognises three levels of electronic signature (ZertES):
 
-- **SES**(Simple Electronic Signature): confirmation click, confirmation email. Sufficient for most internal documents.
+- **SES** (Simple Electronic Signature): confirmation click, confirmation email. Sufficient for most internal documents.
 
-- **AES**(Advanced Electronic Signature): enhanced identification. Sufficient for standard commercial contracts.
+- **AES** (Advanced Electronic Signature): enhanced identification. Sufficient for standard commercial contracts.
 
-- **QES**(Qualified Electronic Signature): identified with SuisseID certification. Equivalent to a handwritten signature, required for notarial acts, wills, etc.
+- **QES** (Qualified Electronic Signature): identified with SuisseID certification. Equivalent to a handwritten signature, required for notarial acts, wills, etc.
 
-Tools such as**DocuSign**(EU datacenter),**PrivaSphere**(CH) or**SwissSign**(CH) cover all three levels.
+Tools such as **DocuSign** (EU datacenter), **PrivaSphere** (CH) or **SwissSign** (CH) cover all three levels.
 
 ## 3. AI Document Management Systems for Swiss SMEs
 
@@ -62,15 +62,15 @@ Tools such as**DocuSign**(EU datacenter),**PrivaSphere**(CH) or**SwissSign**(CH)
 
 - **Audit trail**: every access, modification or deletion must be logged.
 
-See[FDPIC and Swiss FADP facing AI](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+See [FDPIC and Swiss FADP facing AI](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 5. ROI for an SME with 20 Employees
 
-- Document retrieval: -30 min/person/day × 20 × 250 days =**-2,500 h/year**.
+- Document retrieval: -30 min/person/day × 20 × 250 days = **-2,500 h/year**.
 
-- At custom project scope/h average:**custom project scope**in recovered time.
+- That time goes back to billable and client work.
 
-- Automatic classification: -1 h/person/week × 20 × 50 =**-1,000 h/year**additional.
+- Automatic classification: -1 h/person/week × 20 × 50 = **-1,000 h/year** additional.
 
 - **Exceptional ROI**, among the highest of all AI projects for SMEs.
 
@@ -98,11 +98,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

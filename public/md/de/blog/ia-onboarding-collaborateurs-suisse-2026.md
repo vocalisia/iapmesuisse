@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/de/blog/ia-onboarding-collaborateurs-suisse-2026
 
 ## KI für das Onboarding von Mitarbeitenden in der Schweiz: Praxisleitfaden 2026
 
-Die individueller Projektumfang für den Ersatz eines Mitarbeitenden in der Schweiz belaufen sich je nach Stelle auf**50 bis 200 % des Jahresgehalts**(direkte Fluktuationskosten + Wissensverlust, Rekrutierung, Einarbeitung). Ein mangelhaftes Onboarding verdoppelt das Risiko einer Kündigung in den ersten 12 Monaten. Mit KI lässt sich der Integrationsprozess gleichzeitig standardisieren und personalisieren.
+Die individueller Projektumfang für den Ersatz eines Mitarbeitenden in der Schweiz belaufen sich je nach Stelle auf **50 bis 200 % des Jahresgehalts** (direkte Fluktuationskosten + Wissensverlust, Rekrutierung, Einarbeitung). Ein mangelhaftes Onboarding verdoppelt das Risiko einer Kündigung in den ersten 12 Monaten. Mit KI lässt sich der Integrationsprozess gleichzeitig standardisieren und personalisieren.
 
-> Allgemeinen Kontext bietet der[Pilotleitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Allgemeinen Kontext bietet der [Pilotleitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Der KI-Onboarding-Prozess in 90 Tagen
 
@@ -48,13 +48,13 @@ Verfolgung des Erwerbs der Kernkompetenzen, Vorschläge für ergänzende Weiterb
 
 ## 2. Konkrete Einsparungen für ein Schweizer KMU
 
-Für ein KMU mit 40 Mitarbeitenden und**5 bis 8 Neueinstellungen pro Jahr**:
+Für ein KMU mit 40 Mitarbeitenden und **5 bis 8 Neueinstellungen pro Jahr**:
 
-- Vorbereitungsaufwand vor T1: -3h/Eintritt →**-24h/Jahr**.
+- Vorbereitungsaufwand vor T1: -3h/Eintritt → **-24h/Jahr**.
 
-- Beantwortung wiederkehrender Fragen via Chatbot: -2h/Woche/Führungskraft →**-100h/Jahr**.
+- Beantwortung wiederkehrender Fragen via Chatbot: -2h/Woche/Führungskraft → **-100h/Jahr**.
 
-- Adaptives E-Learning: Anlaufzeit bis zur Selbstständigkeit**-30 %**(4 Wochen statt 6).
+- Adaptives E-Learning: Anlaufzeit bis zur Selbstständigkeit **-30 %** (4 Wochen statt 6).
 
 - Onboarding-Zufriedenheit: +40 % in Post-Integrations-Umfragen.
 
@@ -82,7 +82,7 @@ Die beim Onboarding erhobenen Daten umfassen sehr persönliche Informationen: Ba
 
 - Auskunftsrecht über gespeicherte Daten in Onboarding-Tools.
 
-Siehe[KI für das Schweizer HR-Wesen](https://iapmesuisse.ch/fr/blog/ia-rh-recrutement-automatise-suisse-2026)und[DSB und nDSG](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+Siehe [KI für das Schweizer HR-Wesen](https://iapmesuisse.ch/fr/blog/ia-rh-recrutement-automatise-suisse-2026) und [DSB und nDSG](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 5. Konkretes Beispiel: Dienstleistungs-KMU in der Westschweiz
 
@@ -112,11 +112,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

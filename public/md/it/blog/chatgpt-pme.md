@@ -14,7 +14,7 @@ Il mercato svizzero presenta caratteristiche specifiche che rendono ChatGPT part
 
 Per una PMI, la redazione di testi occupa molto tempo: email ai clienti, offerte commerciali, pubblicazioni sui social media, descrizioni di prodotti. ChatGPT è in grado di generare bozze iniziali in pochi secondi, che potrete poi adattare al vostro tono e al vostro pubblico.
 
-Consiglio pratico: fornite istruzioni chiare e contestualizzate. Ad esempio:*"Scrivi un'email professionale ma cordiale in italiano svizzero per sollecitare un cliente ticinese che non ha risposto da due settimane. Tono rispettoso, senza essere insistente."*Più il contesto è specifico, più il risultato è utilizzabile direttamente.
+Consiglio pratico: fornite istruzioni chiare e contestualizzate. Ad esempio: *"Scrivi un'email professionale ma cordiale in italiano svizzero per sollecitare un cliente ticinese che non ha risposto da due settimane. Tono rispettoso, senza essere insistente."* Più il contesto è specifico, più il risultato è utilizzabile direttamente.
 
 Un collaboratore che usa ChatGPT per la redazione di email e documenti standard risparmia in media 45–90 minuti al giorno. Su base annua e considerando il costo orario svizzero, questo si traduce rapidamente in decine di migliaia di perimetro personalizzato per l'azienda.
 
@@ -66,7 +66,7 @@ Per le PMI ticinesi che devono comunicare con clienti in Svizzera tedesca o roma
 
 In Svizzera, la nuova Legge federale sulla protezione dei dati (nLPD), entrata in vigore nel settembre 2023, disciplina il trattamento dei dati personali. È fondamentale non inserire mai dati personali sensibili in ChatGPT nella versione consumer. Utilizzate lo strumento per contenuti generici e anonimizzate qualsiasi informazione riservata prima di incollarla.
 
-Per le PMI che trattano regolarmente dati sensibili (clienti, dipendenti, dati finanziari), la soluzione più sicura è**ChatGPT Enterprise**(che non usa i dati per il training del modello) o alternative europee come Claude di Anthropic o Mistral, che offrono maggiori garanzie sulla gestione dei dati secondo il GDPR e la nLPD.
+Per le PMI che trattano regolarmente dati sensibili (clienti, dipendenti, dati finanziari), la soluzione più sicura è **ChatGPT Enterprise** (che non usa i dati per il training del modello) o alternative europee come Claude di Anthropic o Mistral, che offrono maggiori garanzie sulla gestione dei dati secondo il GDPR e la nLPD.
 
 ## Misurare il ritorno sull'investimento
 
@@ -84,37 +84,43 @@ Revisionate questi indicatori ogni mese. Le PMI svizzere che adottano un approcc
 
 ## Come iniziare?
 
-- **Create un account**su chat.openai.com (versione gratuita per iniziare, Plus per uso intensivo).
+- **Create un account** su chat.openai.com (versione gratuita per iniziare, Plus per uso intensivo).
 
 - **Iniziate con attività semplici**: riassunti, email, traduzioni — zero rischio, impatto immediato.
 
-- **Formate il vostro team**sulle buone pratiche di prompting e sulla gestione dei dati sensibili.
+- **Formate il vostro team** sulle buone pratiche di prompting e sulla gestione dei dati sensibili.
 
-- **Definite una policy aziendale**chiara: quali tipi di dati possono essere inseriti, quali no.
+- **Definite una policy aziendale** chiara: quali tipi di dati possono essere inseriti, quali no.
 
-- **Valutate il ritorno sull'investimento**dopo un mese di utilizzo strutturato.
+- **Valutate il ritorno sull'investimento** dopo un mese di utilizzo strutturato.
 
 L'adozione dell'IA nelle PMI svizzere è in piena accelerazione. Chi inizia oggi acquisisce un vantaggio competitivo concreto e strutturale rispetto a chi attende.
 
 ## 3 esempi concreti di PMI svizzere
 
-**1. Studio di consulenza HR a Zurigo (12 consulenti)**Il team produceva settimanalmente annunci di lavoro, lettere di presentazione e report per i clienti — in tedesco, francese e inglese. Con ChatGPT Plus, il tempo medio di redazione di un annuncio è sceso perimetro personalizzato. Risparmio calcolato su base annua:**perimetro personalizzato**in ore consulente, con qualità dei testi valutata superiore dai clienti nel 78% dei casi.
+**1. Studio di consulenza HR a Zurigo (12 consulenti)**
+Il team produceva settimanalmente annunci di lavoro, lettere di presentazione e report per i clienti — in tedesco, francese e inglese. Con ChatGPT Plus, il tempo medio di redazione di un annuncio è sceso da 90 minuti a 20 minuti. Risparmio calcolato su base annua: **perimetro personalizzato** in ore consulente, con qualità dei testi valutata superiore dai clienti nel 78% dei casi.
 
-**2. Negozio e-commerce di prodotti ticinesi (Bellinzona, 6 dipendenti)**Il negozio gestiva il servizio clienti via email con domande ripetitive su spedizioni, resi e disponibilità prodotti. Dopo l'integrazione di un chatbot basato su ChatGPT API, il 55% delle richieste viene gestito automaticamente. Risparmio stimato:**perimetro personalizzatono**in perimetro personalizzato del personale del servizio clienti, con tempi di risposta ridotti perimetro personalizzato.
+**2. Negozio e-commerce di prodotti ticinesi (Bellinzona, 6 dipendenti)**
+Il negozio gestiva il servizio clienti via email con domande ripetitive su spedizioni, resi e disponibilità prodotti. Dopo l'integrazione di un chatbot basato su ChatGPT API, il 55% delle richieste viene gestito automaticamente. Risparmio stimato: **perimetro personalizzatono** in perimetro personalizzato del personale del servizio clienti, con tempi di risposta ridotti da 6 ore a meno di 2 minuti.
 
-**3. Studio di architettura a Losanna (18 professionisti)**Lo studio usava ChatGPT per la redazione di capitolati d'oneri, descrizioni di progetto per bandi pubblici e comunicati stampa. In sei mesi, la produzione di documenti tecnici è raddoppiata senza aggiungere personale amministrativo. Impatto stimato:**perimetro personalizzatono**di perimetro personalizzato di redazione esternalizzata eliminati.
+**3. Studio di architettura a Losanna (18 professionisti)**
+Lo studio usava ChatGPT per la redazione di capitolati d'oneri, descrizioni di progetto per bandi pubblici e comunicati stampa. In sei mesi, la produzione di documenti tecnici è raddoppiata senza aggiungere personale amministrativo. Impatto stimato: **perimetro personalizzatono** di perimetro personalizzato di redazione esternalizzata eliminati.
 
 ## FAQ — Domande frequenti
 
-**1. ChatGPT può sostituire un traduttore professionista per le comunicazioni ufficiali in Svizzera?**Per testi interni, email di routine e comunicazioni commerciali standard, ChatGPT offre una qualità di traduzione molto buona in francese, tedesco e italiano. Per documenti legali, contratti, atti notarili o comunicazioni ufficiali con autorità svizzere, è sempre consigliabile una revisione da parte di un traduttore madrelingua. ChatGPT eccelle come primo draft da rifinire, non come sostituto definitivo per testi ad alto rischio.
+**1. ChatGPT può sostituire un traduttore professionista per le comunicazioni ufficiali in Svizzera?**
+Per testi interni, email di routine e comunicazioni commerciali standard, ChatGPT offre una qualità di traduzione molto buona in francese, tedesco e italiano. Per documenti legali, contratti, atti notarili o comunicazioni ufficiali con autorità svizzere, è sempre consigliabile una revisione da parte di un traduttore madrelingua. ChatGPT eccelle come primo draft da rifinire, non come sostituto definitivo per testi ad alto rischio.
 
-**2. comment cadrer ChatGPT per uso aziendale in una PMI svizzera?**La versione Plus (uso individuale) è adatta per singoli collaboratori intensivi. Per team perimetro personalizzato, ChatGPT Team offre funzionalità collaborative con garanzie maggiori sulla privacy dei dati. ChatGPT Enterprise è riservato a organizzazioni più grandi con requisiti di sicurezza avanzati. Tutte le opzioni sono accessibili senza contratti pluriennali.
+**2. comment cadrer ChatGPT per uso aziendale in una PMI svizzera?**
+La versione Plus (uso individuale) è adatta per singoli collaboratori intensivi. Per team da 5 persone in su, ChatGPT Team offre funzionalità collaborative con garanzie maggiori sulla privacy dei dati. ChatGPT Enterprise è riservato a organizzazioni più grandi con requisiti di sicurezza avanzati. Tutte le opzioni sono accessibili senza contratti pluriennali.
 
-**3. Come evitare che i collaboratori inseriscano dati riservati dei clienti in ChatGPT?**La soluzione più efficace è una policy aziendale scritta e firmata da ogni collaboratore, accompagnata da una formazione pratica di 2 ore. Mostrate esempi concreti di cosa si può e non si può inserire. Alcune PMI svizzere usano ChatGPT Enterprise o soluzioni on-premise per eliminare il problema alla radice, garantendo che nessun dato lasci l'infrastruttura aziendale.
+**3. Come evitare che i collaboratori inseriscano dati riservati dei clienti in ChatGPT?**
+La soluzione più efficace è una policy aziendale scritta e firmata da ogni collaboratore, accompagnata da una formazione pratica di 2 ore. Mostrate esempi concreti di cosa si può e non si può inserire. Alcune PMI svizzere usano ChatGPT Enterprise o soluzioni on-premise per eliminare il problema alla radice, garantendo che nessun dato lasci l'infrastruttura aziendale.
 
 [Vedi anche: Come le PMI svizzere possono sfruttare l'IA e la Data Science](https://iapmesuisse.ch/it/blog/comment-les-pme-suisses-peuvent-tirer-parti-de-ia-et-data-sc)
 
-Pronto a trasformare la tua PMI con l'IA?[Contatta i nostri esperti per un audit gratuito di 30 minuti](https://iapmesuisse.ch/it/contact).
+Pronto a trasformare la tua PMI con l'IA? [Contatta i nostri esperti per un audit gratuito di 30 minuti](https://iapmesuisse.ch/it/contact).
 
 ## Metodo e affidabilità
 
@@ -128,11 +134,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

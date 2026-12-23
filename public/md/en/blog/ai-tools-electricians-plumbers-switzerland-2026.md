@@ -32,7 +32,7 @@ The trade business runs on quotes. The contractor who sends a professional quote
 
 AI-powered quoting works through voice capture: you dictate the job details on-site (materials needed, estimated hours, scope), and the AI structures this into a complete, formatted quote with all legally required mentions — VAT, payment terms, execution timeline. The quote is sent automatically by email or WhatsApp.
 
-No response after 48 hours? Automatic follow-up. The system tracks quote status and surfaces pending decisions without manual chasing. Conversion rates on quotes typically improve significantly when turnaround drops custom project scope.
+No response after 48 hours? Automatic follow-up. The system tracks quote status and surfaces pending decisions without manual chasing. Conversion rates on quotes typically improve significantly when turnaround drops from 3 days to 3 hours.
 
 ## 3. WhatsApp Chatbot for Emergencies and Scheduling
 
@@ -48,7 +48,7 @@ Five to eight jobs a day across a Swiss urban area means significant driving tim
 
 When an emergency interrupts the schedule, the system recalculates and notifies affected clients automatically about their updated time window. For small teams without a dedicated office manager, this eliminates a constant source of friction and client communication overhead.
 
-The[AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse)framework applies directly here — the same principles that work for professional services work for trades, just with field-specific workflows.
+The [AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse) framework applies directly here — the same principles that work for professional services work for trades, just with field-specific workflows.
 
 ## 5. Automated Client Follow-up and Retention
 
@@ -74,7 +74,7 @@ For electricians required to produce NIBT-compliant handover protocols, this rem
 
 Switzerland's revised Federal Act on Data Protection (nFADP, in force since September 2023) applies to sole traders and small businesses. Client data — names, addresses, intervention history, site photographs — must be stored securely, preferably on Swiss or EU-based servers.
 
-Well-designed AI tools for Swiss SMEs handle nFADP compliance automatically: encrypted storage, access logs, and the ability to delete client data on request. The AI[chatbot solution for Swiss businesses](https://iapmesuisse.ch/fr/chatbot-ia-entreprise-suisse)meets these requirements natively.
+Well-designed AI tools for Swiss SMEs handle nFADP compliance automatically: encrypted storage, access logs, and the ability to delete client data on request. The AI [chatbot solution for Swiss businesses](https://iapmesuisse.ch/fr/chatbot-ia-entreprise-suisse) meets these requirements natively.
 
 ## A Realistic Implementation Roadmap
 
@@ -112,11 +112,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

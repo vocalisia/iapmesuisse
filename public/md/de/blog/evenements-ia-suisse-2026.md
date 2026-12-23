@@ -1,6 +1,6 @@
 # KI-Events in der Schweiz: Agenda 2026
 
-> Vollständige Agenda der KI-Events, Konferenzen und Schulungen in der Schweiz für 2026: Daten, Orte, individueller Projektumfang in individueller Projektumfang und Tipps zur Auswahl der relevantesten Veranstaltungen.
+> Vollständige Agenda der KI-Events, Konferenzen und Schulungen in der Schweiz für 2026: Daten, Orte, Preise in CHF und Tipps zur Auswahl der relevantesten Veranstaltungen.
 
 Source: https://iapmesuisse.ch/de/blog/evenements-ia-suisse-2026
 
@@ -172,7 +172,7 @@ Für KMU-Führungskräfte bietet die Teilnahme an KI-Events mehrere konkrete Vor
 
 - **Zielgruppe**: HR-Leiter, Personalverantwortliche, Führungskräfte
 
-- **Warum teilnehmen**: Präsentation von KI-Innovationen im Bereich[Rekrutierung](https://iapmesuisse.ch/fr/blog/ia-recrutement-suisse)und HR-Management. Kostenlos und zugänglich.
+- **Warum teilnehmen**: Präsentation von KI-Innovationen im Bereich [Rekrutierung](https://iapmesuisse.ch/fr/blog/ia-recrutement-suisse) und HR-Management. Kostenlos und zugänglich.
 
 ### Digitaltag – Mehrere Städte
 
@@ -217,7 +217,7 @@ Für KMU-Führungskräfte bietet die Teilnahme an KI-Events mehrere konkrete Vor
 
 - **Ziele definieren**: Was suchen Sie? Dienstleister, Ideen, Kontakte?
 
-- **Schlüsselreferenten identifizieren**und spezifische Fragen vorbereiten
+- **Schlüsselreferenten identifizieren** und spezifische Fragen vorbereiten
 
 - **Agenda planen**: Priorisieren Sie Sessions und Workshops
 
@@ -225,21 +225,21 @@ Für KMU-Führungskräfte bietet die Teilnahme an KI-Events mehrere konkrete Vor
 
 ### Während des Events
 
-- **Praktische Workshops besuchen**statt generischer Keynotes
+- **Praktische Workshops besuchen** statt generischer Keynotes
 
 - **Konkrete Fragen stellen**: „Wie viel kostet das?“, „Welcher ROI für ein KMU meiner Größe?“
 
-- **Kontaktdaten austauschen**mit 5–10 relevanten Personen
+- **Kontaktdaten austauschen** mit 5–10 relevanten Personen
 
 - **Strukturierte Notizen machen**: Ideen, Kontakte, umzusetzende Maßnahmen
 
 ### Nach dem Event
 
-- **Nachricht senden**an jeden Kontakt innerhalb von 48 Stunden
+- **Nachricht senden** an jeden Kontakt innerhalb von 48 Stunden
 
 - **Lerninhalte mit Ihrem Team teilen**
 
-- **2–3 konkrete Maßnahmen identifizieren**und innerhalb eines Monats umsetzen
+- **2–3 konkrete Maßnahmen identifizieren** und innerhalb eines Monats umsetzen
 
 - **Nächstes Event planen**
 
@@ -253,15 +253,15 @@ Für KMU-Führungskräfte bietet die Teilnahme an KI-Events mehrere konkrete Vor
 | Meetups und kostenlose Events | 0 (nur Zeitaufwand) |
 | Gesamt jährlich | 4'500–11'000 |
 
-Dieses Budget stellt eine bescheidene Investition dar, gemessen am Wert der gewonnenen Erkenntnisse, des aufgebauten Netzwerks und der identifizierten Chancen. Einige[kantonale Förderungen](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse)können einen Teil dieser Weiterbildungskosten abdecken.
+Dieses Budget stellt eine bescheidene Investition dar, gemessen am Wert der gewonnenen Erkenntnisse, des aufgebauten Netzwerks und der identifizierten Chancen. Einige [kantonale Förderungen](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse) können einen Teil dieser Weiterbildungskosten abdecken.
 
 ## Die wichtigsten Events, die Sie nicht verpassen sollten
 
 Wenn Sie nur an drei Events im Jahr 2026 teilnehmen können, empfehlen wir:
 
-- **Digital Day Switzerland**(Mai): kostenlos, zugänglich, ideal für den Einstieg
+- **Digital Day Switzerland** (Mai): kostenlos, zugänglich, ideal für den Einstieg
 
-- **AI in Business Summit**(Oktober, Genf): am stärksten auf konkrete Anwendungen für KMU ausgerichtet
+- **AI in Business Summit** (Oktober, Genf): am stärksten auf konkrete Anwendungen für KMU ausgerichtet
 
 - **Ein monatliches lokales Meetup**: um regelmäßig ein Netzwerk im KI-Ökosystem der Romandie aufzubauen
 
@@ -271,11 +271,11 @@ Für Führungskräfte, die weiter gehen möchten, ist ein Unterstützungsprogram
 
 Das Schweizer KI-Ökosystem ist reichhaltig, dynamisch und zugänglich. Die in dieser Agenda aufgeführten Events bieten Führungskräften von KMU aus der Romandie zahlreiche Gelegenheiten, sich weiterzubilden, Inspiration zu finden und strategische Partnerschaften zu knüpfen. Wichtig ist nicht, alles zu verfolgen, sondern sich regelmäßig in dieses Ökosystem einzubringen, um informiert und vernetzt zu bleiben.
 
-**Möchten Sie eine individuelle Beratung zur Integration von KI in Ihr KMU?**[Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact)und erhalten Sie Empfehlungen, die auf Ihre Situation zugeschnitten sind.
+**Möchten Sie eine individuelle Beratung zur Integration von KI in Ihr KMU?** [Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact) und erhalten Sie Empfehlungen, die auf Ihre Situation zugeschnitten sind.
 
 ### Verwandte Artikel
 
-- [Digitale Transformation und KI in KMU der Romandie](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)– Leitartikel
+- [Digitale Transformation und KI in KMU der Romandie](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) – Leitartikel
 
 - [KI-Schulungen für Führungskräfte: Wo anfangen?](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants)
 
@@ -297,11 +297,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

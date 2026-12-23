@@ -6,7 +6,7 @@ Source: https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse
 
 ---
 
-Guide pilier 2026
+Guide pratique 2026
 
 # Automatisation IA pour PME suissesDes agents utiles, contrôlés et mesurables
 
@@ -20,13 +20,13 @@ Transformez les demandes, messages et documents qui s'accumulent en processus su
 
 L'automatisation IA combine un processus clair, des outils connectés et un contrôle humain. Elle sert à préparer une réponse, classer une demande, relancer un prospect, extraire une information d'un document ou signaler une action à traiter. Elle ne remplace pas le jugement de la direction ni la relation client lorsqu'une décision engage l'entreprise.
 
-Pour une PME, le bon point de départ n'est pas un agent qui fait tout : c'est un flux concret, un responsable identifié, une règle d'escalade et un indicateur de résultat. Les études suisses soulignent que l'automatisation et l'efficacité sont les bénéfices les plus recherchés, alors que la sécurité des données et la traçabilité restent des priorités.
+Pour une PME, le bon point de départ n'est pas un agent qui fait tout : c'est un flux concret, un responsable identifié, une règle d'escalade et un indicateur de résultat. L'étude PME Suisse 2024 de Raiffeisen relève des bénéfices perçus d'automatisation et d'efficacité, ainsi que des préoccupations de sécurité des données et de traçabilité.
 
 ## Les outils d'automatisation IA adaptés aux PME suisses
 
 | Outil | Usage principal | Déploiement |
 | --- | --- | --- |
-| Make (ex-Integromat) | Orchestration de workflows multi-étapes | SaaS européen possible |
+| Make (ex-Integromat) | Orchestration de workflows multi-étapes | SaaS : région des données et contrat à vérifier |
 | n8n (auto-hébergé) | Workflows connectés et contrôle de l'hébergement | Auto-hébergeable |
 | ChatGPT / Claude | Rédaction, analyse, réponse client, synthèse | Politique données requise |
 | Bexio + IA | Comptabilité automatisée, facturation, rappels | Écosystème suisse |
@@ -171,9 +171,9 @@ Une PME suisse peut devoir interagir en français, allemand, italien et anglais 
 
 L'agent travaille dans un périmètre documenté : données minimisées, accès limités, journal des actions, contenu approuvé et relais humain. Il n'effectue pas de décision automatisée à fort impact et ne remplace pas l'expertise métier. Ces points sont particulièrement importants lorsque des données personnelles sont traitées.
 
-Contexte : l'[Étude PME Suisse 2024 de Raiffeisen](https://www.raiffeisen.ch/content/dam/www/rch/firmenkunden/unternehmerthemen/mittelstandstudie/2024/kmu-mittelstandstudie-2024-fr.pdf)identifie l'automatisation et les gains d'efficacité parmi les principaux bénéfices perçus, tout en soulignant les enjeux de sécurité des données et de traçabilité. Le [PFPDT rappelle que la LPD s'applique directement aux traitements de données recourant à l'IA](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees). Pour les obligations applicables, consultez aussi notre [guide nLPD pour PME](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme).
+Contexte : [Étude PME Suisse 2024 de Raiffeisen](https://www.raiffeisen.ch/content/dam/www/rch/firmenkunden/unternehmerthemen/mittelstandstudie/2024/kmu-mittelstandstudie-2024-fr.pdf) identifie l'automatisation et les gains d'efficacité parmi les principaux bénéfices perçus, tout en soulignant les enjeux de sécurité des données et de traçabilité. [Le PFPDT rappelle que la LPD s'applique directement aux traitements de données recourant à l'IA](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees). Pour les obligations applicables, consultez aussi notre [guide nLPD pour PME](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme).
 
-## Roadmap 90 jours : automatiser votre PME étape par étape
+## Exemple de feuille de route sur 90 jours, à adapter à votre PME
 
 1
 
@@ -189,7 +189,7 @@ Phase 1 — Jours 1-30
 
 - Configuration de base et tests en environnement isolé
 
-Livrable : Stratégie d'automatisation documentée + plan d'action chiffré
+Livrable : Objectif proposé, selon périmètre, résultats des tests et validation : Stratégie d'automatisation documentée + plan d'action chiffré
 
 2
 
@@ -199,13 +199,13 @@ Phase 2 — Jours 31-60
 
 - Mise en production des premières automatisations sur périmètre restreint
 
-- Formation des collaborateurs concernés (demi-journée max)
+- Formation des collaborateurs concernés, avec une durée indicative à adapter aux besoins
 
 - Intégration avec systèmes existants (ERP, CRM, messagerie)
 
 - Mesure des premiers KPI : temps gagné, erreurs réduites, satisfaction
 
-Livrable : 2-3 automatisations opérationnelles, équipes formées
+Livrable : Objectif proposé, selon périmètre, résultats des tests et validation : 2-3 automatisations opérationnelles, équipes formées
 
 3
 
@@ -221,7 +221,7 @@ Phase 3 — Jours 61-90
 
 - Rapport ROI à la direction + plan d'extension 6 mois
 
-Livrable : ROI mesuré, plan d'extension validé, processus d'amélioration continue
+Livrable : Objectif proposé, selon périmètre, résultats des tests et validation : ROI mesuré, plan d'extension validé, processus d'amélioration continue
 
 ## Questions fréquentes sur l'automatisation IA pour PME suisses
 
@@ -231,7 +231,7 @@ Un projet pilote se cadre selon vos outils, vos données et le niveau d'intégra
 
 Faut-il des compétences techniques pour automatiser les processus ?
 
-Non. Les outils modernes comme Make, Zapier ou n8n fonctionnent en mode no-code avec des interfaces visuelles. Pour les intégrations complexes, un partenaire spécialisé comme IAPME Suisse prend en charge l'ensemble du déploiement.
+Pas nécessairement pour certaines tâches simples. Les interfaces visuelles de Make, Zapier ou n8n permettent de construire certains flux sans écrire de code. Les intégrations complexes et l'auto-hébergement nécessitent des compétences techniques ou un accompagnement adapté. IAPME Suisse peut vous accompagner selon le périmètre défini ensemble.
 
 L'automatisation IA est-elle conforme à la nLPD suisse ?
 
@@ -245,7 +245,7 @@ Peut-on automatiser en plusieurs langues pour le marché suisse ?
 
 Oui. Les solutions d'automatisation modernes supportent nativement le français, l'allemand, l'italien et l'anglais. C'est un avantage décisif pour les PME suisses qui opèrent sur plusieurs régions linguistiques.
 
-## Cluster complet — guides et outils
+## Guides et outils complémentaires
 
 - [→Make vs n8n vs Zapier : comparatif outils d'automatisation pour PME suisse](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026)
 

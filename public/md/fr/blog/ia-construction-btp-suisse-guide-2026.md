@@ -8,15 +8,15 @@ Source: https://iapmesuisse.ch/fr/blog/ia-construction-btp-suisse-guide-2026
 
 ## IA pour la construction et le BTP suisses: guide pratique 2026
 
-Le secteur de la construction représente**8 % du PIB suisse**et emploie 330 000 personnes. C'est aussi l'un des secteurs les moins numérisés, avec des marges sous pression et une pénurie de main-d'œuvre structurelle. L'IA apporte des réponses concrètes à ces défis en 2026.
+Le secteur de la construction représente **8 % du PIB suisse** et emploie 330 000 personnes. C'est aussi l'un des secteurs les moins numérisés, avec des marges sous pression et une pénurie de main-d'œuvre structurelle. L'IA apporte des réponses concrètes à ces défis en 2026.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Cinq applications IA concrètes dans le BTP suisse
 
 ### Qualification automatique des appels d'offres
 
-L'IA analyse les dossiers d'appels d'offres (SIMAP, construire.ch), extrait les critères clés (délais, exigences techniques, budget estimé), compare avec les capacités de l'entreprise et génère une recommandation: répondre ou non, avec une note de pertinence. Pour une PME de construction traitant 80 AO/an, le tri manuel prend**120 heures**. Avec l'IA:**15 heures**.
+L'IA analyse les dossiers d'appels d'offres (SIMAP, construire.ch), extrait les critères clés (délais, exigences techniques, budget estimé), compare avec les capacités de l'entreprise et génère une recommandation: répondre ou non, avec une note de pertinence. Pour une PME de construction traitant 80 AO/an, le tri manuel prend **120 heures**. Avec l'IA: **15 heures**.
 
 ### Génération et vérification de documents réglementaires
 
@@ -28,11 +28,11 @@ Des tablettes ou smartphones équipés d'IA capturent les photos de chantier, le
 
 ### Prévision des coûts et détection des dérives
 
-L'IA compare les coûts réels vs budgets en temps réel, identifie les postes de dérive précocement et propose des mesures correctives. Pour les PME avec 5 à 10 chantiers simultanés, gain estimé à**3 à 5 % du coût total des projets**.
+L'IA compare les coûts réels vs budgets en temps réel, identifie les postes de dérive précocement et propose des mesures correctives. Pour les PME avec 5 à 10 chantiers simultanés, gain estimé à **3 à 5 % du coût total des projets**.
 
 ### Sécurité prédictive
 
-Analyse des incidents historiques et des conditions météo pour prédire les risques de sécurité par chantier. Alertes automatiques aux chefs de chantier. Réduction des accidents:**15 à 25 %**selon les études sectorielles.
+Analyse des incidents historiques et des conditions météo pour prédire les risques de sécurité par chantier. Alertes automatiques aux chefs de chantier. Réduction des accidents: **15 à 25 %** selon les études sectorielles.
 
 ## 2. Outils IA recommandés pour le BTP suisse
 
@@ -50,9 +50,9 @@ Les données du BTP incluent des informations sur les sous-traitants, les employ
 
 ## 4. ROI pour une PME de construction de 30 personnes
 
-- Qualification AO: -105h/an × cadrage personnalisé/h =**cadrage personnalisé**.
+- Qualification AO: **-105h/an**.
 
-- Réduction dérives budgétaires (3 % de cadrage personnalisé):**cadrage personnalisé**.
+- Réduction dérives budgétaires: **3 % du volume annuel préservé**.
 
 - Réduction accidents (-20 %): diminution primes SUVA, moins d'arrêts. Valeur difficile à chiffrer mais réelle.
 
@@ -82,11 +82,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -152,7 +152,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

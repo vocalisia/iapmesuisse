@@ -8,19 +8,19 @@ Source: https://iapmesuisse.ch/en/blog/llm-local-ollama-suisse-pme-guide-2026
 
 ## Ollama and Local LLMs for Swiss SMEs: AI Without Cloud, Without Cost
 
-**Ollama**is an open-source tool that allows language models (LLMs) to run directly on your computer or server — without a cloud API, without a monthly subscription and without your data ever leaving your infrastructure. In 2026, this approach has become accessible to Swiss SMEs thanks to affordable GPU hardware and the emergence of highly capable compact models.
+**Ollama** is an open-source tool that allows language models (LLMs) to run directly on your computer or server — without a cloud API, without a monthly subscription and without your data ever leaving your infrastructure. In 2026, this approach has become accessible to Swiss SMEs thanks to affordable GPU hardware and the emergence of highly capable compact models.
 
 It is the definitive answer to the strictest Swiss FADP requirements: zero data transfer, zero vendor dependency, zero marginal cost in use.
 
-> For general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. What Ollama Enables in Practice
 
 Ollama simplifies the installation and use of open-source LLMs to a single command. Once installed, you can:
 
-- Launch a local chat from the command line:`ollama run mistral`.
+- Launch a local chat from the command line: `ollama run mistral`.
 
-- Expose an OpenAI-compatible REST API on`localhost:11434`— integrable into n8n, LangChain, your Python scripts.
+- Expose an OpenAI-compatible REST API on `localhost:11434` — integrable into n8n, LangChain, your Python scripts.
 
 - Manage multiple models simultaneously and switch between them in seconds.
 
@@ -68,13 +68,13 @@ The best French-language model available locally. Comparable to Claude Sonnet fo
 
 Ollama exposes an OpenAI-compatible API. To integrate it into n8n:
 
-- HTTP Request node to`http://localhost:11434/api/generate`.
+- HTTP Request node to `http://localhost:11434/api/generate`.
 
-- Or n8n's OpenAI node, changing the base URL to`http://localhost:11434/v1`.
+- Or n8n's OpenAI node, changing the base URL to `http://localhost:11434/v1`.
 
-Result: your automation workflows (customer follow-ups, content generation, document analysis) run**entirely locally**, with no API costs and no data transfer.
+Result: your automation workflows (customer follow-ups, content generation, document analysis) run **entirely locally**, with no API costs and no data transfer.
 
-See[self-hosted n8n for Swiss SMEs](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd)and[Make vs. n8n vs. Zapier](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
+See [self-hosted n8n for Swiss SMEs](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd) and [Make vs. n8n vs. Zapier](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
 
 ## 5. High-Value Local Use Cases for Swiss SMEs
 
@@ -108,7 +108,7 @@ For 1 million tokens processed per month:
 
 - **Ollama local (amortised server)**: electricity cost ≈ custom project scope to custom project scope
 
-For SMEs generating high volumes (large file analysis, daily content generation), hardware amortisation is reached in**6 to 18 months**.
+For SMEs generating high volumes (large file analysis, daily content generation), hardware amortisation is reached in **6 to 18 months**.
 
 ## Further Reading
 
@@ -134,11 +134,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

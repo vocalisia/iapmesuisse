@@ -8,15 +8,15 @@ Source: https://iapmesuisse.ch/de/blog/ia-gestion-documentaire-suisse-guide-2026
 
 ## KI und Dokumentenmanagement für Schweizer KMU: papierlos in 2026
 
-Ein Schweizer KMU mit 30 Mitarbeitenden erzeugt im Durchschnitt**2 500 Dokumente pro Monat**: Rechnungen, Verträge, Korrespondenz, technische Datenblätter, Berichte, Formulare. Ohne ein intelligentes System dauert das Auffinden eines bestimmten Dokuments im Schnitt**7 bis 15 Minuten**. Multipliziert mit 5 Suchanfragen pro Person und Tag ergibt das eine verlorene Stunde täglich — also 25 Stunden pro Mitarbeitenden pro Monat.
+Ein Schweizer KMU mit 30 Mitarbeitenden erzeugt im Durchschnitt **2 500 Dokumente pro Monat**: Rechnungen, Verträge, Korrespondenz, technische Datenblätter, Berichte, Formulare. Ohne ein intelligentes System dauert das Auffinden eines bestimmten Dokuments im Schnitt **7 bis 15 Minuten**. Multipliziert mit 5 Suchanfragen pro Person und Tag ergibt das eine verlorene Stunde täglich — also 25 Stunden pro Mitarbeitenden pro Monat.
 
-> Für den allgemeinen Kontext siehe den[Pillar-Guide zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext siehe den [Pillar-Guide zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. KI-Dokumentenmanagement in vier Modulen
 
 ### Intelligente OCR
 
-Die KI liest gescannte oder fotografierte Dokumente (Mobilgerät), extrahiert je nach Dokumenttyp (Rechnung, Vertrag, Bericht) die wichtigsten Informationen, strukturiert sie als verwertbare Daten und indiziert sie automatisch. Genauigkeit bei Standard-Schweizer-Dokumenten:**> 96 %**.
+Die KI liest gescannte oder fotografierte Dokumente (Mobilgerät), extrahiert je nach Dokumenttyp (Rechnung, Vertrag, Bericht) die wichtigsten Informationen, strukturiert sie als verwertbare Daten und indiziert sie automatisch. Genauigkeit bei Standard-Schweizer-Dokumenten: **> 96 %**.
 
 ### Automatische Klassifizierung
 
@@ -24,7 +24,7 @@ Jedes eingehende Dokument (per E-Mail, Scan, Upload) wird automatisch in die ric
 
 ### Semantische Suche
 
-Im Gegensatz zur klassischen Schlüsselwortsuche versteht die semantische KI-Suche den Sinn: „Alle Verträge mit einer Vertragsstrafe über individueller Projektumfang finden" — die KI findet die entsprechenden Dokumente, auch wenn die genauen Suchbegriffe nicht im Text vorkommen.
+Im Gegensatz zur klassischen Schlüsselwortsuche versteht die semantische KI-Suche den Sinn: „Alle Verträge mit einer hohen Vertragsstrafe finden" — die KI findet die entsprechenden Dokumente, auch wenn die genauen Suchbegriffe nicht im Text vorkommen.
 
 ### Elektronische Signatur und Genehmigungsworkflows
 
@@ -34,13 +34,13 @@ Die KI orchestriert den Validierungsworkflow: Dokument erstellt → zur Überpr�
 
 Das Schweizer Recht anerkennt drei Stufen der elektronischen Signatur (ZertES):
 
-- **EES**(Einfache Elektronische Signatur): Bestätigungsklick, Bestätigungs-E-Mail. Ausreichend für die meisten internen Dokumente.
+- **EES** (Einfache Elektronische Signatur): Bestätigungsklick, Bestätigungs-E-Mail. Ausreichend für die meisten internen Dokumente.
 
-- **FES**(Fortgeschrittene Elektronische Signatur): Verstärkte Identifikation. Ausreichend für Standard-Handelsverträge.
+- **FES** (Fortgeschrittene Elektronische Signatur): Verstärkte Identifikation. Ausreichend für Standard-Handelsverträge.
 
-- **QES**(Qualifizierte Elektronische Signatur): Mit SuisseID-Zertifizierung. Gleichwertig mit der handschriftlichen Unterschrift, erforderlich für notarielle Urkunden, Testamente usw.
+- **QES** (Qualifizierte Elektronische Signatur): Mit SuisseID-Zertifizierung. Gleichwertig mit der handschriftlichen Unterschrift, erforderlich für notarielle Urkunden, Testamente usw.
 
-Tools wie**DocuSign**(EU-Rechenzentrum),**PrivaSphere**(CH) oder**SwissSign**(CH) decken alle drei Stufen ab.
+Tools wie **DocuSign** (EU-Rechenzentrum), **PrivaSphere** (CH) oder **SwissSign** (CH) decken alle drei Stufen ab.
 
 ## 3. KI-Dokumentenmanagementsysteme für Schweizer KMU
 
@@ -62,15 +62,15 @@ Tools wie**DocuSign**(EU-Rechenzentrum),**PrivaSphere**(CH) oder**SwissSign**(CH
 
 - **Audit Trail**: Jeder Zugriff, jede Änderung oder Löschung muss protokolliert werden.
 
-Siehe[EDÖB und nDSG im Umgang mit KI](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+Siehe [EDÖB und nDSG im Umgang mit KI](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 5. ROI für ein KMU mit 20 Mitarbeitenden
 
-- Dokumentensuche: -30 min/Person/Tag × 20 × 250 Tage =**-2 500 h/Jahr**.
+- Dokumentensuche: -30 min/Person/Tag × 20 × 250 Tage = **-2 500 h/Jahr**.
 
-- Bei individueller Projektumfang/h Durchschnitt:**individueller Projektumfang/Jahr**zurückgewonnene Zeit.
+- Das entspricht rund **60 Arbeitswochen pro Jahr** an zurückgewonnener Zeit.
 
-- Automatische Klassifizierung: -1 h/Person/Woche × 20 × 50 =**-1 000 h/Jahr**zusätzlich.
+- Automatische Klassifizierung: -1 h/Person/Woche × 20 × 50 = **-1 000 h/Jahr** zusätzlich.
 
 - **Ausserordentlicher ROI**, zu den höchsten aller KI-Projekte für KMU.
 
@@ -98,11 +98,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

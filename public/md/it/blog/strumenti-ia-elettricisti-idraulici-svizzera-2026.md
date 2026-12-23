@@ -42,11 +42,11 @@ Per le imprese idrauliche che gestiscono emergenze da danni d'acqua, questa reat
 
 ## 4. Pianificazione cantieri con l'IA
 
-Da cinque a otto interventi al giorno in un'area urbana svizzera significa molto tempo di spostamento. Gli strumenti di pianificazione IA ottimizzano la sequenza degli interventi per posizione geografica, percorso e traffico in tempo reale. Il risultato: perimetro personalizzato.
+Da cinque a otto interventi al giorno in un'area urbana svizzera significa molto tempo di spostamento. Gli strumenti di pianificazione IA ottimizzano la sequenza degli interventi per posizione geografica, percorso e traffico in tempo reale. Il risultato: da 45 a 90 minuti risparmiati ogni giorno in spostamenti.
 
 Quando un'emergenza si inserisce nel programma, il sistema ricalcola la pianificazione e notifica automaticamente i clienti interessati sulla nuova finestra oraria. Per i piccoli team senza segreteria, questa gestione automatica elimina una fonte costante di stress e comunicazioni ridondanti.
 
-L'[automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse)offre il framework generale: gli stessi principi che funzionano per i servizi professionali si applicano al settore artigiano, con workflow specifici per il lavoro in cantiere.
+L'[automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse) offre il framework generale: gli stessi principi che funzionano per i servizi professionali si applicano al settore artigiano, con workflow specifici per il lavoro in cantiere.
 
 ## 5. Follow-up clienti automatizzato e fidelizzazione
 
@@ -60,7 +60,7 @@ L'IA automatizza tutto questo livello relazionale:
 
 - **Riattivazione clienti inattivi**: i clienti che non hanno commissionato lavori da oltre 18 mesi ricevono un messaggio mirato.
 
-Per un'impresa con 150 clienti attivi, questo livello automatizzato genera realisticamente perimetro personalizzato.
+Per un'impresa con 150 clienti attivi, questo livello automatizzato genera realisticamente da 10 a 15 lavori aggiuntivi all'anno senza investimenti di marketing aggiuntivi.
 
 ## 6. Documentazione SUVA e conformità normativa
 
@@ -108,11 +108,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

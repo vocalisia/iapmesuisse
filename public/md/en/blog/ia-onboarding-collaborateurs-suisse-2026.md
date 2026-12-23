@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/en/blog/ia-onboarding-collaborateurs-suisse-2026
 
 ## AI for Employee Onboarding in Switzerland: Practical Guide 2026
 
-The cost of replacing an employee in Switzerland amounts to**50 to 200% of their annual salary**depending on the role (direct turnover cost + knowledge loss, recruitment, training). Poor-quality onboarding doubles the risk of departure within the first 12 months. AI makes it possible to standardise and personalise the integration journey simultaneously.
+The cost of replacing an employee in Switzerland amounts to **50 to 200% of their annual salary** depending on the role (direct turnover cost + knowledge loss, recruitment, training). Poor-quality onboarding doubles the risk of departure within the first 12 months. AI makes it possible to standardise and personalise the integration journey simultaneously.
 
-> For general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. The AI Onboarding Journey in 90 Days
 
@@ -48,13 +48,13 @@ Tracking acquisition of core competencies, proposals for additional training, fi
 
 ## 2. Concrete Gains for a Swiss SME
 
-For a 40-employee SME with**5 to 8 recruitments per year**:
+For a 40-employee SME with **5 to 8 recruitments per year**:
 
-- Administrative preparation before D1: -3h/hire →**-24h/year**.
+- Administrative preparation before D1: -3h/hire → **-24h/year**.
 
-- Answering repetitive questions via chatbot: -2h/week/manager →**-100h/year**.
+- Answering repetitive questions via chatbot: -2h/week/manager → **-100h/year**.
 
-- Adaptive e-learning: time to autonomy**-30%**(4 weeks instead of 6).
+- Adaptive e-learning: time to autonomy **-30%** (4 weeks instead of 6).
 
 - Onboarding satisfaction: +40% in post-integration surveys.
 
@@ -82,11 +82,11 @@ Data collected during onboarding includes highly personal information: bank deta
 
 - Right of access to data stored in onboarding tools.
 
-See[AI for Swiss HR](https://iapmesuisse.ch/fr/blog/ia-rh-recrutement-automatise-suisse-2026)and[DPO and Swiss FADP](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+See [AI for Swiss HR](https://iapmesuisse.ch/fr/blog/ia-rh-recrutement-automatise-suisse-2026) and [DPO and Swiss FADP](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 5. Concrete Example: French-Speaking Swiss Service SME
 
-A 35-employee SME in Lausanne deployed self-hosted n8n + Notion AI + automated forms for its onboarding. Result: the new employee receives their first welcome email with all their access credentials 48 hours before their start date, the HR chatbot answers 80% of their questions in the first week, and the manager now spends only 2 hours on administrative reception (down custom project scope).
+A 35-employee SME in Lausanne deployed self-hosted n8n + Notion AI + automated forms for its onboarding. Result: the new employee receives their first welcome email with all their access credentials 48 hours before their start date, the HR chatbot answers 80% of their questions in the first week, and the manager now spends only 2 hours on administrative reception (down from 8 hours).
 
 ## Further Reading
 
@@ -112,11 +112,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

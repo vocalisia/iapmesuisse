@@ -32,17 +32,17 @@ Several medical groups in Romandy have deployed AI-powered voice assistants capa
 
 Feedback after six months of use reveals significant figures:
 
-- **Call response rate:**increased custom project scope.
+- **Call response rate:** increased from 67% to 99% thanks to the assistant's 24/7 availability.
 
-- **Average wait time:**reduced custom project scope.
+- **Average wait time:** reduced from 3 minutes 40 seconds to less than 10 seconds.
 
-- **No-show rate:**decreased by 22% due to automated SMS and WhatsApp reminders.
+- **No-show rate:** decreased by 22% due to automated SMS and WhatsApp reminders.
 
-- **Staff satisfaction:**markedly improved, as medical secretaries can focus on in-person reception and complex administrative tasks.
+- **Staff satisfaction:** markedly improved, as medical secretaries can focus on in-person reception and complex administrative tasks.
 
-- **Patient satisfaction:**Net Promoter Score (NPS) increased by an average of 12 points.
+- **Patient satisfaction:** Net Promoter Score (NPS) increased by an average of 12 points.
 
-The key to success lies in the assistant's linguistic comprehension quality. Patients express themselves in various ways ("I’d like to see the doctor," "I need an urgent appointment," "Is Dr. Muller available on Thursday?"), and the AI must correctly interpret each formulation. Solutions like[Vocalis, specializing in voice AI for the Swiss market](https://www.vocalis.pro/), have developed linguistic models tailored to the specifics of Swiss French.
+The key to success lies in the assistant's linguistic comprehension quality. Patients express themselves in various ways ("I’d like to see the doctor," "I need an urgent appointment," "Is Dr. Muller available on Thursday?"), and the AI must correctly interpret each formulation. Solutions like [Vocalis, specializing in voice AI for the Swiss market](https://www.vocalis.pro/), have developed linguistic models tailored to the specifics of Swiss French.
 
 ## Real Estate Sector: Qualifying Leads Without Overburdening Agents
 
@@ -60,15 +60,15 @@ The agency deployed an AI system combining a chatbot on its website, a telephone
 
 After four months of deployment:
 
-- **Processing time per inquiry:**reduced custom project scope).
+- **Processing time per inquiry:** reduced from 12 minutes to 3 minutes on average (most inquiries are fully handled by AI).
 
-- **Visit-to-application conversion rate:**increased by 28%, as prospects only visit properties that genuinely match their criteria.
+- **Visit-to-application conversion rate:** increased by 28%, as prospects only visit properties that genuinely match their criteria.
 
-- **"Ghost" visits:**reduced by 40% thanks to automated confirmations and reminders.
+- **"Ghost" visits:** reduced by 40% thanks to automated confirmations and reminders.
 
-- **Volume of inquiries handled:**increased by 2.5 times without additional recruitment.
+- **Volume of inquiries handled:** increased by 2.5 times without additional recruitment.
 
-- **Extended coverage:**evening and weekend inquiries, representing 35% of the total volume, are now handled immediately.
+- **Extended coverage:** evening and weekend inquiries, representing 35% of the total volume, are now handled immediately.
 
 One of the agency's agents summarizes the situation: "Before, I spent my mornings on the phone repeating the same information. Today, I focus on visits, negotiations, and personalized advice. AI hasn’t replaced me; it has freed me."
 
@@ -84,21 +84,21 @@ A multi-brand dealership in the canton of Vaud simultaneously manages inquiries 
 
 The dealership integrated an AI voice assistant as the first point of contact for its telephone switchboard, complemented by a chatbot on its website and a WhatsApp channel. The AI handles call sorting, appointment scheduling for test drives and maintenance, and answers recurring questions about models, availability, and delivery times. For complex technical questions or commercial negotiations, the call is transferred to a human advisor with a contextual summary of the conversation.
 
-The automotive sector is particularly fertile ground for AI, as regularly documented by[Tesla-Mag.ch in its analyses of AI applied to the automotive industry](https://tesla-mag.ch/). Tesla's innovations in automated customer service, such as managing maintenance appointments via its app, inspire many Swiss dealerships.
+The automotive sector is particularly fertile ground for AI, as regularly documented by [Tesla-Mag.ch in its analyses of AI applied to the automotive industry](https://tesla-mag.ch/). Tesla's innovations in automated customer service, such as managing maintenance appointments via its app, inspire many Swiss dealerships.
 
 ### Observed Results
 
 Over a six-month period:
 
-- **Calls handled without human intervention:**62% of the total volume.
+- **Calls handled without human intervention:** 62% of the total volume.
 
-- **Automated appointment scheduling:**85% of maintenance appointments are now scheduled by AI.
+- **Automated appointment scheduling:** 85% of maintenance appointments are now scheduled by AI.
 
-- **Reduced wait time:**from an average of 2 minutes 15 seconds to less than 15 seconds.
+- **Reduced wait time:** from an average of 2 minutes 15 seconds to less than 15 seconds.
 
-- **Increase in scheduled test drives:**+35%, thanks to the 24/7 availability of the booking service.
+- **Increase in scheduled test drives:** +35%, thanks to the 24/7 availability of the booking service.
 
-- **Operational impact:**recurring support workload was redirected to commercial tasks.
+- **Operational impact:** recurring support workload was redirected to commercial tasks.
 
 ## Retail and E-commerce: AI as a Competitive Advantage
 
@@ -148,9 +148,9 @@ Resource planning is central for Swiss SMEs. Here are the observed implementatio
 
 The initial investment to deploy an AI customer service solution varies depending on project complexity:
 
-- **Standard solution:**configuration, customization, and integration with existing tools.
+- **Standard solution:** configuration, customization, and integration with existing tools.
 
-- **Custom solution:**development tailored to specific business processes and internal workflows.
+- **Custom solution:** development tailored to specific business processes and internal workflows.
 
 ### Recurring Costs
 
@@ -166,7 +166,7 @@ The Swiss market for AI customer service solutions has significantly expanded in
 
 ### Specialized Voice Solutions
 
-For automating telephone interactions, solutions like[Vocalis](https://www.vocalis.pro/)offer voice assistants specifically designed for the Swiss market, with native understanding of French, German, and Italian, and integration with common business tools in Switzerland.
+For automating telephone interactions, solutions like [Vocalis](https://www.vocalis.pro/) offer voice assistants specifically designed for the Swiss market, with native understanding of French, German, and Italian, and integration with common business tools in Switzerland.
 
 ### Chatbot Platforms
 
@@ -212,11 +212,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

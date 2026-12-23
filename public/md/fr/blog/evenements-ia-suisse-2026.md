@@ -1,6 +1,6 @@
 # Événements IA en Suisse: agenda 2026
 
-> Agenda complet des événements, conférences et formations IA en Suisse pour 2026: dates, lieux, cadrage personnalisé en cadrage personnalisé et conseils pour choisir les événements les plus pertinents.
+> Agenda complet des événements, conférences et formations IA en Suisse pour 2026: dates, lieux, prix en CHF et conseils pour choisir les événements les plus pertinents.
 
 Source: https://iapmesuisse.ch/fr/blog/evenements-ia-suisse-2026
 
@@ -16,195 +16,195 @@ Cet article recense les événements majeurs de l'année 2026, avec des informat
 
 Pour un dirigeant de PME, la participation à des événements IA présente plusieurs bénéfices concrets:
 
-- **Veille technologique**: comprendre les tendances et anticiper les évolutions
+- **Veille technologique** : comprendre les tendances et anticiper les évolutions
 
-- **Networking**: rencontrer des pairs, des prestataires et des experts
+- **Networking** : rencontrer des pairs, des prestataires et des experts
 
-- **Formation continue**: approfondir des sujets spécifiques en format condensé
+- **Formation continue** : approfondir des sujets spécifiques en format condensé
 
-- **Inspiration**: découvrir des cas d'usage transposables à son entreprise
+- **Inspiration** : découvrir des cas d'usage transposables à son entreprise
 
-- **Recrutement**: identifier des talents dans l'écosystème IA suisse
+- **Recrutement** : identifier des talents dans l'écosystème IA suisse
 
 ## Événements majeurs — Premier semestre 2026
 
 ### AI+X Summit — Zürich
 
-- **Date**: 15-16 avril 2026
+- **Date** : 15-16 avril 2026
 
-- **Lieu**: Hallenstadion, Zürich
+- **Lieu** : Hallenstadion, Zürich
 
-- **Format**: conférence + exposition (2 jours)
+- **Format** : conférence + exposition (2 jours)
 
-- **Thèmes**: IA appliquée à l'industrie, la santé, la finance et les PME
+- **Thèmes** : IA appliquée à l'industrie, la santé, la finance et les PME
 
-- **cadrage personnalisé**: 490 – cadrage personnalisé selon le pass
+- **Billets** : payants, plusieurs pass au choix (voir le site de l'organisateur)
 
-- **Public cible**: décideurs, entrepreneurs, CTO
+- **Public cible** : décideurs, entrepreneurs, CTO
 
-- **Pourquoi y aller**: le plus grand événement IA de Suisse alémanique, avec un track dédié aux PME depuis 2025. Excellentes opportunités de networking avec l'écosystème technologique suisse.
+- **Pourquoi y aller** : le plus grand événement IA de Suisse alémanique, avec un track dédié aux PME depuis 2025. Excellentes opportunités de networking avec l'écosystème technologique suisse.
 
 ### Swiss AI Conference — Lausanne
 
-- **Date**: 7-8 mai 2026
+- **Date** : 7-8 mai 2026
 
-- **Lieu**: SwissTech Convention Center, EPFL
+- **Lieu** : SwissTech Convention Center, EPFL
 
-- **Format**: conférence académique et industrielle (2 jours)
+- **Format** : conférence académique et industrielle (2 jours)
 
-- **Thèmes**: recherche IA, applications industrielles, éthique, réglementation
+- **Thèmes** : recherche IA, applications industrielles, éthique, réglementation
 
-- **cadrage personnalisé**: 350 – cadrage personnalisé (cadrage personnalisé réduit pour PME)
+- **Billets** : payants, avec tarif réduit pour les PME
 
-- **Public cible**: chercheurs, industriels, dirigeants
+- **Public cible** : chercheurs, industriels, dirigeants
 
-- **Pourquoi y aller**: la rencontre entre le monde académique suisse (EPFL, IDIAP) et l'industrie. Les workshops pratiques du jour 2 sont particulièrement utiles pour les PME.
+- **Pourquoi y aller** : la rencontre entre le monde académique suisse (EPFL, IDIAP) et l'industrie. Les workshops pratiques du jour 2 sont particulièrement utiles pour les PME.
 
 ### Digital Day Switzerland — Multiples villes
 
-- **Date**: 21 mai 2026
+- **Date** : 21 mai 2026
 
-- **Lieu**: Genève, Lausanne, Berne, Zürich, Lugano (simultanément)
+- **Lieu** : Genève, Lausanne, Berne, Zürich, Lugano (simultanément)
 
-- **Format**: journée d'ateliers, conférences et démonstrations
+- **Format** : journée d'ateliers, conférences et démonstrations
 
-- **Thèmes**: transformation digitale, IA, cybersécurité, données
+- **Thèmes** : transformation digitale, IA, cybersécurité, données
 
-- **cadrage personnalisé**: gratuit
+- **Prix** : gratuit
 
-- **Public cible**: grand public et PME
+- **Public cible** : grand public et PME
 
-- **Pourquoi y aller**: gratuit et accessible, c'est l'occasion idéale pour un premier contact avec l'écosystème IA suisse. Les ateliers pratiques sont pensés pour les non-techniciens.
+- **Pourquoi y aller** : gratuit et accessible, c'est l'occasion idéale pour un premier contact avec l'écosystème IA suisse. Les ateliers pratiques sont pensés pour les non-techniciens.
 
 ### Geneva AI Week — Genève
 
-- **Date**: 9-13 juin 2026
+- **Date** : 9-13 juin 2026
 
-- **Lieu**: CICG et Palais des Nations, Genève
+- **Lieu** : CICG et Palais des Nations, Genève
 
-- **Format**: semaine complète (conférences, ateliers, networking)
+- **Format** : semaine complète (conférences, ateliers, networking)
 
-- **Thèmes**: gouvernance de l'IA, IA et développement durable, applications humanitaires
+- **Thèmes** : gouvernance de l'IA, IA et développement durable, applications humanitaires
 
-- **cadrage personnalisé**: 200 – cadrage personnalisé selon les événements
+- **Billets** : payants, variables selon les événements
 
-- **Public cible**: organisations internationales, entreprises, société civile
+- **Public cible** : organisations internationales, entreprises, société civile
 
-- **Pourquoi y aller**: Genève est un hub mondial de la gouvernance de l'IA. Cette semaine offre une perspective internationale unique et des discussions de haut niveau sur la réglementation et l'éthique.
+- **Pourquoi y aller** : Genève est un hub mondial de la gouvernance de l'IA. Cette semaine offre une perspective internationale unique et des discussions de haut niveau sur la réglementation et l'éthique.
 
 ### Forum Économique Romand — Lausanne
 
-- **Date**: 18 juin 2026
+- **Date** : 18 juin 2026
 
-- **Lieu**: Beaulieu, Lausanne
+- **Lieu** : Beaulieu, Lausanne
 
-- **Format**: forum d'affaires (1 jour)
+- **Format** : forum d'affaires (1 jour)
 
-- **Thèmes**: économie romande, innovation, IA et PME
+- **Thèmes** : économie romande, innovation, IA et PME
 
-- **cadrage personnalisé**: 180 – cadrage personnalisé
+- **Billets** : payants
 
-- **Public cible**: dirigeants de PME romandes
+- **Public cible** : dirigeants de PME romandes
 
-- **Pourquoi y aller**: événement de référence pour le tissu économique romand. Le panel "IA et PME" réunit des dirigeants ayant concrètement intégré l'IA dans leur entreprise.
+- **Pourquoi y aller** : événement de référence pour le tissu économique romand. Le panel "IA et PME" réunit des dirigeants ayant concrètement intégré l'IA dans leur entreprise.
 
 ## Événements majeurs — Second semestre 2026
 
 ### SWITCHdays — Berne
 
-- **Date**: 10-11 septembre 2026
+- **Date** : 10-11 septembre 2026
 
-- **Lieu**: Kursaal, Berne
+- **Lieu** : Kursaal, Berne
 
-- **Format**: conférence technologique (2 jours)
+- **Format** : conférence technologique (2 jours)
 
-- **Thèmes**: infrastructure numérique, cloud, IA, cybersécurité
+- **Thèmes** : infrastructure numérique, cloud, IA, cybersécurité
 
-- **cadrage personnalisé**: 200 – cadrage personnalisé
+- **Billets** : payants
 
-- **Public cible**: responsables IT, décideurs technologiques
+- **Public cible** : responsables IT, décideurs technologiques
 
-- **Pourquoi y aller**: événement technique de référence, particulièrement pertinent pour les questions d'infrastructure et de sécurité liées à l'IA.
+- **Pourquoi y aller** : événement technique de référence, particulièrement pertinent pour les questions d'infrastructure et de sécurité liées à l'IA.
 
 ### Swiss Digital Economy Conference — Zürich
 
-- **Date**: 1er octobre 2026
+- **Date** : 1er octobre 2026
 
-- **Lieu**: Kongresshaus, Zürich
+- **Lieu** : Kongresshaus, Zürich
 
-- **Format**: conférence + networking (1 jour)
+- **Format** : conférence + networking (1 jour)
 
-- **Thèmes**: économie numérique, IA, fintech, e-commerce
+- **Thèmes** : économie numérique, IA, fintech, e-commerce
 
-- **cadrage personnalisé**: 390 – cadrage personnalisé
+- **Billets** : payants
 
-- **Public cible**: entrepreneurs, investisseurs, dirigeants
+- **Public cible** : entrepreneurs, investisseurs, dirigeants
 
-- **Pourquoi y aller**: focus sur l'impact économique concret du numérique. Les keynotes mettent en avant des success stories suisses inspirantes.
+- **Pourquoi y aller** : focus sur l'impact économique concret du numérique. Les keynotes mettent en avant des success stories suisses inspirantes.
 
 ### AI in Business Summit — Genève
 
-- **Date**: 22-23 octobre 2026
+- **Date** : 22-23 octobre 2026
 
-- **Lieu**: Palexpo, Genève
+- **Lieu** : Palexpo, Genève
 
-- **Format**: conférence + exposition (2 jours)
+- **Format** : conférence + exposition (2 jours)
 
-- **Thèmes**: IA appliquée aux entreprises, automatisation, transformation digitale
+- **Thèmes** : IA appliquée aux entreprises, automatisation, transformation digitale
 
-- **cadrage personnalisé**: 450 – cadrage personnalisé
+- **Billets** : payants
 
-- **Public cible**: décideurs, responsables opérationnels
+- **Public cible** : décideurs, responsables opérationnels
 
-- **Pourquoi y aller**: orienté 100 % business, avec des cas d'usage concrets et un espace exposition où tester les solutions. Track PME dédié avec workshops pratiques.
+- **Pourquoi y aller** : orienté 100 % business, avec des cas d'usage concrets et un espace exposition où tester les solutions. Track PME dédié avec workshops pratiques.
 
 ### Salon RH Suisse — Genève
 
-- **Date**: 4-5 novembre 2026
+- **Date** : 4-5 novembre 2026
 
-- **Lieu**: Palexpo, Genève
+- **Lieu** : Palexpo, Genève
 
-- **Format**: salon professionnel + conférences (2 jours)
+- **Format** : salon professionnel + conférences (2 jours)
 
-- **Thèmes**: RH, recrutement, formation, IA et gestion des talents
+- **Thèmes** : RH, recrutement, formation, IA et gestion des talents
 
-- **cadrage personnalisé**: gratuit (inscription obligatoire)
+- **Prix** : gratuit (inscription obligatoire)
 
-- **Public cible**: DRH, responsables RH, dirigeants
+- **Public cible** : DRH, responsables RH, dirigeants
 
-- **Pourquoi y aller**: les innovations IA en[recrutement](https://iapmesuisse.ch/fr/blog/ia-recrutement-suisse)et gestion RH y sont présentées. Gratuit et accessible.
+- **Pourquoi y aller** : les innovations IA en [recrutement](https://iapmesuisse.ch/fr/blog/ia-recrutement-suisse) et gestion RH y sont présentées. Gratuit et accessible.
 
 ### Digitaltag — Multiples villes
 
-- **Date**: 15 novembre 2026
+- **Date** : 15 novembre 2026
 
-- **Lieu**: 15 villes suisses simultanément
+- **Lieu** : 15 villes suisses simultanément
 
-- **Format**: journée portes ouvertes et ateliers
+- **Format** : journée portes ouvertes et ateliers
 
-- **Thèmes**: digitalisation, IA, inclusion numérique
+- **Thèmes** : digitalisation, IA, inclusion numérique
 
-- **cadrage personnalisé**: gratuit
+- **Prix** : gratuit
 
-- **Public cible**: grand public et PME
+- **Public cible** : grand public et PME
 
-- **Pourquoi y aller**: événement national de sensibilisation, idéal pour embarquer vos équipes dans la réflexion sur le numérique.
+- **Pourquoi y aller** : événement national de sensibilisation, idéal pour embarquer vos équipes dans la réflexion sur le numérique.
 
 ## Événements récurrents et communautés
 
 ### Meetups et événements réguliers
 
-| Événement | Fréquence | Lieu | cadrage personnalisé |
+| Événement | Fréquence | Lieu | Prix |
 | --- | --- | --- | --- |
 | AI Meetup Lausanne | Mensuel | Lausanne | Gratuit |
 | Geneva Machine Learning Group | Mensuel | Genève | Gratuit |
 | Swiss AI Entrepreneurs | Bimestriel | Zürich/Genève | Gratuit |
 | Data & AI Community Romandie | Mensuel | En ligne + présentiel | Gratuit |
-| CTO Lunch Suisse romande | Mensuel | Rotations | cadrage personnalisé |
+| CTO Lunch Suisse romande | Mensuel | Rotations | Payant |
 
 ### Programmes d'accompagnement
 
-| Programme | Organisme | Durée | cadrage personnalisé (cadrage personnalisé) |
+| Programme | Organisme | Durée | Prix (CHF) |
 | --- | --- | --- | --- |
 | Boost PME Digital | Digitalswitzerland | 6 mois | 2'000 – 5'000 |
 | Innosuisse Coaching | Innosuisse | 12 mois | Subventionné |
@@ -215,37 +215,37 @@ Pour un dirigeant de PME, la participation à des événements IA présente plus
 
 ### Avant l'événement
 
-- **Définissez vos objectifs**: que cherchez-vous? Des prestataires, des idées, des contacts?
+- **Définissez vos objectifs** : que cherchez-vous? Des prestataires, des idées, des contacts?
 
-- **Identifiez les intervenants clés**et préparez des questions spécifiques
+- **Identifiez les intervenants clés** et préparez des questions spécifiques
 
-- **Planifiez votre agenda**: sélectionnez les sessions et workshops prioritaires
+- **Planifiez votre agenda** : sélectionnez les sessions et workshops prioritaires
 
-- **Préparez votre pitch**: sachez expliquer votre entreprise et vos besoins IA en 30 secondes
+- **Préparez votre pitch** : sachez expliquer votre entreprise et vos besoins IA en 30 secondes
 
 ### Pendant l'événement
 
-- **Assistez aux workshops pratiques**plutôt qu'aux keynotes génériques
+- **Assistez aux workshops pratiques** plutôt qu'aux keynotes génériques
 
-- **Posez des questions concrètes**: "Combien ça coûte?", "Quel ROI pour une PME de ma taille?"
+- **Posez des questions concrètes** : "Combien ça coûte?", "Quel ROI pour une PME de ma taille?"
 
-- **Échangez vos coordonnées**avec 5 à 10 contacts pertinents
+- **Échangez vos coordonnées** avec 5 à 10 contacts pertinents
 
-- **Prenez des notes structurées**: idées, contacts, actions à mener
+- **Prenez des notes structurées** : idées, contacts, actions à mener
 
 ### Après l'événement
 
-- **Envoyez un message**à chaque contact dans les 48 heures
+- **Envoyez un message** à chaque contact dans les 48 heures
 
-- **Partagez les apprentissages**avec votre équipe
+- **Partagez les apprentissages** avec votre équipe
 
-- **Identifiez 2-3 actions concrètes**à mettre en oeuvre dans le mois
+- **Identifiez 2-3 actions concrètes** à mettre en oeuvre dans le mois
 
-- **Planifiez**votre prochain événement
+- **Planifiez** votre prochain événement
 
 ## Budget événementiel IA pour une PME
 
-| Poste | Budget annuel recommandé (cadrage personnalisé) |
+| Poste | Budget annuel recommandé (CHF) |
 | --- | --- |
 | 2-3 conférences majeures (inscriptions) | 1'500 – 3'500 |
 | Déplacements et hébergement | 1'000 – 2'500 |
@@ -253,17 +253,17 @@ Pour un dirigeant de PME, la participation à des événements IA présente plus
 | Meetups et événements gratuits | 0 (temps uniquement) |
 | Total annuel | 4'500 – 11'000 |
 
-Ce budget représente un investissement modeste au regard de la valeur des connaissances acquises, du réseau développé et des opportunités identifiées. Certaines[subventions cantonales](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse)peuvent couvrir une partie de ces frais de formation continue.
+Ce budget représente un investissement modeste au regard de la valeur des connaissances acquises, du réseau développé et des opportunités identifiées. Certaines [subventions cantonales](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse) peuvent couvrir une partie de ces frais de formation continue.
 
 ## Les événements à ne pas manquer en priorité
 
 Si vous ne devez participer qu'à trois événements en 2026, nous recommandons:
 
-- **Digital Day Switzerland**(mai): gratuit, accessible, parfait pour commencer
+- **Digital Day Switzerland** (mai): gratuit, accessible, parfait pour commencer
 
-- **AI in Business Summit**(octobre, Genève): le plus orienté applications concrètes pour PME
+- **AI in Business Summit** (octobre, Genève): le plus orienté applications concrètes pour PME
 
-- **Un meetup mensuel local**: pour construire un réseau régulier dans l'écosystème IA romand
+- **Un meetup mensuel local** : pour construire un réseau régulier dans l'écosystème IA romand
 
 Pour les dirigeants souhaitant aller plus loin, un programme d'accompagnement Innosuisse ou Digitalswitzerland constitue un investissement complémentaire particulièrement pertinent.
 
@@ -271,11 +271,11 @@ Pour les dirigeants souhaitant aller plus loin, un programme d'accompagnement In
 
 L'écosystème IA suisse est riche, dynamique et accessible. Les événements listés dans cet agenda offrent aux dirigeants de PME romandes de multiples occasions de se former, de s'inspirer et de nouer des partenariats stratégiques. L'important n'est pas de tout suivre, mais de s'engager régulièrement dans cet écosystème pour rester informé et connecté.
 
-**Vous souhaitez un accompagnement personnalisé pour intégrer l'IA dans votre PME?**[Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact)et bénéficiez de recommandations adaptées à votre situation.
+**Vous souhaitez un accompagnement personnalisé pour intégrer l'IA dans votre PME?** [Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact) et bénéficiez de recommandations adaptées à votre situation.
 
 ### Articles connexes
 
-- [Transformation digitale IA des PME romandes](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Article pilier
+- [Transformation digitale IA des PME romandes](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Article pilier
 
 - [Formation IA pour dirigeants: par où commencer](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants)
 
@@ -297,11 +297,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -367,7 +367,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

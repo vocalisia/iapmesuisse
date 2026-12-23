@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/de/blog/ia-cybersecurite-pme-suisse-2026
 
 ## KI und Cybersicherheit für Schweizer KMU: Ihr Unternehmen 2026 schützen
 
-Im Jahr 2026**wird ein Schweizer KMU im Durchschnitt alle 40 Stunden**durch einen automatisierten Einbruchsversuch oder gezieltes Phishing angegriffen (NCSC, Bericht 2025). Die gute Nachricht: Künstliche Intelligenz ist mittlerweile für KMU zugänglich, um sich mit Werkzeugen zu verteidigen, die mit denen großer Unternehmen vergleichbar sind — zu einem Bruchteil der individueller Projektumfang.
+Im Jahr 2026 **wird ein Schweizer KMU im Durchschnitt alle 40 Stunden** durch einen automatisierten Einbruchsversuch oder gezieltes Phishing angegriffen (NCSC, Bericht 2025). Die gute Nachricht: Künstliche Intelligenz ist mittlerweile für KMU zugänglich, um sich mit Werkzeugen zu verteidigen, die mit denen großer Unternehmen vergleichbar sind — zu einem Bruchteil der individueller Projektumfang.
 
-> Allgemeinen Kontext finden Sie im[Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Allgemeinen Kontext finden Sie im [Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Die spezifischen Bedrohungen für Schweizer KMU 2026
 
@@ -34,15 +34,15 @@ Ein Kundendatenleck zwingt das KMU, den EDÖB innerhalb von 72 Stunden zu benach
 
 ### Erkennung von Verhaltensanomalien (UEBA)
 
-Tools wie**Microsoft Sentinel**,**Darktrace**oder**CrowdStrike Falcon**analysieren kontinuierlich das Verhalten von Benutzern und Systemen. Ein Mitarbeiter, der an einem Freitagabend 10 GB herunterlädt → sofortige Alarmierung. Zugriff von einer unbekannten IP um 3 Uhr morgens → automatische Sperrung.
+Tools wie **Microsoft Sentinel**, **Darktrace** oder **CrowdStrike Falcon** analysieren kontinuierlich das Verhalten von Benutzern und Systemen. Ein Mitarbeiter, der an einem Freitagabend 10 GB herunterlädt → sofortige Alarmierung. Zugriff von einer unbekannten IP um 3 Uhr morgens → automatische Sperrung.
 
 ### KI-E-Mail-Filterung
 
-Lösungen wie**Proofpoint**,**Mimecast**oder**Microsoft Defender for Office 365**nutzen KI-Modelle zur Erkennung von Phishing-E-Mails mit einer Erkennungsrate von über 99 %. Die Microsoft 365 Business Premium-Version enthält diese Filterung nativ für KMU.
+Lösungen wie **Proofpoint**, **Mimecast** oder **Microsoft Defender for Office 365** nutzen KI-Modelle zur Erkennung von Phishing-E-Mails mit einer Erkennungsrate von über 99 %. Die Microsoft 365 Business Premium-Version enthält diese Filterung nativ für KMU.
 
 ### Automatisierte Schwachstellenanalyse
 
-KI-Scanner wie**Tenable.io**oder**Rapid7 InsightVM**kartieren kontinuierlich Ihre Angriffsfläche und priorisieren die anzuwendenden Korrekturen nach der tatsächlichen Kritikalität für Ihren Kontext.
+KI-Scanner wie **Tenable.io** oder **Rapid7 InsightVM** kartieren kontinuierlich Ihre Angriffsfläche und priorisieren die anzuwendenden Korrekturen nach der tatsächlichen Kritikalität für Ihren Kontext.
 
 ### Intelligentes Backup
 
@@ -80,7 +80,7 @@ KI-Backup-Lösungen (Veeam, Acronis Cyber Protect) erkennen anomales Verschlüss
 
 Artikel 8 nDSG verpflichtet zu Sicherheitsmaßnahmen, die dem Risiko angemessen sind. Bei einem Vorfall bewertet der EDÖB, ob ausreichende Maßnahmen ergriffen wurden. Die obige Liste (MFA, Backup, KI-E-Mail-Filterung, Anomalieerkennung) gilt heute als Mindeststandard für ein KMU, das Personendaten verarbeitet.
 
-Siehe auch[DSO und nDSG gegenüber KI: praktische Pflichten](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+Siehe auch [DSO und nDSG gegenüber KI: praktische Pflichten](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 5. KI-Cybersicherheitsbudget für ein KMU mit 20 Mitarbeitenden
 
@@ -90,7 +90,7 @@ Siehe auch[DSO und nDSG gegenüber KI: praktische Pflichten](https://iapmesuisse
 
 - Schwachstellenscanner (Tenable Essentials): kostenlos bis 16 IPs.
 
-- **Gesamt: ~individueller Projektumfang/Monat**für Enterprise-Schutzniveau.
+- **Gesamt: ~individueller Projektumfang/Monat** für Enterprise-Schutzniveau.
 
 ## Weiterführende Ressourcen
 
@@ -116,7 +116,7 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 

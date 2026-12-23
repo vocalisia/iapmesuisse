@@ -58,7 +58,7 @@ Klären Sie vor dem Start messbare Ergebnisse, Liefergegenstände, Verantwortlic
 
 Die Frage lautet nicht "wer ist besser?", sondern "welches Modell passt zu Ihrem Projekt?"
 
-| Critère | Agence IA | Consultant IA |
+| Kriterium | KI-Agentur | KI-Berater |
 | --- | --- | --- |
 | Projektgröße | Komplexe Multi-Prozess-Projekte | Gezielte Projekte, 2–5 Prozesse |
 | Ansprechpartner | Dediziertes Team (PM + Experten) | Einziger Ansprechpartner, sehr verfügbar |
@@ -71,11 +71,11 @@ Für ein Westschweizer oder Zürcher KMU mit 10–30 Mitarbeitenden, das 3–5 P
 
 ## Fokus Lausanne und Genf: KI-Agenturen in der Westschweiz
 
-### Lausanne / Losanna
+### Lausanne
 
 Lausanne hat sich zu einem KI-Hub in der frankophonen Welt entwickelt, dank EPFL, seinem Deeptech-Startup-Ökosystem und der Präsenz multinationaler Unternehmen. Lausanner KMU operieren in einem wettbewerbsintensiven Markt — Luxushotellerie, Medtech, Privatfinanz, Logistik.
 
-### Genève / Ginevra / Geneva
+### Genf
 
 Genf beherbergt die Sitze großer internationaler Organisationen (UNO, WHO, IKRK), die einen Sogeffekt auf das lokale KMU-Ökosystem erzeugen. Genfer KMU arbeiten in einem sehr internationalen Kontext mit hohen Vertraulichkeitsanforderungen (Privatfinanz, Recht, Diplomatie).
 

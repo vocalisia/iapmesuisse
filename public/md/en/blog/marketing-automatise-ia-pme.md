@@ -1,6 +1,6 @@
 # AI-Powered Marketing Automation for Swiss SMEs
 
-> How to automate your marketing with artificial intelligence: email campaigns, social media, SEO, advertising. Comprehensive guide for Swiss SMEs with tools and budgets in custom project scope.
+> How to automate your marketing with artificial intelligence: email campaigns, social media, SEO, advertising. Comprehensive guide for Swiss SMEs with tools and budgets in CHF.
 
 Source: https://iapmesuisse.ch/en/blog/marketing-automatise-ia-pme
 
@@ -234,7 +234,7 @@ AI transforms raw data into actionable insights:
 
 - Google Ads: targeted campaigns for Swiss SMEs
 
-- [HubSpot CRM](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)with lead scoring
+- [HubSpot CRM](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia) with lead scoring
 
 **Total Monthly Investment**: custom project scope (tools + advertising + 15h internal time)
 
@@ -252,7 +252,7 @@ AI transforms raw data into actionable insights:
 
 Here’s an example of a fully automated marketing workflow:
 
-- **Visitor**arrives on the website via Google (AI-optimized SEO)
+- **Visitor** arrives on the website via Google (AI-optimized SEO)
 
 - **Form**: downloads a free guide in exchange for their email
 
@@ -288,11 +288,11 @@ AI-powered marketing automation democratizes access to sophisticated marketing s
 
 The key to success lies in a gradual and measured approach: start with one or two channels, automate what can be automated, measure results, and expand based on data. AI is your force multiplier, but strategy and authenticity remain human responsibilities.
 
-**Ready to automate your marketing?**[Request your free audit](https://iapmesuisse.ch/en/contact)and receive a personalized marketing plan for your SME.
+**Ready to automate your marketing?** [Request your free audit](https://iapmesuisse.ch/en/contact) and receive a personalized marketing plan for your SME.
 
 ### Related Articles
 
-- [AI Process Automation: Practical Guide for Swiss SMEs](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Pillar article
+- [AI Process Automation: Practical Guide for Swiss SMEs](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Pillar article
 
 - [Intelligent CRM: Boost Your Sales with AI](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
 
@@ -314,11 +314,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

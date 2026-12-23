@@ -6,7 +6,7 @@ Source: https://iapmesuisse.ch/en/ki-beratung-kmu-schweiz
 
 ---
 
-Guide pilier 2026
+Pillar guide 2026
 
 # AI consulting for Swiss SMEsComplete guide 2026
 
@@ -46,7 +46,7 @@ Serious AI consulting is measured in KPIs: time saved, costs reduced, additional
 
 Two models coexist on the Swiss market: the independent AI consultant and the AI agency. They do not meet the same needs.
 
-| Critère | Consultant IA | Agence IA |
+| Criterion | AI consultant | AI agency |
 | --- | --- | --- |
 | Typical client SME size | SME 5–50 employees | SME 20–200+ employees |
 | Depth of intervention | Strategy + deployment management | Strategy + custom development |
@@ -59,15 +59,15 @@ For an SME of 10–40 employees looking to automate 3–5 processes and train it
 
 ## AI consulting in Zurich, Basel and German-speaking Switzerland
 
-### Zurich / Zürich
+### Zurich
 
 Zurich concentrates the majority of the Swiss market for AI consulting for SMEs. The high density of fintech, healthtech and medtech startups creates intense competition — Zurich SMEs that do not adopt AI risk losing competitiveness. Most in-demand sectors in Zurich: financial services, real estate, legal consulting, dentistry.
 
-### Basel / Bâle
+### Basel
 
 Basel has a different profile: dominance of the pharmaceutical and chemical industry (Novartis, Roche), which creates a knock-on effect on SME suppliers and service providers. AI consulting in Basel often focuses on regulatory compliance (GxP, ISO, FDA) and automation of documentation processes.
 
-### Deutschschweiz — St. Gallen, Luzern, Bern
+### German-speaking Switzerland — St. Gallen, Lucerne, Bern
 
 In German-speaking Switzerland outside Zurich and Basel (St. Gallen, Lucerne, Bern, Winterthur), craft and industrial SMEs make up the bulk of the market. Most sought-after AI solutions: quote automation, field service management, multilingual customer communication.
 

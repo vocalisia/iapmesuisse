@@ -8,31 +8,31 @@ Source: https://iapmesuisse.ch/fr/blog/ia-gestion-projets-pme-suisse-2026
 
 ## IA et gestion de projets pour PME suisses: guide 2026
 
-La gestion de projet reste l'une des principales causes de perte de rentabilité dans les PME suisses:**65 % des projets**dépassent leur budget ou leur délai initial (PMI, 2025). L'IA change fondamentalement la donne en 2026, en passant d'outils réactifs à des systèmes prédictifs qui alertent avant que les problèmes surviennent.
+La gestion de projet reste l'une des principales causes de perte de rentabilité dans les PME suisses: **65 % des projets** dépassent leur budget ou leur délai initial (PMI, 2025). L'IA change fondamentalement la donne en 2026, en passant d'outils réactifs à des systèmes prédictifs qui alertent avant que les problèmes surviennent.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Cinq transformations IA dans la gestion de projet
 
 ### Planification prédictive
 
-L'IA analyse vos projets passés (durées réelles vs estimées, ressources consommées, causes de retard) et affine automatiquement les estimations des nouveaux projets. Les plannings deviennent**30 à 45 % plus précis**après 12 mois d'apprentissage.
+L'IA analyse vos projets passés (durées réelles vs estimées, ressources consommées, causes de retard) et affine automatiquement les estimations des nouveaux projets. Les plannings deviennent **30 à 45 % plus précis** après 12 mois d'apprentissage.
 
 ### Détection précoce des risques
 
-L'IA surveille les indicateurs avancés de risque (taux de complétion des tâches, consommation du budget, disponibilité des ressources) et alerte le chef de projet**2 à 4 semaines avant**qu'un retard ne se confirme.
+L'IA surveille les indicateurs avancés de risque (taux de complétion des tâches, consommation du budget, disponibilité des ressources) et alerte le chef de projet **2 à 4 semaines avant** qu'un retard ne se confirme.
 
 ### Automatisation des rapports d'avancement
 
-Chaque vendredi, l'agent IA consolide l'état des tâches depuis l'outil projet (Asana, Monday.com, Jira, Notion), génère un rapport d'avancement en FR/DE et l'envoie aux parties prenantes.**-2 à 3 heures de reporting hebdomadaire**par chef de projet.
+Chaque vendredi, l'agent IA consolide l'état des tâches depuis l'outil projet (Asana, Monday.com, Jira, Notion), génère un rapport d'avancement en FR/DE et l'envoie aux parties prenantes. **-2 à 3 heures de reporting hebdomadaire** par chef de projet.
 
 ### Attribution intelligente des ressources
 
-L'IA analyse les compétences de l'équipe, la charge actuelle et les priorités pour recommander la meilleure attribution des tâches. Réduction du temps de coordination en réunion:**-40 %**.
+L'IA analyse les compétences de l'équipe, la charge actuelle et les priorités pour recommander la meilleure attribution des tâches. Réduction du temps de coordination en réunion: **-40 %**.
 
 ### Synthèse des réunions de projet
 
-Microsoft Copilot ou un agent IA transcrit les réunions Teams/Zoom, extrait les décisions, les actions et les responsables, et met à jour automatiquement l'outil de gestion de projet. Fin des comptes-rendus manuels. Voir[Microsoft Copilot pour PME suisses](https://iapmesuisse.ch/fr/blog/copilot-microsoft-365-pme-suisse-guide-2026).
+Microsoft Copilot ou un agent IA transcrit les réunions Teams/Zoom, extrait les décisions, les actions et les responsables, et met à jour automatiquement l'outil de gestion de projet. Fin des comptes-rendus manuels. Voir [Microsoft Copilot pour PME suisses](https://iapmesuisse.ch/fr/blog/copilot-microsoft-365-pme-suisse-guide-2026).
 
 ## 2. Intégrations IA par outil de gestion de projet
 
@@ -58,13 +58,13 @@ Les projets contiennent souvent des données sensibles (clients, contrats, donn�
 
 ## 4. ROI pour une PME de service de 15 personnes
 
-- Précision planning (+35 %): réduction des dépassements de budget de**cadrage personnalisé à cadrage personnalisé**selon le CA projet.
+- Précision planning (+35 %): réduction des dépassements de budget de **cadrage personnalisé à cadrage personnalisé** selon le CA projet.
 
-- Reporting automatisé (-2h/semaine/chef de projet × 3 chefs):**-300h/an**.
+- Reporting automatisé (-2h/semaine/chef de projet × 3 chefs): **-300h/an**.
 
-- Réduction réunions de coordination (-40 %):**-150h/an**.
+- Réduction réunions de coordination (-40 %): **-150h/an**.
 
-- **ROI total très favorable dès le trimestre 1**pour les PME avec plusieurs projets simultanés.
+- **ROI total très favorable dès le trimestre 1** pour les PME avec plusieurs projets simultanés.
 
 ## Pour aller plus loin
 
@@ -90,11 +90,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -160,7 +160,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

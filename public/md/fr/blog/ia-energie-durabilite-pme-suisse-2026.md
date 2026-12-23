@@ -8,25 +8,25 @@ Source: https://iapmesuisse.ch/fr/blog/ia-energie-durabilite-pme-suisse-2026
 
 ## IA pour l'énergie et la durabilité des PME suisses: guide 2026
 
-La Suisse s'est engagée à atteindre la**neutralité carbone en 2050**(loi sur la protection du climat, 2023). Pour les PME, cela se traduit par des obligations de reporting ESG, des incitations à réduire la consommation énergétique et une pression croissante des grands donneurs d'ordre qui exigent des données de durabilité de leurs fournisseurs.
+La Suisse s'est engagée à atteindre la **neutralité carbone en 2050** (loi sur la protection du climat, 2023). Pour les PME, cela se traduit par des obligations de reporting ESG, des incitations à réduire la consommation énergétique et une pression croissante des grands donneurs d'ordre qui exigent des données de durabilité de leurs fournisseurs.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Quatre applications IA pour la durabilité des PME suisses
 
 ### Gestion intelligente de l'énergie (BEMS)
 
-Les systèmes Building Energy Management augmentés par IA analysent la consommation en temps réel (chauffage, climatisation, éclairage, machines), détectent les gaspillages et ajustent automatiquement les paramètres. Économies typiques:**15 à 30 % de la facture énergétique**avec un ROI de 2 à 4 ans.
+Les systèmes Building Energy Management augmentés par IA analysent la consommation en temps réel (chauffage, climatisation, éclairage, machines), détectent les gaspillages et ajustent automatiquement les paramètres. Économies typiques: **15 à 30 % de la facture énergétique** avec un ROI de 2 à 4 ans.
 
-Pour une PME industrielle consommant cadrage personnalisé d'électricité, l'économie potentielle est de**cadrage personnalisé à cadrage personnalisé**.
+Pour une PME industrielle consommant cadrage personnalisé d'électricité, l'économie potentielle est de **cadrage personnalisé à cadrage personnalisé**.
 
 ### Optimisation des panneaux solaires et stockage
 
-L'IA prédit la production solaire (données météo), anticipe la consommation et optimise l'utilisation du stockage batterie: autoconsonner au maximum, revendre au cadrage personnalisé le plus favorable, réduire les appels de puissance. Augmentation du taux d'autoconsommation:**20 à 35 %**.
+L'IA prédit la production solaire (données météo), anticipe la consommation et optimise l'utilisation du stockage batterie: autoconsonner au maximum, revendre au cadrage personnalisé le plus favorable, réduire les appels de puissance. Augmentation du taux d'autoconsommation: **20 à 35 %**.
 
 ### Reporting ESG automatisé
 
-L'IA collecte les données de durabilité (consommation énergétique, émissions GES, déchets, eau, mobilité des collaborateurs) depuis les différentes sources de la PME et génère automatiquement les rapports ESG selon les standards GRI, TCFD ou les exigences de vos donneurs d'ordre. Ce qui prenait**3 semaines**se fait en**2 jours**.
+L'IA collecte les données de durabilité (consommation énergétique, émissions GES, déchets, eau, mobilité des collaborateurs) depuis les différentes sources de la PME et génère automatiquement les rapports ESG selon les standards GRI, TCFD ou les exigences de vos donneurs d'ordre. Ce qui prenait **3 semaines** se fait en **2 jours**.
 
 ### Optimisation des véhicules de flotte
 
@@ -36,25 +36,25 @@ Pour les PME avec une flotte de véhicules, l'IA optimise les tournées (moins d
 
 La Confédération et les cantons proposent plusieurs programmes pour financer la transition énergétique IA:
 
-- **Programme bâtiments CECB**: jusqu'à 30 % de subvention pour l'installation de systèmes de gestion intelligente.
+- **Programme bâtiments CECB** : jusqu'à 30 % de subvention pour l'installation de systèmes de gestion intelligente.
 
-- **Swisselectric**: primes pour les projets de réduction de consommation.
+- **Swisselectric** : primes pour les projets de réduction de consommation.
 
-- **Innosuisse**: co-financement de projets R&D sur l'énergie et le numérique.
+- **Innosuisse** : co-financement de projets R&D sur l'énergie et le numérique.
 
-- **Aides cantonales**: Canton de Vaud (éco21), Genève (SIG), Valais (varient).
+- **Aides cantonales** : Canton de Vaud (éco21), Genève (SIG), Valais (varient).
 
 L'IA peut aussi automatiser la veille des appels à projets et la rédaction des dossiers de demande de subvention.
 
 ## 3. Certifications et labels ESG accessibles aux PME
 
-- **ISO 14001**: management environnemental, auditée + certifiée.
+- **ISO 14001** : management environnemental, auditée + certifiée.
 
-- **Minergie**: pour les bâtiments basse consommation.
+- **Minergie** : pour les bâtiments basse consommation.
 
-- **EcoVadis**: plateforme d'évaluation ESG demandée par les grands groupes.
+- **EcoVadis** : plateforme d'évaluation ESG demandée par les grands groupes.
 
-- **CSRD**: directive européenne, applicable aux entreprises suisses exportant en UE dès 2025.
+- **CSRD** : directive européenne, applicable aux entreprises suisses exportant en UE dès 2025.
 
 ## 4. Conformité nLPD pour les données énergétiques
 
@@ -62,13 +62,13 @@ Les capteurs de consommation peuvent collecter des données sur les habitudes et
 
 ## 5. ROI pour une PME de 40 personnes avec locaux propres
 
-- BEMS IA (-20 % énergie × cadrage personnalisé):**cadrage personnalisé**.
+- BEMS IA (-20 % énergie × cadrage personnalisé): **cadrage personnalisé**.
 
-- Reporting ESG automatisé:**-3 semaines/an**de travail.
+- Reporting ESG automatisé: **-3 semaines/an** de travail.
 
 - Accès aux marchés grands groupes grâce au reporting ESG: potentiel business non quantifiable mais réel.
 
-- Subventions CECB (30 % installation cadrage personnalisé):**cadrage personnalisé de subvention directe**.
+- Subventions CECB (30 % installation cadrage personnalisé): **cadrage personnalisé de subvention directe**.
 
 ## Pour aller plus loin
 
@@ -94,11 +94,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -164,7 +164,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

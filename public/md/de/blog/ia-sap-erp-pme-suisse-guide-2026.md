@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/de/blog/ia-sap-erp-pme-suisse-guide-2026
 
 ## KI für Schweizer ERP-Systeme (SAP, Abacus, ProConcept): KMU-Leitfaden 2026
 
-Mehr als**40 % der Schweizer KMU mit 20 bis 250 Mitarbeitenden**nutzen ein ERP-System (Abacus, SAP Business One, ProConcept, Sage 200, Microsoft Dynamics). Diese zentralen Systeme enthalten den Grossteil der operativen Daten. Sie mit KI zu erweitern, ist 2026 einer der Wege mit dem höchsten ROI.
+Mehr als **40 % der Schweizer KMU mit 20 bis 250 Mitarbeitenden** nutzen ein ERP-System (Abacus, SAP Business One, ProConcept, Sage 200, Microsoft Dynamics). Diese zentralen Systeme enthalten den Grossteil der operativen Daten. Sie mit KI zu erweitern, ist 2026 einer der Wege mit dem höchsten ROI.
 
-> Allgemeinen Kontext bietet der[Pilotleitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Allgemeinen Kontext bietet der [Pilotleitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Vier Wege, Ihr ERP mit KI zu erweitern
 
@@ -20,25 +20,25 @@ Ein LLM indiziert Ihre ERP-Daten (Bestellungen, Lagerbestände, Kunden, Finanzen
 
 ### Bedarfsprognose und intelligente Wiederbeschaffung
 
-KI analysiert die Verkaufsdaten aus dem ERP, integriert externe Daten (Wetter, Ereignisse, Saisonalität) und erstellt Bedarfsprognosen pro Artikel. Ergebnis: weniger Fehlbestände, weniger Überbestände. Siehe[KI für die Schweizer Logistik](https://iapmesuisse.ch/fr/blog/ia-logistique-supply-chain-suisse-2026).
+KI analysiert die Verkaufsdaten aus dem ERP, integriert externe Daten (Wetter, Ereignisse, Saisonalität) und erstellt Bedarfsprognosen pro Artikel. Ergebnis: weniger Fehlbestände, weniger Überbestände. Siehe [KI für die Schweizer Logistik](https://iapmesuisse.ch/fr/blog/ia-logistique-supply-chain-suisse-2026).
 
 ### ERP-Prozessautomatisierung via n8n
 
-n8n verbindet sich mit der API Ihres ERP und automatisiert: Erstellung von Lieferantenbestellungen ausgelöst durch den Lagerbestand, Kundenbenachrichtigungen zum Bestellstatus, ERP ↔ CRM-Synchronisierung, Generierung periodischer Berichte. Siehe[n8n selbst gehostet für Schweizer KMU](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+n8n verbindet sich mit der API Ihres ERP und automatisiert: Erstellung von Lieferantenbestellungen ausgelöst durch den Lagerbestand, Kundenbenachrichtigungen zum Bestellstatus, ERP ↔ CRM-Synchronisierung, Generierung periodischer Berichte. Siehe [n8n selbst gehostet für Schweizer KMU](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ### Bexio + ERP-Integration
 
-Für KMU, die von Bexio zu einem leistungsfähigeren ERP migrieren oder beide parallel betreiben, orchestriert die KI die Datensynchronisierung. Siehe[Bexio + KI-Integration](https://iapmesuisse.ch/fr/blog/integration-bexio-ia-pme-suisse-guide-2026).
+Für KMU, die von Bexio zu einem leistungsfähigeren ERP migrieren oder beide parallel betreiben, orchestriert die KI die Datensynchronisierung. Siehe [Bexio + KI-Integration](https://iapmesuisse.ch/fr/blog/integration-bexio-ia-pme-suisse-guide-2026).
 
 ## 2. SAP Business One und KI in der Schweiz
 
-SAP Business One wird von Tausenden Schweizer KMU (20 bis 200 Mitarbeitende) eingesetzt. SAP hat 2024**SAP Business AI**eingeführt: native prädiktive Module für Lieferkette, Treasury und Kundenservice-Management. Schweizer SAP-Partner bieten jetzt Implementierungen mit integrierter KI an.
+SAP Business One wird von Tausenden Schweizer KMU (20 bis 200 Mitarbeitende) eingesetzt. SAP hat 2024 **SAP Business AI** eingeführt: native prädiktive Module für Lieferkette, Treasury und Kundenservice-Management. Schweizer SAP-Partner bieten jetzt Implementierungen mit integrierter KI an.
 
-Für Deutschschweizer KMU bieten Partner wie**Swissadvisors**,**NetSuite by Oracle**oder**Solvaxis**KI-Module speziell für den Schweizer Markt an (QR-Rechnung, Schweizer MWST, Pensionskassenmeldungen).
+Für Deutschschweizer KMU bieten Partner wie **Swissadvisors**, **NetSuite by Oracle** oder **Solvaxis** KI-Module speziell für den Schweizer Markt an (QR-Rechnung, Schweizer MWST, Pensionskassenmeldungen).
 
 ## 3. Abacus und KI in der Schweiz
 
-**Abacus Business Software**ist der führende ERP-Anbieter für Schweizer KMU mit mehr als 60 000 Installationen. Abacus hat 2025 sein KI-Modul eingeführt:
+**Abacus Business Software** ist der führende ERP-Anbieter für Schweizer KMU mit mehr als 60 000 Installationen. Abacus hat 2025 sein KI-Modul eingeführt:
 
 - Buchhaltungs-KI: automatischer Kontierungsvorschlag für jede Buchung.
 
@@ -58,11 +58,11 @@ ERP-Systeme zentralisieren die sensibelsten Daten des KMU. Regeln:
 
 ## 5. ROI für ein Industrieunternehmen mit 50 Mitarbeitenden
 
-- ERP-Chatbot (Fragen der Geschäftsleitung): -3h/Woche Management × individueller Projektumfang/h × 50 Wochen =**individueller Projektumfang/Jahr**.
+- ERP-Chatbot (Fragen der Geschäftsleitung): -3h/Woche Management × individueller Projektumfang/h × 50 Wochen = **individueller Projektumfang/Jahr**.
 
-- Bedarfsprognose (-20 % Überbestand auf individueller Projektumfang Lager):**+individueller Projektumfang**freigesetztes Kapital.
+- Bedarfsprognose (-20 % Überbestand auf individueller Projektumfang Lager): **+individueller Projektumfang** freigesetztes Kapital.
 
-- Automatisierung ERP-Workflows: -8h/Woche Verwaltung =**individueller Projektumfang/Jahr**.
+- Automatisierung ERP-Workflows: -8h/Woche Verwaltung = **individueller Projektumfang/Jahr**.
 
 - **Gesamter ROI: bereits im ersten Jahr sehr signifikant**.
 
@@ -90,11 +90,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

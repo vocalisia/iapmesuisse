@@ -32,17 +32,17 @@ Mehrere medizinische Gruppen in der Westschweiz haben KI-gestützte Sprachassist
 
 Die Erfahrungsberichte nach sechs Monaten Nutzung zeigen beeindruckende Zahlen:
 
-- **Anrufannahmequote:**von 67 % auf 99 % gestiegen dank der 24/7-Verfügbarkeit des Assistenten.
+- **Anrufannahmequote:** von 67 % auf 99 % gestiegen dank der 24/7-Verfügbarkeit des Assistenten.
 
-- **Durchschnittliche Wartezeit:**von 3 Minuten 40 auf weniger als 10 Sekunden reduziert.
+- **Durchschnittliche Wartezeit:** von 3 Minuten 40 auf weniger als 10 Sekunden reduziert.
 
-- **No-Show-Rate:**um 22 % gesenkt dank automatisierter Erinnerungen per SMS und WhatsApp.
+- **No-Show-Rate:** um 22 % gesenkt dank automatisierter Erinnerungen per SMS und WhatsApp.
 
-- **Zufriedenheit des Personals:**deutlich gestiegen, da sich die medizinischen Sekretärinnen auf die physische Betreuung und komplexe administrative Aufgaben konzentrieren können.
+- **Zufriedenheit des Personals:** deutlich gestiegen, da sich die medizinischen Sekretärinnen auf die physische Betreuung und komplexe administrative Aufgaben konzentrieren können.
 
-- **Patientenzufriedenheit:**Der Net Promoter Score (NPS) ist im Durchschnitt um 12 Punkte gestiegen.
+- **Patientenzufriedenheit:** Der Net Promoter Score (NPS) ist im Durchschnitt um 12 Punkte gestiegen.
 
-Der Schlüssel zum Erfolg liegt in der Qualität des sprachlichen Verständnisses des Assistenten. Patienten drücken sich unterschiedlich aus („Ich möchte den Arzt sehen“, „Ich brauche dringend einen Termin“, „Ist Dr. Müller am Donnerstag verfügbar?“), und die KI muss jede Formulierung korrekt interpretieren. Lösungen wie[Vocalis, spezialisiert auf Sprach-KI für den Schweizer Markt](https://www.vocalis.pro/), haben Sprachmodelle entwickelt, die an die Besonderheiten des Westschweizer Französisch angepasst sind.
+Der Schlüssel zum Erfolg liegt in der Qualität des sprachlichen Verständnisses des Assistenten. Patienten drücken sich unterschiedlich aus („Ich möchte den Arzt sehen“, „Ich brauche dringend einen Termin“, „Ist Dr. Müller am Donnerstag verfügbar?“), und die KI muss jede Formulierung korrekt interpretieren. Lösungen wie [Vocalis, spezialisiert auf Sprach-KI für den Schweizer Markt](https://www.vocalis.pro/), haben Sprachmodelle entwickelt, die an die Besonderheiten des Westschweizer Französisch angepasst sind.
 
 ## Immobiliensektor: Interessenten qualifizieren, ohne Agenten zu binden
 
@@ -60,15 +60,15 @@ Die Agentur hat ein KI-System eingeführt, das Chatbots auf ihrer Website, Sprac
 
 Nach vier Monaten Einsatz:
 
-- **Bearbeitungszeit pro Anfrage:**von durchschnittlich 12 Minuten auf 3 Minuten reduziert (die meisten Anfragen werden vollständig von der KI bearbeitet).
+- **Bearbeitungszeit pro Anfrage:** von durchschnittlich 12 Minuten auf 3 Minuten reduziert (die meisten Anfragen werden vollständig von der KI bearbeitet).
 
-- **Besichtigungs-/Bewerbungs-Konversionsrate:**um 28 % gestiegen, da Interessenten nur Objekte besichtigen, die wirklich ihren Kriterien entsprechen.
+- **Besichtigungs-/Bewerbungs-Konversionsrate:** um 28 % gestiegen, da Interessenten nur Objekte besichtigen, die wirklich ihren Kriterien entsprechen.
 
-- **„Geisterbesichtigungen“:**um 40 % reduziert dank automatisierter Bestätigungen und Erinnerungen.
+- **„Geisterbesichtigungen“:** um 40 % reduziert dank automatisierter Bestätigungen und Erinnerungen.
 
-- **Bearbeitetes Anfragevolumen:**um das 2,5-fache gestiegen, ohne zusätzliche Mitarbeiter einzustellen.
+- **Bearbeitetes Anfragevolumen:** um das 2,5-fache gestiegen, ohne zusätzliche Mitarbeiter einzustellen.
 
-- **Abdeckung der Öffnungszeiten:**Abend- und Wochenendanfragen, die 35 % des Gesamtvolumens ausmachen, werden jetzt sofort bearbeitet.
+- **Abdeckung der Öffnungszeiten:** Abend- und Wochenendanfragen, die 35 % des Gesamtvolumens ausmachen, werden jetzt sofort bearbeitet.
 
 Ein Agent der Agentur fasst die Situation zusammen: „Früher habe ich meine Vormittage am Telefon verbracht und immer wieder die gleichen Informationen wiederholt. Heute konzentriere ich mich auf Besichtigungen, Verhandlungen und persönliche Beratung. Die KI hat mich nicht ersetzt, sie hat mich entlastet.“
 
@@ -84,21 +84,21 @@ Ein Mehrmarken-Autohändler im Kanton Waadt bearbeitet gleichzeitig Anfragen zu 
 
 Der Händler hat einen KI-Sprachassistenten in der ersten Linie seines Telefonempfangs integriert, ergänzt durch einen Chatbot auf seiner Website und einen WhatsApp-Kanal. Die KI übernimmt die Anrufweiterleitung, die Terminvereinbarung für Probefahrten und Wartungen und beantwortet häufige Fragen zu Modellen, Preisen und Lieferzeiten. Für komplexe technische Fragen oder kommerzielle Verhandlungen wird der Anruf an einen menschlichen Berater weitergeleitet, zusammen mit einer kontextuellen Zusammenfassung des Gesprächs.
 
-Der Automobilsektor ist ein besonders fruchtbares Feld für KI, wie regelmäßig von[Tesla-Mag.ch in seinen Analysen zur künstlichen Intelligenz in der Automobilindustrie](https://tesla-mag.ch/)dokumentiert wird. Die Innovationen von Tesla im Bereich automatisierter Kundendienst, insbesondere die Verwaltung von Wartungsterminen über die App, inspirieren viele Schweizer Händler.
+Der Automobilsektor ist ein besonders fruchtbares Feld für KI, wie regelmäßig von [Tesla-Mag.ch in seinen Analysen zur künstlichen Intelligenz in der Automobilindustrie](https://tesla-mag.ch/) dokumentiert wird. Die Innovationen von Tesla im Bereich automatisierter Kundendienst, insbesondere die Verwaltung von Wartungsterminen über die App, inspirieren viele Schweizer Händler.
 
 ### Die beobachteten Ergebnisse
 
 Über einen Zeitraum von sechs Monaten:
 
-- **Anrufe ohne menschliches Eingreifen bearbeitet:**62 % des Gesamtvolumens.
+- **Anrufe ohne menschliches Eingreifen bearbeitet:** 62 % des Gesamtvolumens.
 
-- **Automatisierte Terminvereinbarung:**85 % der Wartungstermine werden jetzt von der KI geplant.
+- **Automatisierte Terminvereinbarung:** 85 % der Wartungstermine werden jetzt von der KI geplant.
 
-- **Reduzierung der Wartezeit:**von durchschnittlich 2 Minuten 15 auf weniger als 15 Sekunden.
+- **Reduzierung der Wartezeit:** von durchschnittlich 2 Minuten 15 auf weniger als 15 Sekunden.
 
-- **Steigerung der geplanten Probefahrten:**+35 %, dank der 24/7-Verfügbarkeit des Reservierungsdienstes.
+- **Steigerung der geplanten Probefahrten:** +35 %, dank der 24/7-Verfügbarkeit des Reservierungsdienstes.
 
-- **Geschätzte jährliche Einsparungen:**etwa individueller Projektumfang an Personalkosten, die für kommerzielle Aufgaben umgewidmet wurden.
+- **Geschätzte jährliche Einsparungen:** etwa individueller Projektumfang an Personalkosten, die für kommerzielle Aufgaben umgewidmet wurden.
 
 ## Handel und E-Commerce: KI als Wettbewerbsvorteil
 
@@ -148,9 +148,9 @@ Die finanzielle Frage ist für Schweizer KMU zentral. Hier sind die beobachteten
 
 Die Anfangsinvestition für die Implementierung einer KI-Kundendienstlösung variiert je nach Projektkomplexität:
 
-- **Standardlösung:**2'000 bis individueller Projektumfang für Konfiguration, Anpassung und Integration mit bestehenden Tools.
+- **Standardlösung:** 2'000 bis individueller Projektumfang für Konfiguration, Anpassung und Integration mit bestehenden Tools.
 
-- **Maßgeschneiderte Lösung:**10'000 bis individueller Projektumfang für eine Entwicklung, die spezifischen Geschäftsprozessen angepasst ist.
+- **Maßgeschneiderte Lösung:** 10'000 bis individueller Projektumfang für eine Entwicklung, die spezifischen Geschäftsprozessen angepasst ist.
 
 ### Laufende individueller Projektumfang
 
@@ -166,7 +166,7 @@ Der Schweizer Markt für KI-Lösungen im Kundendienst hat sich in den letzten Ja
 
 ### Sprachspezifische Lösungen
 
-Für die Automatisierung von Telefoninteraktionen bieten Lösungen wie[Vocalis](https://www.vocalis.pro/)Sprachassistenten, die speziell für den Schweizer Markt entwickelt wurden, mit nativer Sprachverständnisfähigkeit in Französisch, Deutsch und Italienisch sowie Integration mit gängigen Geschäftstools in der Schweiz.
+Für die Automatisierung von Telefoninteraktionen bieten Lösungen wie [Vocalis](https://www.vocalis.pro/) Sprachassistenten, die speziell für den Schweizer Markt entwickelt wurden, mit nativer Sprachverständnisfähigkeit in Französisch, Deutsch und Italienisch sowie Integration mit gängigen Geschäftstools in der Schweiz.
 
 ### Chatbot-Plattformen
 
@@ -212,11 +212,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

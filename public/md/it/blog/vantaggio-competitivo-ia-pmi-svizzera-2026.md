@@ -12,7 +12,7 @@ L'intelligenza artificiale non è più una tecnologia del futuro. È un vantaggi
 
 Secondo gli ultimi dati dell'Ufficio federale di statistica (UST), il 34% delle PMI svizzere con 10-249 dipendenti utilizzava almeno uno strumento IA nelle proprie operazioni nel 2025. Questo dato nasconde una realtà più polarizzata: il 15% di PMI più avanzate concentra la maggior parte dei guadagni di produttività, mentre l'85% rimanente accumula svantaggi crescenti.
 
-> Questa guida è destinata a dirigenti e quadri. Per gli aspetti tecnici, consultate la nostra[guida alla strategia IA per PMI svizzere](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026)e la nostra[pagina di consulenza](https://iapmesuisse.ch/fr/consulting).
+> Questa guida è destinata a dirigenti e quadri. Per gli aspetti tecnici, consultate la nostra [guida alla strategia IA per PMI svizzere](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026) e la nostra [pagina di consulenza](https://iapmesuisse.ch/fr/consulting).
 
 ## Perché l'IA crea un vantaggio competitivo strutturale
 
@@ -20,21 +20,24 @@ Il vantaggio dell'IA non è lineare — è esponenziale. Una PMI che automatizza
 
 Tre meccanismi rafforzano questo vantaggio strutturale:
 
-**1. La curva di apprendimento dei dati**Più una PMI utilizza l'IA, più i suoi modelli migliorano con i propri dati. Una PMI di servizi finanziari ginevrini che utilizza un CRM IA perimetro personalizzato.
+**1. La curva di apprendimento dei dati**
+Più una PMI utilizza l'IA, più i suoi modelli migliorano con i propri dati. Una PMI di servizi finanziari ginevrini che utilizza un CRM IA da 18 mesi dispone di un modello di previsione delle vendite che un concorrente che parte oggi non può replicare.
 
-**2. L'effetto rete interno**L'IA adottata da un dipartimento si diffonde naturalmente agli altri. Il marketing che automatizza la creazione di contenuti ispira le HR ad automatizzare la selezione dei CV, che a sua volta ispira la contabilità ad automatizzare l'elaborazione delle fatture. Ogni adozione accelera la successiva.
+**2. L'effetto rete interno**
+L'IA adottata da un dipartimento si diffonde naturalmente agli altri. Il marketing che automatizza la creazione di contenuti ispira le HR ad automatizzare la selezione dei CV, che a sua volta ispira la contabilità ad automatizzare l'elaborazione delle fatture. Ogni adozione accelera la successiva.
 
-**3. Capitale umano differenziato**I collaboratori formati all'IA diventano asset strategici. Attraggono talenti simili, riducono le partenze verso concorrenti tecnologicamente meno avanzati e creano una cultura dell'innovazione difficile da replicare.
+**3. Capitale umano differenziato**
+I collaboratori formati all'IA diventano asset strategici. Attraggono talenti simili, riducono le partenze verso concorrenti tecnologicamente meno avanzati e creano una cultura dell'innovazione difficile da replicare.
 
 ## Cosa dicono i dati svizzeri
 
 Gli studi disponibili sul mercato svizzero convergono su risultati coerenti:
 
-- **+23% di produttività**per le PMI con l'IA in almeno 3 processi aziendali (fonte: studio Digitalswitzerland 2025)
+- **+23% di produttività** per le PMI con l'IA in almeno 3 processi aziendali (fonte: studio Digitalswitzerland 2025)
 
-- **-18% di perimetro personalizzato operativi**per le PMI che utilizzano l'automazione dei processi (RPA + IA) sui compiti amministrativi
+- **-18% di perimetro personalizzato operativi** per le PMI che utilizzano l'automazione dei processi (RPA + IA) sui compiti amministrativi
 
-- **+31% di soddisfazione dei clienti**nelle PMI che hanno dispiegato un chatbot IA di prima linea
+- **+31% di soddisfazione dei clienti** nelle PMI che hanno dispiegato un chatbot IA di prima linea
 
 - **Tempo medio prima di risultati misurabili**: 4-6 mesi dopo l'implementazione
 
@@ -66,7 +69,7 @@ Prima di dispiegare qualsiasi cosa, i dirigenti stessi devono comprendere l'IA. 
 
 Formazione raccomandata per i quadri svizzeri:
 
-- **Seminari interni**(1 giornata) con un consulente IA per demistificare gli strumenti
+- **Seminari interni** (1 giornata) con un consulente IA per demistificare gli strumenti
 
 - **Benchmark settoriale**: analisi di cosa fanno con l'IA i vostri 3 principali concorrenti
 
@@ -110,19 +113,19 @@ Competenze chiave da sviluppare nei quadri intermedi:
 
 **Conformità nLPD applicata**: quali dati possono essere inviati a strumenti IA esterni, quali devono rimanere in locale o su soluzioni sovrane svizzere.
 
-> Per un programma di formazione strutturato, consultate la nostra[pagina formazione IA per PMI](https://iapmesuisse.ch/fr/formation-ia-pme).
+> Per un programma di formazione strutturato, consultate la nostra [pagina formazione IA per PMI](https://iapmesuisse.ch/fr/formation-ia-pme).
 
 ## I 5 errori da evitare per i dirigenti svizzeri
 
-- **Aspettare che la tecnologia sia perfetta**: non lo sarà mai. Le PMI che aspettano perdono terreno competitivo irrecuperabile.
+**Aspettare che la tecnologia sia perfetta**: non lo sarà mai. Le PMI che aspettano perdono terreno competitivo irrecuperabile.
 
-- **Delegare completamente all'IT**: l'adozione IA è un progetto strategico, non informatico. Il dirigente deve essere uno sponsor attivo.
+**Delegare completamente all'IT**: l'adozione IA è un progetto strategico, non informatico. Il dirigente deve essere uno sponsor attivo.
 
-- **Copiare le soluzioni enterprise**: SAP AI, Salesforce Einstein sono spesso sovradimensionati per le PMI. Strumenti mirati e meno costosi danno risultati migliori.
+**Copiare le soluzioni enterprise**: SAP AI, Salesforce Einstein sono spesso sovradimensionati per le PMI. Strumenti mirati e meno costosi danno risultati migliori.
 
-- **Trascurare la formazione**: uno strumento IA non padroneggiato è inutile. Bilanciate il 20-30% del costo di implementazione per la formazione.
+**Trascurare la formazione**: uno strumento IA non padroneggiato è inutile. Bilanciate il 20-30% del costo di implementazione per la formazione.
 
-- **Ignorare la nLPD**: inviare dati clienti o riservati a strumenti IA senza previa analisi giuridica espone l'azienda a sanzioni e significativi rischi reputazionali.
+**Ignorare la nLPD**: inviare dati clienti o riservati a strumenti IA senza previa analisi giuridica espone l'azienda a sanzioni e significativi rischi reputazionali.
 
 ## Per Approfondire
 
@@ -154,11 +157,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/fr/blog/agence-ia-pour-pme-suisse
 
 ## Agence IA pour PME suisses: comment choisir le bon partenaire en 2026
 
-> **TL;DR**— Le marché des agences IA explose en Suisse romande. Pour une PME, choisir le bon partenaire est décisif: erreur de sélection = projet enlisé, budget gaspillé, équipes démotivées. Ce guide donne les critères concrets, les questions à poser et un tableau comparatif pour décider en connaissance de cause.
+> **TL;DR** — Le marché des agences IA explose en Suisse romande. Pour une PME, choisir le bon partenaire est décisif: erreur de sélection = projet enlisé, budget gaspillé, équipes démotivées. Ce guide donne les critères concrets, les questions à poser et un tableau comparatif pour décider en connaissance de cause.
 
 Les PME suisses n'ont jamais eu autant d'options pour déployer l'intelligence artificielle. Le problème n'est plus de trouver des solutions — c'est de choisir l'agence IA capable de les implémenter correctement dans un contexte PME suisse, avec ses contraintes réglementaires, son tissu de fournisseurs locaux et ses équipes souvent de taille réduite.
 
@@ -20,13 +20,13 @@ La majorité des grandes agences IT ou cabinets de conseil suisses proposent dé
 
 Les différences sont structurelles:
 
-**Délais.**Un projet IA en grande entreprise prend typiquement 12 à 24 mois entre cadrage et déploiement. Une PME a besoin de résultats en 8 à 12 semaines pour que le projet reste financièrement viable.
+**Délais.** Un projet IA en grande entreprise prend typiquement 12 à 24 mois entre cadrage et déploiement. Une PME a besoin de résultats en 8 à 12 semaines pour que le projet reste financièrement viable.
 
-**Complexité d'intégration.**Les grandes entreprises ont des DSI dédiées, des architectures IT documentées, des équipes de gestion du changement. Les PME suisses fonctionnent souvent avec un prestataire informatique externe, des outils hétérogènes et une faible documentation des processus. L'agence doit être capable de travailler dans cet environnement.
+**Complexité d'intégration.** Les grandes entreprises ont des DSI dédiées, des architectures IT documentées, des équipes de gestion du changement. Les PME suisses fonctionnent souvent avec un prestataire informatique externe, des outils hétérogènes et une faible documentation des processus. L'agence doit être capable de travailler dans cet environnement.
 
-**Conformité FADP.**La Loi fédérale sur la protection des données (FADP), entrée en vigueur en septembre 2023, impose aux PME suisses des obligations strictes sur le traitement des données personnelles. Une agence qui ne maîtrise pas ce cadre — et son articulation avec le RGPD pour les clients européens — expose ses clients à des risques réels.
+**Conformité FADP.** La Loi fédérale sur la protection des données (FADP), entrée en vigueur en septembre 2023, impose aux PME suisses des obligations strictes sur le traitement des données personnelles. Une agence qui ne maîtrise pas ce cadre — et son articulation avec le RGPD pour les clients européens — expose ses clients à des risques réels.
 
-**Langue et culture.**En Suisse romande, la relation client, la documentation et le support doivent fonctionner en français. Les nuances culturelles valaisannes, la façon dont les PME locales prennent leurs décisions et entretiennent leurs relations avec les fournisseurs sont des éléments que seules les agences locales maîtrisent vraiment.
+**Langue et culture.** En Suisse romande, la relation client, la documentation et le support doivent fonctionner en français. Les nuances culturelles valaisannes, la façon dont les PME locales prennent leurs décisions et entretiennent leurs relations avec les fournisseurs sont des éléments que seules les agences locales maîtrisent vraiment.
 
 ## Les 5 critères pour évaluer une agence IA pour PME
 
@@ -66,11 +66,11 @@ En Suisse, le marché IA connaît des écarts de cadrage personnalisé considér
 
 ## Exemples de projets IA réussis dans des PME romandes
 
-**Fiduciaire à Sion, 8 collaborateurs.**Mise en place d'un assistant IA pour la préparation des déclarations fiscales et l'extraction automatique de données depuis les relevés bancaires. Résultat: 35 % de temps économisé sur les tâches de saisie, permettant de traiter 20 % de dossiers supplémentaires sans embauche.
+**Fiduciaire à Sion, 8 collaborateurs.** Mise en place d'un assistant IA pour la préparation des déclarations fiscales et l'extraction automatique de données depuis les relevés bancaires. Résultat: 35 % de temps économisé sur les tâches de saisie, permettant de traiter 20 % de dossiers supplémentaires sans embauche.
 
-**Entreprise de transport à Martigny, 22 employés.**Automatisation de la planification des tournées avec un outil IA intégré au système existant. Réduction de 18 % des kilomètres parcourus à vide, économie annuelle estimée à cadrage personnalisé en carburant et usure.
+**Entreprise de transport à Martigny, 22 employés.** Automatisation de la planification des tournées avec un outil IA intégré au système existant. Réduction de 18 % des kilomètres parcourus à vide, économie annuelle estimée à cadrage personnalisé en carburant et usure.
 
-**Cabinet médical à Sierre, 5 praticiens.**Déploiement d'un agent vocal pour la gestion des rendez-vous et les rappels patients. Taux de no-show réduit de 22 à 9 %, secrétariat libéré de 60 % des appels entrants.
+**Cabinet médical à Sierre, 5 praticiens.** Déploiement d'un agent vocal pour la gestion des rendez-vous et les rappels patients. Taux de no-show réduit de 22 à 9 %, secrétariat libéré de 60 % des appels entrants.
 
 Ces trois cas ont en commun un point de départ humble: un processus répétitif, bien défini, avec un volume suffisant pour que l'automatisation soit rentable.
 
@@ -88,21 +88,26 @@ Ces trois cas ont en commun un point de départ humble: un processus répétitif
 
 ## FAQ — Agence IA pour PME suisses
 
-**Une PME de moins de 10 personnes a-t-elle vraiment besoin d'une agence IA?**Pas toujours. Pour des projets simples (chatbot standard, automatisation de newsletters), des solutions SaaS no-code suffisent souvent. L'agence apporte de la valeur dès que le projet nécessite une intégration avec des systèmes existants, un traitement de données spécifiques à votre activité ou une conformité réglementaire rigoureuse.
+**Une PME de moins de 10 personnes a-t-elle vraiment besoin d'une agence IA?**
+Pas toujours. Pour des projets simples (chatbot standard, automatisation de newsletters), des solutions SaaS no-code suffisent souvent. L'agence apporte de la valeur dès que le projet nécessite une intégration avec des systèmes existants, un traitement de données spécifiques à votre activité ou une conformité réglementaire rigoureuse.
 
-**comment cadrer un projet IA avec une agence pour une PME suisse?**Les projets d'entrée de gamme (automatisation d'un processus unique, chatbot basique) démarrent autour de 5 000 à cadrage personnalisé. Les projets d'intégration complète se situent entre 20 000 et cadrage personnalisé. Des subventions cantonales et fédérales existent pour réduire ces coûts — notamment via Innosuisse et les programmes cantonaux de digitalisation.
+**comment cadrer un projet IA avec une agence pour une PME suisse?**
+Les projets d'entrée de gamme (automatisation d'un processus unique, chatbot basique) démarrent autour de 5 000 à cadrage personnalisé. Les projets d'intégration complète se situent entre 20 000 et cadrage personnalisé. Des subventions cantonales et fédérales existent pour réduire ces coûts — notamment via Innosuisse et les programmes cantonaux de digitalisation.
 
-**Une agence basée en France peut-elle travailler avec une PME suisse?**Techniquement oui, mais deux points méritent attention: les transferts de données hors Suisse sont soumis à des conditions strictes sous la FADP, et la méconnaissance du droit suisse (droit du travail, contrats, fiscalité) peut créer des angles morts dans les projets.
+**Une agence basée en France peut-elle travailler avec une PME suisse?**
+Techniquement oui, mais deux points méritent attention: les transferts de données hors Suisse sont soumis à des conditions strictes sous la FADP, et la méconnaissance du droit suisse (droit du travail, contrats, fiscalité) peut créer des angles morts dans les projets.
 
-**Comment mesurer le ROI d'un projet réalisé avec une agence IA?**Définissez les indicateurs avant le démarrage: temps économisé par tâche, volume traité, taux d'erreur, coût par transaction. Une agence sérieuse vous aide à construire ce tableau de bord dès la phase d'audit.
+**Comment mesurer le ROI d'un projet réalisé avec une agence IA?**
+Définissez les indicateurs avant le démarrage: temps économisé par tâche, volume traité, taux d'erreur, coût par transaction. Une agence sérieuse vous aide à construire ce tableau de bord dès la phase d'audit.
 
-**La FADP s'applique-t-elle aux outils IA utilisés par une PME suisse?**Oui, dès que ces outils traitent des données personnelles de clients, fournisseurs ou employés. La responsabilité incombe à la PME, pas à l'éditeur du logiciel — ce qui renforce l'importance de choisir une agence qui maîtrise ce cadre.
+**La FADP s'applique-t-elle aux outils IA utilisés par une PME suisse?**
+Oui, dès que ces outils traitent des données personnelles de clients, fournisseurs ou employés. La responsabilité incombe à la PME, pas à l'éditeur du logiciel — ce qui renforce l'importance de choisir une agence qui maîtrise ce cadre.
 
 ## Prochaine étape
 
 Choisir une agence IA pour votre PME ne se fait pas sur catalogue. Le premier filtre le plus efficace reste un entretien de 30 minutes pour évaluer la compréhension que l'agence a de votre métier et de vos contraintes spécifiques.
 
-[Contactez-nous pour un audit gratuit de 30 minutes](https://iapmesuisse.ch/fr/contact)— sans engagement, sans présentation commerciale générique, avec un interlocuteur qui connaît le tissu PME de Suisse romande.
+[Contactez-nous pour un audit gratuit de 30 minutes](https://iapmesuisse.ch/fr/contact) — sans engagement, sans présentation commerciale générique, avec un interlocuteur qui connaît le tissu PME de Suisse romande.
 
 ## Articles connexes
 
@@ -126,11 +131,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -196,7 +201,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

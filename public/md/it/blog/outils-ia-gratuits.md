@@ -88,15 +88,18 @@ Uno studio dentistico bernese ha implementato Notion come knowledge base interna
 
 ## FAQ — Domande frequenti
 
-**Gli strumenti IA gratuiti sono sufficienti per una PMI svizzera o è necessario passare alla versione a pagamento?**Per iniziare e valutare l'impatto sulle operazioni quotidiane, le versioni gratuite sono generalmente più che sufficienti. La versione gratuita di ChatGPT gestisce la grande maggioranza dei casi d'uso delle PMI. Il passaggio alla versione a pagamento diventa conveniente quando si raggiungono i limiti di utilizzo (velocità di risposta ridotta nelle ore di punta, numero massimo di richieste giornaliere) o quando sono necessarie funzioni avanzate come l'elaborazione di documenti lunghi, l'accesso alle API per automazioni, o garanzie contrattuali rafforzate sulla privacy dei dati.
+**Gli strumenti IA gratuiti sono sufficienti per una PMI svizzera o è necessario passare alla versione a pagamento?**
+Per iniziare e valutare l'impatto sulle operazioni quotidiane, le versioni gratuite sono generalmente più che sufficienti. La versione gratuita di ChatGPT gestisce la grande maggioranza dei casi d'uso delle PMI. Il passaggio alla versione a pagamento diventa conveniente quando si raggiungono i limiti di utilizzo (velocità di risposta ridotta nelle ore di punta, numero massimo di richieste giornaliere) o quando sono necessarie funzioni avanzate come l'elaborazione di documenti lunghi, l'accesso alle API per automazioni, o garanzie contrattuali rafforzate sulla privacy dei dati.
 
-**Come misurare concretamente il risparmio di tempo prodotto dagli strumenti IA gratuiti?**Il metodo più semplice è tenere un registro per due settimane prima e due settimane dopo l'adozione di uno strumento. Per ogni attività svolta con l'IA, annotate il tempo impiegato e confrontatelo con il tempo medio precedente per la stessa attività. Anche un risparmio apparentemente modesto — 20 minuti al giorno — corrisponde a oltre 80 ore l'anno per dipendente, un valore significativo se misurato in ore a costo orario pieno. Molte PMI scoprono che il risparmio reale è molto superiore alle aspettative iniziali, specialmente per attività di redazione, traduzione e ricerca di informazioni.
+**Come misurare concretamente il risparmio di tempo prodotto dagli strumenti IA gratuiti?**
+Il metodo più semplice è tenere un registro per due settimane prima e due settimane dopo l'adozione di uno strumento. Per ogni attività svolta con l'IA, annotate il tempo impiegato e confrontatelo con il tempo medio precedente per la stessa attività. Anche un risparmio apparentemente modesto — 20 minuti al giorno — corrisponde a oltre 80 ore l'anno per dipendente, un valore significativo se misurato in ore a costo orario pieno. Molte PMI scoprono che il risparmio reale è molto superiore alle aspettative iniziali, specialmente per attività di redazione, traduzione e ricerca di informazioni.
 
-**Gli strumenti IA gratuiti sono sicuri per informazioni riservate aziendali?**Dipende dallo strumento e dalle informazioni. Come regola generale, non inserite mai dati personali di clienti identificabili, informazioni finanziarie riservate o segreti commerciali nelle versioni gratuite degli strumenti IA — questi dati potrebbero essere usati per il miglioramento dei modelli. Per questi casi, utilizzate versioni aziendali con impegni contrattuali sulla privacy, oppure anonimizzate i dati prima di elaborarli. Per testi generici, brainstorming, redazione di contenuti pubblici e ricerche di mercato, le versioni gratuite offrono un livello di rischio accettabile per la maggior parte delle PMI.
+**Gli strumenti IA gratuiti sono sicuri per informazioni riservate aziendali?**
+Dipende dallo strumento e dalle informazioni. Come regola generale, non inserite mai dati personali di clienti identificabili, informazioni finanziarie riservate o segreti commerciali nelle versioni gratuite degli strumenti IA — questi dati potrebbero essere usati per il miglioramento dei modelli. Per questi casi, utilizzate versioni aziendali con impegni contrattuali sulla privacy, oppure anonimizzate i dati prima di elaborarli. Per testi generici, brainstorming, redazione di contenuti pubblici e ricerche di mercato, le versioni gratuite offrono un livello di rischio accettabile per la maggior parte delle PMI.
 
 [Vedi anche: Semplificare l'IA per le PMI svizzere: l'esempio di Poke](https://iapmesuisse.ch/it/blog/simplifier-ia-pme-suisses-exemple-poke)
 
-Pronto a trasformare la tua PMI con l'IA?[Contatta i nostri esperti per un audit gratuito di 30 minuti](https://iapmesuisse.ch/it/contact).
+Pronto a trasformare la tua PMI con l'IA? [Contatta i nostri esperti per un audit gratuito di 30 minuti](https://iapmesuisse.ch/it/contact).
 
 ## Metodo e affidabilità
 
@@ -110,11 +113,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

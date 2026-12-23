@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/fr/blog/ia-cybersecurite-pme-suisse-2026
 
 ## IA et cybersécurité pour PME suisses: protéger votre entreprise en 2026
 
-En 2026,**une PME suisse est attaquée en moyenne toutes les 40 heures**par une tentative d'intrusion automatisée ou de phishing ciblé (NCSC, rapport 2025). La bonne nouvelle: l'intelligence artificielle est désormais accessible aux PME pour se défendre avec des outils équivalents à ceux utilisés par les grandes entreprises, à une fraction du coût.
+En 2026, **une PME suisse est attaquée en moyenne toutes les 40 heures** par une tentative d'intrusion automatisée ou de phishing ciblé (NCSC, rapport 2025). La bonne nouvelle: l'intelligence artificielle est désormais accessible aux PME pour se défendre avec des outils équivalents à ceux utilisés par les grandes entreprises, à une fraction du coût.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Les menaces spécifiques aux PME suisses en 2026
 
@@ -34,15 +34,15 @@ Une fuite de données clients oblige la PME à notifier le PFPDT sous 72h. Sans 
 
 ### Détection d'anomalies comportementales (UEBA)
 
-Des outils comme**Microsoft Sentinel**,**Darktrace**ou**CrowdStrike Falcon**analysent en continu les comportements des utilisateurs et des machines. Un employé qui télécharge 10 GB un vendredi soir → alerte immédiate. Un accès depuis une IP inconnue à 3h du matin → blocage automatique.
+Des outils comme **Microsoft Sentinel**, **Darktrace** ou **CrowdStrike Falcon** analysent en continu les comportements des utilisateurs et des machines. Un employé qui télécharge 10 GB un vendredi soir → alerte immédiate. Un accès depuis une IP inconnue à 3h du matin → blocage automatique.
 
 ### Filtrage e-mail IA
 
-Des solutions comme**Proofpoint**,**Mimecast**ou**Microsoft Defender for Office 365**utilisent des modèles IA pour détecter les e-mails de phishing avec un taux de détection supérieur à 99 %. La version Microsoft 365 Business Premium inclut ce filtrage nativement pour les PME.
+Des solutions comme **Proofpoint**, **Mimecast** ou **Microsoft Defender for Office 365** utilisent des modèles IA pour détecter les e-mails de phishing avec un taux de détection supérieur à 99 %. La version Microsoft 365 Business Premium inclut ce filtrage nativement pour les PME.
 
 ### Analyse de vulnérabilités automatisée
 
-Des scanners IA comme**Tenable.io**ou**Rapid7 InsightVM**cartographient en continu votre surface d'attaque et priorisent les correctifs à appliquer selon la criticité réelle pour votre contexte.
+Des scanners IA comme **Tenable.io** ou **Rapid7 InsightVM** cartographient en continu votre surface d'attaque et priorisent les correctifs à appliquer selon la criticité réelle pour votre contexte.
 
 ### Sauvegarde intelligente
 
@@ -80,7 +80,7 @@ Les solutions de backup IA (Veeam, Acronis Cyber Protect) détectent les comport
 
 L'article 8 nLPD impose des mesures de sécurité « appropriées au risque ». En cas d'incident, le PFPDT évalue si des mesures suffisantes avaient été prises. La liste ci-dessus (MFA, backup, filtrage e-mail IA, détection anomalies) est aujourd'hui considérée comme le minimum acceptable pour une PME traitant des données personnelles.
 
-Voir aussi[DPO et nLPD face à l'IA: obligations pratiques](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+Voir aussi [DPO et nLPD face à l'IA: obligations pratiques](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 5. Budget cybersécurité IA pour une PME de 20 personnes
 
@@ -90,7 +90,7 @@ Voir aussi[DPO et nLPD face à l'IA: obligations pratiques](https://iapmesuisse.
 
 - Scanner vulnérabilités (Tenable Essentials): gratuit jusqu'à 16 IPs.
 
-- **Total: ~cadrage personnalisé**pour une protection de niveau enterprise.
+- **Total: ~cadrage personnalisé** pour une protection de niveau enterprise.
 
 ## Pour aller plus loin
 
@@ -116,11 +116,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -186,7 +186,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

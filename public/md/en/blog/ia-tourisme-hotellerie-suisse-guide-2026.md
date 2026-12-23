@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/en/blog/ia-tourisme-hotellerie-suisse-guide-2026
 
 ## AI for Swiss tourism and hospitality: complete guide 2026
 
-Switzerland welcomes more than**38 million overnight stays**per year (FSO, 2025). Yet most Swiss hotels, ski resorts and tourism offices still manage their client relationships with manual processes dating custom project scope. In 2026, AI is fundamentally changing the game: from booking to check-out, AI has become an indispensable competitive lever.
+Switzerland welcomes more than **38 million overnight stays** per year (FSO, 2025). Yet most Swiss hotels, ski resorts and tourism offices still manage their client relationships with manual processes dating from 2015. In 2026, AI is fundamentally changing the game: from booking to check-out, AI has become an indispensable competitive lever.
 
-> For the general context:[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For the general context: [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. The four pillars of AI in Swiss tourism
 
@@ -20,11 +20,11 @@ The Swiss or foreign guest in 2026 wants an instant conversation in their langua
 
 ### AI revenue management
 
-Tools such as**RateGain**,**Atomize**or**Duetto**use predictive models to adjust rates in real time. For a 80-room hotel in Valais, the RevPAR gain ranges from**8 to 18% per year**. These systems ingest competitor custom project scope, local event calendars, weather forecasts, historical booking patterns, and live demand signals to recommend or automatically apply rate changes across all distribution channels simultaneously. Swiss mountain properties with highly seasonal demand profiles — winter ski season, summer hiking season — benefit disproportionately from dynamic custom project scope, as the margin opportunity between troughs and peaks is substantial.
+Tools such as **RateGain**, **Atomize** or **Duetto** use predictive models to adjust rates in real time. For a 80-room hotel in Valais, the RevPAR gain ranges from **8 to 18% per year**. These systems ingest competitor custom project scope, local event calendars, weather forecasts, historical booking patterns, and live demand signals to recommend or automatically apply rate changes across all distribution channels simultaneously. Swiss mountain properties with highly seasonal demand profiles — winter ski season, summer hiking season — benefit disproportionately from dynamic custom project scope, as the margin opportunity between troughs and peaks is substantial.
 
 ### Stay personalisation
 
-The AI analyses the traveller's profile and personalises the offer: room choice, activity suggestions, spa upsell, adapted menus. These personalisations increase ancillary revenue by**12 to 22% per stay**. Personalisation also measurably improves guest satisfaction scores and repeat visit rates — particularly relevant in Switzerland's competitive luxury and boutique hotel segment, where differentiation on experience rather than custom project scope is the sustainable competitive strategy.
+The AI analyses the traveller's profile and personalises the offer: room choice, activity suggestions, spa upsell, adapted menus. These personalisations increase ancillary revenue by **12 to 22% per stay**. Personalisation also measurably improves guest satisfaction scores and repeat visit rates — particularly relevant in Switzerland's competitive luxury and boutique hotel segment, where differentiation on experience rather than custom project scope is the sustainable competitive strategy.
 
 ### Operations automation
 
@@ -34,11 +34,11 @@ Linen management, predictive maintenance, staff schedule optimisation, automated
 
 ### 4-star hotel in Crans-Montana
 
-WhatsApp + website AI chatbot (FR/DE/EN): automatic booking confirmation, J-1 reminder, FAQ, personalised activity suggestions. Result:**-35% inbound phone calls, +18% customer satisfaction**on Google. The property's reception team redirected the recovered time towards high-value guest interactions — local recommendations, personalised welcome experiences, and complaint resolution — which drove the satisfaction score improvement more than the automation itself.
+WhatsApp + website AI chatbot (FR/DE/EN): automatic booking confirmation, J-1 reminder, FAQ, personalised activity suggestions. Result: **-35% inbound phone calls, +18% customer satisfaction** on Google. The property's reception team redirected the recovered time towards high-value guest interactions — local recommendations, personalised welcome experiences, and complaint resolution — which drove the satisfaction score improvement more than the automation itself.
 
 ### Ski resort in Graubünden
 
-Dynamic rate adjustment every 2 hours, automatic peak-demand blocking. Result:**+12% RevPAR**over the season. The resort also integrated AI-powered demand forecasting with their ski school booking system, allowing instructors to be allocated dynamically based on predicted lesson demand rather than fixed weekly rosters — reducing instructor idle time by 20%.
+Dynamic rate adjustment every 2 hours, automatic peak-demand blocking. Result: **+12% RevPAR** over the season. The resort also integrated AI-powered demand forecasting with their ski school booking system, allowing instructors to be allocated dynamically based on predicted lesson demand rather than fixed weekly rosters — reducing instructor idle time by 20%.
 
 ## 3. Recommended AI tools for Swiss hospitality
 
@@ -75,7 +75,7 @@ A 30-room family-run mountain lodge in the Appenzell region deployed AI scheduli
 
 ### Hotel Group in Vaud — 3× More Google Reviews in 6 Months
 
-A small group of three hotels in the canton of Vaud implemented automated post-stay email and SMS sequences with personalised review requests. The AI system timed outreach based on the guest's checkout sentiment (gauged from the final interaction with reception staff, logged in the PMS) and personalised the message based on the activities they had booked during their stay. The number of new Google reviews tripled within six months across all three properties, and average ratings improved custom project scope.1 to 4.5 — directly increasing their visibility in local search and booking platform rankings.
+A small group of three hotels in the canton of Vaud implemented automated post-stay email and SMS sequences with personalised review requests. The AI system timed outreach based on the guest's checkout sentiment (gauged from the final interaction with reception staff, logged in the PMS) and personalised the message based on the activities they had booked during their stay. The number of new Google reviews tripled within six months across all three properties, and average ratings improved from 4.1 to 4.5 — directly increasing their visibility in local search and booking platform rankings.
 
 ## FAQ
 
@@ -93,7 +93,7 @@ Data portability should be a contractual requirement before signing with any AI 
 
 [See also: AI for Swiss Restaurants and Cafés](https://iapmesuisse.ch/en/blog/ia-restauration-pme-suisse-guide-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further reading
 
@@ -119,11 +119,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

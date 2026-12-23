@@ -110,7 +110,7 @@ AI significantly simplifies recruitment logistics:
 
 | Tool | AI Features | custom project scope (custom project scope/month) | Swiss Compatibility |
 | --- | --- | --- | --- |
-| Factorial | CV screening, HR analytics, candidate portal | custom project scope.75/employee | Yes |
+| Factorial | CV screening, HR analytics, candidate portal | custom project scope | Yes |
 | Personio | AI matching, automated workflows | custom project scope | Yes |
 | SmartRecruiters | AI scoring, intelligent sourcing | On request (~500+) | Partial |
 | Jobcloud (jobs.ch) | Native Swiss market AI matching | On request | Excellent |
@@ -136,7 +136,7 @@ AI significantly simplifies recruitment logistics:
 
 ### The nLPD and AI Recruitment
 
-Using AI in recruitment is a particularly sensitive area under the[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme). Several obligations apply:
+Using AI in recruitment is a particularly sensitive area under the [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme). Several obligations apply:
 
 **Candidate Information**: You must inform candidates that their application will be analyzed by an AI tool. This information must appear in the job ad or be communicated during the application submission.
 
@@ -148,15 +148,15 @@ Using AI in recruitment is a particularly sensitive area under the[nLPD](https:/
 
 ### Practical Recommendations
 
-- **Document**your AI recruitment process end-to-end
+- **Document** your AI recruitment process end-to-end
 
-- **Inform**candidates systematically about AI usage
+- **Inform** candidates systematically about AI usage
 
-- **Maintain**human intervention at every decision-making stage
+- **Maintain** human intervention at every decision-making stage
 
-- **Audit**AI results regularly to detect biases
+- **Audit** AI results regularly to detect biases
 
-- **Retain**candidate data according to legal deadlines (delete after 6 months maximum if not selected, unless explicit consent is given)
+- **Retain** candidate data according to legal deadlines (delete after 6 months maximum if not selected, unless explicit consent is given)
 
 ## Implementation: A 4-Phase Plan
 
@@ -220,9 +220,9 @@ Using AI in recruitment is a particularly sensitive area under the[nLPD](https:/
 
 - Recruitment timeline reduced to 38 days (-43%)
 
-- Declined offer rate dropped custom project scope
+- Declined offer rate dropped from 30% to 12%
 
-- Recruitment quality: 12-month retention rate increased custom project scope
+- Recruitment quality: 12-month retention rate increased from 78% to 91%
 
 - HR time saved: 120 hours/year
 
@@ -264,11 +264,11 @@ AI in recruitment is not a passing trend; it is a structural evolution transform
 
 The key is to adopt an ethical, transparent, and nLPD-compliant approach, positioning AI as a decision-support tool rather than a substitute for human judgment.
 
-**Want to modernize your recruitment process?**[Request your free audit](https://iapmesuisse.ch/en/contact)and receive recommendations tailored to your recruitment volume and budget.
+**Want to modernize your recruitment process?** [Request your free audit](https://iapmesuisse.ch/en/contact) and receive recommendations tailored to your recruitment volume and budget.
 
 ### Related Articles
 
-- [Process Automation with AI: Practical Guide for Swiss SMEs](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Pillar article
+- [Process Automation with AI: Practical Guide for Swiss SMEs](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Pillar article
 
 - [nLPD and AI: Obligations for Swiss SMEs](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
 
@@ -290,11 +290,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

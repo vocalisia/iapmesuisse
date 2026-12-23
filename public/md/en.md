@@ -124,7 +124,7 @@ Swiss roots
 
 ## What our clients say
 
-> « In 3 months of training, our firm reduced report writing time by 60%. AI has become a daily tool for the whole team.»
+> « In 3 months of training, our firm reduced report writing time by 60%. AI has become a daily tool for the whole team. »
 
 Marc-André Fontaine
 
@@ -132,7 +132,7 @@ Managing Partner
 
 Cabinet Fontaine & Associés, Geneva
 
-> « The Claude Code training transformed the way we develop. Our Swiss product team was delivering 40% faster by the second month.»
+> « The Claude Code training transformed the way we develop. Our Swiss product team was delivering 40% faster by the second month. »
 
 Léa Zimmermann
 
@@ -140,7 +140,7 @@ CTO & Co-founder
 
 TechHub SaaS, Lausanne
 
-> « Excellent, practical coaching tailored to our sector. We automated 3 key processes and gained 2 FTEs. Highly recommended.»
+> « Excellent, practical coaching tailored to our sector. We automated 3 key processes and gained 2 FTEs. Highly recommended. »
 
 Thomas Meier
 

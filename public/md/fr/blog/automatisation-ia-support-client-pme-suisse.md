@@ -24,7 +24,7 @@ Commencez par suivre une demande depuis sa réception jusqu’à sa clôture. Le
 
 Dessinez ce parcours tel qu’il fonctionne aujourd’hui, avec les exceptions. Qui lit le premier message? Où le statut est-il mis à jour? Quelle information est nécessaire pour attribuer le dossier? Comment l’équipe sait-elle qu’un client a déjà obtenu une réponse? Quel outil fait foi pour une commande, une facture ou un contrat? Ces questions sont plus importantes que le choix du connecteur.
 
-Le[guide de cartographie des workflows IA](https://iapmesuisse.ch/fr/blog/workflow-ia-pme-suisse)permet de structurer cette première étape. La carte doit montrer les entrées, les décisions, les systèmes de référence, les personnes responsables et les sorties. Un workflow qui n’est pas compréhensible sur une page ne doit pas être automatisé dans son ensemble.
+Le [guide de cartographie des workflows IA](https://iapmesuisse.ch/fr/blog/workflow-ia-pme-suisse) permet de structurer cette première étape. La carte doit montrer les entrées, les décisions, les systèmes de référence, les personnes responsables et les sorties. Un workflow qui n’est pas compréhensible sur une page ne doit pas être automatisé dans son ensemble.
 
 ## Choisir un périmètre de pilote réaliste
 
@@ -60,11 +60,11 @@ Le workflow peut aussi transmettre le contexte à une personne sans rédiger le 
 
 ## Données clients, transparence et sécurité
 
-Un message de support peut contenir des informations personnelles, un historique de relation, une pièce jointe, un numéro de compte ou une demande liée à un incident. Le[PFPDT rappelle que le droit suisse de la protection des données s’applique à l’IA](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees). Avant de connecter un outil, la PME doit donc définir la finalité, les données nécessaires, les accès, les fournisseurs impliqués et la manière de traiter les erreurs.
+Un message de support peut contenir des informations personnelles, un historique de relation, une pièce jointe, un numéro de compte ou une demande liée à un incident. Le [PFPDT rappelle que le droit suisse de la protection des données s’applique à l’IA](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees). Avant de connecter un outil, la PME doit donc définir la finalité, les données nécessaires, les accès, les fournisseurs impliqués et la manière de traiter les erreurs.
 
-La page du PFPDT sur le[devoir d’informer](https://www.edoeb.admin.ch/fr/devoir-dinformer)aide à examiner les éléments à communiquer lorsque les conditions l’exigent. Le workflow ne doit pas utiliser plus de données que nécessaire pour préparer la tâche. Dans un pilote, il est souvent possible d’exclure les pièces jointes, de limiter les champs transmis, de travailler sur des cas anonymisés et de restreindre l’accès à quelques utilisateurs.
+La page du PFPDT sur le [devoir d’informer](https://www.edoeb.admin.ch/fr/devoir-dinformer) aide à examiner les éléments à communiquer lorsque les conditions l’exigent. Le workflow ne doit pas utiliser plus de données que nécessaire pour préparer la tâche. Dans un pilote, il est souvent possible d’exclure les pièces jointes, de limiter les champs transmis, de travailler sur des cas anonymisés et de restreindre l’accès à quelques utilisateurs.
 
-Les accès doivent correspondre aux rôles. Une personne qui supervise une file de support n’a pas forcément besoin de voir l’ensemble du CRM. Un intégrateur n’a pas besoin d’un accès permanent à toutes les conversations. Documentez les comptes de service, les connecteurs, les journaux et la procédure qui permet de révoquer un accès. Le[NCSC suisse](https://www.ncsc.admin.ch/ncsc/fr/home.html)propose des ressources de prévention utiles; leur traduction pratique consiste ici à savoir qui peut modifier le flux, consulter les journaux et arrêter le système.
+Les accès doivent correspondre aux rôles. Une personne qui supervise une file de support n’a pas forcément besoin de voir l’ensemble du CRM. Un intégrateur n’a pas besoin d’un accès permanent à toutes les conversations. Documentez les comptes de service, les connecteurs, les journaux et la procédure qui permet de révoquer un accès. Le [NCSC suisse](https://www.ncsc.admin.ch/ncsc/fr/home.html) propose des ressources de prévention utiles; leur traduction pratique consiste ici à savoir qui peut modifier le flux, consulter les journaux et arrêter le système.
 
 ## Règles d’escalade: les écrire avec des exemples
 
@@ -140,7 +140,7 @@ Enfin, annoncez clairement aux collaborateurs ce qui change et ce qui ne change 
 
 ## Liens utiles pour la suite
 
-Pour préparer les réponses et le support multilingue, consultez l’[agent IA de service client](https://iapmesuisse.ch/fr/blog/agent-ia-service-client-pme-suisse). Pour cartographier les flux avant un projet, utilisez le[guide workflow IA](https://iapmesuisse.ch/fr/blog/workflow-ia-pme-suisse). Pour encadrer les données, fournisseurs et validations, lisez le[registre des usages IA](https://iapmesuisse.ch/fr/blog/registre-usages-ia-pme-suisse-nlpd). Ces ressources complètent ce guide sans traiter exactement la même tâche.
+Pour préparer les réponses et le support multilingue, consultez l’[agent IA de service client](https://iapmesuisse.ch/fr/blog/agent-ia-service-client-pme-suisse). Pour cartographier les flux avant un projet, utilisez le [guide workflow IA](https://iapmesuisse.ch/fr/blog/workflow-ia-pme-suisse). Pour encadrer les données, fournisseurs et validations, lisez le [registre des usages IA](https://iapmesuisse.ch/fr/blog/registre-usages-ia-pme-suisse-nlpd). Ces ressources complètent ce guide sans traiter exactement la même tâche.
 
 ## Questions fréquentes
 
@@ -176,11 +176,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -246,7 +246,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

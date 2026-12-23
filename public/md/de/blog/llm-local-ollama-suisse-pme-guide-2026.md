@@ -1,4 +1,4 @@
-# Ollama und lokale LLM für Schweizer KMU: KI ohne Cloud, ohne individueller Projektumfang (2026)
+# Ollama und lokale LLM für Schweizer KMU: KI ohne Cloud, ohne Kosten (2026)
 
 > LLM lokal mit Ollama in einem Schweizer KMU betreiben: verfügbare Modelle, Anwendungsfälle, Performance, maximale Datensouveränität. Praxisleitfaden 2026.
 
@@ -8,19 +8,19 @@ Source: https://iapmesuisse.ch/de/blog/llm-local-ollama-suisse-pme-guide-2026
 
 ## Ollama und lokale LLM für Schweizer KMU: KI ohne Cloud, ohne individueller Projektumfang
 
-**Ollama**ist ein Open-Source-Tool, mit dem Sprachmodelle (LLM) direkt auf Ihrem Computer oder Server ausgeführt werden können – ohne Cloud-API, ohne monatliches Abonnement und ohne dass Ihre Daten Ihre Infrastruktur verlassen. Im Jahr 2026 ist dieser Ansatz für Schweizer KMU dank erschwinglicher GPU-Hardware und leistungsfähiger kompakter Modelle zugänglich geworden.
+**Ollama** ist ein Open-Source-Tool, mit dem Sprachmodelle (LLM) direkt auf Ihrem Computer oder Server ausgeführt werden können – ohne Cloud-API, ohne monatliches Abonnement und ohne dass Ihre Daten Ihre Infrastruktur verlassen. Im Jahr 2026 ist dieser Ansatz für Schweizer KMU dank erschwinglicher GPU-Hardware und leistungsfähiger kompakter Modelle zugänglich geworden.
 
 Dies ist die endgültige Antwort auf die strengsten nDSG-Anforderungen: null Datentransfer, null Anbieterabhängigkeit, null Grenzkosten im Betrieb.
 
-> Für den allgemeinen Kontext siehe den[Pilotleitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext siehe den [Pilotleitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Was Ollama konkret ermöglicht
 
 Ollama vereinfacht die Installation und Nutzung von Open-Source-LLM auf einen einzigen Befehl. Nach der Installation können Sie:
 
-- Einen lokalen Chat über die Kommandozeile starten:`ollama run mistral`.
+- Einen lokalen Chat über die Kommandozeile starten: `ollama run mistral`.
 
-- Eine OpenAI-kompatible REST-API auf`localhost:11434`bereitstellen – integrierbar in n8n, LangChain, Ihre Python-Skripte.
+- Eine OpenAI-kompatible REST-API auf `localhost:11434` bereitstellen – integrierbar in n8n, LangChain, Ihre Python-Skripte.
 
 - Mehrere Modelle gleichzeitig verwalten und in Sekundenschnelle wechseln.
 
@@ -68,13 +68,13 @@ Das beste lokal verfügbare französische Modell. Vergleichbar mit Claude Sonnet
 
 Ollama stellt eine OpenAI-kompatible API bereit. Zur Integration in n8n:
 
-- HTTP-Request-Node an`http://localhost:11434/api/generate`.
+- HTTP-Request-Node an `http://localhost:11434/api/generate`.
 
-- Oder n8n-OpenAI-Node, indem die Basis-URL auf`http://localhost:11434/v1`geändert wird.
+- Oder n8n-OpenAI-Node, indem die Basis-URL auf `http://localhost:11434/v1` geändert wird.
 
-Ergebnis: Ihre Automatisierungs-Workflows (Kundenreminder, Content-Generierung, Dokumentenanalyse) laufen**vollständig lokal**, ohne API-individueller Projektumfang und ohne Datentransfer.
+Ergebnis: Ihre Automatisierungs-Workflows (Kundenreminder, Content-Generierung, Dokumentenanalyse) laufen **vollständig lokal**, ohne API-individueller Projektumfang und ohne Datentransfer.
 
-Siehe[selbst gehostetes n8n für Schweizer KMU](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd)und[Make vs. n8n vs. Zapier](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
+Siehe [selbst gehostetes n8n für Schweizer KMU](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd) und [Make vs. n8n vs. Zapier](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
 
 ## 5. Lokale Hochwertige Anwendungsfälle für Schweizer KMU
 
@@ -108,7 +108,7 @@ Für 1 Million verarbeitete Tokens pro Monat:
 
 - **Ollama lokal (amortisierter Server)**: Stromkosten ≈ individueller Projektumfang bis individueller Projektumfang
 
-Für KMU mit hohem Volumen (Analyse grosser Dateien, tägliche Content-Generierung) wird die Hardware-Amortisation nach**6 bis 18 Monaten**erreicht.
+Für KMU mit hohem Volumen (Analyse grosser Dateien, tägliche Content-Generierung) wird die Hardware-Amortisation nach **6 bis 18 Monaten** erreicht.
 
 ## Weiterführende Links
 
@@ -134,11 +134,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

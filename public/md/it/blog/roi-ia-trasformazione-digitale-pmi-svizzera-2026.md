@@ -34,7 +34,7 @@ Per una PMI con 20-50 collaboratori che implementa un progetto IA completo, il T
 
 I benefici si suddividono in tre livelli:
 
-**Guadagni di produttività**(immediatamente quantificabili):
+**Guadagni di produttività** (immediatamente quantificabili):
 
 - Ore risparmiate al mese × costo orario pieno.
 
@@ -42,7 +42,7 @@ I benefici si suddividono in tre livelli:
 
 - Accelerazione dei tempi (preventivi più rapidi, cicli di fatturazione ridotti).
 
-**Guadagni di fatturato**(orientati alla crescita):
+**Guadagni di fatturato** (orientati alla crescita):
 
 - Nuovi clienti acquisiti grazie a migliore reattività o visibilità.
 
@@ -50,7 +50,7 @@ I benefici si suddividono in tre livelli:
 
 - Vendite aggiuntive generate da raccomandazioni basate sull'IA.
 
-**Riduzione del rischio**(meno visibile, ma reale):
+**Riduzione del rischio** (meno visibile, ma reale):
 
 - Conformità automatizzata alla nLPD (sanzione massima per una violazione dei dati: perimetro personalizzato).
 
@@ -60,7 +60,7 @@ I benefici si suddividono in tre livelli:
 
 **ROI = (Benefici totali – TCO) / TCO × 100**
 
-Esempio concreto: una PMI industriale ginevrina investe perimetro personalizzato in 3 anni e genera perimetro personalizzato di valore cumulativo. Il risultato è un**ROI del 260%**su 3 anni — un moltiplicatore di 3,6 volte.
+Esempio concreto: una PMI industriale ginevrina investe perimetro personalizzato in 3 anni e genera perimetro personalizzato di valore cumulativo. Il risultato è un **ROI del 260%** su 3 anni — un moltiplicatore di 3,6 volte.
 
 ## ROI per settore in Svizzera
 
@@ -118,7 +118,7 @@ L'automazione della contabilità fornitori merita un'analisi dedicata perché of
 
 - Pagamento e archiviazione.
 
-Tempo medio per una PMI di 50 collaboratori:**15-25 ore al mese**solo per la contabilità fornitori.
+Tempo medio per una PMI di 50 collaboratori: **15-25 ore al mese** solo per la contabilità fornitori.
 
 **Processo robotizzato con IA**:
 
@@ -130,15 +130,15 @@ Tempo medio per una PMI di 50 collaboratori:**15-25 ore al mese**solo per la con
 
 - Il resto viene elaborato automaticamente, contabilizzato e archiviato.
 
-Sforzo umano residuo:**2-4 ore al mese**— una riduzione dell'**85-90%**.
+Sforzo umano residuo: **2-4 ore al mese** — una riduzione dell'**85-90%**.
 
 ### ROI della robotizzazione contabile per una PMI di 50 persone
 
-- Ore risparmiate: 20 h/mese × 12 mesi =**240 h/anno**.
+- Ore risparmiate: 20 h/mese × 12 mesi = **240 h/anno**.
 
 - Costo orario pieno di un contabile in Svizzera: perimetro personalizzato-90/h.
 
-- Guadagno annuo:**240 × perimetro personalizzato = perimetro personalizzatono**.
+- Guadagno annuo: **240 × perimetro personalizzato = perimetro personalizzatono**.
 
 - Costo dello strumento OCR + robotizzazione: perimetro personalizzato-8.000/anno.
 
@@ -170,9 +170,9 @@ Quattro elementi del mercato svizzero favoriscono un ROI più rapido rispetto al
 
 ## Formula di stima rapida
 
-**Potenziale di guadagno mensile**= (Ore risparmiate/mese × Tariffa oraria piena) + (Miglioramento conversione × Valore medio cliente)
+**Potenziale di guadagno mensile** = (Ore risparmiate/mese × Tariffa oraria piena) + (Miglioramento conversione × Valore medio cliente)
 
-**Tempo di ammortamento semplice**= TCO / Potenziale di guadagno mensile
+**Tempo di ammortamento semplice** = TCO / Potenziale di guadagno mensile
 
 Se il tempo di ammortamento supera i 24 mesi, riconsiderare la portata del progetto o la scelta degli strumenti. I progetti IA ben dimensionati per le PMI svizzere raggiungono il punto di pareggio tipicamente in 8-18 mesi.
 
@@ -206,11 +206,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

@@ -8,27 +8,27 @@ Source: https://iapmesuisse.ch/de/blog/ia-industrie-4-0-suisse-pme-2026
 
 ## Industrie 4.0 und KI für Schweizer Industrie-KMU: Leitfaden 2026
 
-Die Industrie repräsentiert**22 % des Schweizer BIP**und wird von Präzisions-KMU dominiert (Uhrmacherei, Mikrotechnik, Medizintechnik, Lebensmittel). Diese Unternehmen stehen unter zunehmendem Wettbewerbsdruck aus Niedriglohnländern. KI und Industrie 4.0 sind die entscheidenden Wettbewerbshebel für die nächsten 5 Jahre.
+Die Industrie repräsentiert **22 % des Schweizer BIP** und wird von Präzisions-KMU dominiert (Uhrmacherei, Mikrotechnik, Medizintechnik, Lebensmittel). Diese Unternehmen stehen unter zunehmendem Wettbewerbsdruck aus Niedriglohnländern. KI und Industrie 4.0 sind die entscheidenden Wettbewerbshebel für die nächsten 5 Jahre.
 
-> Für den allgemeinen Kontext siehe den[Pillar-Guide zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext siehe den [Pillar-Guide zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Fünf KI-Anwendungen für die Schweizer Industrie
 
 ### Predictive Maintenance
 
-IoT-Sensoren (Vibration, Temperatur, Strom) erfassen kontinuierlich Daten. Die KI analysiert diese Daten, um Ausfälle**2 bis 6 Wochen im Voraus**vorherzusagen. Für ein KMU mit 10 kritischen Maschinen ist der Gewinn erheblich: keine ungeplanten Produktionsausfälle mehr, gezielte Wartung zum richtigen Zeitpunkt. Dokumentierter ROI:**-30 bis 50 % der Wartungskosten**.
+IoT-Sensoren (Vibration, Temperatur, Strom) erfassen kontinuierlich Daten. Die KI analysiert diese Daten, um Ausfälle **2 bis 6 Wochen im Voraus** vorherzusagen. Für ein KMU mit 10 kritischen Maschinen ist der Gewinn erheblich: keine ungeplanten Produktionsausfälle mehr, gezielte Wartung zum richtigen Zeitpunkt. Dokumentierter ROI: **-30 bis 50 % der Wartungskosten**.
 
 ### Qualitätskontrolle durch KI-Vision
 
-Hochauflösende Kameras und Computer-Vision-Modelle analysieren jedes Bauteil am Ausgang der Produktion: Erkennung visueller Defekte (Kratzer, Masse ausserhalb der Toleranz, Einschlüsse) mit einer Geschwindigkeit und Präzision, die dem menschlichen Auge nicht zugänglich sind. Für ein Uhren-KMU kann die Defektrate beim Kunden von**0,5 % auf unter 0,05 %**sinken.
+Hochauflösende Kameras und Computer-Vision-Modelle analysieren jedes Bauteil am Ausgang der Produktion: Erkennung visueller Defekte (Kratzer, Masse ausserhalb der Toleranz, Einschlüsse) mit einer Geschwindigkeit und Präzision, die dem menschlichen Auge nicht zugänglich sind. Für ein Uhren-KMU kann die Defektrate beim Kunden von **0,5 % auf unter 0,05 %** sinken.
 
 ### Optimierung der Produktionsparameter
 
-Die KI analysiert Tausende von Produktionszyklen, um optimale Konfigurationen (Temperatur, Geschwindigkeit, Druck, Taktzeit) zu identifizieren, die die Qualität maximieren und gleichzeitig den Energieverbrauch minimieren. Typische Gewinne:**5 bis 15 % Produktivität**,**8 bis 20 % Energieeinsparungen**.
+Die KI analysiert Tausende von Produktionszyklen, um optimale Konfigurationen (Temperatur, Geschwindigkeit, Druck, Taktzeit) zu identifizieren, die die Qualität maximieren und gleichzeitig den Energieverbrauch minimieren. Typische Gewinne: **5 bis 15 % Produktivität**, **8 bis 20 % Energieeinsparungen**.
 
 ### Intelligente Produktionsplanung
 
-KI-Scheduling-Algorithmen berücksichtigen Kundenaufträge, Maschinenkapazitäten, Lieferantenfristen, Ferien und geplante Wartungen, um optimale Produktionspläne zu erstellen.**+20 % Maschinenauslastung**ohne Überstunden.
+KI-Scheduling-Algorithmen berücksichtigen Kundenaufträge, Maschinenkapazitäten, Lieferantenfristen, Ferien und geplante Wartungen, um optimale Produktionspläne zu erstellen. **+20 % Maschinenauslastung** ohne Überstunden.
 
 ### KI-gestützte Rückverfolgbarkeit und Konformität
 
@@ -56,11 +56,11 @@ Für den Einsatz industrieller KI ist eine Mindestinfrastruktur erforderlich:
 
 ## 4. ROI für ein Industrie-KMU mit 30 Mitarbeitenden
 
-- Predictive Maintenance (2 vermiedene Ausfälle/Jahr × individueller Projektumfang/Ausfall):**+individueller Projektumfang/Jahr**.
+- Predictive Maintenance (2 vermiedene Ausfälle/Jahr × individueller Projektumfang/Ausfall): **+individueller Projektumfang/Jahr**.
 
-- KI-Qualitätskontrolle (-80 % Ausschuss auf individueller Projektumfang/Jahr):**+individueller Projektumfang/Jahr**.
+- KI-Qualitätskontrolle (-80 % Ausschuss auf individueller Projektumfang/Jahr): **+individueller Projektumfang/Jahr**.
 
-- Produktionsoptimierung (+10 % Produktivität auf individueller Projektumfang Umsatz):**+individueller Projektumfang/Jahr**Potenzial.
+- Produktionsoptimierung (+10 % Produktivität auf individueller Projektumfang Umsatz): **+individueller Projektumfang/Jahr** Potenzial.
 
 - **Ausserordentlicher ROI**, der jeden anderen KI-Investitionsbereich für ein Industrie-KMU übertrifft.
 
@@ -88,11 +88,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

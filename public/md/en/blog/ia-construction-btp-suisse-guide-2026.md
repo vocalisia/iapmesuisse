@@ -8,17 +8,17 @@ Source: https://iapmesuisse.ch/en/blog/ia-construction-btp-suisse-guide-2026
 
 ## AI for Swiss Construction: Practical Guide 2026
 
-The construction sector represents**8% of Swiss GDP**and employs 330,000 people. It is also one of the least digitalised sectors, with margins under pressure and a structural labour shortage. AI provides concrete answers to these challenges in 2026.
+The construction sector represents **8% of Swiss GDP** and employs 330,000 people. It is also one of the least digitalised sectors, with margins under pressure and a structural labour shortage. AI provides concrete answers to these challenges in 2026.
 
 Swiss construction SMEs face a specific combination of pressures: the SIA norm framework requires meticulous documentation, SUVA safety obligations are non-negotiable, and public tender processes via SIMAP demand both speed and precision. At the same time, margins on residential and commercial projects have compressed as material costs rose through 2023–2025. AI does not replace skilled site workers — it removes the administrative burden that prevents them from focusing on what they do best.
 
-> For general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Five Concrete AI Applications in Swiss Construction
 
 ### Automatic Tender Qualification
 
-AI analyses tender documents (SIMAP, construire.ch), extracts key criteria (deadlines, technical requirements, estimated budget), compares them against the company's capacities, and generates a recommendation: respond or not, with a relevance score. For a construction SME processing 80 tenders/year, manual sorting takes**120 hours**. With AI:**15 hours**.
+AI analyses tender documents (SIMAP, construire.ch), extracts key criteria (deadlines, technical requirements, estimated budget), compares them against the company's capacities, and generates a recommendation: respond or not, with a relevance score. For a construction SME processing 80 tenders/year, manual sorting takes **120 hours**. With AI: **15 hours**.
 
 The financial impact goes beyond the time saving. By qualifying only the tenders with the highest win probability, SMEs concentrate their bid preparation effort where it counts. A construction SME that previously submitted 40 bids with a 12% win rate can achieve a 19% win rate by submitting 25 well-targeted bids — with the same bid preparation budget. The AI learns from past wins and losses to continuously refine its qualification scoring.
 
@@ -36,13 +36,13 @@ Modern site monitoring AI uses computer vision to analyse photos taken during da
 
 ### Cost Forecasting and Overrun Detection
 
-AI compares actual costs vs. budgets in real time, identifies overrunning cost items early, and proposes corrective measures. For SMEs with 5 to 10 simultaneous sites, the estimated gain is**3 to 5% of total project costs**.
+AI compares actual costs vs. budgets in real time, identifies overrunning cost items early, and proposes corrective measures. For SMEs with 5 to 10 simultaneous sites, the estimated gain is **3 to 5% of total project costs**.
 
 Construction cost overruns are systemic across the industry globally. In Switzerland, the average overrun on residential projects is 8–12% of the initial budget. AI does not eliminate overruns — unexpected ground conditions and material custom project scope spikes remain real risks — but it eliminates the informational overruns: situations where the project manager knew costs were drifting but lacked the real-time visibility to intervene in time.
 
 ### Predictive Safety
 
-Analysis of historical incidents and weather conditions to predict safety risks per site. Automatic alerts to site managers. Accident reduction:**15 to 25%**according to sector studies.
+Analysis of historical incidents and weather conditions to predict safety risks per site. Automatic alerts to site managers. Accident reduction: **15 to 25%** according to sector studies.
 
 SUVA statistics show that falls from height and struck-by accidents account for over 60% of serious construction injuries in Switzerland. AI models trained on incident data can identify the combination of conditions — wet weather, specific task type, crew fatigue patterns, time of day — that historically precede accidents. Pre-shift alerts warn site managers to adjust PPE requirements, task assignments or work sequencing before the risk materialises.
 
@@ -64,17 +64,17 @@ Site cameras with AI analysis capabilities require explicit notice to all worker
 
 ## 4. Three Swiss Construction SME Success Stories
 
-**Valais general contractor (28 staff, residential focus):**Deployed AI tender qualification for SIMAP monitoring. In the first year, the team reduced bid submissions custom project scope. The 38-hour saving in bid preparation was redirected to better technical documentation on selected tenders. Net revenue from new contracts rose custom project scope year-on-year.
+**Valais general contractor (28 staff, residential focus):** Deployed AI tender qualification for SIMAP monitoring. In the first year, the team reduced bid submissions from 67 to 31 while increasing awarded contracts from 8 to 11. The 38-hour saving in bid preparation was redirected to better technical documentation on selected tenders. Net revenue from new contracts rose custom project scope year-on-year.
 
-**Zurich civil engineering SME (45 staff):**Implemented Procore AI for cost forecasting across 7 simultaneous infrastructure projects. Cost overruns fell from an average of 9.2% to 4.1% of project value. On an annual revenue base of custom project scope, that 5.1 percentage point improvement translates to custom project scope in recovered margin.
+**Zurich civil engineering SME (45 staff):** Implemented Procore AI for cost forecasting across 7 simultaneous infrastructure projects. Cost overruns fell from an average of 9.2% to 4.1% of project value. On an annual revenue base of custom project scope, that 5.1 percentage point improvement translates to custom project scope in recovered margin.
 
-**Ticino renovation specialist (15 staff):**Introduced PlanRadar for site monitoring and SUVA documentation. Recordable safety incidents fell custom project scope. SUVA premium adjustments saved custom project scope annually. Documentation time for cantonal building authority submissions fell custom project scope.
+**Ticino renovation specialist (15 staff):** Introduced PlanRadar for site monitoring and SUVA documentation. Recordable safety incidents fell from 4 in 2024 to 1 in the first full year of deployment. SUVA premium adjustments saved custom project scope annually. Documentation time for cantonal building authority submissions fell from 4 hours per project to 45 minutes.
 
 ## 5. ROI for a 30-Person Construction SME
 
-- Tender qualification: -105 hrs/year × custom project scope/hr =**custom project scope**.
+- Tender qualification: -105 hrs/year × custom project scope/hr = **custom project scope**.
 
-- Budget overrun reduction (3% of custom project scope):**custom project scope**.
+- Budget overrun reduction (3% of custom project scope): **custom project scope**.
 
 - Accident reduction (-20%): lower SUVA premiums, fewer absences. Difficult to quantify exactly but real.
 
@@ -96,7 +96,7 @@ The practical threshold is approximately 10 staff or custom project scope in ann
 
 [See also: AI for Energy and Sustainability in Swiss SMEs](https://iapmesuisse.ch/en/blog/ia-energie-durabilite-pme-suisse-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further Reading
 
@@ -122,11 +122,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

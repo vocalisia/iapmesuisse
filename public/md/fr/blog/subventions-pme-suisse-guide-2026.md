@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/fr/blog/subventions-pme-suisse-guide-2026
 
 ## Subventions PME Suisse 2026: guide complet
 
-La Suisse dispose de l'un des systèmes de**subventions PME**les plus denses au monde — mais aussi l'un des moins lisibles. Entre les instruments fédéraux (InnoSuisse, SECO, SIFEM), les vingt-six cantons qui ont chacun leurs dispositifs, et les programmes européens partiellement accessibles, une PME suisse éligible peut mobiliser entre**15 000 et cadrage personnalisé**d'aides directes ou indirectes. Ce guide cartographie les sources réelles, les montants, les conditions d'accès et les démarches concrètes pour 2026.
+La Suisse dispose de l'un des systèmes de **subventions PME** les plus denses au monde — mais aussi l'un des moins lisibles. Entre les instruments fédéraux (InnoSuisse, SECO, SIFEM), les vingt-six cantons qui ont chacun leurs dispositifs, et les programmes européens partiellement accessibles, une PME suisse éligible peut mobiliser entre **15 000 et cadrage personnalisé** d'aides directes ou indirectes. Ce guide cartographie les sources réelles, les montants, les conditions d'accès et les démarches concrètes pour 2026.
 
 ## Vue d'ensemble: 5 niveaux de subventions PME en Suisse
 
@@ -20,53 +20,53 @@ La Suisse dispose de l'un des systèmes de**subventions PME**les plus denses au 
 | Sectoriel | Fondations privées, associations | 5 000 – cadrage personnalisé | 2-6 semaines |
 | Européen | Horizon Europe, Interreg | 50 000 – cadrage personnalisé | 6-18 mois |
 
-La règle d'or:**cumuler**les sources. La limite légale est généralement 50% de financement public total du projet (règle InnoSuisse) ou 80% (certains cantons). Au-delà, risque de remboursement.
+La règle d'or: **cumuler** les sources. La limite légale est généralement 50% de financement public total du projet (règle InnoSuisse) ou 80% (certains cantons). Au-delà, risque de remboursement.
 
 ## Niveau 1: Subventions fédérales innovation (InnoSuisse)
 
-InnoSuisse (anciennement CTI) est**le premier guichet**pour les PME qui lancent un projet d'innovation. Quatre instruments principaux:
+InnoSuisse (anciennement CTI) est **le premier guichet** pour les PME qui lancent un projet d'innovation. Quatre instruments principaux:
 
 ### Innovationscheck — cadrage personnalisé
 
 Le ticket d'entrée le plus accessible. Financement d'une étude de faisabilité ou d'un proof of concept avec une haute école suisse (EPFL, ETH, HES-SO, FHNW, etc.).
 
-- **Conditions**: PME suisse (<250 employés), projet innovant, partenaire haute école
+- **Conditions** : PME suisse (<250 employés), projet innovant, partenaire haute école
 
-- **Délai**: 4-6 semaines
+- **Délai** : 4-6 semaines
 
-- **Pour quoi**: audit technologique, prototype rapide, étude de marché avec données académiques
+- **Pour quoi** : audit technologique, prototype rapide, étude de marché avec données académiques
 
-Voir notre[guide Innovationscheck](https://iapmesuisse.ch/fr/blog/innovation-cheque-innosuisse-guide)pour le dossier de candidature étape par étape.
+Voir notre [guide Innovationscheck](https://iapmesuisse.ch/fr/blog/innovation-cheque-innosuisse-guide) pour le dossier de candidature étape par étape.
 
 ### Coaching Innovation — jusqu'à cadrage personnalisé
 
 Accompagnement entrepreneurial structuré sur 12-18 mois. Financement de coaches InnoSuisse certifiés.
 
-- **Conditions**: startup ou PME en phase de croissance, projet défini
+- **Conditions** : startup ou PME en phase de croissance, projet défini
 
-- **Délai**: 8-12 semaines
+- **Délai** : 8-12 semaines
 
-- **Pour quoi**: structuration business model, go-to-market, financement investisseurs
+- **Pour quoi** : structuration business model, go-to-market, financement investisseurs
 
-Voir notre[guide coaching PME InnoSuisse](https://iapmesuisse.ch/fr/blog/coaching-pme-suisse-innovation-ia)pour les modalités complètes.
+Voir notre [guide coaching PME InnoSuisse](https://iapmesuisse.ch/fr/blog/coaching-pme-suisse-innovation-ia) pour les modalités complètes.
 
 ### Projet d'Innovation R&D — jusqu'à cadrage personnalisé
 
 Cofinancement à 50% d'un projet de R&D mené avec une haute école partenaire.
 
-- **Conditions**: partenaire académique obligatoire, cofinancement 50% PME, caractère innovant démontrable
+- **Conditions** : partenaire académique obligatoire, cofinancement 50% PME, caractère innovant démontrable
 
-- **Délai**: 4-6 mois (instruction complète)
+- **Délai** : 4-6 mois (instruction complète)
 
-- **Pour quoi**: développement de nouveaux produits/services, amélioration substantielle des processus
+- **Pour quoi** : développement de nouveaux produits/services, amélioration substantielle des processus
 
 ### Programme BRIDGE — transfert technologique
 
 Spécifique au transfert de technologies depuis les laboratoires académiques (ETH, EPFL, universités) vers des entreprises.
 
-- **Phase Proof of Concept**: jusqu'à cadrage personnalisé (chercheur + PME partenaire)
+- **Phase Proof of Concept** : jusqu'à cadrage personnalisé (chercheur + PME partenaire)
 
-- **Phase Discovery**: jusqu'à cadrage personnalisé (chercheur seul, PME optionnelle)
+- **Phase Discovery** : jusqu'à cadrage personnalisé (chercheur seul, PME optionnelle)
 
 ### Conditions générales d'éligibilité InnoSuisse
 
@@ -86,13 +86,13 @@ Spécifique au transfert de technologies depuis les laboratoires académiques (E
 
 Le SECO gère plusieurs dispositifs d'aide aux PME suisses:
 
-**Cautionnement PME (garanties de crédit)**: Quatre coopératives régionales de cautionnement (BCSO, Cautionnement Romand, SAFFA, Bürgschaftsgenossenschaft Bern) garantissent les crédits bancaires des PME jusqu'à**cadrage personnalisé**. La PME paie une prime (1-3%/an) mais obtient l'accès au crédit sans garantie réelle suffisante.
+**Cautionnement PME (garanties de crédit)** : Quatre coopératives régionales de cautionnement (BCSO, Cautionnement Romand, SAFFA, Bürgschaftsgenossenschaft Bern) garantissent les crédits bancaires des PME jusqu'à **cadrage personnalisé**. La PME paie une prime (1-3%/an) mais obtient l'accès au crédit sans garantie réelle suffisante.
 
-**Export**: Switzerland Global Enterprise (S-GE) propose des subventions et crédits garantis pour l'exportation.
+**Export** : Switzerland Global Enterprise (S-GE) propose des subventions et crédits garantis pour l'exportation.
 
 ### SIFEM — Fonds d'investissement PME
 
-SIFEM (Swiss Investment Fund for Emerging Markets) co-investit dans des PME orientées marchés émergents. Tickets à partir de**cadrage personnalisé**.
+SIFEM (Swiss Investment Fund for Emerging Markets) co-investit dans des PME orientées marchés émergents. Tickets à partir de **cadrage personnalisé**.
 
 ### Banques cantonales — lignes innovation
 
@@ -132,7 +132,7 @@ Chaque canton a ses propres programmes. Tableau des principaux dispositifs roman
 
 ### Règles de cumul cantonales
 
-La plupart des cantons permettent le cumul avec InnoSuisse dans la limite de**50-80% du financement total**. Genève (Fondetec) et Vaud (FIV) sont les plus flexibles sur le cumul. Fribourg et Neuchâtel ont des règles plus strictes.
+La plupart des cantons permettent le cumul avec InnoSuisse dans la limite de **50-80% du financement total**. Genève (Fondetec) et Vaud (FIV) sont les plus flexibles sur le cumul. Fribourg et Neuchâtel ont des règles plus strictes.
 
 ## Niveau 4: Subventions sectorielles suisses
 
@@ -140,31 +140,31 @@ Selon le secteur de votre PME, des fondations privées ou des associations secto
 
 ### Agri-alimentaire
 
-- **Agroscope**: cofinancement projets de recherche agroalimentaire
+- **Agroscope** : cofinancement projets de recherche agroalimentaire
 
-- **IP-Suisse**: aides à l'innovation dans les filières labellisées
+- **IP-Suisse** : aides à l'innovation dans les filières labellisées
 
-- **Innosuisse Agri**: track spécifique agriculture/food
+- **Innosuisse Agri** : track spécifique agriculture/food
 
 ### Medtech / Healthtech
 
-- **Swiss Medtech**: association sectorielle avec programme innovation
+- **Swiss Medtech** : association sectorielle avec programme innovation
 
-- **Hôpitaux universitaires**: partenariats cliniques (CHUV, HUG, UniBas) = accès data + financement partiel études
+- **Hôpitaux universitaires** : partenariats cliniques (CHUV, HUG, UniBas) = accès data + financement partiel études
 
 ### Cleantech / Énergie
 
-- **Suisse Énergie**(OFEN): subventions efficacité énergétique, EnAW (Agence de l'énergie pour l'économie)
+- **Suisse Énergie** (OFEN): subventions efficacité énergétique, EnAW (Agence de l'énergie pour l'économie)
 
-- **Fondation Zoé**: projets cleantech romands
+- **Fondation Zoé** : projets cleantech romands
 
-- **Swisscleantech**: réseau + accès investisseurs
+- **Swisscleantech** : réseau + accès investisseurs
 
 ### ICT / IA
 
-- **Digital Switzerland**: accès programmes numérisation PME
+- **Digital Switzerland** : accès programmes numérisation PME
 
-- **Swiss AI Center (HES-SO)**: partenariats R&D IA subventionnés via InnoSuisse
+- **Swiss AI Center (HES-SO)** : partenariats R&D IA subventionnés via InnoSuisse
 
 ## Niveau 5: Programmes européens (accès partiel Suisse 2026)
 
@@ -172,17 +172,17 @@ La Suisse a une association partielle à Horizon Europe en 2026. Les PME suisses
 
 ### Horizon Europe — Innovation Actions
 
-- **EIC Accelerator**: jusqu'à cadrage personnalisé en grant + cadrage personnalisé en equity pour PME innovantes. Accès partiel pour Suisse (vérifier statut au dépôt).
+- **EIC Accelerator** : jusqu'à cadrage personnalisé en grant + cadrage personnalisé en equity pour PME innovantes. Accès partiel pour Suisse (vérifier statut au dépôt).
 
-- **EIC Pathfinder**: R&D fondamentale deep tech, jusqu'à cadrage personnalisé/projet consortium.
+- **EIC Pathfinder** : R&D fondamentale deep tech, jusqu'à cadrage personnalisé/projet consortium.
 
 ### Interreg (accessible sans association)
 
 Les programmes Interreg (France-Suisse, Rhin Supérieur, Espace Alpin) sont accessibles aux PME suisses sans restriction. Cofinancement 50-60% pour projets transfrontaliers.
 
-- **Interreg France-Suisse**: PME romandes + partenaires français, axe numérique/innovation
+- **Interreg France-Suisse** : PME romandes + partenaires français, axe numérique/innovation
 
-- **Interreg Rhin Supérieur**: PME bâloises + alemanique + Alsace/Bade
+- **Interreg Rhin Supérieur** : PME bâloises + alemanique + Alsace/Bade
 
 ### Eurostars / Eureka
 
@@ -201,7 +201,7 @@ Voici un exemple réel de montage de financement sur un projet d'agent IA sur 8 
 | Aide cantonale (FIV Vaud) | 10 000 | 8% | Dossier cantonal |
 | Total | 120 000 | 100% | |
 
-**Net cash sortie PME = cadrage personnalisé**sur cadrage personnalisé de valeur. Effet levier: 3×.
+**Net cash sortie PME = cadrage personnalisé** sur cadrage personnalisé de valeur. Effet levier: 3×.
 
 ## Démarches concrètes: par où commencer?
 
@@ -243,21 +243,26 @@ Voici un exemple réel de montage de financement sur un projet d'agent IA sur 8 
 
 ## Erreurs fréquentes des PME suisses
 
-**1. Déposer seul sans haute école (InnoSuisse)**Tous les instruments R&D/Innovation InnoSuisse exigent un partenaire académique. Sans partenaire = refus automatique.
+**1. Déposer seul sans haute école (InnoSuisse)**
+Tous les instruments R&D/Innovation InnoSuisse exigent un partenaire académique. Sans partenaire = refus automatique.
 
-**2. Budget trop vague**Un dossier avec "budget estimé" vague est systématiquement refusé. Chaque ligne doit être justifiée (devis, cadrage personnalisé académiques HES-SO, estimation temps interne).
+**2. Budget trop vague**
+Un dossier avec "budget estimé" vague est systématiquement refusé. Chaque ligne doit être justifiée (devis, cadrage personnalisé académiques HES-SO, estimation temps interne).
 
-**3. Cumuler au-delà du plafond**50% d'aide publique maximum pour la plupart des projets InnoSuisse. Certaines PME reçoivent aide cantonale + InnoSuisse + Interreg et dépassent ce seuil → remboursement partiel requis.
+**3. Cumuler au-delà du plafond**
+50% d'aide publique maximum pour la plupart des projets InnoSuisse. Certaines PME reçoivent aide cantonale + InnoSuisse + Interreg et dépassent ce seuil → remboursement partiel requis.
 
-**4. Ignorer les aides à la formation**Le SECO et plusieurs cantons financent la**formation IA et numérique**des PME, indépendamment des projets d'innovation. Voir notre[comparatif formation IA par canton](https://iapmesuisse.ch/fr/contact).
+**4. Ignorer les aides à la formation**
+Le SECO et plusieurs cantons financent la **formation IA et numérique** des PME, indépendamment des projets d'innovation. Voir notre [comparatif formation IA par canton](https://iapmesuisse.ch/fr/contact).
 
-**5. Négliger la conformité réglementaire**Un projet IA non conforme nLPD/AI Act peut se voir refuser ou retirer le financement en cours. Voir notre[guide AI Act PME Suisse](https://iapmesuisse.ch/fr/blog/ai-act-eu-pme-suisse-conformite-2026).
+**5. Négliger la conformité réglementaire**
+Un projet IA non conforme nLPD/AI Act peut se voir refuser ou retirer le financement en cours. Voir notre [guide AI Act PME Suisse](https://iapmesuisse.ch/fr/blog/ai-act-eu-pme-suisse-conformite-2026).
 
 ## FAQ — Subventions PME Suisse
 
 ### Quelle est la différence entre subvention, prêt et garantie?
 
-Une**subvention**est un don (pas de remboursement si conditions respectées). Un**prêt**est remboursable (avec ou sans intérêts). Une**garantie**(cautionnement) n'est pas de l'argent directement — elle permet à la PME d'obtenir un crédit bancaire qu'elle n'aurait pas eu seule. Les trois sont complémentaires.
+Une **subvention** est un don (pas de remboursement si conditions respectées). Un **prêt** est remboursable (avec ou sans intérêts). Une **garantie** (cautionnement) n'est pas de l'argent directement — elle permet à la PME d'obtenir un crédit bancaire qu'elle n'aurait pas eu seule. Les trois sont complémentaires.
 
 ### Une PME de moins de 10 employés est-elle éligible aux subventions InnoSuisse?
 
@@ -279,21 +284,21 @@ Certaines aides cantonales (notamment les aides à l'emploi, à la formation) so
 
 Chaque canton dispose d'un guichet unique PME. Pour la Romandie: Vaud (vd.ch/economie), Genève (ge.ch/economie), Fribourg (fr.ch/economie), Valais (vs.ch/economie), Neuchâtel (ne.ch/economie). Ces portails listent toutes les aides actives.
 
-Votre PME est-elle éligible à des subventions en 2026?[Réservez un audit gratuit de 30 minutes](https://iapmesuisse.ch/fr/contact)pour identifier les instruments les mieux adaptés à votre projet — InnoSuisse, canton, Europe — et optimiser votre montage de financement.
+Votre PME est-elle éligible à des subventions en 2026? [Réservez un audit gratuit de 30 minutes](https://iapmesuisse.ch/fr/contact) pour identifier les instruments les mieux adaptés à votre projet — InnoSuisse, canton, Europe — et optimiser votre montage de financement.
 
 ## Articles connexes
 
-- [InnoSuisse PME: guide complet 2026](https://iapmesuisse.ch/fr/blog/ecosysteme-innosuisse-epfl-heg-aides-pme)— tous les instruments InnoSuisse détaillés
+- [InnoSuisse PME: guide complet 2026](https://iapmesuisse.ch/fr/blog/ecosysteme-innosuisse-epfl-heg-aides-pme) — tous les instruments InnoSuisse détaillés
 
-- [Innovationscheck InnoSuisse: guide complet](https://iapmesuisse.ch/fr/blog/innovation-cheque-innosuisse-guide)— étapes de candidature
+- [Innovationscheck InnoSuisse: guide complet](https://iapmesuisse.ch/fr/blog/innovation-cheque-innosuisse-guide) — étapes de candidature
 
-- [Coaching PME Suisse: InnoSuisse et IA](https://iapmesuisse.ch/fr/blog/coaching-pme-suisse-innovation-ia)— programme Coaching Innovation
+- [Coaching PME Suisse: InnoSuisse et IA](https://iapmesuisse.ch/fr/blog/coaching-pme-suisse-innovation-ia) — programme Coaching Innovation
 
-- [Aides à l'innovation Suisse 2026](https://iapmesuisse.ch/fr/blog/aides-innovation-suisse-2026)— panorama complet fédéral/cantonal/européen
+- [Aides à l'innovation Suisse 2026](https://iapmesuisse.ch/fr/blog/aides-innovation-suisse-2026) — panorama complet fédéral/cantonal/européen
 
-- [Financement innovation PME](https://iapmesuisse.ch/fr/blog/financement-innovation-pme-suisse-2026)— stratégie cumul des financements
+- [Financement innovation PME](https://iapmesuisse.ch/fr/blog/financement-innovation-pme-suisse-2026) — stratégie cumul des financements
 
-- [Accélérateurs startup Suisse](https://iapmesuisse.ch/fr/blog/accelerateur-startup-suisse-2026)— Venture Kick, MassChallenge, Kickstart
+- [Accélérateurs startup Suisse](https://iapmesuisse.ch/fr/blog/accelerateur-startup-suisse-2026) — Venture Kick, MassChallenge, Kickstart
 
 ## Méthode et fiabilité
 
@@ -307,11 +312,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -377,7 +382,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

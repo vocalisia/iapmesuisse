@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/en/blog/process-automation-sme-switzerland-2026
 
 ## Process Automation for Swiss SMEs: The Practical Guide 2026
 
-Process automation — known in German as*Prozessautomatisierung*— is the most concrete and measurable transformation that AI can bring to a Swiss SME in 2026. Unlike ambitious AI projects requiring months of development, process automation delivers tangible results in 4 to 8 weeks, with ROI that frequently exceeds 300% in the first year.
+Process automation — known in German as *Prozessautomatisierung* — is the most concrete and measurable transformation that AI can bring to a Swiss SME in 2026. Unlike ambitious AI projects requiring months of development, process automation delivers tangible results in 4 to 8 weeks, with ROI that frequently exceeds 300% in the first year.
 
-> For the broader AI transformation framework in Switzerland, see our[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For the broader AI transformation framework in Switzerland, see our [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## What Is Process Automation for SMEs?
 
@@ -38,7 +38,7 @@ Make is the most widely adopted workflow automation tool by Swiss SMEs in 2026. 
 
 - Shopify order → ERP stock update → logistics notification → multilingual customer confirmation
 
-**custom project scope**: custom project scope, scalable. Data can be processed on EU-hosted Make servers (nFADP-compliant option).
+**Pricing**: entry-level subscription for small SMEs, scalable. Data can be processed on EU-hosted Make servers (nFADP-compliant option).
 
 ### n8n: The Self-Hosted Open-Source Alternative
 
@@ -68,70 +68,66 @@ For processes that require interacting with existing software interfaces (legacy
 
 ### Recommended Stack for a Swiss SME with 10–50 Employees
 
-| Need | Recommended tool | Estimated monthly budget |
+| Need | Recommended tool | Cost level |
 | --- | --- | --- |
-| Simple workflows, quick start | Make | custom project scope–80 |
-| Complex workflows, sensitive data | n8n (self-hosted) | custom project scope–200 (hosting) |
-| Processes in legacy interfaces | Power Automate | custom project scope–40/user |
-| Advanced AI orchestration | n8n + OpenAI/Claude API | custom project scope–400 |
+| Simple workflows, quick start | Make | Low |
+| Complex workflows, sensitive data | n8n (self-hosted) | Low to moderate (hosting) |
+| Processes in legacy interfaces | Power Automate | Low, per user |
+| Advanced AI orchestration | n8n + OpenAI/Claude API | Moderate |
 
 ## Priority Processes by Sector
 
 ### Retail and Distribution
 
-**Process 1: Order Processing**(average gain: 8 hours/week)
+**Process 1: Order Processing** (average gain: 8 hours/week)
 
 - Order received → stock check → customer confirmation → ERP update → logistics notification → delivery tracking
 
 - Tools: Make + ERP API (Bexio, SAP B1, Abacus)
 
-**Process 2: Returns Management**(average gain: 4 hours/week)
+**Process 2: Returns Management** (average gain: 4 hours/week)
 
-- Return request by email → AI classification (defect / order error / dissatisfaction) → automatic return label → automatic refund if < custom project scope → human review if > custom project scope
+- Return request by email → AI classification (defect / order error / dissatisfaction) → automatic return label → automatic refund below a set limit → human review above it
 
-**Process 3: Predictive Restocking**(gain: -20–30% overstock)
+**Process 3: Predictive Restocking** (gain: -20–30% overstock)
 
-- Sales history → predictive model → automatic order when stock < threshold → human validation if order > custom project scope
+- Sales history → predictive model → automatic order when stock < threshold → human validation if the order exceeds a set limit
 
 ### Professional Services (Fiduciaries, Law Firms, Consulting)
 
-**Process 1: Client Onboarding**(gain: custom project scope)
+**Process 1: Client Onboarding** (gain: from 3 days to 2 hours)
 
 - DocuSign contract signing → client portal creation → document checklist sent → automatic reminders → advisor notification when dossier complete
 
-**Process 2: Monthly Invoicing**(gain: 5–10 hours/month)
+**Process 2: Monthly Invoicing** (gain: 5–10 hours/month)
 
 - Hours/tasks calculated from CRM → automatic invoice generation → PDF sent → automatic reminder at +30 and +60 days → accountant alert if outstanding > 90 days
 
-**Process 3: Regulatory Monitoring**(new, AI-based)
+**Process 3: Regulatory Monitoring** (new, AI-based)
 
 - RSS feeds / regulatory APIs subscribed (FINMA, SECO, FOPH) → AI classification by sector relevance → automatic summary → weekly digest to team
 
 ### Industry and Manufacturing
 
-**Process 1: Predictive Maintenance**(gain: -30–50% unplanned downtime)
+**Process 1: Predictive Maintenance** (gain: -30–50% unplanned downtime)
 
 - IoT machine sensors → AI anomaly pattern analysis → preventive alert → automatic maintenance order in CMMS → parts order if necessary
 
-**Process 2: Quality Control**(gain: -20% defect rate, -40% inspection costs)
+**Process 2: Quality Control** (gain: -20% defect rate, -40% inspection costs)
 
 - Production line cameras → AI computer vision → real-time defect detection → automatic rejection of defective parts → daily automated quality report
 
-**Process 3: Complex Quote Management**(gain: quote turnaround custom project scope)
+**Process 3: Complex Quote Management** (gain: quote turnaround from 3 days to 4 hours)
 
 - Customer request → AI parameter extraction → material/time/margin calculation → structured quote generated → customer sent + CRM update
 
-### Healthcare (Swissmedic Compliance)
+### Healthcare: administrative workflows
 
-**Process 1: Appointment Management**(gain: -70% receptionist workload)
+**Example 1: Appointment coordination.** In a pilot with fictitious records, check whether a reminder would be scheduled correctly and route exceptions to staff for review. Do not send live reminders during testing.
 
-- Online appointment request → availability check → confirmation → reminder D-1 and H-2 → patient file automatically prepared
+**Example 2: Outpatient billing pre-check.** [The Federal Office of Public Health](https://www.bag.admin.ch/fr/tardoc-et-forfaits-ambulatoires) explains that TARDOC and outpatient flat rates replaced TARMED on 1 January 2026. [The Federal Council approved the first revision](https://www.admin.ch/fr/newnsb/w2F0cBGGpPHX), effective 1 January 2027. In a fictitious test, the recorded service date is 4 January 2027 but the reference table is marked 2026. Flag the mismatch, pause the draft and have a billing specialist confirm the applicable tariff version and the proposed correction. The tool neither creates a final invoice nor submits it to an insurer. This example does not report a measured reduction in errors.
 
-**Process 2: TARMED/TARCO Billing**(gain: -60% billing errors)
-
-- Acts recorded → AI TARMED code validation → compliant invoice generated → Tarmed/insurer transmission → payment tracking
-
-**nFADP note**: In healthcare, any automation processing health data requires a DPIA and storage on certified Swiss servers.
+**Data protection.** Under the Swiss Federal Act on Data Protection (FADP), a [data protection impact assessment](https://www.edoeb.admin.ch/fr/analyse-dimpact-relative-a-la-protection-des-donnees-personnelles) is required when the planned processing is likely to result in a high risk to personality or fundamental rights. Assess the actual scope, access, storage locations, subprocessors, cross-border disclosures and any applicable professional secrecy obligations before using real data. Swiss hosting by itself does not establish compliance.
 
 ## nFADP Compliance in Process Automation Projects
 
@@ -170,7 +166,7 @@ These figures correspond to SMEs with 10–50 employees in Switzerland that depl
 
 ### Step 1: Map Your Processes (2 days)
 
-List all your repetitive processes. For each, estimate: how often per week? How many minutes each time? Who executes it? comment cadrer?
+List all your repetitive processes. For each, estimate: how often per week? How many minutes each time? Who executes it? What does an error cost?
 
 ### Step 2: Prioritise by Impact/Complexity
 
@@ -200,15 +196,15 @@ Launch in production with active monitoring for the first 2 weeks. Measure time 
 
 Based on observed deployments across Swiss cantons in 2025–2026, here is the ranking of first automation projects by frequency:
 
-- **E-mail routing and triage**(most common first project — low risk, fast win)
+- **E-mail routing and triage** (most common first project — low risk, fast win)
 
-- **Quote and invoice generation**(immediate, measurable custom project scope savings)
+- **Quote and invoice generation** (immediate, measurable CHF savings)
 
-- **Customer onboarding sequences**(directly impacts client satisfaction)
+- **Customer onboarding sequences** (directly impacts client satisfaction)
 
-- **CRM data enrichment**(sales productivity gain)
+- **CRM data enrichment** (sales productivity gain)
 
-- **Accounting document processing**(OCR + AI classification)
+- **Accounting document processing** (OCR + AI classification)
 
 The pattern is consistent: start with what hurts most visibly, prove the ROI, then expand to more complex processes.
 
@@ -242,11 +238,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

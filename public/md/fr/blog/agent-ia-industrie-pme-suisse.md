@@ -48,7 +48,7 @@ Chaque document doit avoir une version, un propriétaire et une date de revue. S
 
 Les données sensibles ou inutiles doivent rester hors du pilote. Cela peut concerner des dossiers RH, des informations médicales, des secrets de fabrication, des listes de cadrage personnalisé non nécessaires, des contrats, des données client ou des informations liées à un incident en cours. Le principe est simple: si l’agent peut produire le résultat sans une information, cette information ne doit pas lui être transmise.
 
-La[page du PFPDT sur l’IA et la protection des données](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees)rappelle que le droit suisse de la protection des données s’applique aux traitements qui recourent à l’IA. Lorsque des données personnelles sont impliquées, le traitement doit être documenté et l’entreprise doit vérifier la finalité, les sources, les accès et les obligations applicables. Un agent industriel qui traite des données d’opérateurs, de clients ou de fournisseurs n’est pas seulement un moteur de recherche interne.
+La [page du PFPDT sur l’IA et la protection des données](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees) rappelle que le droit suisse de la protection des données s’applique aux traitements qui recourent à l’IA. Lorsque des données personnelles sont impliquées, le traitement doit être documenté et l’entreprise doit vérifier la finalité, les sources, les accès et les obligations applicables. Un agent industriel qui traite des données d’opérateurs, de clients ou de fournisseurs n’est pas seulement un moteur de recherche interne.
 
 ## Une architecture simple et contrôlable
 
@@ -56,7 +56,7 @@ L’architecture la plus saine reste lisible. Les documents approuvés sont dép
 
 Cette séparation protège l’équipe contre deux problèmes. D’abord, l’agent ne doit pas devenir la source officielle d’une instruction. Ensuite, une réponse doit pouvoir être vérifiée sans demander à l’agent de justifier son propre raisonnement. La réponse doit renvoyer à une procédure, une version et, si possible, à la section concernée.
 
-Un orchestrateur peut relier les étapes, par exemple pour recevoir une demande, attribuer un dossier, récupérer une fiche technique, préparer un brouillon et créer une tâche de validation. Le choix d’un outil comme[n8n auto-hébergé pour PME suisse](https://iapmesuisse.ch/fr/blog/n8n-self-hosted-pme-suisse)dépend toutefois du contexte technique, des accès, des données et de la capacité de l’équipe à maintenir le flux. L’automatisation n’est utile que si quelqu’un comprend comment l’arrêter, corriger un document source et contrôler les comptes qui y accèdent.
+Un orchestrateur peut relier les étapes, par exemple pour recevoir une demande, attribuer un dossier, récupérer une fiche technique, préparer un brouillon et créer une tâche de validation. Le choix d’un outil comme [n8n auto-hébergé pour PME suisse](https://iapmesuisse.ch/fr/blog/n8n-self-hosted-pme-suisse) dépend toutefois du contexte technique, des accès, des données et de la capacité de l’équipe à maintenir le flux. L’automatisation n’est utile que si quelqu’un comprend comment l’arrêter, corriger un document source et contrôler les comptes qui y accèdent.
 
 ## Cas d’usage: retrouver une procédure avant une intervention
 
@@ -72,7 +72,7 @@ Les non-conformités sont souvent décrites avec des niveaux de détail variable
 
 La distinction entre constat et interprétation doit apparaître dans le workflow. Le constat provient de la mesure, de la photo, de la fiche de contrôle ou du rapport d’opérateur. L’interprétation appartient au rôle qualité compétent. L’agent peut présenter les deux parties dans des sections séparées et marquer ce qui n’est pas renseigné. Il ne doit pas attribuer une cause racine simplement parce qu’un incident antérieur ressemble au cas présent.
 
-Lorsque le rapport mentionne des personnes, un client, un fournisseur ou un échange commercial, la PME doit vérifier les accès accordés à l’outil et le cadre de traitement. Le[PFPDT explique le devoir d’informer](https://www.edoeb.admin.ch/fr/devoir-dinformer)et les éléments qui peuvent être pertinents lorsque des données personnelles sont collectées ou utilisées dans un traitement automatisé. Cette vérification relève du contexte de l’entreprise, pas d’une phrase générique ajoutée à la fin d’un rapport.
+Lorsque le rapport mentionne des personnes, un client, un fournisseur ou un échange commercial, la PME doit vérifier les accès accordés à l’outil et le cadre de traitement. Le [PFPDT explique le devoir d’informer](https://www.edoeb.admin.ch/fr/devoir-dinformer) et les éléments qui peuvent être pertinents lorsque des données personnelles sont collectées ou utilisées dans un traitement automatisé. Cette vérification relève du contexte de l’entreprise, pas d’une phrase générique ajoutée à la fin d’un rapport.
 
 ## Cas d’usage: préparer un passage de consignes
 
@@ -86,9 +86,9 @@ Ce cas d’usage peut être testé avec des exemples anonymisés ou des données
 
 L’agent doit respecter les mêmes règles d’accès que les personnes. Un opérateur ne doit pas recevoir, via une réponse générée, une information à laquelle il n’aurait pas accès dans les documents d’origine. Cette règle est plus importante qu’une réponse rapide. Vérifiez les groupes d’accès, les comptes de service, les documents partagés avec des prestataires et les comptes qui peuvent ajouter une nouvelle source à la base.
 
-La sécurité ne se limite pas au mot de passe. Elle comprend les droits attribués, la journalisation, la suppression d’accès lorsqu’une personne quitte l’entreprise, les sauvegardes, les mises à jour et la procédure en cas d’erreur. Le[NCSC suisse](https://www.ncsc.admin.ch/ncsc/fr/home.html)publie des ressources de prévention utiles pour les organisations. Dans un projet IA, ces pratiques doivent être reliées au flux concret: qui peut voir les journaux, qui peut révoquer un connecteur et qui décide d’arrêter le système en cas d’incident.
+La sécurité ne se limite pas au mot de passe. Elle comprend les droits attribués, la journalisation, la suppression d’accès lorsqu’une personne quitte l’entreprise, les sauvegardes, les mises à jour et la procédure en cas d’erreur. Le [NCSC suisse](https://www.ncsc.admin.ch/ncsc/fr/home.html) publie des ressources de prévention utiles pour les organisations. Dans un projet IA, ces pratiques doivent être reliées au flux concret: qui peut voir les journaux, qui peut révoquer un connecteur et qui décide d’arrêter le système en cas d’incident.
 
-Lorsqu’un usage implique des données personnelles ou un risque élevé pour les personnes, la PME doit évaluer les obligations applicables. Le PFPDT indique qu’une analyse d’impact relative à la protection des données peut être requise lorsqu’un traitement est susceptible d’entraîner un risque élevé. La page sur la[sécurité de l’information](https://www.edoeb.admin.ch/fr/securite-de-linformation)donne accès à des ressources sur les mesures techniques, organisationnelles et la journalisation. Cet article ne remplace pas une analyse juridique ou de sécurité adaptée au cas précis.
+Lorsqu’un usage implique des données personnelles ou un risque élevé pour les personnes, la PME doit évaluer les obligations applicables. Le PFPDT indique qu’une analyse d’impact relative à la protection des données peut être requise lorsqu’un traitement est susceptible d’entraîner un risque élevé. La page sur la [sécurité de l’information](https://www.edoeb.admin.ch/fr/securite-de-linformation) donne accès à des ressources sur les mesures techniques, organisationnelles et la journalisation. Cet article ne remplace pas une analyse juridique ou de sécurité adaptée au cas précis.
 
 ## Définir la validation humaine dans le workflow
 
@@ -116,7 +116,7 @@ Cette approche rend le projet défendable. Elle aide aussi à décider quels usa
 
 ## Comment relier ce guide aux autres ressources IAPME Suisse
 
-Ce guide traite l’usage industriel: documents, qualité, maintenance et support interne. Pour comprendre l’architecture générale, consultez le[guide des agents IA pour PME suisse](https://iapmesuisse.ch/fr/blog/agent-ia-pme-suisse-guide-2026). Pour cartographier les usages et les données avant de connecter un outil, utilisez le[registre des usages IA](https://iapmesuisse.ch/fr/blog/registre-usages-ia-pme-suisse-nlpd). Pour choisir les priorités entre plusieurs projets, lisez le guide sur la[priorisation des cas d’usage IA](https://iapmesuisse.ch/fr/blog/cas-usage-ia-pme-suisse-priorisation). Ces pages répondent à des questions différentes et peuvent être lues dans cet ordre.
+Ce guide traite l’usage industriel: documents, qualité, maintenance et support interne. Pour comprendre l’architecture générale, consultez le [guide des agents IA pour PME suisse](https://iapmesuisse.ch/fr/blog/agent-ia-pme-suisse-guide-2026). Pour cartographier les usages et les données avant de connecter un outil, utilisez le [registre des usages IA](https://iapmesuisse.ch/fr/blog/registre-usages-ia-pme-suisse-nlpd). Pour choisir les priorités entre plusieurs projets, lisez le guide sur la [priorisation des cas d’usage IA](https://iapmesuisse.ch/fr/blog/cas-usage-ia-pme-suisse-priorisation). Ces pages répondent à des questions différentes et peuvent être lues dans cet ordre.
 
 ## Préparer les données industrielles avant de les interroger
 
@@ -178,11 +178,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -248,7 +248,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

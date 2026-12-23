@@ -22,7 +22,7 @@ Cette logique évite de confondre vitesse et valeur. Une automatisation peut tra
 
 Dans une PME, les irritants apparaissent souvent dans les transitions: un e-mail devient un ticket, un document reçu doit être associé à un dossier, une information du CRM doit être contrôlée avant qu’une réponse soit préparée, ou un collaborateur cherche la dernière version d’une procédure. Ces situations donnent l’impression d’être simples parce qu’elles se répètent. Pourtant, elles comportent des exceptions, des droits d’accès et des habitudes implicites qui ne sont presque jamais écrits.
 
-Le[Portail PME de la Confédération](https://www.kmu.admin.ch/fr/cinq-conseils-pour-integrer-efficacement-lia-dans-son-entreprise)rappelle que l’intelligence artificielle doit être abordée en fonction des besoins concrets de l’entreprise. Pour une PME, ce point est déterminant: l’IA n’améliore pas un processus flou par magie. Elle peut au contraire rendre les défauts plus rapides et plus difficiles à repérer.
+Le [Portail PME de la Confédération](https://www.kmu.admin.ch/fr/cinq-conseils-pour-integrer-efficacement-lia-dans-son-entreprise) rappelle que l’intelligence artificielle doit être abordée en fonction des besoins concrets de l’entreprise. Pour une PME, ce point est déterminant: l’IA n’améliore pas un processus flou par magie. Elle peut au contraire rendre les défauts plus rapides et plus difficiles à repérer.
 
 Avant de sélectionner une technologie, observez le travail réel. Demandez aux personnes concernées quelles demandes reviennent, à quel moment elles doivent chercher une information, où elles corrigent un autre système et quelles situations les obligent à interrompre leur tâche. Un cas d’usage intéressant naît souvent d’une réponse très précise: « nous avons besoin de préparer correctement ce type de dossier » plutôt que « nous voulons utiliser un agent IA ».
 
@@ -39,7 +39,7 @@ Tous les usages n’ont pas le même niveau d’impact. Les mettre dans une mêm
 
 Pour un premier pilote, l’assistance de lecture et la préparation de travail sont généralement plus faciles à vérifier. L’entreprise peut comparer la proposition avec la source, comprendre l’erreur et ajuster la règle. À l’inverse, une réponse envoyée automatiquement à l’extérieur peut affecter la relation client, le contrat ou l’image de la PME. Elle ne doit pas être retenue simplement parce qu’elle semble faire gagner du temps.
 
-Le cadre publié par le Préposé fédéral à la protection des données et à la transparence (PFPDT) sur[l’IA et la protection des données](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees)est utile ici: la question n’est pas seulement de savoir si un outil fonctionne, mais aussi quelles données sont traitées, dans quel but, avec quelles garanties et sous quel contrôle.
+Le cadre publié par le Préposé fédéral à la protection des données et à la transparence (PFPDT) sur [l’IA et la protection des données](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees) est utile ici: la question n’est pas seulement de savoir si un outil fonctionne, mais aussi quelles données sont traitées, dans quel but, avec quelles garanties et sous quel contrôle.
 
 ## Partir d’un processus réel, pas d’une liste d’outils
 
@@ -75,7 +75,7 @@ Chaque idée doit être accompagnée d’un inventaire modeste des données néc
 
 Ce travail révèle les sources fragiles. Un champ CRM vide, des fichiers conservés dans plusieurs emplacements ou une base documentaire sans propriétaire produisent des réponses incertaines, même avec un modèle performant. La priorité peut alors changer: avant d’automatiser la réponse, il faut peut-être normaliser une catégorie, clarifier la convention de nommage ou définir la source de référence.
 
-Les recommandations de la Confédération pour[intégrer l’IA dans une entreprise](https://www.kmu.admin.ch/fr/cinq-conseils-pour-integrer-efficacement-lia-dans-son-entreprise)insistent notamment sur la préparation et l’adaptation des processus. C’est un rappel utile: une donnée accessible n’est pas automatiquement une donnée appropriée pour un pilote.
+Les recommandations de la Confédération pour [intégrer l’IA dans une entreprise](https://www.kmu.admin.ch/fr/cinq-conseils-pour-integrer-efficacement-lia-dans-son-entreprise) insistent notamment sur la préparation et l’adaptation des processus. C’est un rappel utile: une donnée accessible n’est pas automatiquement une donnée appropriée pour un pilote.
 
 ## Ajouter une lecture de risque simple
 
@@ -93,7 +93,7 @@ Une PME n’a pas besoin d’un dispositif théorique disproportionné pour choi
 
 Un cas avec un bénéfice modéré et une forte exposition n’est pas forcément un mauvais projet à long terme. Il n’est simplement pas le meilleur premier terrain d’apprentissage. Commencer avec un périmètre réversible donne à l’équipe une méthode qu’elle pourra appliquer plus tard aux situations plus sensibles.
 
-Le PFPDT rappelle également les exigences liées au[devoir d’informer](https://www.edoeb.admin.ch/fr/devoir-dinformer)et à la transparence du traitement. Dès qu’un usage touche des données personnelles ou une interaction avec un client, ces éléments doivent être considérés dès la conception, et non ajoutés après le pilote.
+Le PFPDT rappelle également les exigences liées au [devoir d’informer](https://www.edoeb.admin.ch/fr/devoir-dinformer) et à la transparence du traitement. Dès qu’un usage touche des données personnelles ou une interaction avec un client, ces éléments doivent être considérés dès la conception, et non ajoutés après le pilote.
 
 ## Utiliser une matrice de priorisation lisible
 
@@ -134,7 +134,7 @@ La question à poser est très pratique: lorsqu’une proposition est incorrecte
 
 La traçabilité ne doit pas se réduire à accumuler des journaux impossibles à lire. Le dossier doit permettre de retrouver l’entrée, la source consultée, la proposition générée, l’intervention humaine et le résultat final. Cette continuité est utile lorsque le client revient vers l’entreprise, lorsqu’un collaborateur remplace un collègue ou lorsqu’une erreur doit être comprise.
 
-Définissez aussi les limites de conservation et les droits d’accès. Une copie de document dans un nouvel outil, une exportation de données ou un connecteur ouvert trop largement sont des sujets à examiner avant le pilote. Les informations du PFPDT sur la[sécurité de l’information](https://www.edoeb.admin.ch/fr/securite-de-linformation)donnent un point d’appui pour organiser cette réflexion. La sécurité ne se résume pas à un paramètre; elle dépend des comptes, des rôles, des sources et de la manière dont l’entreprise réagit à un incident.
+Définissez aussi les limites de conservation et les droits d’accès. Une copie de document dans un nouvel outil, une exportation de données ou un connecteur ouvert trop largement sont des sujets à examiner avant le pilote. Les informations du PFPDT sur la [sécurité de l’information](https://www.edoeb.admin.ch/fr/securite-de-linformation) donnent un point d’appui pour organiser cette réflexion. La sécurité ne se résume pas à un paramètre; elle dépend des comptes, des rôles, des sources et de la manière dont l’entreprise réagit à un incident.
 
 ## Prévoir un pilote réellement limité
 
@@ -168,7 +168,7 @@ Concluez par une formulation courte: « pendant ce pilote, nous voulons aider te
 
 ## Liens utiles pour aller plus loin
 
-Pour transformer un cas retenu en plan de travail, consultez la[roadmap IA sur 90 jours](https://iapmesuisse.ch/fr/blog/audit-workflow-ia-pme-suisse). Pour préparer les données et les droits avant le pilote, utilisez l’[audit des données IA en PME suisse](https://iapmesuisse.ch/fr/blog/ia-analyse-donnees-pme-suisse-guide-2026). Le[registre des usages IA](https://iapmesuisse.ch/fr/blog/registre-usages-ia-pme-suisse-nlpd)aide ensuite à documenter les finalités, fournisseurs, validations et points de vigilance. Si votre priorité concerne les demandes entrantes, l’article sur l’[automatisation du support client](https://iapmesuisse.ch/fr/blog/automatisation-ia-support-client-pme-suisse)décrit un workflow interne plus détaillé.
+Pour transformer un cas retenu en plan de travail, consultez la [roadmap IA sur 90 jours](https://iapmesuisse.ch/fr/blog/audit-workflow-ia-pme-suisse). Pour préparer les données et les droits avant le pilote, utilisez l’[audit des données IA en PME suisse](https://iapmesuisse.ch/fr/blog/ia-analyse-donnees-pme-suisse-guide-2026). Le [registre des usages IA](https://iapmesuisse.ch/fr/blog/registre-usages-ia-pme-suisse-nlpd) aide ensuite à documenter les finalités, fournisseurs, validations et points de vigilance. Si votre priorité concerne les demandes entrantes, l’article sur l’[automatisation du support client](https://iapmesuisse.ch/fr/blog/automatisation-ia-support-client-pme-suisse) décrit un workflow interne plus détaillé.
 
 ## Questions fréquentes
 
@@ -204,11 +204,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -274,7 +274,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

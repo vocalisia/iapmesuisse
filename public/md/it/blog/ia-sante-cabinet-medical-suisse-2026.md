@@ -8,27 +8,27 @@ Source: https://iapmesuisse.ch/it/blog/ia-sante-cabinet-medical-suisse-2026
 
 ## IA per gli studi medici svizzeri: guida pratica 2026
 
-Uno studio medico svizzero gestisce in media**80-120 telefonate alla settimana**per prenotazioni di appuntamenti, richieste di ricette o domande amministrative. Al contempo, i vincoli normativi (LPMed, nLPD, assicurazioni) aggravano il carico amministrativo. L'intelligenza artificiale offre risposte concrete a queste sfide senza compromettere la qualità delle cure.
+Uno studio medico svizzero gestisce in media **80-120 telefonate alla settimana** per prenotazioni di appuntamenti, richieste di ricette o domande amministrative. Al contempo, i vincoli normativi (LPMed, nLPD, assicurazioni) aggravano il carico amministrativo. L'intelligenza artificiale offre risposte concrete a queste sfide senza compromettere la qualità delle cure.
 
-> Per il contesto generale, vedere la[guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale, vedere la [guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Tre applicazioni prioritarie in uno studio svizzero
 
 ### Prenotazione appuntamenti IA 24/7
 
-Un agente vocale IA in francese, tedesco e italiano gestisce le chiamate in entrata: qualificazione della richiesta (urgenza, consultazione, rinnovo), proposta di uno slot, conferma via SMS, aggiornamento dell'agenda del medico. Percentuale di chiamate risolte senza intervento umano:**55-70 %**. Disponibilità**24/7**, inclusi weekend e giorni festivi.
+Un agente vocale IA in francese, tedesco e italiano gestisce le chiamate in entrata: qualificazione della richiesta (urgenza, consultazione, rinnovo), proposta di uno slot, conferma via SMS, aggiornamento dell'agenda del medico. Percentuale di chiamate risolte senza intervento umano: **55-70 %**. Disponibilità **24/7**, inclusi weekend e giorni festivi.
 
-Per uno studio con 2 medici, questo libera**8-12 ore alla settimana**all'assistente medico, che può concentrarsi sull'accoglienza fisica e sui compiti complessi.
+Per uno studio con 2 medici, questo libera **8-12 ore alla settimana** all'assistente medico, che può concentrarsi sull'accoglienza fisica e sui compiti complessi.
 
-Vedere[Assistente vocale IA per PMI: guida completa](https://iapmesuisse.ch/fr/blog/assistant-vocal-ia-pme-guide-complet).
+Vedere [Assistente vocale IA per PMI: guida completa](https://iapmesuisse.ch/fr/blog/assistant-vocal-ia-pme-guide-complet).
 
 ### Promemoria e riduzione dei no-show
 
-L'IA invia automaticamente un promemoria via SMS e/o WhatsApp 48 ore e 24 ore prima di ogni appuntamento, includendo le istruzioni di preparazione specifiche (digiuno, sospensione di determinati farmaci). Il tasso di no-show negli studi che utilizzano questi promemoria IA scende dal**12 % a meno del 3 %**.
+L'IA invia automaticamente un promemoria via SMS e/o WhatsApp 48 ore e 24 ore prima di ogni appuntamento, includendo le istruzioni di preparazione specifiche (digiuno, sospensione di determinati farmaci). Il tasso di no-show negli studi che utilizzano questi promemoria IA scende dal **12 % a meno del 3 %**.
 
 ### Gestione delle prescrizioni e dei rinnovi
 
-L'agente IA riceve le richieste di rinnovo delle ricette, verifica i criteri (tempo dall'ultima consultazione, tipo di farmaco, assenza di controindicazioni annotate nella cartella clinica), genera una bozza di ricetta per la rapida validazione del medico e notifica il paziente. Guadagno:**-60 % del tempo medico dedicato ai rinnovi semplici**.
+L'agente IA riceve le richieste di rinnovo delle ricette, verifica i criteri (tempo dall'ultima consultazione, tipo di farmaco, assenza di controindicazioni annotate nella cartella clinica), genera una bozza di ricetta per la rapida validazione del medico e notifica il paziente. Guadagno: **-60 % del tempo medico dedicato ai rinnovi semplici**.
 
 ## 2. Conformità nLPD e LPMed
 
@@ -36,7 +36,7 @@ Lo studio medico è soggetto a due livelli normativi principali.
 
 ### nLPD (dati personali)
 
-I dati medici sono**dati personali degni di particolare protezione**ai sensi dell'art. 5 nLPD. Obblighi specifici:
+I dati medici sono **dati personali degni di particolare protezione** ai sensi dell'art. 5 nLPD. Obblighi specifici:
 
 - Hosting in Svizzera obbligatorio (Infomaniak, HIN).
 
@@ -50,11 +50,11 @@ L'IFPDT (Incaricato federale della protezione dei dati e della trasparenza) è l
 
 ### LPMed (legge sulle professioni mediche)
 
-La responsabilità medica rimane interamente in capo al medico. L'IA può solo**assistere**: preparare, proporre, notificare. Ogni decisione medica rimane umana.
+La responsabilità medica rimane interamente in capo al medico. L'IA può solo **assistere**: preparare, proporre, notificare. Ogni decisione medica rimane umana.
 
 ### Hosting raccomandato
 
-**HIN (Health Info Net AG)**propone soluzioni di hosting specifiche per il settore medico svizzero, certificate secondo i requisiti di Swissmedic e ODAS. È il riferimento per qualsiasi studio che desideri la massima conformità.
+**HIN (Health Info Net AG)** propone soluzioni di hosting specifiche per il settore medico svizzero, certificate secondo i requisiti di Swissmedic e ODAS. È il riferimento per qualsiasi studio che desideri la massima conformità.
 
 ## 3. Strumenti IA consigliati per gli studi svizzeri
 
@@ -68,11 +68,11 @@ La responsabilità medica rimane interamente in capo al medico. L'IA può solo**
 
 ## 4. ROI per uno studio con 2 medici
 
-- Accoglienza telefonica IA: -8 ore/settimana assistente × perimetro personalizzato/ora × 50 settimane =**perimetro personalizzatono**.
+- Accoglienza telefonica IA: -8 ore/settimana assistente × perimetro personalizzato/ora × 50 settimane = **perimetro personalizzatono**.
 
-- Riduzione no-show (-9 %) × 20 consultazioni/settimana × perimetro personalizzato/consultazione × 50 settimane =**+perimetro personalizzatono**.
+- Riduzione no-show (-9 %) × 20 consultazioni/settimana × perimetro personalizzato/consultazione × 50 settimane = **+perimetro personalizzatono**.
 
-- Rinnovi automatizzati: -2 ore/settimana medico × perimetro personalizzato/ora × 50 settimane =**+perimetro personalizzatono di tempo medico liberato**.
+- Rinnovi automatizzati: -2 ore/settimana medico × perimetro personalizzato/ora × 50 settimane = **+perimetro personalizzatono di tempo medico liberato**.
 
 - **ROI totale: +perimetro personalizzatono**.
 
@@ -100,11 +100,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

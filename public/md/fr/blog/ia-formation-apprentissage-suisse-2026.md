@@ -8,19 +8,19 @@ Source: https://iapmesuisse.ch/fr/blog/ia-formation-apprentissage-suisse-2026
 
 ## IA pour la formation professionnelle et l'apprentissage en Suisse: guide 2026
 
-La Suisse est fière de son système de formation duale:**deux tiers des jeunes**passent par un apprentissage. Les centres de formation professionnelle (CFC, AFP, maturité professionnelle) et les écoles privées font face à une exigence croissante d'individualisation pédagogique. L'IA permet enfin de tenir cette promesse à grande échelle.
+La Suisse est fière de son système de formation duale: **deux tiers des jeunes** passent par un apprentissage. Les centres de formation professionnelle (CFC, AFP, maturité professionnelle) et les écoles privées font face à une exigence croissante d'individualisation pédagogique. L'IA permet enfin de tenir cette promesse à grande échelle.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Cinq applications IA dans la formation suisse
 
 ### Parcours d'apprentissage adaptatif
 
-L'IA analyse les performances de chaque apprenant (résultats, temps passé, erreurs fréquentes), identifie les lacunes et adapte automatiquement le contenu et le rythme. Résultat documenté dans les études internationales:**+25 à 40 % de taux de réussite**par rapport aux formations standardisées.
+L'IA analyse les performances de chaque apprenant (résultats, temps passé, erreurs fréquentes), identifie les lacunes et adapte automatiquement le contenu et le rythme. Résultat documenté dans les études internationales: **+25 à 40 % de taux de réussite** par rapport aux formations standardisées.
 
 ### Création de contenu pédagogique IA
 
-Claude ou GPT-4 génère des quiz, des exercices corrigés, des résumés de modules, des cas pratiques et des simulations de situations professionnelles en FR/DE/IT. Un formateur qui créait 8 heures de contenu par semaine en crée désormais**24 heures**avec la même charge.
+Claude ou GPT-4 génère des quiz, des exercices corrigés, des résumés de modules, des cas pratiques et des simulations de situations professionnelles en FR/DE/IT. Un formateur qui créait 8 heures de contenu par semaine en crée désormais **24 heures** avec la même charge.
 
 ### Chatbot tuteur 24/7
 
@@ -28,7 +28,7 @@ Un agent IA répond aux questions des apprenants en dehors des heures de cours, 
 
 ### Évaluation et correction automatisée
 
-L'IA corrige les exercices écrits, les analyses de cas et les travaux pratiques, fournit un feedback personnalisé et attribue une note indicative. Le formateur valide et enrichit. Gain:**-60 % du temps de correction**.
+L'IA corrige les exercices écrits, les analyses de cas et les travaux pratiques, fournit un feedback personnalisé et attribue une note indicative. Le formateur valide et enrichit. Gain: **-60 % du temps de correction**.
 
 ### Simulation de situations professionnelles
 
@@ -36,7 +36,7 @@ Des agents IA simulent des clients, des patients ou des interlocuteurs professio
 
 ## 2. Conformité LFPr et nLPD
 
-La formation professionnelle en Suisse est régie par la**Loi sur la formation professionnelle (LFPr)**et supervisée par le SEFRI. Points clés pour l'IA:
+La formation professionnelle en Suisse est régie par la **Loi sur la formation professionnelle (LFPr)** et supervisée par le SEFRI. Points clés pour l'IA:
 
 - Les résultats académiques sont des données personnelles sensibles: hébergement Suisse requis.
 
@@ -56,11 +56,11 @@ La formation professionnelle en Suisse est régie par la**Loi sur la formation p
 
 ## 4. ROI pour un centre de formation de 5 formateurs
 
-- Création contenu (+3×):**-60h/semaine**de travail répétitif.
+- Création contenu (+3×): **-60h/semaine** de travail répétitif.
 
-- Correction automatisée (-60 %):**-8h/semaine/formateur**.
+- Correction automatisée (-60 %): **-8h/semaine/formateur**.
 
-- Chatbot tuteur:**+25 % de taux de réussite**= meilleure réputation, plus d'inscriptions.
+- Chatbot tuteur: **+25 % de taux de réussite** = meilleure réputation, plus d'inscriptions.
 
 - **ROI indirect: fort**, principalement par amélioration qualitative et capacité à accepter plus d'apprenants.
 
@@ -88,7 +88,7 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
@@ -158,7 +158,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

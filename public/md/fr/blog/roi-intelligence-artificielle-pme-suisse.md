@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/fr/blog/roi-intelligence-artificielle-pme-suisse
 
 ## ROI IA PME suisse: méthode de calcul 2026
 
-Le ROI d’un projet d’intelligence artificielle ne se résume pas à une promesse de temps gagné. Pour une PME suisse, la bonne question est plus précise:**quelle amélioration vérifiable un usage donné apporte-t-il, à quel coût complet, avec quel niveau de risque et dans quel délai observé?**
+Le ROI d’un projet d’intelligence artificielle ne se résume pas à une promesse de temps gagné. Pour une PME suisse, la bonne question est plus précise: **quelle amélioration vérifiable un usage donné apporte-t-il, à quel coût complet, avec quel niveau de risque et dans quel délai observé?**
 
-Cette page propose une méthode de décision, pas un pourcentage universel. Les résultats dépendent du processus, des données, de l’adoption par les équipes et de la capacité réelle à réaffecter le temps libéré. Le portail PME de la Confédération rappelle que les cas d’usage doivent être évalués au cas par cas et que les solutions complexes ne sont généralement pas des produits prêts à poser.[Voir l’analyse pour les PME](https://www.kmu.admin.ch/fr/les-opportunites-de-lintelligence-artificielle-pour-les-pme-suisses).
+Cette page propose une méthode de décision, pas un pourcentage universel. Les résultats dépendent du processus, des données, de l’adoption par les équipes et de la capacité réelle à réaffecter le temps libéré. Le portail PME de la Confédération rappelle que les cas d’usage doivent être évalués au cas par cas et que les solutions complexes ne sont généralement pas des produits prêts à poser. [Voir l’analyse pour les PME](https://www.kmu.admin.ch/fr/les-opportunites-de-lintelligence-artificielle-pour-les-pme-suisses).
 
 ## Réponse courte: quand un projet IA crée-t-il de la valeur?
 
@@ -22,9 +22,9 @@ La mesure la plus fiable compare une situation avant et après le pilote: délai
 
 Deux entreprises utilisant le même outil peuvent obtenir des résultats opposés. La première dispose de documents structurés, d’une tâche répétitive et d’un responsable de processus; la seconde rencontre des exceptions fréquentes et ne prévoit aucune validation. Le temps « économisé » n’a alors pas la même valeur.
 
-Les autorités suisses soulignent à la fois le potentiel de l’IA pour la décision, la production, la logistique ou le contrôle qualité, et les difficultés d’adoption, de compétences et de confiance. Une automatisation complète n’est pas une conclusion par défaut: une vérification humaine reste nécessaire lorsque l’erreur a une conséquence métier, juridique ou client.[Opportunités et limites pour les PME](https://www.kmu.admin.ch/fr/les-opportunites-de-lintelligence-artificielle-pour-les-pme-suisses).
+Les autorités suisses soulignent à la fois le potentiel de l’IA pour la décision, la production, la logistique ou le contrôle qualité, et les difficultés d’adoption, de compétences et de confiance. Une automatisation complète n’est pas une conclusion par défaut: une vérification humaine reste nécessaire lorsque l’erreur a une conséquence métier, juridique ou client. [Opportunités et limites pour les PME](https://www.kmu.admin.ch/fr/les-opportunites-de-lintelligence-artificielle-pour-les-pme-suisses).
 
-Le Contrôle fédéral des finances propose une lecture utile: fiabilité, rentabilité et compétences doivent être considérées ensemble. Un gain économique annoncé sans qualité contrôlée, ou un système fiable sans équipe capable de l’exploiter, n’est pas un ROI défendable.[Guide d’audit de l’IA](https://www.efk.admin.ch/fr/fachtexte/guide-relatif-a-laudit-de-lintelligence-artificielle-au-sein-de-ladministration-federale/).
+Le Contrôle fédéral des finances propose une lecture utile: fiabilité, rentabilité et compétences doivent être considérées ensemble. Un gain économique annoncé sans qualité contrôlée, ou un système fiable sans équipe capable de l’exploiter, n’est pas un ROI défendable. [Guide d’audit de l’IA](https://www.efk.admin.ch/fr/fachtexte/guide-relatif-a-laudit-de-lintelligence-artificielle-au-sein-de-ladministration-federale/).
 
 ## La formule de base et ce qu’elle oublie souvent
 
@@ -40,7 +40,7 @@ Le coût complet ne se limite pas à un abonnement ou à une intégration. Il co
 
 Commencez par une phrase sans jargon: « réduire les reprises sur les demandes entrantes », « retrouver plus vite l’information dans les dossiers », ou « préparer un premier brouillon qui reste validé par un collaborateur ». « Mettre de l’IA dans le service client » n’est pas un résultat mesurable.
 
-Le bon candidat est fréquent, produit un résultat identifiable, utilise des sources accessibles légalement et possède un responsable métier. Les décisions médicales, juridiques, financières ou RH exigent des contrôles renforcés; elles ne doivent pas être assimilées à une simple aide à la rédaction. Pour cadrer les usages, consultez notre[guide des agents IA pour PME](https://iapmesuisse.ch/fr/blog/agent-ia-pme-suisse-guide-2026)et notre page sur[l’automatisation IA](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+Le bon candidat est fréquent, produit un résultat identifiable, utilise des sources accessibles légalement et possède un responsable métier. Les décisions médicales, juridiques, financières ou RH exigent des contrôles renforcés; elles ne doivent pas être assimilées à une simple aide à la rédaction. Pour cadrer les usages, consultez notre [guide des agents IA pour PME](https://iapmesuisse.ch/fr/blog/agent-ia-pme-suisse-guide-2026) et notre page sur [l’automatisation IA](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## Étape 2: définir une ligne de base avant le pilote
 
@@ -60,7 +60,7 @@ Comparez des périodes comparables. Une baisse de demandes, un changement d’é
 
 Classez les coûts par catégories: cadrage du processus, mise en œuvre et tests, préparation des données, formation, exploitation, contrôles périodiques et gestion des incidents. Retenez les coûts incrémentaux et traçables: ceux qui n’existeraient pas sans le pilote ou qui changent parce qu’il existe.
 
-Un registre des usages est utile lorsque plusieurs outils circulent déjà dans l’entreprise. Il rend visibles les données utilisées, la finalité, le responsable et les contrôles.[Méthode de registre des usages IA](https://iapmesuisse.ch/fr/blog/registre-usages-ia-pme-suisse-nlpd).
+Un registre des usages est utile lorsque plusieurs outils circulent déjà dans l’entreprise. Il rend visibles les données utilisées, la finalité, le responsable et les contrôles. [Méthode de registre des usages IA](https://iapmesuisse.ch/fr/blog/registre-usages-ia-pme-suisse-nlpd).
 
 ## Étape 4: distinguer temps libéré, valeur captée et bénéfice net
 
@@ -72,7 +72,7 @@ Les valeurs les plus défendables sont: une diminution documentée des reprises,
 
 Un pilote sérieux délimite le flux, les données autorisées, les personnes impliquées, le responsable métier et les conditions d’arrêt. Il prévoit un échantillon de contrôle: sorties sans IA, sorties assistées, sorties refusées ou corrigées. Cela vérifie la vitesse et les erreurs introduites.
 
-Le portail PME recommande de commencer par une stratégie et de tenir compte des risques liés aux nouveaux outils.[Cinq conseils pour intégrer l’IA](https://www.kmu.admin.ch/fr/cinq-conseils-pour-integrer-efficacement-lia-dans-son-entreprise). Pour un chatbot, la qualité de l’escalade vers une personne est un critère de réussite au même titre que la rapidité.[Guide chatbot IA](https://iapmesuisse.ch/fr/blog/chatbot-ia-service-client-pme-suisse).
+Le portail PME recommande de commencer par une stratégie et de tenir compte des risques liés aux nouveaux outils. [Cinq conseils pour intégrer l’IA](https://www.kmu.admin.ch/fr/cinq-conseils-pour-integrer-efficacement-lia-dans-son-entreprise). Pour un chatbot, la qualité de l’escalade vers une personne est un critère de réussite au même titre que la rapidité. [Guide chatbot IA](https://iapmesuisse.ch/fr/blog/chatbot-ia-service-client-pme-suisse).
 
 ## Repères sectoriels: quoi mesurer avant de décider
 
@@ -133,13 +133,13 @@ Cette approche évite le faux raccourci « une première version est générée,
 
 Un agent d’assistance peut aider à classer des demandes, retrouver une information dans une base validée et préparer une réponse. Le KPI à privilégier n’est pas uniquement le nombre de messages traités. Suivez aussi les réponses incomplètes, les escalades nécessaires, les corrections faites par l’équipe et les sujets pour lesquels l’outil ne doit jamais répondre seul.
 
-Une bonne configuration prévoit des limites explicites: l’agent ne confirme pas un engagement contractuel, n’interprète pas un dossier sensible, n’invente pas une disponibilité et transmet immédiatement les demandes qui nécessitent un jugement humain. La valeur arrive lorsque ces règles réduisent les recherches répétitives tout en maintenant une expérience client cohérente. Le[guide chatbot IA pour PME](https://iapmesuisse.ch/fr/blog/chatbot-ia-service-client-pme-suisse)détaille cette logique d’escalade et de validation.
+Une bonne configuration prévoit des limites explicites: l’agent ne confirme pas un engagement contractuel, n’interprète pas un dossier sensible, n’invente pas une disponibilité et transmet immédiatement les demandes qui nécessitent un jugement humain. La valeur arrive lorsque ces règles réduisent les recherches répétitives tout en maintenant une expérience client cohérente. Le [guide chatbot IA pour PME](https://iapmesuisse.ch/fr/blog/chatbot-ia-service-client-pme-suisse) détaille cette logique d’escalade et de validation.
 
 ## Exemple de raisonnement: données financières et comptables
 
 Dans la finance ou la comptabilité, un outil peut assister la lecture de pièces, le rapprochement ou la détection d’anomalies. Ici, la mesure de valeur doit rester compatible avec une piste d’audit. Un résultat peut être utile s’il aide à retrouver plus vite une exception, à préparer une liste de vérifications ou à standardiser une première lecture. Il n’est pas acceptable de considérer une suggestion comme une écriture validée sans le contrôle requis.
 
-Le pilote doit donc définir les droits d’accès, les pièces autorisées, les journaux conservés, le mode de correction et le rôle final de la personne compétente. La valeur mesurée comprend la réduction des recherches et des reprises, mais aussi la capacité à expliquer pourquoi une exception a été signalée ou rejetée. Notre[guide IA finance et comptabilité](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-finance-comptabilite-pme-suisse)aide à cadrer ces usages sans confondre assistance et décision.
+Le pilote doit donc définir les droits d’accès, les pièces autorisées, les journaux conservés, le mode de correction et le rôle final de la personne compétente. La valeur mesurée comprend la réduction des recherches et des reprises, mais aussi la capacité à expliquer pourquoi une exception a été signalée ou rejetée. Notre [guide IA finance et comptabilité](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-finance-comptabilite-pme-suisse) aide à cadrer ces usages sans confondre assistance et décision.
 
 ## Inclure l’adoption dans le calcul
 
@@ -147,19 +147,19 @@ Une solution techniquement correcte n’apporte pas de valeur si les personnes l
 
 N’interprétez pas tout refus comme une résistance au changement. Il peut révéler un défaut de conception, une donnée absente, une règle métier ignorée ou un risque que le pilote n’avait pas identifié. Les retours des utilisateurs doivent alimenter le cycle de correction, au même titre que les mesures quantitatives.
 
-Le portail PME suisse insiste sur l’importance de l’expérience, de la compréhension des limites techniques et du regard critique des collaborateurs.[Conseils d’intégration de l’IA](https://www.kmu.admin.ch/fr/cinq-conseils-pour-integrer-efficacement-lia-dans-son-entreprise). Dans la pratique, cela signifie: former aux cas autorisés, expliquer les limites, donner un moyen simple de signaler une sortie douteuse et garder une décision humaine accessible.
+Le portail PME suisse insiste sur l’importance de l’expérience, de la compréhension des limites techniques et du regard critique des collaborateurs. [Conseils d’intégration de l’IA](https://www.kmu.admin.ch/fr/cinq-conseils-pour-integrer-efficacement-lia-dans-son-entreprise). Dans la pratique, cela signifie: former aux cas autorisés, expliquer les limites, donner un moyen simple de signaler une sortie douteuse et garder une décision humaine accessible.
 
 ## Mesurer les risques avant qu’ils deviennent un coût caché
 
 Un projet peut paraître rentable jusqu’au premier incident: une donnée envoyée au mauvais endroit, une réponse erronée envoyée à un client, une information obsolète réutilisée ou une validation impossible à reconstituer. Ces risques ne doivent pas être ajoutés à la fin d’un dossier; ils sont une partie du coût complet et du seuil de qualité.
 
-Avant de généraliser, vérifiez au minimum la provenance des données, les personnes autorisées, la durée de conservation, la possibilité de corriger une sortie, les journaux disponibles et le chemin d’escalade. Les exigences exactes varient selon le secteur et le cas d’usage. La Suisse prépare son cadre réglementaire en mettant notamment l’accent sur la transparence, la protection des données et la surveillance.[Informations de l’Office fédéral de la justice](https://www.bj.admin.ch/fr/intelligence-artificielle).
+Avant de généraliser, vérifiez au minimum la provenance des données, les personnes autorisées, la durée de conservation, la possibilité de corriger une sortie, les journaux disponibles et le chemin d’escalade. Les exigences exactes varient selon le secteur et le cas d’usage. La Suisse prépare son cadre réglementaire en mettant notamment l’accent sur la transparence, la protection des données et la surveillance. [Informations de l’Office fédéral de la justice](https://www.bj.admin.ch/fr/intelligence-artificielle).
 
 La bonne question n’est pas « le risque est-il nul? », mais « le risque est-il connu, surveillé et acceptable au regard du processus? ». Une réponse honnête peut conduire à limiter le pilote à des données non sensibles, à ajouter une validation ou à choisir un autre cas d’usage. C’est une décision de qualité, pas un échec.
 
 ## Décider: poursuivre, ajuster ou arrêter
 
-La fin d’un pilote n’oblige pas à généraliser. Prévoyez dès le départ trois décisions possibles.**Poursuivre**si les indicateurs et la qualité sont au niveau attendu.**Ajuster**si la valeur est possible mais que les données, règles ou formations doivent être améliorées.**Arrêter**si le cas d’usage ne produit pas d’effet mesurable ou introduit un risque disproportionné.
+La fin d’un pilote n’oblige pas à généraliser. Prévoyez dès le départ trois décisions possibles. **Poursuivre** si les indicateurs et la qualité sont au niveau attendu. **Ajuster** si la valeur est possible mais que les données, règles ou formations doivent être améliorées. **Arrêter** si le cas d’usage ne produit pas d’effet mesurable ou introduit un risque disproportionné.
 
 Une décision d’arrêt est utile lorsqu’elle évite d’étendre un outil inadapté. Documentez le motif, les mesures observées et les conditions qui pourraient permettre de réexaminer le sujet plus tard. Cette mémoire évite de recommencer le même essai sans savoir pourquoi il avait échoué.
 
@@ -187,21 +187,23 @@ Parce qu’elle masque les différences de processus, de données, de qualité e
 
 ## Les erreurs qui faussent le calcul
 
-**Compter des économies sans réaffectation.**Un temps libéré qui ne crée aucune capacité, qualité ou dépense évitée ne constitue pas un bénéfice net.
+**Compter des économies sans réaffectation.** Un temps libéré qui ne crée aucune capacité, qualité ou dépense évitée ne constitue pas un bénéfice net.
 
-**Oublier la qualité.**Une réponse rapide mais erronée augmente les reprises et peut dégrader la relation client; mesurez corrections et escalades.
+**Oublier la qualité.** Une réponse rapide mais erronée augmente les reprises et peut dégrader la relation client; mesurez corrections et escalades.
 
-**Lancer un outil sans responsable métier.**Quelqu’un doit posséder le résultat, les règles d’acceptation et la décision de poursuivre.
+**Lancer un outil sans responsable métier.** Quelqu’un doit posséder le résultat, les règles d’acceptation et la décision de poursuivre.
 
-**Mélanger des données sensibles et une expérimentation.**Les accès, la finalité, la conservation et la validation doivent être définis avant tout partage de données clients ou collaborateurs.
+**Mélanger des données sensibles et une expérimentation.** Les accès, la finalité, la conservation et la validation doivent être définis avant tout partage de données clients ou collaborateurs.
 
-**Comparer des périodes non comparables.**Notez les changements de volume, de saison, d’équipe ou de procédure pouvant expliquer le résultat.
+**Comparer des périodes non comparables.** Notez les changements de volume, de saison, d’équipe ou de procédure pouvant expliquer le résultat.
 
 ## Gouvernance, données et confiance
 
-La rentabilité ne dispense pas de gouvernance. En Suisse, les autorités mettent l’accent sur la transparence, la protection des données, la non-discrimination et la surveillance.[État de la réglementation IA en Suisse](https://www.bj.admin.ch/fr/intelligence-artificielle). L’objectif pratique pour une PME est de savoir quel outil est utilisé, pour quelle finalité, avec quelles données, qui y accède et qui intervient quand le résultat est douteux.
+La rentabilité ne dispense pas de gouvernance. En Suisse, les autorités mettent l’accent sur la transparence, la protection des données, la non-discrimination et la surveillance. [État de la réglementation IA en Suisse](https://www.bj.admin.ch/fr/intelligence-artificielle). L’objectif pratique pour une PME est de savoir quel outil est utilisé, pour quelle finalité, avec quelles données, qui y accède et qui intervient quand le résultat est douteux.
 
-Le Contrôle fédéral des finances rappelle qu’une IA doit être évaluée sur plusieurs dimensions, pas uniquement sur une performance apparente.[Gouvernance de l’IA](https://www.efk.admin.ch/fr/fachtexte/quand-le-pilote-automatique-prend-le-relais-la-bonne-gouvernance-a-lere-de-lia/). Dans les processus sensibles, ce garde-fou est une condition de valeur.
+Le Contrôle fédéral des finances rappelle qu’une IA doit être évaluée sur plusieurs dimensions, pas uniquement sur une performance apparente. [Gouvernance de l’IA](https://www.efk.admin.ch/fr/fachtexte/quand-le-pilote-automatique-prend-le-relais-la-bonne-gouvernance-a-lere-de-lia/). Dans les processus sensibles, ce garde-fou est une condition de valeur.
+
+Le calcul de rentabilité éclaire une décision plus large: quel usage lancer, dans quel ordre et sous quelle responsabilité? Notre [feuille de route IA pour une PME suisse](https://iapmesuisse.ch/fr/blog/strategie-ia-pme-suisse-2026) relie ces choix aux résultats du pilote et aux conditions de déploiement.
 
 ## Checklist avant généralisation
 
@@ -221,7 +223,7 @@ Le Contrôle fédéral des finances rappelle qu’une IA doit être évaluée su
 
 ## À retenir
 
-Le ROI IA le plus crédible n’est pas une moyenne de marché: c’est la comparaison transparente entre une ligne de base, un pilote encadré et un résultat mesuré. Une PME peut commencer petit, mesurer honnêtement et décider ensuite d’étendre ou d’arrêter un cas d’usage. Si vous voulez cadrer le premier cas, passez par[notre page contact](https://iapmesuisse.ch/fr/contact).
+Le ROI IA le plus crédible n’est pas une moyenne de marché: c’est la comparaison transparente entre une ligne de base, un pilote encadré et un résultat mesuré. Une PME peut commencer petit, mesurer honnêtement et décider ensuite d’étendre ou d’arrêter un cas d’usage. Si vous voulez cadrer le premier cas, passez par [notre page contact](https://iapmesuisse.ch/fr/contact).
 
 ## Articles connexes
 
@@ -245,11 +247,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -315,7 +317,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

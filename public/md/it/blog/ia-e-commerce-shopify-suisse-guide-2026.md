@@ -8,27 +8,27 @@ Source: https://iapmesuisse.ch/it/blog/ia-e-commerce-shopify-suisse-guide-2026
 
 ## IA per l'e-commerce svizzero (Shopify, WooCommerce): guida pratica 2026
 
-L'e-commerce svizzero genera oltre**perimetro personalizzato miliardi**di fatturato nel 2025 (IFH Köln). Ma i negozi online svizzeri devono affrontare una concorrenza intensa da parte dei giganti tedeschi e francesi. Nel 2026 l'IA è il principale fattore di differenziazione per un negozio online svizzero di medie dimensioni.
+L'e-commerce svizzero genera oltre **perimetro personalizzato miliardi** di fatturato nel 2025 (IFH Köln). Ma i negozi online svizzeri devono affrontare una concorrenza intensa da parte dei giganti tedeschi e francesi. Nel 2026 l'IA è il principale fattore di differenziazione per un negozio online svizzero di medie dimensioni.
 
-> Per il contesto generale, vedere la[guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale, vedere la [guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Sette applicazioni IA per un negozio online svizzero
 
 ### Motore di raccomandazione prodotti
 
-L'IA analizza il comportamento di navigazione, gli acquisti passati e il profilo del visitatore per mostrare i prodotti più pertinenti. Aumento del carrello medio:**+12-22 %**a seconda del settore.
+L'IA analizza il comportamento di navigazione, gli acquisti passati e il profilo del visitatore per mostrare i prodotti più pertinenti. Aumento del carrello medio: **+12-22 %** a seconda del settore.
 
 ### Chatbot multilingue per il servizio clienti
 
-Un agente IA risponde alle domande frequenti (disponibilità, tempi di consegna, resi, pagamento) in FR/DE/IT/EN.**-45 % di ticket di supporto**, disponibilità 24/7. Vedere[Automazione WhatsApp Business con IA](https://iapmesuisse.ch/fr/blog/automatisation-whatsapp-business-ia-pme-suisse).
+Un agente IA risponde alle domande frequenti (disponibilità, tempi di consegna, resi, pagamento) in FR/DE/IT/EN. **-45 % di ticket di supporto**, disponibilità 24/7. Vedere [Automazione WhatsApp Business con IA](https://iapmesuisse.ch/fr/blog/automatisation-whatsapp-business-ia-pme-suisse).
 
 ### Generazione di descrizioni prodotto
 
-Claude o Mistral genera descrizioni ottimizzate per la SEO per ciascun prodotto nelle 4 lingue nazionali. Per un catalogo di 500 prodotti, il guadagno ammonta a**diverse centinaia di ore**.
+Claude o Mistral genera descrizioni ottimizzate per la SEO per ciascun prodotto nelle 4 lingue nazionali. Per un catalogo di 500 prodotti, il guadagno ammonta a **diverse centinaia di ore**.
 
 ### Previsione delle vendite e gestione delle scorte
 
-Modelli predittivi integrati in Shopify o WooCommerce per anticipare la domanda per SKU, gestire i riapprovvigionamenti ed evitare le rotture di stock durante i picchi (Black Friday, Natale). Vedere[IA per la logistica svizzera](https://iapmesuisse.ch/fr/blog/ia-logistique-supply-chain-suisse-2026).
+Modelli predittivi integrati in Shopify o WooCommerce per anticipare la domanda per SKU, gestire i riapprovvigionamenti ed evitare le rotture di stock durante i picchi (Black Friday, Natale). Vedere [IA per la logistica svizzera](https://iapmesuisse.ch/fr/blog/ia-logistique-supply-chain-suisse-2026).
 
 ### Prezzi dinamici
 
@@ -36,7 +36,7 @@ L'IA adegua i prezzi in tempo reale in base alla domanda, alle scorte, alla conc
 
 ### Recupero carrelli abbandonati con IA
 
-Sequenze e-mail/SMS/WhatsApp altamente personalizzate attivate dall'IA in base al profilo del cliente, al prodotto abbandonato e al tempo trascorso. Tasso di recupero:**8-18 %**dei carrelli abbandonati.
+Sequenze e-mail/SMS/WhatsApp altamente personalizzate attivate dall'IA in base al profilo del cliente, al prodotto abbandonato e al tempo trascorso. Tasso di recupero: **8-18 %** dei carrelli abbandonati.
 
 ### Rilevamento delle frodi
 
@@ -76,15 +76,15 @@ L'IA analizza ogni transazione in tempo reale per rilevare comportamenti fraudol
 
 ## 4. ROI per un negozio svizzero con perimetro personalizzatono
 
-- Raccomandazioni IA (+15 % carrello):**+perimetro personalizzatono**.
+- Raccomandazioni IA (+15 % carrello): **+perimetro personalizzatono**.
 
-- Chatbot (-40 % supporto):**-perimetro personalizzatono di perimetro personalizzato di supporto**.
+- Chatbot (-40 % supporto): **-perimetro personalizzatono di perimetro personalizzato di supporto**.
 
-- Recupero carrelli abbandonati (12 % × 15 % del fatturato abbandonato):**+perimetro personalizzatono**.
+- Recupero carrelli abbandonati (12 % × 15 % del fatturato abbandonato): **+perimetro personalizzatono**.
 
-- Previsione scorte (-25 % sovrascorte):**+perimetro personalizzatono di capitale liberato**.
+- Previsione scorte (-25 % sovrascorte): **+perimetro personalizzatono di capitale liberato**.
 
-- **ROI totale stimato: +perimetro personalizzatono**su un fatturato di perimetro personalizzato
+- **ROI totale stimato: +perimetro personalizzatono** su un fatturato di perimetro personalizzato
 
 ## Per approfondire
 
@@ -110,11 +110,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

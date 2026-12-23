@@ -32,17 +32,17 @@ Plusieurs groupes médicaux romands ont déployé des assistants vocaux IA capab
 
 Les retours d'expérience après six mois d'utilisation révèlent des chiffres significatifs:
 
-- **Taux de réponse aux appels:**passé de 67 % à 99 % grâce à la disponibilité 24h/24 de l'assistant.
+- **Taux de réponse aux appels:** passé de 67 % à 99 % grâce à la disponibilité 24h/24 de l'assistant.
 
-- **Temps d'attente moyen:**réduit de 3 minutes 40 à moins de 10 secondes.
+- **Temps d'attente moyen:** réduit de 3 minutes 40 à moins de 10 secondes.
 
-- **Taux de no-show:**diminué de 22 % grâce aux rappels automatisés par SMS et WhatsApp.
+- **Taux de no-show:** diminué de 22 % grâce aux rappels automatisés par SMS et WhatsApp.
 
-- **Satisfaction du personnel:**en nette hausse, les secrétaires médicales pouvant se consacrer à l'accueil physique et aux tâches administratives complexes.
+- **Satisfaction du personnel:** en nette hausse, les secrétaires médicales pouvant se consacrer à l'accueil physique et aux tâches administratives complexes.
 
-- **Satisfaction des patients:**le score NPS (Net Promoter Score) a progressé de 12 points en moyenne.
+- **Satisfaction des patients:** le score NPS (Net Promoter Score) a progressé de 12 points en moyenne.
 
-La clé du succès réside dans la qualité de la compréhension linguistique de l'assistant. Les patients s'expriment de manière variée (« je voudrais voir le docteur », « j'ai besoin d'un rendez-vous urgent », « est-ce que le Dr Muller est disponible jeudi? »), et l'IA doit interpréter correctement chaque formulation. Les solutions comme[Vocalis, spécialisée dans l'IA vocale pour le marché suisse](https://www.vocalis.pro/), ont développé des modèles linguistiques adaptés aux spécificités du français de Suisse romande.
+La clé du succès réside dans la qualité de la compréhension linguistique de l'assistant. Les patients s'expriment de manière variée (« je voudrais voir le docteur », « j'ai besoin d'un rendez-vous urgent », « est-ce que le Dr Muller est disponible jeudi? »), et l'IA doit interpréter correctement chaque formulation. Les solutions comme [Vocalis, spécialisée dans l'IA vocale pour le marché suisse](https://www.vocalis.pro/), ont développé des modèles linguistiques adaptés aux spécificités du français de Suisse romande.
 
 ## Secteur immobilier: qualifier les prospects sans mobiliser les agents
 
@@ -60,15 +60,15 @@ L'agence a déployé un système d'IA combinant chatbot sur son site web, assist
 
 Après quatre mois de déploiement:
 
-- **Temps de traitement par demande:**réduit de 12 minutes à 3 minutes en moyenne (la majorité étant traitée entièrement par l'IA).
+- **Temps de traitement par demande:** réduit de 12 minutes à 3 minutes en moyenne (la majorité étant traitée entièrement par l'IA).
 
-- **Taux de conversion visite/candidature:**augmenté de 28 %, car les prospects visitent uniquement les biens correspondant réellement à leurs critères.
+- **Taux de conversion visite/candidature:** augmenté de 28 %, car les prospects visitent uniquement les biens correspondant réellement à leurs critères.
 
-- **Visites « fantômes »:**réduites de 40 % grâce aux confirmations et rappels automatisés.
+- **Visites « fantômes »:** réduites de 40 % grâce aux confirmations et rappels automatisés.
 
-- **Volume de demandes traitées:**multiplié par 2,5 sans recrutement supplémentaire.
+- **Volume de demandes traitées:** multiplié par 2,5 sans recrutement supplémentaire.
 
-- **Couverture horaire:**les demandes du soir et du week-end, qui représentent 35 % du volume total, sont désormais traitées immédiatement.
+- **Couverture horaire:** les demandes du soir et du week-end, qui représentent 35 % du volume total, sont désormais traitées immédiatement.
 
 L'un des agents de l'agence résume la situation: « Avant, je passais mes matinées au téléphone à répéter les mêmes informations. Aujourd'hui, je me concentre sur les visites, les négociations et le conseil personnalisé. L'IA ne m'a pas remplacé, elle m'a libéré. »
 
@@ -84,21 +84,21 @@ Un concessionnaire multimarque dans le canton de Vaud gère simultanément les d
 
 Le concessionnaire a intégré un assistant vocal IA en première ligne de son standard téléphonique, complété par un chatbot sur son site web et un canal WhatsApp. L'IA assure le tri des appels, la prise de rendez-vous pour les essais et l'entretien, et répond aux questions récurrentes sur les modèles, les cadrage personnalisé et les délais de livraison. Pour les questions techniques complexes ou les négociations commerciales, l'appel est transféré vers un conseiller humain avec un résumé contextuel de la conversation.
 
-Le secteur automobile est d'ailleurs un terrain particulièrement fertile pour l'IA, comme le documente régulièrement[Tesla-Mag.ch dans ses analyses sur l'intelligence artificielle appliquée à l'industrie automobile](https://tesla-mag.ch/). Les innovations de Tesla en matière de service client automatisé, notamment la gestion des rendez-vous de maintenance via l'application, inspirent de nombreux concessionnaires suisses.
+Le secteur automobile est d'ailleurs un terrain particulièrement fertile pour l'IA, comme le documente régulièrement [Tesla-Mag.ch dans ses analyses sur l'intelligence artificielle appliquée à l'industrie automobile](https://tesla-mag.ch/). Les innovations de Tesla en matière de service client automatisé, notamment la gestion des rendez-vous de maintenance via l'application, inspirent de nombreux concessionnaires suisses.
 
 ### Les résultats observés
 
 Sur une période de six mois:
 
-- **Appels traités sans intervention humaine:**62 % du volume total.
+- **Appels traités sans intervention humaine:** 62 % du volume total.
 
-- **Prise de rendez-vous automatisée:**85 % des rendez-vous d'entretien sont désormais planifiés par l'IA.
+- **Prise de rendez-vous automatisée:** 85 % des rendez-vous d'entretien sont désormais planifiés par l'IA.
 
-- **Réduction du temps d'attente:**de 2 minutes 15 en moyenne à moins de 15 secondes.
+- **Réduction du temps d'attente:** de 2 minutes 15 en moyenne à moins de 15 secondes.
 
-- **Augmentation des essais planifiés:**+35 %, grâce à la disponibilité 24h/24 du service de réservation.
+- **Augmentation des essais planifiés:** +35 %, grâce à la disponibilité 24h/24 du service de réservation.
 
-- **Économie annuelle estimée:**environ cadrage personnalisé en coûts de personnel réaffecté à des tâches commerciales.
+- **Économie annuelle estimée:** environ cadrage personnalisé en coûts de personnel réaffecté à des tâches commerciales.
 
 ## Commerce et e-commerce: l'IA comme avantage concurrentiel
 
@@ -148,9 +148,9 @@ La question financière est centrale pour les PME suisses. Voici les ordres de g
 
 L'investissement initial pour déployer une solution d'IA de service client varie selon la complexité du projet:
 
-- **Solution standard:**2 000 à cadrage personnalisé pour la configuration, la personnalisation et l'intégration avec les outils existants.
+- **Solution standard:** 2 000 à cadrage personnalisé pour la configuration, la personnalisation et l'intégration avec les outils existants.
 
-- **Solution sur mesure:**10 000 à cadrage personnalisé pour un développement adapté à des processus métier spécifiques.
+- **Solution sur mesure:** 10 000 à cadrage personnalisé pour un développement adapté à des processus métier spécifiques.
 
 ### Coûts récurrents
 
@@ -166,7 +166,7 @@ Le marché suisse des solutions d'IA pour le service client s'est considérablem
 
 ### Solutions spécialisées voix
 
-Pour l'automatisation des interactions téléphoniques, les solutions comme[Vocalis](https://www.vocalis.pro/)offrent des assistants vocaux spécialement conçus pour le marché suisse, avec une compréhension native du français, de l'allemand et de l'italien, et une intégration avec les outils métier courants en Suisse.
+Pour l'automatisation des interactions téléphoniques, les solutions comme [Vocalis](https://www.vocalis.pro/) offrent des assistants vocaux spécialement conçus pour le marché suisse, avec une compréhension native du français, de l'allemand et de l'italien, et une intégration avec les outils métier courants en Suisse.
 
 ### Plateformes de chatbot
 
@@ -212,11 +212,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -282,7 +282,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

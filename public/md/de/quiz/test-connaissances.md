@@ -1,6 +1,6 @@
-# Test de connaissances IA | IAPME Suisse
+# KI-Wissenstest: Testen Sie Ihr Wissen | IAPME Suisse
 
-> Quiz interactif pour tester les connaissances de base sur l’intelligence artificielle et ses usages en entreprise.
+> Interaktives Quiz zu den Grundlagen der künstlichen Intelligenz und ihrem Einsatz im Unternehmen.
 
 Source: https://iapmesuisse.ch/de/quiz/test-connaissances
 

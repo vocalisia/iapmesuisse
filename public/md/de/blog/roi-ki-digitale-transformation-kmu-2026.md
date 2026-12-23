@@ -34,7 +34,7 @@ Für ein KMU mit 20 bis 50 Mitarbeitenden, das ein umfassendes KI-Projekt implem
 
 Der Gesamtnutzen gliedert sich in drei Ebenen:
 
-**Produktivitätsgewinne**(sofort quantifizierbar):
+**Produktivitätsgewinne** (sofort quantifizierbar):
 
 - Eingesparte Arbeitsstunden × Vollkostenansatz pro Stunde.
 
@@ -42,7 +42,7 @@ Der Gesamtnutzen gliedert sich in drei Ebenen:
 
 - Beschleunigte Durchlaufzeiten (schnellere Offerten, kürzere Fakturierungszyklen).
 
-**Umsatzgewinne**(wachstumsbezogen):
+**Umsatzgewinne** (wachstumsbezogen):
 
 - Neukundenaquisition durch bessere Erreichbarkeit oder Sichtbarkeit.
 
@@ -50,7 +50,7 @@ Der Gesamtnutzen gliedert sich in drei Ebenen:
 
 - Zusatzverkäufe durch KI-gestützte Empfehlungen.
 
-**Risikoreduzierung**(weniger sichtbar, aber real):
+**Risikoreduzierung** (weniger sichtbar, aber real):
 
 - Automatisierte nDSG-Konformität (maximale Strafe bei Datenpannen: individueller Projektumfang).
 
@@ -60,7 +60,7 @@ Der Gesamtnutzen gliedert sich in drei Ebenen:
 
 **ROI = (Gesamtnutzen – TCO) / TCO × 100**
 
-Konkretes Beispiel: Ein Genfer Industriebetrieb investiert individueller Projektumfang über 3 Jahre und generiert individueller Projektumfang kumulierten Mehrwert. Das ergibt einen ROI von**260 %**über 3 Jahre — ein Multiplikator von 3,6.
+Konkretes Beispiel: Ein Genfer Industriebetrieb investiert individueller Projektumfang über 3 Jahre und generiert individueller Projektumfang kumulierten Mehrwert. Das ergibt einen ROI von **260 %** über 3 Jahre — ein Multiplikator von 3,6.
 
 ## ROI nach Branchen in der Schweiz
 
@@ -118,7 +118,7 @@ Die Automatisierung der Kreditorenbuchhaltung ist eines der ROI-schnellsten KI-P
 
 - Zahlung und Archivierung.
 
-Durchschnittlicher Zeitaufwand für ein KMU mit 50 Mitarbeitenden:**15 bis 25 Stunden pro Monat**allein für die Kreditorenbuchhaltung.
+Durchschnittlicher Zeitaufwand für ein KMU mit 50 Mitarbeitenden: **15 bis 25 Stunden pro Monat** allein für die Kreditorenbuchhaltung.
 
 **KI-robotisierter Prozess**:
 
@@ -130,15 +130,15 @@ Durchschnittlicher Zeitaufwand für ein KMU mit 50 Mitarbeitenden:**15 bis 25 St
 
 - Der Rest wird automatisch verarbeitet, verbucht und archiviert.
 
-Verbleibender menschlicher Aufwand:**2 bis 4 Stunden pro Monat**. Ein Zeitgewinn von**85 bis 90 %**.
+Verbleibender menschlicher Aufwand: **2 bis 4 Stunden pro Monat**. Ein Zeitgewinn von **85 bis 90 %**.
 
 ### ROI der buchhalterischen Robotisierung für ein 50-Personen-KMU
 
-- Eingesparte Stunden: 20 h/Monat × 12 Monate =**240 h/Jahr**.
+- Eingesparte Stunden: 20 h/Monat × 12 Monate = **240 h/Jahr**.
 
 - Vollkostensatz eines Buchhalters in der Schweiz: individueller Projektumfang bis individueller Projektumfang/h.
 
-- Jährlicher Gewinn:**240 × individueller Projektumfang = individueller Projektumfang/Jahr**.
+- Jährlicher Gewinn: **240 × individueller Projektumfang = individueller Projektumfang/Jahr**.
 
 - individueller Projektumfang OCR + Robotisierungstool: individueller Projektumfang bis individueller Projektumfang/Jahr.
 
@@ -170,9 +170,9 @@ Vier Eigenschaften des Schweizer Marktes begünstigen einen schnelleren ROI:
 
 ## Schnelle Schätzformel
 
-**Monatliches Gewinnpotenzial**= (Eingesparte Stunden/Monat × Vollkostensatz) + (Konversionsverbesserung × Durchschnittlicher Kundenwert)
+**Monatliches Gewinnpotenzial** = (Eingesparte Stunden/Monat × Vollkostensatz) + (Konversionsverbesserung × Durchschnittlicher Kundenwert)
 
-**Einfache Amortisationszeit**= TCO / Monatliches Gewinnpotenzial
+**Einfache Amortisationszeit** = TCO / Monatliches Gewinnpotenzial
 
 Übersteigt die Amortisationszeit 24 Monate, Projektumfang oder Toolauswahl überdenken. Gut dimensionierte KI-Projekte für Schweizer KMU amortisieren sich typischerweise in 8 bis 18 Monaten.
 
@@ -206,11 +206,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

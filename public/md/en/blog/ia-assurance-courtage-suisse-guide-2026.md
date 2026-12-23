@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/en/blog/ia-assurance-courtage-suisse-guide-2026
 
 ## AI Claims Automation Switzerland: Insurance Guide for Brokers
 
-**AI claims automation in Switzerland**helps brokers and insurers receive loss notifications, classify documents, detect missing information, route cases and support human decisions faster. For independent brokers, the opportunity is practical: reduce manual handling, improve client updates and keep regulated decisions explainable.
+**AI claims automation in Switzerland** helps brokers and insurers receive loss notifications, classify documents, detect missing information, route cases and support human decisions faster. For independent brokers, the opportunity is practical: reduce manual handling, improve client updates and keep regulated decisions explainable.
 
-> For the broader SME context, see the[AI automation guide for Swiss SMEs](https://iapmesuisse.ch/en/automatisation-ia-pme-suisse).
+> For the broader SME context, see the [AI automation guide for Swiss SMEs](https://iapmesuisse.ch/en/automatisation-ia-pme-suisse).
 
 ## Short answer
 
@@ -18,7 +18,7 @@ Swiss insurance teams should start with AI claims intake and triage before autom
 
 ## AI claims automation Switzerland: what the query really needs
 
-People searching for**AI claims automation Switzerland**usually need a practical workflow, not a generic AI definition. The core questions are: which steps can be accelerated, where human review is mandatory, how multilingual communication is handled, and how FADP/FINMA documentation is kept audit-ready.
+People searching for **AI claims automation Switzerland** usually need a practical workflow, not a generic AI definition. The core questions are: which steps can be accelerated, where human review is mandatory, how multilingual communication is handled, and how FADP/FINMA documentation is kept audit-ready.
 
 For brokers, the strongest first project is claims intake: collect the loss notification, extract facts, detect missing documents, prepare a client acknowledgement and route the case to the right advisor. This creates visible service improvement without handing regulated judgement to an automated system.
 
@@ -102,7 +102,7 @@ Useful official sources:
 
 - [Federal Act on Data Protection on Fedlex](https://www.fedlex.admin.ch/eli/cc/2022/491/en).
 
-- [New Federal Act on Data Protection for SMEs on KMU.admin.ch](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization/data-protection/new-federal-act-on-data-protection-nfadp.html).
+- [New Federal Act on Data Protection for SMEs on KMU.admin.ch](https://www.kmu.admin.ch/en/new-federal-act-on-data-protection-nfadp).
 
 ## Tools used by Swiss brokers
 
@@ -118,11 +118,11 @@ The tool choice matters less than the operating model. A simple workflow with st
 
 ## Three Swiss brokerage examples
 
-**Geneva property broker:**AI claims intake reduced manual document chasing and helped advisors focus on complex claims and client relationships.
+**Geneva property broker:** AI claims intake reduced manual document chasing and helped advisors focus on complex claims and client relationships.
 
-**Zurich commercial-lines specialist:**AI underwriting support improved file completeness and reduced rework before submissions to insurers.
+**Zurich commercial-lines specialist:** AI underwriting support improved file completeness and reduced rework before submissions to insurers.
 
-**Ticino multi-line brokerage:**A multilingual AI assistant reduced routine phone handling and gave advisors more time for regulated client advice.
+**Ticino multi-line brokerage:** A multilingual AI assistant reduced routine phone handling and gave advisors more time for regulated client advice.
 
 ## Implementation roadmap
 
@@ -164,7 +164,7 @@ Start with claims intake: extract case facts, detect missing documents, draft a 
 
 [See also: AI for Swiss CRM: HubSpot, Salesforce and Pipedrive](https://iapmesuisse.ch/en/blog/ia-crm-hubspot-salesforce-pme-suisse-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further reading
 
@@ -190,11 +190,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

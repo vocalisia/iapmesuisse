@@ -1,6 +1,6 @@
 # AI Events in Switzerland: 2026 Agenda
 
-> Complete agenda of AI events, conferences, and training sessions in Switzerland for 2026: dates, locations, custom project scope in custom project scope, and tips for selecting the most relevant events.
+> Complete agenda of AI events, conferences, and training sessions in Switzerland for 2026: dates, locations, prices in CHF, and tips for selecting the most relevant events.
 
 Source: https://iapmesuisse.ch/en/blog/evenements-ia-suisse-2026
 
@@ -38,7 +38,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 
 - **Themes**: AI applied to industry, healthcare, finance, and SMEs
 
-- **custom project scope**: 490 – custom project scope depending on the pass
+- **Price**: paid, varies by pass
 
 - **Target audience**: Decision-makers, entrepreneurs, CTOs
 
@@ -54,7 +54,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 
 - **Themes**: AI research, industrial applications, ethics, regulation
 
-- **custom project scope**: 350 – custom project scope (discounted rate for SMEs)
+- **Price**: paid (discounted rate for SMEs)
 
 - **Target audience**: Researchers, industry professionals, leaders
 
@@ -70,7 +70,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 
 - **Themes**: Digital transformation, AI, cybersecurity, data
 
-- **custom project scope**: Free
+- **Price**: Free
 
 - **Target audience**: General public and SMEs
 
@@ -86,7 +86,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 
 - **Themes**: AI governance, AI and sustainable development, humanitarian applications
 
-- **custom project scope**: 200 – custom project scope depending on the events
+- **Price**: paid, varies by event
 
 - **Target audience**: International organizations, businesses, civil society
 
@@ -102,7 +102,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 
 - **Themes**: Economy in French-speaking Switzerland, innovation, AI and SMEs
 
-- **custom project scope**: 180 – custom project scope
+- **Price**: paid ticket
 
 - **Target audience**: Leaders of SMEs in French-speaking Switzerland
 
@@ -120,7 +120,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 
 - **Themes**: Digital infrastructure, cloud, AI, cybersecurity
 
-- **custom project scope**: 200 – custom project scope
+- **Price**: paid ticket
 
 - **Target audience**: IT managers, technology decision-makers
 
@@ -136,7 +136,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 
 - **Themes**: Digital economy, AI, fintech, e-commerce
 
-- **custom project scope**: 390 – custom project scope
+- **Price**: paid ticket
 
 - **Target audience**: Entrepreneurs, investors, leaders
 
@@ -152,7 +152,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 
 - **Themes**: AI applied to businesses, automation, digital transformation
 
-- **custom project scope**: 450 – custom project scope
+- **Price**: paid ticket
 
 - **Target audience**: Decision-makers, operational managers
 
@@ -168,11 +168,11 @@ For an SME leader, attending AI events offers several tangible benefits:
 
 - **Themes**: HR, recruitment, training, AI and talent management
 
-- **custom project scope**: Free (registration required)
+- **Price**: Free (registration required)
 
 - **Target audience**: HR directors, HR managers, leaders
 
-- **Why attend**: Innovations in AI for[recruitment](https://iapmesuisse.ch/fr/blog/ia-recrutement-suisse)and HR management are showcased. Free and accessible.
+- **Why attend**: Innovations in AI for [recruitment](https://iapmesuisse.ch/fr/blog/ia-recrutement-suisse) and HR management are showcased. Free and accessible.
 
 ### Digitaltag — Multiple Cities
 
@@ -184,7 +184,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 
 - **Themes**: Digitalization, AI, digital inclusion
 
-- **custom project scope**: Free
+- **Price**: Free
 
 - **Target audience**: General public and SMEs
 
@@ -194,22 +194,22 @@ For an SME leader, attending AI events offers several tangible benefits:
 
 ### Meetups and Regular Events
 
-| Event | Frequency | Location | custom project scope |
+| Event | Frequency | Location | Price |
 | --- | --- | --- | --- |
 | AI Meetup Lausanne | Monthly | Lausanne | Free |
 | Geneva Machine Learning Group | Monthly | Geneva | Free |
 | Swiss AI Entrepreneurs | Bi-monthly | Zürich/Geneva | Free |
 | Data & AI Community Romandie | Monthly | Online + in-person | Free |
-| CTO Lunch Suisse romande | Monthly | Rotating | custom project scope |
+| CTO Lunch Suisse romande | Monthly | Rotating | Paid |
 
 ### Support Programs
 
-| Program | Organization | Duration | custom project scope (custom project scope) |
+| Program | Organization | Duration | Price |
 | --- | --- | --- | --- |
-| Boost PME Digital | Digitalswitzerland | 6 months | 2,000 – 5,000 |
+| Boost PME Digital | Digitalswitzerland | 6 months | Paid |
 | Innosuisse Coaching | Innosuisse | 12 months | Subsidized |
 | Scale-Up Vaud | Innovaud | 6 months | Variable |
-| AI Readiness Program | EPFL Innovation Park | 3 months | 3,500 |
+| AI Readiness Program | EPFL Innovation Park | 3 months | Paid |
 
 ## How to Maximize an AI Event
 
@@ -217,7 +217,7 @@ For an SME leader, attending AI events offers several tangible benefits:
 
 - **Define your objectives**: What are you looking for? Providers, ideas, contacts?
 
-- **Identify key speakers**and prepare specific questions
+- **Identify key speakers** and prepare specific questions
 
 - **Plan your schedule**: Select priority sessions and workshops
 
@@ -225,43 +225,43 @@ For an SME leader, attending AI events offers several tangible benefits:
 
 ### During the Event
 
-- **Attend practical workshops**rather than generic keynotes
+- **Attend practical workshops** rather than generic keynotes
 
-- **Ask specific questions**: "comment cadrer it cost?", "What ROI for an SME of my size?"
+- **Ask specific questions**: "How much does it cost?", "What ROI for an SME of my size?"
 
-- **Exchange contact details**with 5 to 10 relevant individuals
+- **Exchange contact details** with 5 to 10 relevant individuals
 
 - **Take structured notes**: Ideas, contacts, actions to follow up on
 
 ### After the Event
 
-- **Send a message**to each contact within 48 hours
+- **Send a message** to each contact within 48 hours
 
-- **Share learnings**with your team
+- **Share learnings** with your team
 
-- **Identify 2-3 concrete actions**to implement within the month
+- **Identify 2-3 concrete actions** to implement within the month
 
-- **Plan**your next event
+- **Plan** your next event
 
 ## AI Event Budget for an SME
 
-| Item | Recommended Annual Budget (custom project scope) |
+| Item | Weight in the Annual Budget |
 | --- | --- |
-| 2-3 major conferences (registration fees) | 1,500 – 3,500 |
-| Travel and accommodation | 1,000 – 2,500 |
-| 1 support program | 2,000 – 5,000 |
-| Meetups and free events | 0 (time only) |
-| Total Annual | 4,500 – 11,000 |
+| 2-3 major conferences (registration fees) | High |
+| Travel and accommodation | Moderate to high |
+| 1 support program | High |
+| Meetups and free events | Time only |
+| Total Annual | Depends on the programme chosen |
 
-This budget represents a modest investment compared to the value of acquired knowledge, developed networks, and identified opportunities. Some[cantonal subsidies](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse)may cover part of these continuing education costs.
+This budget represents a modest investment compared to the value of acquired knowledge, developed networks, and identified opportunities. Some [cantonal subsidies](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse) may cover part of these continuing education costs.
 
 ## Priority Events Not to Miss
 
 If you can only attend three events in 2026, we recommend:
 
-- **Digital Day Switzerland**(May): Free, accessible, perfect for beginners
+- **Digital Day Switzerland** (May): Free, accessible, perfect for beginners
 
-- **AI in Business Summit**(October, Geneva): The most focused on practical applications for SMEs
+- **AI in Business Summit** (October, Geneva): The most focused on practical applications for SMEs
 
 - **A local monthly meetup**: To build a regular network within the French-speaking AI ecosystem
 
@@ -271,11 +271,11 @@ For leaders looking to go further, an Innosuisse or Digitalswitzerland support p
 
 The Swiss AI ecosystem is rich, dynamic, and accessible. The events listed in this agenda offer SME leaders in French-speaking Switzerland numerous opportunities to learn, get inspired, and forge strategic partnerships. The key is not to attend everything but to engage regularly with this ecosystem to stay informed and connected.
 
-**Looking for personalized support to integrate AI into your SME?**[Request your free audit](https://iapmesuisse.ch/en/contact)and receive tailored recommendations for your situation.
+**Looking for personalized support to integrate AI into your SME?** [Request your free audit](https://iapmesuisse.ch/en/contact) and receive tailored recommendations for your situation.
 
 ### Related Articles
 
-- [Digital Transformation of SMEs with AI in French-speaking Switzerland](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Pillar article
+- [Digital Transformation of SMEs with AI in French-speaking Switzerland](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Pillar article
 
 - [AI Training for Leaders: Where to Start](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants)
 
@@ -297,11 +297,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

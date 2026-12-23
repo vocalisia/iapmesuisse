@@ -8,11 +8,11 @@ Source: https://iapmesuisse.ch/fr/blog/investissement-ia-gerant-pme-suisse-2026
 
 ## IA pour dirigeants suisses: budget, ROI et stratégie d'investissement 2026
 
-*"Combien ça coûte réellement de mettre en place l'IA dans ma PME?"*C'est la question que pose chaque gérant suisse avant de se lancer. La réponse honnête: ça dépend — mais pas autant qu'on le croit.
+*"Combien ça coûte réellement de mettre en place l'IA dans ma PME?"* C'est la question que pose chaque gérant suisse avant de se lancer. La réponse honnête: ça dépend — mais pas autant qu'on le croit.
 
-Ce guide est écrit pour les**dirigeants et gérants de PME suisses**qui veulent comprendre la logique économique de l'IA avant de prendre une décision d'investissement.
+Ce guide est écrit pour les **dirigeants et gérants de PME suisses** qui veulent comprendre la logique économique de l'IA avant de prendre une décision d'investissement.
 
-> Pour le guide technique complet, voir[Automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le guide technique complet, voir [Automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## La question du coût IA: ce que les prestataires ne vous disent pas
 
@@ -20,21 +20,21 @@ Ce guide est écrit pour les**dirigeants et gérants de PME suisses**qui veulent
 
 Le coût d'un outil IA (abonnement mensuel) est souvent la partie émergée de l'iceberg. Le coût total comprend:
 
-- **L'outil lui-même**: abonnements SaaS, API, licences
+- **L'outil lui-même** : abonnements SaaS, API, licences
 
-- **L'intégration**: connexion avec vos systèmes existants (CRM, ERP, e-mail)
+- **L'intégration** : connexion avec vos systèmes existants (CRM, ERP, e-mail)
 
-- **La formation**: temps équipe pour apprendre à utiliser l'outil
+- **La formation** : temps équipe pour apprendre à utiliser l'outil
 
-- **La maintenance**: mise à jour des prompts, des règles, des bases de connaissances
+- **La maintenance** : mise à jour des prompts, des règles, des bases de connaissances
 
-- **L'accompagnement**: consultant ou agence si vous n'avez pas la ressource en interne
+- **L'accompagnement** : consultant ou agence si vous n'avez pas la ressource en interne
 
-La bonne nouvelle: pour une PME suisse qui commence,**les coûts de démarrage sont largement accessibles**. Les plateformes d'automatisation proposent des plans d'entrée de gamme, et les modèles de langage (Claude, GPT-4) fonctionnent à l'usage.
+La bonne nouvelle: pour une PME suisse qui commence, **les coûts de démarrage sont largement accessibles**. Les plateformes d'automatisation proposent des plans d'entrée de gamme, et les modèles de langage (Claude, GPT-4) fonctionnent à l'usage.
 
 ### La vraie question à poser
 
-Pas "combien ça coûte?" mais:**"Quel processus est-il suffisamment répétitif et coûteux pour que l'automatisation soit rentable?"**
+Pas "combien ça coûte?" mais: **"Quel processus est-il suffisamment répétitif et coûteux pour que l'automatisation soit rentable?"**
 
 Si un employé passe 8 heures par semaine sur une tâche que l'IA peut traiter en 30 minutes — l'équation est claire.
 
@@ -194,11 +194,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -264,7 +264,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

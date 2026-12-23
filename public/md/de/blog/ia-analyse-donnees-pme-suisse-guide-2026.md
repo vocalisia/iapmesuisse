@@ -10,7 +10,7 @@ Source: https://iapmesuisse.ch/de/blog/ia-analyse-donnees-pme-suisse-guide-2026
 
 Datenanalyse für KMU bedeutet, verstreute Zahlen aus Bexio, CRM, Excel oder Kassensoftware in klare Entscheidungen zu übersetzen. KI kann diese Daten konsolidieren, analysieren und kontinuierlich verwertbare Erkenntnisse liefern – ohne eigenes Data-Team.
 
-> Für den allgemeinen Kontext, siehe den[Pillar-Guide zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext, siehe den [Pillar-Guide zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## Datenanalyse für KMU: die Kurzantwort
 
@@ -18,7 +18,7 @@ Für Schweizer KMU ist der beste Einstieg ein klar abgegrenzter Anwendungsfall: 
 
 ## 1. Von Excel zur KI-BI: der Quantensprung für KMU
 
-Business Intelligence (BI) war bis 2022 großen Unternehmen vorbehalten. Heute ermöglichen**Power BI**,**Metabase**,**Tableau**und vor allem konversationelle KI-Schnittstellen („Chat with your data") KMU-Führungskräften, Fragen in natürlicher Sprache zu stellen und sofortige Diagramme zu erhalten.
+Business Intelligence (BI) war bis 2022 großen Unternehmen vorbehalten. Heute ermöglichen **Power BI**, **Metabase**, **Tableau** und vor allem konversationelle KI-Schnittstellen („Chat with your data") KMU-Führungskräften, Fragen in natürlicher Sprache zu stellen und sofortige Diagramme zu erhalten.
 
 Beispielfragen:
 
@@ -48,30 +48,31 @@ KI meldet automatisch jede ungewöhnliche Buchung: ungewöhnlich hoher Betrag, n
 
 ### Preisoptimierung
 
-Analyse der Preiselastizität pro Produkt und Segment. KI empfiehlt optimale individueller Projektumfang nach Saisonalität, Wettbewerb und wahrgenommenem Wert. Bei einem Katalog von 100 SKUs kann der Margengewinn**3 bis 8 Prozentpunkte**erreichen.
+Analyse der Preiselastizität pro Produkt und Segment. KI empfiehlt optimale individueller Projektumfang nach Saisonalität, Wettbewerb und wahrgenommenem Wert. Bei einem Katalog von 100 SKUs kann der Margengewinn **3 bis 8 Prozentpunkte** erreichen.
 
 ## 3. KI-BI-Stack für Schweizer KMU (nach Budget)
 
 ### Minimales Budget (
-- **Metabase**(self-hosted bei Infomaniak) + Bexio-Anbindung via API.
 
-- **Microsoft Copilot in Excel**(Microsoft 365 Business).
+- **Metabase** (self-hosted bei Infomaniak) + Bexio-Anbindung via API.
+
+- **Microsoft Copilot in Excel** (Microsoft 365 Business).
 
 ### Mittleres Budget (individueller Projektumfang bis 500/Monat)
 
-- **Power BI Pro**+ Bexio/Sage-Connector.
+- **Power BI Pro** + Bexio/Sage-Connector.
 
-- **Metabase Cloud**(EU) für ein Team von 5 bis 20 Nutzern.
+- **Metabase Cloud** (EU) für ein Team von 5 bis 20 Nutzern.
 
 ### Erweitertes Budget (> individueller Projektumfang/Monat)
 
-- **Tableau Cloud**(EU) + Salesforce CRM.
+- **Tableau Cloud** (EU) + Salesforce CRM.
 
-- **Azure Synapse**(EU-Tenant) für KMU mit hohem Datenvolumen.
+- **Azure Synapse** (EU-Tenant) für KMU mit hohem Datenvolumen.
 
 ## 4. nDSG-Konformität für die Datenanalyse
 
-- **Pseudonymisierung**für statistische Analysen.
+- **Pseudonymisierung** für statistische Analysen.
 
 - **Datensparsamkeit**: nur die unbedingt notwendigen Daten verwenden.
 
@@ -107,7 +108,7 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 

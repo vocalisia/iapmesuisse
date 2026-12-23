@@ -80,33 +80,33 @@ Nouveaux services IA
 
 🎯
 
-### Generation de leads IA
+### Génération de leads IA
 
 Automatisez votre prospection B2B avec l'IA. Identifiez, qualifiez et nurturez vos prospects automatiquement.
 
 - Lead scoring automatique
 
-- Sequences outreach personnalisees
+- Séquences outreach personnalisées
 
-- Integration CRM
+- Intégration CRM
 
-- Reporting temps reel
+- Reporting temps réel
 
 [Découvrir](https://iapmesuisse.ch/fr/services/generation-leads)
 
 📣
 
-### Marketing automatise IA
+### Marketing automatisé IA
 
-Creez, publiez et optimisez tout votre marketing automatiquement. Contenu, emails, social media, SEO.
+Créez, publiez et optimisez tout votre marketing automatiquement. Contenu, emails, social media, SEO.
 
-- Creation de contenu IA
+- Création de contenu IA
 
-- Campagnes email automatisees
+- Campagnes email automatisées
 
 - Social media automatique
 
-- Analytics predictif
+- Analytics prédictif
 
 [Découvrir](https://iapmesuisse.ch/fr/services/marketing-ia)
 

@@ -8,19 +8,19 @@ Source: https://iapmesuisse.ch/it/blog/ia-restauration-pme-suisse-guide-2026
 
 ## IA per i ristoranti e i caffè svizzeri: guida pratica 2026
 
-La ristorazione svizzera soffre di una doppia pressione strutturale:**carenza di personale**(perimetro personalizzato miliardi di fatturato perso nel 2024 secondo GastroSuisse) e**inflazione dei perimetro personalizzato**(derrate, energia, salari). L'intelligenza artificiale non è una soluzione miracolosa, ma libera ore sui compiti amministrativi e migliora la relazione con il cliente senza sostituire l'essenziale: l'ospitalità umana.
+La ristorazione svizzera soffre di una doppia pressione strutturale: **carenza di personale** (perimetro personalizzato miliardi di fatturato perso nel 2024 secondo GastroSuisse) e **inflazione dei perimetro personalizzato** (derrate, energia, salari). L'intelligenza artificiale non è una soluzione miracolosa, ma libera ore sui compiti amministrativi e migliora la relazione con il cliente senza sostituire l'essenziale: l'ospitalità umana.
 
-> Per il contesto generale, vedere la[guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/it/automatisation-ia-pme-suisse).
+> Per il contesto generale, vedere la [guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/it/automatisation-ia-pme-suisse).
 
 ## 1. Cinque applicazioni IA adatte alla ristorazione svizzera
 
 ### Prenotazioni e accoglienza telefonica IA
 
-Un agente vocale IA gestisce le chiamate di prenotazione in FR/DE/IT/EN, verifica le disponibilità, prende le prenotazioni, annota le allergie e le preferenze, invia una conferma via SMS. Disponibile anche durante i momenti di punta.**Il 60-80% delle chiamate in entrata**gestito senza il responsabile di sala. Vedere[Assistente vocale IA per PMI](https://iapmesuisse.ch/it/blog/assistant-vocal-ia-pme-guide-complet).
+Un agente vocale IA gestisce le chiamate di prenotazione in FR/DE/IT/EN, verifica le disponibilità, prende le prenotazioni, annota le allergie e le preferenze, invia una conferma via SMS. Disponibile anche durante i momenti di punta. **Il 60-80% delle chiamate in entrata** gestito senza il responsabile di sala. Vedere [Assistente vocale IA per PMI](https://iapmesuisse.ch/it/blog/assistant-vocal-ia-pme-guide-complet).
 
 ### Gestione delle scorte e ordini ai fornitori
 
-L'IA analizza le vendite per piatto, la stagionalità, le prenotazioni future e genera automaticamente ordini ai fornitori ottimizzati. Risultato:**20-30% di sprechi alimentari in meno**e miglioramento del margine lordo.
+L'IA analizza le vendite per piatto, la stagionalità, le prenotazioni future e genera automaticamente ordini ai fornitori ottimizzati. Risultato: **20-30% di sprechi alimentari in meno** e miglioramento del margine lordo.
 
 ### Generazione di menu multilingue
 
@@ -28,11 +28,11 @@ Claude o Mistral genera descrizioni di piatti appetitose e correttamente tradott
 
 ### Marketing digitale automatizzato
 
-Post Instagram pianificati con foto dei piatti (generate o filtrate), email di fidelizzazione ai clienti del programma fedeltà, SMS per riempire i posti il martedì sera. Vedere[IA per il marketing digitale](https://iapmesuisse.ch/it/blog/ia-marketing-digital-pme-suisse-2026).
+Post Instagram pianificati con foto dei piatti (generate o filtrate), email di fidelizzazione ai clienti del programma fedeltà, SMS per riempire i posti il martedì sera. Vedere [IA per il marketing digitale](https://iapmesuisse.ch/it/blog/ia-marketing-digital-pme-suisse-2026).
 
 ### Analisi delle recensioni clienti e risposte IA
 
-L'IA monitora Google Maps, TripAdvisor e i social network, redige risposte personalizzate alle recensioni (positive e negative) e identifica le tendenze ricorrenti nelle critiche.**+15% di valutazione media**per gli esercizi che hanno risposto sistematicamente alle recensioni.
+L'IA monitora Google Maps, TripAdvisor e i social network, redige risposte personalizzate alle recensioni (positive e negative) e identifica le tendenze ricorrenti nelle critiche. **+15% di valutazione media** per gli esercizi che hanno risposto sistematicamente alle recensioni.
 
 ## 2. Cassa IA e analytics per la ristorazione
 
@@ -46,7 +46,7 @@ I sistemi di cassa di nuova generazione (Lightspeed Restaurant, Gastrofix, i-Kas
 
 - Il contributo al margine per categoria di menu.
 
-## 3. Caso d'uso: ristorante perimetro personalizzato
+## 3. Caso d'uso: ristorante da 40 coperti in Romandia
 
 Problema: sovraccarico amministrativo, sprechi alimentari eccessivi, difficoltà a gestire le prenotazioni nei periodi di punta.
 
@@ -66,7 +66,7 @@ Risultati dopo 4 mesi:
 
 - Valutazione Google: 4,2 → 4,6 (risposte sistematiche IA).
 
-- **Carico orario del titolare: -12 ore/settimana**reindirizzate verso la relazione diretta con il cliente.
+- **Carico orario del titolare: -12 ore/settimana** reindirizzate verso la relazione diretta con il cliente.
 
 ## 4. Conformità nLPD per la ristorazione
 
@@ -98,11 +98,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

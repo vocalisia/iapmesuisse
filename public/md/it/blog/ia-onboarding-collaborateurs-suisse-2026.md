@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/it/blog/ia-onboarding-collaborateurs-suisse-2026
 
 ## IA per l'onboarding dei collaboratori in Svizzera: guida pratica 2026
 
-Il costo della sostituzione di un collaboratore in Svizzera ammonta a**dal 50 al 200% del suo salario annuale**a seconda del ruolo (costo diretto del turnover + perdita di know-how, reclutamento, formazione). Un onboarding di scarsa qualità raddoppia il rischio di abbandono nei primi 12 mesi. L'IA permette di standardizzare e personalizzare simultaneamente il percorso di integrazione.
+Il costo della sostituzione di un collaboratore in Svizzera ammonta a **dal 50 al 200% del suo salario annuale** a seconda del ruolo (costo diretto del turnover + perdita di know-how, reclutamento, formazione). Un onboarding di scarsa qualità raddoppia il rischio di abbandono nei primi 12 mesi. L'IA permette di standardizzare e personalizzare simultaneamente il percorso di integrazione.
 
-> Per il contesto generale, consulta la[guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale, consulta la [guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Il percorso di onboarding IA in 90 giorni
 
@@ -48,13 +48,13 @@ Monitoraggio dell'acquisizione delle competenze chiave, proposte di formazione i
 
 ## 2. Vantaggi concreti per una PMI svizzera
 
-Per una PMI di 40 dipendenti con**5-8 assunzioni all'anno**:
+Per una PMI di 40 dipendenti con **5-8 assunzioni all'anno**:
 
-- Preparazione amministrativa prima del G1: -3h/arrivo →**-24h/anno**.
+- Preparazione amministrativa prima del G1: -3h/arrivo → **-24h/anno**.
 
-- Risposta alle domande ripetitive tramite chatbot: -2h/settimana/manager →**-100h/anno**.
+- Risposta alle domande ripetitive tramite chatbot: -2h/settimana/manager → **-100h/anno**.
 
-- E-learning adattivo: tempo fino all'autonomia**-30%**(4 settimane invece di 6).
+- E-learning adattivo: tempo fino all'autonomia **-30%** (4 settimane invece di 6).
 
 - Soddisfazione onboarding: +40% nei sondaggi post-integrazione.
 
@@ -82,7 +82,7 @@ I dati raccolti durante l'onboarding includono informazioni molto personali: coo
 
 - Diritto di accesso ai dati archiviati negli strumenti di onboarding.
 
-Vedi[IA per le risorse umane svizzere](https://iapmesuisse.ch/fr/blog/ia-rh-recrutement-automatise-suisse-2026)e[DPO e nLPD](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+Vedi [IA per le risorse umane svizzere](https://iapmesuisse.ch/fr/blog/ia-rh-recrutement-automatise-suisse-2026) e [DPO e nLPD](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 5. Esempio concreto: PMI di servizi nella Svizzera romanda
 
@@ -112,11 +112,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/en/blog/ia-subventions-aides-digitalisation-pme-s
 
 ## Grants and AI Digitalisation Support for Swiss SMEs: 2026 Guide
 
-In Switzerland, SMEs that invest in artificial intelligence and digitalisation can access**several million francs in grants and support**— provided they know the right programmes and put together the applications correctly. This guide lists the opportunities available in 2026.
+In Switzerland, SMEs that invest in artificial intelligence and digitalisation can access **several million francs in grants and support** — provided they know the right programmes and put together the applications correctly. This guide lists the opportunities available in 2026.
 
-> For general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Federal Programmes
 
@@ -18,9 +18,9 @@ In Switzerland, SMEs that invest in artificial intelligence and digitalisation c
 
 Innosuisse co-finances research and development projects between SMEs and academic institutions (universities of applied sciences, EPFL, ETH, universities). For AI projects:
 
-- **Innovation projects**: up to custom project scope coverage of research costs.
+- **Innovation projects**: co-funding of research costs.
 
-- **Innovation cheques**: custom project scope for a feasibility study.
+- **Innovation cheques**: a grant for a feasibility study.
 
 - **Startup Booster**: for young AI companies.
 
@@ -28,13 +28,13 @@ Innosuisse co-finances research and development projects between SMEs and academ
 
 ### R&D Tax Credit (Art. 25a FDTA)
 
-Since 2020, SMEs carrying out R&D activities in Switzerland can deduct**150% of their R&D personnel costs**from their taxable income. For an internal AI project with custom project scope in salary costs, the tax saving can reach**custom project scope to custom project scope**depending on the canton.
+Since 2020, SMEs carrying out R&D activities in Switzerland may deduct **up to 150% of their R&D personnel costs** from their taxable income, depending on the canton. For an internal AI project, this can noticeably reduce the tax bill.
 
 ### Digital Transformation Fund (Cantons)
 
 Several cantons have created specific funds for SME digitalisation:
 
-- **Vaud**: «PME numériques» programme (support up to custom project scope).
+- **Vaud**: «PME numériques» programme (financial support).
 
 - **Geneva**: «Genève Numérique» (SME one-stop shop + targeted support).
 
@@ -54,11 +54,11 @@ Since the framework agreement under negotiation, certain Swiss consortia can par
 
 ### EIC Accelerator (via EU partner)
 
-Swiss startups collaborating with EU partners can access this fund for breakthrough innovations. Funding up to custom project scope + equity.
+Swiss startups collaborating with EU partners can access this fund for breakthrough innovations. Funding combines grants and equity.
 
 ### EUREKA Eurostars
 
-Programme open to Swiss SMEs: co-financing of R&D projects with European partners. Average budget: custom project scope to custom project scope. Timeline: 12 to 18 months to obtain approval.
+Programme open to Swiss SMEs: co-financing of R&D projects with European partners. Timeline: 12 to 18 months to obtain approval.
 
 ## 3. Support from Chambers of Commerce and Professional Associations
 
@@ -66,7 +66,7 @@ Programme open to Swiss SMEs: co-financing of R&D projects with European partner
 
 - **Swiss Retail Federation**: training and digitalisation support programme.
 
-- **SwissMEM**(MEM industry): digital diagnostics + subsidised guidance.
+- **SwissMEM** (MEM industry): digital diagnostics + subsidised guidance.
 
 - **digitalswitzerland**: «Digital Skills» programme for SMEs, free of charge.
 
@@ -86,7 +86,7 @@ Programme open to Swiss SMEs: co-financing of R&D projects with European partner
 
 ## 5. Cumulating Grants: It Is Possible
 
-Swiss regulations allow the cumulation of certain forms of support (Innosuisse + R&D tax credit + cantonal support) within the limits of eligible actual costs. A well-structured AI project can obtain**30 to 50% public funding**of its total cost.
+Swiss regulations allow the cumulation of certain forms of support (Innosuisse + R&D tax credit + cantonal support) within the limits of eligible actual costs. A well-structured AI project can obtain **30 to 50% public funding** of its total cost.
 
 IAPME Suisse supports SMEs in identifying and putting together AI grant applications. Free audit to identify your opportunities.
 
@@ -114,11 +114,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

@@ -10,11 +10,11 @@ Source: https://iapmesuisse.ch/en/blog/ia-analyse-donnees-pme-suisse-guide-2026
 
 Data is the fuel of AI. But for most Swiss SMEs, that data is scattered across three or four tools (Bexio, CRM, Excel spreadsheets, point-of-sale software) and used once a month for manual reporting. AI is radically changing this paradigm in 2026: it consolidates, analyses and continuously delivers actionable insights — with no data team required.
 
-> For the general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For the general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. From Excel to AI BI: the Quantum Leap for SMEs
 
-Business Intelligence (BI) was reserved for large companies until 2022. Today,**Power BI**,**Metabase**,**Tableau**and — above all — conversational AI interfaces ("chat with your data") allow SME managers to ask questions in natural language and get instant charts.
+Business Intelligence (BI) was reserved for large companies until 2022. Today, **Power BI**, **Metabase**, **Tableau** and — above all — conversational AI interfaces ("chat with your data") allow SME managers to ask questions in natural language and get instant charts.
 
 Example questions a manager can now ask without a data analyst:
 
@@ -38,41 +38,41 @@ Predictive models anticipate cash flows over 30, 60 and 90 days by integrating d
 
 ### AI Customer Segmentation
 
-AI automatically groups customers by purchase behaviour, frequency, average basket size and development potential. This enables hyper-targeted marketing campaigns with 3x less wasted budget. A Romand SME selling B2B supplies discovered through segmentation that one cluster of infrequent, high-basket buyers responded strongly to seasonal promotions — a pattern invisible in aggregate reporting that unlocked custom project scope in additional annual revenue.
+AI automatically groups customers by purchase behaviour, frequency, average basket size and development potential. This enables hyper-targeted marketing campaigns with 3x less wasted budget. A Romand SME selling B2B supplies discovered through segmentation that one cluster of infrequent, high-basket buyers responded strongly to seasonal promotions — a pattern invisible in aggregate reporting that unlocked significant additional annual revenue.
 
 ### Accounting Anomaly Detection
 
 AI automatically flags any unusual entry: abnormally high amounts, unregistered suppliers, duplicate invoices, transactions outside business hours. For Swiss SMEs without a dedicated internal audit function, AI anomaly detection provides a continuous monitoring layer that catches errors and irregularities that would otherwise surface only at the annual audit — or not at all.
 
-### custom project scope Optimisation
+### Price Optimisation
 
-Analysis of custom project scope elasticity by product and segment. AI recommends optimal custom project scope based on seasonality, competition and perceived value. On a catalogue of 100 SKUs, the margin gain can reach**3 to 8 percentage points**— without losing volume, by identifying where customers are genuinely custom project scope-insensitive and where discounting is destroying value unnecessarily.
+Analysis of price elasticity by product and segment. AI recommends optimal prices based on seasonality, competition and perceived value. On a catalogue of 100 SKUs, the margin gain can reach **3 to 8 percentage points** — without losing volume, by identifying where customers are genuinely price-insensitive and where discounting is destroying value unnecessarily.
 
 ## 3. AI BI Stack for Swiss SMEs (by Budget)
 
-### Minimal Budget (under custom project scope)
+### Minimal Budget
 
-- **Metabase**(self-hosted on Infomaniak) + Bexio connection via API.
+- **Metabase** (self-hosted on Infomaniak) + Bexio connection via API.
 
-- **Microsoft Copilot in Excel**(included in Microsoft 365 Business).
+- **Microsoft Copilot in Excel** (included in Microsoft 365 Business).
 
-### Intermediate Budget (custom project scope to 500/month)
+### Intermediate Budget
 
-- **Power BI Pro**+ Bexio/Sage connector.
+- **Power BI Pro** + Bexio/Sage connector.
 
-- **Metabase Cloud**(EU) for a team of 5 to 20 users.
+- **Metabase Cloud** (EU) for a team of 5 to 20 users.
 
-### Advanced Budget (above custom project scope)
+### Advanced Budget
 
-- **Tableau Cloud**(EU) + Salesforce CRM.
+- **Tableau Cloud** (EU) + Salesforce CRM.
 
-- **Azure Synapse**(EU tenant) for SMEs with large data volumes or multiple data sources requiring unified modelling.
+- **Azure Synapse** (EU tenant) for SMEs with large data volumes or multiple data sources requiring unified modelling.
 
 ## 4. Swiss FADP Compliance for Data Analysis
 
 AI-driven data analysis that involves personal data requires compliance attention. Key principles:
 
-- **Pseudonymisation**for statistical analyses: replace customer names with IDs before running segmentation or profitability models.
+- **Pseudonymisation** for statistical analyses: replace customer names with IDs before running segmentation or profitability models.
 
 - **Data minimisation**: use only strictly necessary data. A cash-flow model does not need customer names — invoice amounts and due dates are sufficient.
 
@@ -92,15 +92,15 @@ Result: 3 customers were reactivated within 2 weeks of inactivity alerts firing 
 
 ### 1. A Basel Import-Export Intermediary (18 staff)
 
-This firm connected its ERP, Bexio, and a custom CRM to Power BI. The first dashboard built was customer profitability — and it revealed that 4 of their top 10 clients by revenue were generating negative net margin after factoring in credit risk, returns, and service time. After renegotiating two contracts and declining one renewal, the firm's net margin improved by 4.2 percentage points in the following fiscal year, equivalent to custom project scope in additional profit on the same revenue base.
+This firm connected its ERP, Bexio, and a custom CRM to Power BI. The first dashboard built was customer profitability — and it revealed that 4 of their top 10 clients by revenue were generating negative net margin after factoring in credit risk, returns, and service time. After renegotiating two contracts and declining one renewal, the firm's net margin improved by 4.2 percentage points in the following fiscal year, a clear gain in profit on the same revenue base.
 
 ### 2. A Vaud Event Catering Company (12 staff)
 
-Seasonal revenue volatility made cash-flow planning extremely difficult — the business routinely relied on a credit line in January and March even in profitable years. After implementing a 90-day AI cash-flow forecast using historical invoice data from Bexio and confirmed bookings from their CRM, the owner identified two structural payment delay patterns that could be addressed with changed invoice terms. By shortening payment terms for B2B clients by 15 days on average, the company eliminated its need for the credit line entirely, saving approximately custom project scope per year in interest and bank fees.
+Seasonal revenue volatility made cash-flow planning extremely difficult — the business routinely relied on a credit line in January and March even in profitable years. After implementing a 90-day AI cash-flow forecast using historical invoice data from Bexio and confirmed bookings from their CRM, the owner identified two structural payment delay patterns that could be addressed with changed invoice terms. By shortening payment terms for B2B clients by 15 days on average, the company eliminated its need for the credit line entirely, saving the interest and bank fees it had been paying.
 
 ### 3. A Zürich Specialty Retailer (3 stores, 22 staff)
 
-This retailer used AI custom project scope optimisation across 340 SKUs. The model identified 80 products where customers showed low custom project scope sensitivity — products where a 5 to 8% custom project scope increase would have negligible impact on volume. It also identified 45 products where existing discounts were not driving incremental volume. Implementing the model's recommendations across one category first, the retailer saw margin improvement of 5.1 percentage points on that category within 90 days, generating custom project scope in additional gross profit without any change in marketing spend or store operations.
+This retailer used AI price optimisation across 340 SKUs. The model identified 80 products where customers showed low price sensitivity — products where a 5 to 8% price increase would have negligible impact on volume. It also identified 45 products where existing discounts were not driving incremental volume. Implementing the model's recommendations across one category first, the retailer saw margin improvement of 5.1 percentage points on that category within 90 days, raising gross profit without any change in marketing spend or store operations.
 
 ## Frequently Asked Questions
 
@@ -118,7 +118,7 @@ Define 3 to 5 specific decisions that the new system should improve — for exam
 
 [See also: Microsoft Copilot for Swiss SMEs — complete guide and Swiss FADP compliance](https://iapmesuisse.ch/en/blog/copilot-microsoft-365-pme-suisse-guide-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Method and reliability
 
@@ -132,11 +132,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

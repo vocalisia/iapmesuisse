@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/de/blog/dpo-nlpd-ia-obligations-pratiques-pme-sui
 
 ## DSB und nDSG bei KI: praktische Pflichten für Schweizer KMU (2026)
 
-Der**Datenschutzbeauftragte (DSB)**ist seit dem Inkrafttreten des**nDSG**am 1. September 2023 ein unverzichtbarer Akteur in den KI-Projekten von Schweizer KMU. Dieser Praxisleitfaden richtet sich an DSBs, KMU-Führungskräfte und KI-Projektverantwortliche, die die Compliance von Anfang an in ihre Automatisierungsprojekte integrieren wollen — und nicht erst dann, wenn der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB / PFPDT) anklopft.
+Der **Datenschutzbeauftragte (DSB)** ist seit dem Inkrafttreten des **nDSG** am 1. September 2023 ein unverzichtbarer Akteur in den KI-Projekten von Schweizer KMU. Dieser Praxisleitfaden richtet sich an DSBs, KMU-Führungskräfte und KI-Projektverantwortliche, die die Compliance von Anfang an in ihre Automatisierungsprojekte integrieren wollen — und nicht erst dann, wenn der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB / PFPDT) anklopft.
 
-> Für den allgemeinen Kontext:[Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/de/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext: [Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/de/automatisation-ia-pme-suisse).
 
 ## Warum das nDSG KI-Projekte in Schweizer KMU direkt betrifft
 
@@ -22,7 +22,7 @@ Das nDSG verlangt in all diesen Fällen nicht nur technische Sicherheitsmassnahm
 
 ## DSB in der Schweiz: wann ist er obligatorisch?
 
-Das nDSG macht den DSB für die meisten Schweizer KMU**nicht obligatorisch**. Er wird jedoch**dringend empfohlen**— und in der Praxis oft unerlässlich — bei folgenden Situationen:
+Das nDSG macht den DSB für die meisten Schweizer KMU **nicht obligatorisch**. Er wird jedoch **dringend empfohlen** — und in der Praxis oft unerlässlich — bei folgenden Situationen:
 
 - Regelmässiger Verarbeitung besonders schützenswerter Daten (Gesundheit, religiöse Überzeugungen, genetische Daten, biometrische Daten)
 
@@ -46,7 +46,7 @@ Für KI-Projekte bedeutet das: Für jeden eingesetzten Chatbot, jeden automatisi
 
 ### Pflicht 2 — Datenschutz-Folgenabschätzung, DSFA (Art. 22 nDSG)
 
-Die DSFA ist obligatorisch bei Verarbeitungen mit**hohem Risiko**für die Grundrechte der betroffenen Personen. Im KI-Kontext betrifft das insbesondere: Chatbots mit Entscheidungsfunktion, KI-HR-Systeme für Bewerbungsbeurteilungen, Videoanalyse- und Gesichtserkennung, Kreditscoring- und Bonitätsbewertungssysteme sowie halbautomatisierte Entscheidungen mit erheblichen Auswirkungen auf betroffene Personen.
+Die DSFA ist obligatorisch bei Verarbeitungen mit **hohem Risiko** für die Grundrechte der betroffenen Personen. Im KI-Kontext betrifft das insbesondere: Chatbots mit Entscheidungsfunktion, KI-HR-Systeme für Bewerbungsbeurteilungen, Videoanalyse- und Gesichtserkennung, Kreditscoring- und Bonitätsbewertungssysteme sowie halbautomatisierte Entscheidungen mit erheblichen Auswirkungen auf betroffene Personen.
 
 Die DSFA ist ein strukturierter Prozess: Beschreibung der Verarbeitung → Bewertung der Notwendigkeit und Verhältnismässigkeit → Identifikation der Risiken → Definition der Massnahmen zur Risikominderung. Sie wird dokumentiert und beim DSB hinterlegt.
 
@@ -66,11 +66,11 @@ Das nDSG verlangt angemessene technische und organisatorische Massnahmen zum Sch
 
 ### Pflicht 6 — Verträge mit KI-Unterauftragsverarbeitern
 
-Jeder externe KI-Dienst, der personenbezogene Daten verarbeitet, ist ein Unterauftragsverarbeiter. Mit jedem dieser Anbieter — OpenAI, Anthropic, Mistral, Microsoft, Google — ist ein**Datenverarbeitungsvertrag (DPA)**abzuschliessen. Diese Verträge müssen aufbewahrt und auf Anfrage des PFPDT vorgelegt werden können. Zudem ist eine vollständige Kartografie der Datenflüsse zu erstellen: Welche Daten gehen an welchen Dienst, in welchem Land werden sie verarbeitet, wie lange werden sie gespeichert?
+Jeder externe KI-Dienst, der personenbezogene Daten verarbeitet, ist ein Unterauftragsverarbeiter. Mit jedem dieser Anbieter — OpenAI, Anthropic, Mistral, Microsoft, Google — ist ein **Datenverarbeitungsvertrag (DPA)** abzuschliessen. Diese Verträge müssen aufbewahrt und auf Anfrage des PFPDT vorgelegt werden können. Zudem ist eine vollständige Kartografie der Datenflüsse zu erstellen: Welche Daten gehen an welchen Dienst, in welchem Land werden sie verarbeitet, wie lange werden sie gespeichert?
 
 ### Pflicht 7 — Meldung von Datenschutzverletzungen (Art. 24 nDSG)
 
-Bei einer Datenschutzverletzung mit hohem Risiko für die betroffenen Personen besteht eine Meldepflicht gegenüber dem PFPDT. Die empfohlene Frist orientiert sich an der europäischen DSGVO:**72 Stunden**ab Kenntnis der Verletzung. Das setzt voraus, dass Ihr Unternehmen einen Incident-Response-Prozess hat: Wer wird intern sofort informiert? Wer entscheidet über die PFPDT-Meldung? Was wird dokumentiert?
+Bei einer Datenschutzverletzung mit hohem Risiko für die betroffenen Personen besteht eine Meldepflicht gegenüber dem PFPDT. Die empfohlene Frist orientiert sich an der europäischen DSGVO: **72 Stunden** ab Kenntnis der Verletzung. Das setzt voraus, dass Ihr Unternehmen einen Incident-Response-Prozess hat: Wer wird intern sofort informiert? Wer entscheidet über die PFPDT-Meldung? Was wird dokumentiert?
 
 ## Drei Praxisbeispiele: nDSG und KI in Schweizer KMU
 
@@ -84,7 +84,7 @@ Ein Basler IT-Dienstleister hat für seine Kunden einen KI-gestützten Support-C
 
 ### Arztpraxis-Netzwerk in der Romandie (8 Praxen)
 
-Ein Verbund von acht Arztpraxen in der Westschweiz hat ein KI-System für die Terminplanung und Patientenkommunikation eingeführt. Da Gesundheitsdaten als**besonders schützenswerte Daten**nach nDSG Art. 5 lit. c gelten, war der Anforderungskatalog besonders streng: vollständiges CH-Hosting (Infomaniak), verschlüsselte Datenübertragung, ausdrückliche Einwilligung der Patienten, monatliche Sicherheitsüberprüfungen. Ein externer DSB wurde beauftragt, der die gesamte Compliance-Dokumentation erstellt hat und halbjährlich eine Überprüfung durchführt.
+Ein Verbund von acht Arztpraxen in der Westschweiz hat ein KI-System für die Terminplanung und Patientenkommunikation eingeführt. Da Gesundheitsdaten als **besonders schützenswerte Daten** nach nDSG Art. 5 lit. c gelten, war der Anforderungskatalog besonders streng: vollständiges CH-Hosting (Infomaniak), verschlüsselte Datenübertragung, ausdrückliche Einwilligung der Patienten, monatliche Sicherheitsüberprüfungen. Ein externer DSB wurde beauftragt, der die gesamte Compliance-Dokumentation erstellt hat und halbjährlich eine Überprüfung durchführt.
 
 ## Interner DSB vs. externer DSB für Schweizer KMU
 
@@ -121,21 +121,24 @@ Bevor Sie ein KI-Projekt in Betrieb nehmen, sollten folgende Punkte geklärt sei
 
 - Schulung der betroffenen Mitarbeitenden durchgeführt
 
-Eine Begleitung bei dieser Checkliste bieten wir in unserem[KI-Schulungsprogramm für KMU](https://iapmesuisse.ch/de/formation-ia-pme)an.
+Eine Begleitung bei dieser Checkliste bieten wir in unserem [KI-Schulungsprogramm für KMU](https://iapmesuisse.ch/de/formation-ia-pme) an.
 
 ## FAQ: nDSG und KI im Schweizer KMU
 
-**Was passiert, wenn ein Schweizer KMU das nDSG bei KI-Projekten nicht einhält?**Das PFPDT kann Sachverhaltsabklärungen einleiten und Empfehlungen aussprechen. Bei schwerwiegenden Verstössen — insbesondere bei der Verletzung von Meldepflichten oder der unzulässigen Verarbeitung besonders schützenswerter Daten — sind Bussen von bis zu individueller Projektumfangöglich. Neben dem finanziellen Risiko steht der Reputationsschaden: Kunden, die erfahren, dass ihre Daten unrechtmässig verarbeitet wurden, sind schwer zurückzugewinnen.
+**Was passiert, wenn ein Schweizer KMU das nDSG bei KI-Projekten nicht einhält?**
+Das PFPDT kann Sachverhaltsabklärungen einleiten und Empfehlungen aussprechen. Bei schwerwiegenden Verstössen — insbesondere bei der Verletzung von Meldepflichten oder der unzulässigen Verarbeitung besonders schützenswerter Daten — sind Bussen von bis zu individueller Projektumfangöglich. Neben dem finanziellen Risiko steht der Reputationsschaden: Kunden, die erfahren, dass ihre Daten unrechtmässig verarbeitet wurden, sind schwer zurückzugewinnen.
 
-**Gilt das nDSG auch für KI-Tools, die ich als SaaS von einem US-Anbieter nutze?**Ja. Sobald ein Schweizer Unternehmen über ein Tool personenbezogene Daten von Schweizer oder EU-Bürgern verarbeitet, gilt das nDSG — unabhängig davon, wo der Anbieter seinen Sitz hat. Sie als Verantwortlicher sind in der Pflicht, sicherzustellen, dass der Anbieter einen DPA abschliesst und die Daten in der Schweiz oder EU verarbeitet. Viele grosse Anbieter (Microsoft, Google, OpenAI) bieten standardisierte DPAs an, die Sie herunterladen und aufbewahren müssen.
+**Gilt das nDSG auch für KI-Tools, die ich als SaaS von einem US-Anbieter nutze?**
+Ja. Sobald ein Schweizer Unternehmen über ein Tool personenbezogene Daten von Schweizer oder EU-Bürgern verarbeitet, gilt das nDSG — unabhängig davon, wo der Anbieter seinen Sitz hat. Sie als Verantwortlicher sind in der Pflicht, sicherzustellen, dass der Anbieter einen DPA abschliesst und die Daten in der Schweiz oder EU verarbeitet. Viele grosse Anbieter (Microsoft, Google, OpenAI) bieten standardisierte DPAs an, die Sie herunterladen und aufbewahren müssen.
 
-**Kann ich als KMU-Inhaber selbst als DSB fungieren?**Formell ist das möglich, da das nDSG für die meisten KMU keinen DSB vorschreibt. In der Praxis ist es jedoch problematisch, wenn die Geschäftsleitung gleichzeitig die Datenverarbeitungen verantwortet und diese kontrollieren soll. Für Unternehmen mit KI-Projekten, die personenbezogene Daten verarbeiten, empfehlen wir mindestens eine externe DSB-Beratung, um die Compliance-Grundlagen korrekt zu dokumentieren.
+**Kann ich als KMU-Inhaber selbst als DSB fungieren?**
+Formell ist das möglich, da das nDSG für die meisten KMU keinen DSB vorschreibt. In der Praxis ist es jedoch problematisch, wenn die Geschäftsleitung gleichzeitig die Datenverarbeitungen verantwortet und diese kontrollieren soll. Für Unternehmen mit KI-Projekten, die personenbezogene Daten verarbeiten, empfehlen wir mindestens eine externe DSB-Beratung, um die Compliance-Grundlagen korrekt zu dokumentieren.
 
 ## Fazit: Der DSB als Beschleuniger, nicht als Bremse
 
-Ein gut integrierter Datenschutzbeauftragter ist für Schweizer KMU kein Kostenfaktor, sondern ein**strategischer Enabler**. Er ermöglicht es, KI-Projekte schneller und rechtssicher umzusetzen, stärkt das Vertrauen von Kunden und Mitarbeitenden und bereitet das Unternehmen auf PFPDT-Audits vor. Wer Compliance als nachgelagerte Pflicht behandelt, zahlt später mehr — in Form von Nachbesserungen, Anwaltshonoraren und Reputationsschäden.
+Ein gut integrierter Datenschutzbeauftragter ist für Schweizer KMU kein Kostenfaktor, sondern ein **strategischer Enabler**. Er ermöglicht es, KI-Projekte schneller und rechtssicher umzusetzen, stärkt das Vertrauen von Kunden und Mitarbeitenden und bereitet das Unternehmen auf PFPDT-Audits vor. Wer Compliance als nachgelagerte Pflicht behandelt, zahlt später mehr — in Form von Nachbesserungen, Anwaltshonoraren und Reputationsschäden.
 
-**Möchten Sie wissen, wie Ihr KI-Projekt nDSG-konform aufgestellt wird?**Vereinbaren Sie jetzt Ihr[kostenloses 30-Minuten-Beratungsgespräch](https://iapmesuisse.ch/de/contact)mit unserem Expertenteam. Wir analysieren Ihre aktuelle KI-Situation und zeigen Ihnen den direkten Weg zur Compliance.
+**Möchten Sie wissen, wie Ihr KI-Projekt nDSG-konform aufgestellt wird?** Vereinbaren Sie jetzt Ihr [kostenloses 30-Minuten-Beratungsgespräch](https://iapmesuisse.ch/de/contact) mit unserem Expertenteam. Wir analysieren Ihre aktuelle KI-Situation und zeigen Ihnen den direkten Weg zur Compliance.
 
 ## Weiterführende Links
 
@@ -161,11 +164,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

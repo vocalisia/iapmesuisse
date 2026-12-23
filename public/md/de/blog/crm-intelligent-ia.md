@@ -18,15 +18,15 @@ Ein intelligentes CRM speichert nicht nur Kontakte: Es sagt Chancen voraus, prio
 
 Ein traditionelles CRM verwaltet Kontakte, verfolgt Interaktionen und organisiert den Verkaufspipeline. Ein intelligentes CRM fügt eine Schicht künstlicher Intelligenz hinzu, die:
 
-- **Daten**automatisch analysiert, um Erkenntnisse zu gewinnen
+- **Daten** automatisch analysiert, um Erkenntnisse zu gewinnen
 
-- **Kaufverhalten**und Verlustgefahren vorhersagt
+- **Kaufverhalten** und Verlustgefahren vorhersagt
 
-- **Empfehlungen**für die relevantesten Aktionen für jeden Interessenten oder Kunden gibt
+- **Empfehlungen** für die relevantesten Aktionen für jeden Interessenten oder Kunden gibt
 
-- **Aufgaben**mit geringem Mehrwert automatisiert
+- **Aufgaben** mit geringem Mehrwert automatisiert
 
-- **Lernfähig**ist, um Vorhersagen kontinuierlich zu verbessern
+- **Lernfähig** ist, um Vorhersagen kontinuierlich zu verbessern
 
 ### KI-Funktionen eines modernen CRM
 
@@ -163,13 +163,13 @@ Jedes Ziel beeinflusst die Auswahl des Tools und seiner KI-Funktionen.
 
 Die KI eines CRM ist nur so gut wie die Daten, die Sie ihr zur Verfügung stellen. Vor der Implementierung:
 
-- **Bereinigen**Sie Ihre Kontaktbasis (Duplikate, veraltete Daten, Fehler)
+- **Bereinigen** Sie Ihre Kontaktbasis (Duplikate, veraltete Daten, Fehler)
 
-- **Erweitern**Sie Kundenprofile (Branche, Größe, Kaufhistorie)
+- **Erweitern** Sie Kundenprofile (Branche, Größe, Kaufhistorie)
 
-- **Standardisieren**Sie Felder und Eingabeprozesse
+- **Standardisieren** Sie Felder und Eingabeprozesse
 
-- **Historisieren**Sie vergangene Interaktionen (E-Mails, Anrufe, Meetings)
+- **Historisieren** Sie vergangene Interaktionen (E-Mails, Anrufe, Meetings)
 
 **Goldene Regel**: Mindestens 6 Monate Historie und 500 qualifizierte Kontakte sind erforderlich, damit die KI zuverlässige Vorhersagen liefert.
 
@@ -181,7 +181,7 @@ Die KI eines CRM ist nur so gut wie die Daten, die Sie ihr zur Verfügung stelle
 
 - Aktivierung der KI-Funktionen (Scoring, Vorhersagen, Automatisierung)
 
-- Integration mit bestehenden Tools (E-Mail, Telefonie,[Buchhaltung](https://iapmesuisse.ch/fr/blog/automatiser-comptabilite-ia), Website)
+- Integration mit bestehenden Tools (E-Mail, Telefonie, [Buchhaltung](https://iapmesuisse.ch/fr/blog/automatiser-comptabilite-ia), Website)
 
 - Datenmigration
 
@@ -285,11 +285,11 @@ Das intelligente CRM ist kein Luxus mehr, der nur großen Unternehmen vorbehalte
 
 Die Investition, typischerweise zwischen 10'000 und individueller Projektumfang im ersten Jahr für ein KMU mit 10-50 Mitarbeitenden, amortisiert sich innerhalb von 6 bis 12 Monaten durch Umsatzsteigerungen und die Reduktion nicht produktiver Vertriebszeit.
 
-**Bereit, Ihre Vertriebsstrategie zu transformieren?**[Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact)und finden Sie das intelligente CRM, das zu Ihrem KMU passt.
+**Bereit, Ihre Vertriebsstrategie zu transformieren?** [Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact) und finden Sie das intelligente CRM, das zu Ihrem KMU passt.
 
 ### Verwandte Artikel
 
-- [Automatisierung von Prozessen durch KI: Praktischer Leitfaden für Schweizer KMU](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Hauptartikel
+- [Automatisierung von Prozessen durch KI: Praktischer Leitfaden für Schweizer KMU](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Hauptartikel
 
 - [Automatisiertes Marketing durch KI für Schweizer KMU](https://iapmesuisse.ch/fr/blog/marketing-automatise-ia-pme)
 
@@ -311,11 +311,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

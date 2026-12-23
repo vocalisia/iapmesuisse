@@ -8,11 +8,11 @@ Source: https://iapmesuisse.ch/en/blog/integration-bexio-ia-pme-suisse-guide-202
 
 **Bexio is Switzerland's most popular SME management software**: invoicing, bookkeeping, lightweight CRM, contact management, quotes, banking. More than 60,000 Swiss SMEs use it daily. Yet most of them exploit only a fraction of its automation potential. This guide explains concretely how to connect Bexio to AI tools — and what results Swiss SMEs are actually achieving in 2026.
 
-> For the general context:[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For the general context: [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Why Bexio + AI is the winning combo
 
-Bexio exposes a**well-documented public REST API**that allows you to manipulate virtually everything: contacts, items, invoices, quotes, payments, projects, accounting entries. This openness makes it the ideal target for automated AI workflows.
+Bexio exposes a **well-documented public REST API** that allows you to manipulate virtually everything: contacts, items, invoices, quotes, payments, projects, accounting entries. This openness makes it the ideal target for automated AI workflows.
 
 Unlike generic ERP platforms that require expensive middleware, Bexio's API is approachable for any developer or no-code specialist. Authentication uses OAuth2, responses are JSON, and the documentation is available in German, French, and English. This means an n8n workflow connecting Bexio to an AI model can be built and tested in a day — not a quarter.
 
@@ -22,7 +22,7 @@ The combination is particularly powerful for Swiss SMEs because Bexio already ha
 
 ### Workflow 1 — Supplier invoice OCR
 
-Scanned PDF arrives by email → AI OCR extracts number, date, amount, VAT, supplier → verification in Bexio → invoice entry → accountant notified for validation. Time saved:**80% of accounting input time**. The AI cross-references supplier names against the existing Bexio contact list and flags discrepancies before entry, catching duplicate invoices and incorrect VAT codes that human data entry commonly misses.
+Scanned PDF arrives by email → AI OCR extracts number, date, amount, VAT, supplier → verification in Bexio → invoice entry → accountant notified for validation. Time saved: **80% of accounting input time**. The AI cross-references supplier names against the existing Bexio contact list and flags discrepancies before entry, catching duplicate invoices and incorrect VAT codes that human data entry commonly misses.
 
 ### Workflow 2 — Personalised client reminders
 
@@ -54,7 +54,7 @@ When sending data to external AI APIs (Claude, GPT-4) for processing, review you
 
 - Reporting time saved: 3–5 hours/month.
 
-- **Total: 19–31 hours/month**— equivalent to a half-time bookkeeper.
+- **Total: 19–31 hours/month** — equivalent to a half-time bookkeeper.
 
 At a typical Swiss administrative wage of custom project scope–45/hour, this represents custom project scope–1,395 in monthly labour savings, or custom project scope–16,700 per year — before accounting for the improvement in cash flow from faster, more consistent invoice reminders.
 
@@ -66,7 +66,7 @@ A 12-person trade business was losing approximately 3 hours per week on invoice 
 
 ### Marketing Agency, Zurich
 
-An 8-person digital agency had chronic issues with overdue receivables — clients drifted 30-60 days past payment terms regularly. After implementing an automated Bexio reminder workflow with tone-adaptive AI messaging, average debtor days dropped custom project scope. The resulting improvement in cash flow reduced the firm's reliance on their credit line by custom project scope on average, translating to direct interest savings and significantly less stress for the founders around payroll periods.
+An 8-person digital agency had chronic issues with overdue receivables — clients drifted 30-60 days past payment terms regularly. After implementing an automated Bexio reminder workflow with tone-adaptive AI messaging, average debtor days dropped from 52 to 31 days. The resulting improvement in cash flow reduced the firm's reliance on their credit line by custom project scope on average, translating to direct interest savings and significantly less stress for the founders around payroll periods.
 
 ### Retail Furniture Importer, Lausanne (Vaud)
 
@@ -74,15 +74,18 @@ A 20-person furniture importer generating 400+ quotes per month on custom orders
 
 ## FAQ: Bexio + AI Integration for Swiss SMEs
 
-**Q1: Do we need a developer to set up a Bexio + AI workflow?**Not necessarily. Tools like n8n and Make (formerly Integromat) offer visual workflow builders with native Bexio connectors, meaning a technically literate business owner or operations manager can build basic workflows without writing code. For more complex integrations — custom OCR parsing, multi-step conditional logic, or CRM bidirectional sync — a developer or no-code specialist will accelerate the process significantly and reduce the risk of errors. Many Swiss digital agencies and freelancers offer Bexio integration as a service, with typical project durations of 1–3 weeks for standard workflow setups.
+**Q1: Do we need a developer to set up a Bexio + AI workflow?**
+Not necessarily. Tools like n8n and Make (formerly Integromat) offer visual workflow builders with native Bexio connectors, meaning a technically literate business owner or operations manager can build basic workflows without writing code. For more complex integrations — custom OCR parsing, multi-step conditional logic, or CRM bidirectional sync — a developer or no-code specialist will accelerate the process significantly and reduce the risk of errors. Many Swiss digital agencies and freelancers offer Bexio integration as a service, with typical project durations of 1–3 weeks for standard workflow setups.
 
-**Q2: What happens if the AI makes an error in an accounting entry?**The best practice is to never allow AI to write final accounting entries to Bexio without a human approval step. In all well-designed workflows, the AI creates a draft entry or flags it for review — a qualified accountant or the business owner confirms before the record is committed. This human-in-the-loop approach means AI errors are caught before they enter your books. If an error does make it through, Bexio's audit trail makes it straightforward to identify, reverse, and correct. Treat AI-assisted bookkeeping the same way you would treat work from a junior accounts assistant: useful and fast, but requiring supervision.
+**Q2: What happens if the AI makes an error in an accounting entry?**
+The best practice is to never allow AI to write final accounting entries to Bexio without a human approval step. In all well-designed workflows, the AI creates a draft entry or flags it for review — a qualified accountant or the business owner confirms before the record is committed. This human-in-the-loop approach means AI errors are caught before they enter your books. If an error does make it through, Bexio's audit trail makes it straightforward to identify, reverse, and correct. Treat AI-assisted bookkeeping the same way you would treat work from a junior accounts assistant: useful and fast, but requiring supervision.
 
-**Q3: Is Bexio's API reliable enough to build production workflows on?**Yes. Bexio's REST API has been in production since 2016 and is used by hundreds of integration partners and developers. Uptime is consistent with Swiss enterprise software standards. Rate limits apply (typically 1,000 requests per 5 minutes for most endpoints), which is more than sufficient for SME-scale automation. Bexio publishes a status page and provides advance notice of planned maintenance. For critical workflows (end-of-month reporting, payroll-adjacent processes), building in simple retry logic and error alerting is good practice — standard features in n8n and Make.
+**Q3: Is Bexio's API reliable enough to build production workflows on?**
+Yes. Bexio's REST API has been in production since 2016 and is used by hundreds of integration partners and developers. Uptime is consistent with Swiss enterprise software standards. Rate limits apply (typically 1,000 requests per 5 minutes for most endpoints), which is more than sufficient for SME-scale automation. Bexio publishes a status page and provides advance notice of planned maintenance. For critical workflows (end-of-month reporting, payroll-adjacent processes), building in simple retry logic and error alerting is good practice — standard features in n8n and Make.
 
 [See also: Integrating AI into CRM — Opportunities for Swiss SMEs](https://iapmesuisse.ch/en/blog/integration-ia-crm-opportunites-pme-suisses)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further reading
 
@@ -106,11 +109,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

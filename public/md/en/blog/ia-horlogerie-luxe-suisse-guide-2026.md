@@ -8,23 +8,23 @@ Source: https://iapmesuisse.ch/en/blog/ia-horlogerie-luxe-suisse-guide-2026
 
 ## AI for the Swiss Watch and Luxury Industries: 2026 Guide
 
-The Swiss watch industry represents**custom project scope billion in annual exports**(FH, 2025). It is the most emblematic luxury sector of the Confederation, and also one of the most challenged by counterfeiting, the digitalisation of customer service, and traceability requirements. AI provides concrete solutions for each of these challenges.
+The Swiss watch industry represents **custom project scope billion in annual exports** (FH, 2025). It is the most emblematic luxury sector of the Confederation, and also one of the most challenged by counterfeiting, the digitalisation of customer service, and traceability requirements. AI provides concrete solutions for each of these challenges.
 
-> For general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Six AI Applications Tailored to the Swiss Watch Sector
 
 ### Authentication and Anti-Counterfeiting
 
-AI vision models analyse high-resolution watch images to detect counterfeits with an accuracy of**99.3%**on crude fakes and**94%**on high-quality "super-fakes". Applications: digital authenticity certificates, provenance NFTs, customs inspection.
+AI vision models analyse high-resolution watch images to detect counterfeits with an accuracy of **99.3%** on crude fakes and **94%** on high-quality "super-fakes". Applications: digital authenticity certificates, provenance NFTs, customs inspection.
 
 ### Quality Control via AI Vision
 
-Automated defect detection on components (dials, cases, straps, movements) at the end of production. For a watch component manufacturer in the Vallée de Joux, the quality deviation rate can be reduced by**40 to 60%**. See also[AI Industry 4.0](https://iapmesuisse.ch/fr/blog/ia-industrie-4-0-suisse-pme-2026).
+Automated defect detection on components (dials, cases, straps, movements) at the end of production. For a watch component manufacturer in the Vallée de Joux, the quality deviation rate can be reduced by **40 to 60%**. See also [AI Industry 4.0](https://iapmesuisse.ch/fr/blog/ia-industrie-4-0-suisse-pme-2026).
 
 ### Multilingual Premium Customer Service
 
-The luxury customer expects a perfect response, in their language, at any time. An AI agent trained on the brand's product encyclopaedia answers technical questions (calibres, maintenance, water resistance) in**FR/DE/IT/EN/ZH/AR**— instantly. Immediate escalation to a human advisor for relationship-driven requests.
+The luxury customer expects a perfect response, in their language, at any time. An AI agent trained on the brand's product encyclopaedia answers technical questions (calibres, maintenance, water resistance) in **FR/DE/IT/EN/ZH/AR** — instantly. Immediate escalation to a human advisor for relationship-driven requests.
 
 ### Personalisation and Luxury CRM
 
@@ -62,11 +62,11 @@ Luxury clients place extreme importance on their privacy. Mandatory rules:
 
 ## 4. ROI for an Independent Watch Brand (200 Pieces/Year)
 
-- AI customer service (-50% simple queries): -3h/week × custom project scope/h × 50 weeks =**custom project scope**.
+- AI customer service (-50% simple queries): -3h/week × custom project scope/h × 50 weeks = **custom project scope**.
 
-- AI quality control (-40% rejects): depending on revenue, potential of**custom project scope to custom project scope**.
+- AI quality control (-40% rejects): depending on revenue, potential of **custom project scope to custom project scope**.
 
-- CRM personalisation (+15% repurchase) on custom project scope revenue:**+custom project scope**.
+- CRM personalisation (+15% repurchase) on custom project scope revenue: **+custom project scope**.
 
 - **ROI: very significant from year 1 for active brands**.
 
@@ -94,11 +94,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

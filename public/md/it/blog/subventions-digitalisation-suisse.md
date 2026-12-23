@@ -32,7 +32,7 @@ Innosuisse è il principale organo federale di supporto all'innovazione per le P
 
 - **Come candidarsi**: domanda online sul sito di Innosuisse
 
-**Pertinenza per l'IA**: eccellente per finanziare un[audit di maturità IA](https://iapmesuisse.ch/it/blog/audit-ia-maturite-pme)o uno studio di fattibilità in collaborazione con una SUP.
+**Pertinenza per l'IA**: eccellente per finanziare un [audit di maturità IA](https://iapmesuisse.ch/it/blog/audit-ia-maturite-pme) o uno studio di fattibilità in collaborazione con una SUP.
 
 #### Progetti di innovazione
 
@@ -145,7 +145,7 @@ I cantoni della Svizzera italiana e romanda offrono ciascuno programmi specifici
 
 ### Industria e produzione
 
-- **Swissmem**(associazione dell'industria delle macchine): programmi di digitalizzazione industriale, formazione, networking
+- **Swissmem** (associazione dell'industria delle macchine): programmi di digitalizzazione industriale, formazione, networking
 
 - **Industria 2025**: iniziativa per la trasformazione digitale dell'industria svizzera, guide e programmi di supporto
 
@@ -167,7 +167,7 @@ Oltre alle sovvenzioni dirette, le PMI svizzere beneficiano di diversi vantaggi 
 
 ### Deduzione degli investimenti
 
-Gli investimenti nella trasformazione digitale (software, hardware, consulenza, formazione) sono deducibili dall'utile imponibile. A seconda del cantone e del tasso di imposizione, ciò rappresenta un risparmio del**15-25%**dell'importo investito.
+Gli investimenti nella trasformazione digitale (software, hardware, consulenza, formazione) sono deducibili dall'utile imponibile. A seconda del cantone e del tasso di imposizione, ciò rappresenta un risparmio del **15-25%** dell'importo investito.
 
 ### Ammortamento accelerato
 
@@ -185,7 +185,7 @@ Per i progetti IA che implicano uno sviluppo proprietario, il regime della Paten
 | Friburgo | 50% | 90% |
 | Neuchâtel | 50% | 90% |
 
-**Consiglio**: consultate il vostro fiduciario per ottimizzare la struttura fiscale dei vostri investimenti IA. I risparmi fiscali possono coprire il 15-30% del[budget totale di un progetto IA](https://iapmesuisse.ch/it/contact).
+**Consiglio**: consultate il vostro fiduciario per ottimizzare la struttura fiscale dei vostri investimenti IA. I risparmi fiscali possono coprire il 15-30% del [budget totale di un progetto IA](https://iapmesuisse.ch/it/contact).
 
 ## Finanziamenti bancari e alternativi
 
@@ -223,7 +223,7 @@ Un dossier di richiesta di sovvenzione deve includere:
 
 - Analisi di mercato e posizionamento competitivo
 
-- [Budget dettagliato](https://iapmesuisse.ch/it/contact)con fonti di finanziamento
+- [Budget dettagliato](https://iapmesuisse.ch/it/contact) con fonti di finanziamento
 
 - Pianificazione dell'implementazione
 
@@ -273,11 +273,11 @@ Gli aiuti alla digitalizzazione e all'IA in Svizzera sono numerosi, vari e spess
 
 Il processo richiede uno sforzo di ricerca e preparazione, ma questo sforzo è ampiamente ricompensato. Ogni franco di sovvenzione ottenuto è un franco che può essere reinvestito nella crescita della vostra azienda.
 
-**Avete bisogno di aiuto per identificare le sovvenzioni adatte al vostro progetto?**[Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact)e ricevete un piano di finanziamento personalizzato.
+**Avete bisogno di aiuto per identificare le sovvenzioni adatte al vostro progetto?** [Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact) e ricevete un piano di finanziamento personalizzato.
 
 ### Articoli correlati
 
-- [Trasformazione digitale IA delle PMI svizzere](https://iapmesuisse.ch/it/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Articolo pilastro
+- [Trasformazione digitale IA delle PMI svizzere](https://iapmesuisse.ch/it/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Articolo pilastro
 
 - [Budget IA per PMI svizzere: perimetro personalizzato](https://iapmesuisse.ch/it/contact)
 
@@ -299,11 +299,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

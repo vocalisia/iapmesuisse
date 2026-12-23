@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/en/blog/ai-act-eu-pme-suisse-conformite-2026
 
 ## EU AI Act & Swiss SMEs: 2026 Compliance Guide
 
-Many Swiss SME executives still believe the**AI Act**is an EU regulation that doesn't concern them. False. Like the GDPR before it, the AI Act applies extraterritorially to any company whose AI systems are used within the EU, or whose outputs are used in the EU. Plain words: if you have a single EU client, you're concerned. Here are the deadlines, concrete obligations per risk category, the interplay with Swiss**nFADP**, and the 7-step compliance checklist.
+Many Swiss SME executives still believe the **AI Act** is an EU regulation that doesn't concern them. False. Like the GDPR before it, the AI Act applies extraterritorially to any company whose AI systems are used within the EU, or whose outputs are used in the EU. Plain words: if you have a single EU client, you're concerned. Here are the deadlines, concrete obligations per risk category, the interplay with Swiss **nFADP**, and the 7-step compliance checklist.
 
 ## Why the AI Act concerns Swiss SMEs
 
@@ -20,18 +20,18 @@ Three extraterritorial channels make it inescapable:
 
 - **Output used in the EU**: a multilingual chatbot of a Romandie SME answering French prospects is concerned.
 
-The**nFADP**covers personal data, the**AI Act**covers the AI system itself (design, market placement, post-market surveillance). They stack — they don't replace each other. More on the data protection side in our[nFADP guide for SMEs](https://iapmesuisse.ch/en/blog/nlpd-ia-obligations-pme).
+The **nFADP** covers personal data, the **AI Act** covers the AI system itself (design, market placement, post-market surveillance). They stack — they don't replace each other. More on the data protection side in our [nFADP guide for SMEs](https://iapmesuisse.ch/en/blog/nlpd-ia-obligations-pme).
 
 ## The 4 AI Act risk levels
 
 | Level | Definition | Status |
 | --- | --- | --- |
-| Unacceptable | Social scoring, cognitive manipulation, real-time biometric ID for law enforcement | Prohibitedsince February 2025 |
+| Unacceptable | Social scoring, cognitive manipulation, real-time biometric ID for law enforcement | Prohibited since February 2025 |
 | High risk | Recruitment, credit scoring, medical exams, critical infrastructure, justice, immigration | Strict obligations: conformity, audit, CE marking, human oversight |
 | Limited risk | Chatbots, deepfakes, generative AI for end users | Transparency obligation: signal AI interaction |
 | Minimal risk | Spam filters, game AI, simple e-commerce recommendations | No specific obligations |
 
-For Swiss SMEs,**90% of use cases fall under limited or minimal risk**. But 10% can tip into high risk: automated CV screening, lead scoring, retail video surveillance, HR evaluation tools.
+For Swiss SMEs, **90% of use cases fall under limited or minimal risk**. But 10% can tip into high risk: automated CV screening, lead scoring, retail video surveillance, HR evaluation tools.
 
 ## Key 2025-2027 deadlines
 
@@ -47,7 +47,7 @@ For Swiss SMEs,**90% of use cases fall under limited or minimal risk**. But 10% 
 
 ### Step 1: Exhaustive AI system inventory
 
-List**all**AI tools used (declared AND shadow IT) with: business use, vendor, data processed, target audience (EU yes/no). SMEs typically discover 3 to 5 forgotten tools. Start with a[free AI audit](https://iapmesuisse.ch/en/contact).
+List **all** AI tools used (declared AND shadow IT) with: business use, vendor, data processed, target audience (EU yes/no). SMEs typically discover 3 to 5 forgotten tools. Start with a [free AI audit](https://iapmesuisse.ch/en/contact).
 
 ### Step 2: Risk-level classification
 
@@ -67,7 +67,7 @@ Every high-risk system must allow effective human oversight: users can ignore AI
 
 ### Step 6: Team training (Art. 4 AI Act)
 
-**In force since 2 February 2025**: every employee using an AI system in a professional context must be appropriately trained. For an SME: 2-4h initial training + annual refresh. See our[SME AI training catalogue](https://iapmesuisse.ch/en/formation-ia-pme).
+**In force since 2 February 2025**: every employee using an AI system in a professional context must be appropriately trained. For an SME: 2-4h initial training + annual refresh. See our [SME AI training catalogue](https://iapmesuisse.ch/en/formation-ia-pme).
 
 ### Step 7: Logs, audits, post-market surveillance
 
@@ -81,11 +81,11 @@ Retain AI usage logs for 6 months minimum. Set up an incident notification proce
 | High-risk non-compliance | custom project scope or 3% global turnover |
 | Misleading information to authorities | custom project scope or 1% global turnover |
 
-Sanctions are**size-calibrated**. For a custom project scope turnover SME, the unacceptable-risk maximum is around custom project scope — far from the headline custom project scope, but enough to threaten the SME's survival.
+Sanctions are **size-calibrated**. For a custom project scope turnover SME, the unacceptable-risk maximum is around custom project scope — far from the headline custom project scope, but enough to threaten the SME's survival.
 
 ## Interplay with nFADP: don't redo everything
 
-Good news: if you're already nFADP-compliant,**you've covered 60% of the AI Act path**. The processing register (Art. 12 nFADP), processor contracts, DPIA (Art. 22 nFADP), data protection training — all reusable.
+Good news: if you're already nFADP-compliant, **you've covered 60% of the AI Act path**. The processing register (Art. 12 nFADP), processor contracts, DPIA (Art. 22 nFADP), data protection training — all reusable.
 
 What's specifically new for the AI Act:
 
@@ -111,7 +111,7 @@ No, the AI Act doesn't require a dedicated officer for SMEs. An internal AI lead
 
 ### Are GPT, Claude, Copilot high risk?
 
-The GPAI models themselves are not high risk.**Usage**determines classification. ChatGPT for email drafting = limited risk. Same ChatGPT for candidate evaluation = high risk.
+The GPAI models themselves are not high risk. **Usage** determines classification. ChatGPT for email drafting = limited risk. Same ChatGPT for candidate evaluation = high risk.
 
 ### What happens if I don't act?
 
@@ -119,9 +119,9 @@ As long as no EU client complains, concrete risk stays low. But B2B markets incr
 
 ### Can I combine nFADP + AI Act compliance?
 
-Yes, recommended. Obligations overlap by 40-60%. Our[free AI audit](https://iapmesuisse.ch/en/contact)covers both dimensions.
+Yes, recommended. Obligations overlap by 40-60%. Our [free AI audit](https://iapmesuisse.ch/en/contact) covers both dimensions.
 
-Want to know where your SME stands on the AI Act?[Book a free AI audit](https://iapmesuisse.ch/en/contact). Also see our[SME AI budget guide](https://iapmesuisse.ch/en/contact)and our[consulting offering](https://iapmesuisse.ch/en/consulting).
+Want to know where your SME stands on the AI Act? [Book a free AI audit](https://iapmesuisse.ch/en/contact). Also see our [SME AI budget guide](https://iapmesuisse.ch/en/contact) and our [consulting offering](https://iapmesuisse.ch/en/consulting).
 
 ## Method and reliability
 
@@ -135,11 +135,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

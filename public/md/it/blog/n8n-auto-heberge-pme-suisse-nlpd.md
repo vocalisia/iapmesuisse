@@ -8,15 +8,15 @@ Source: https://iapmesuisse.ch/it/blog/n8n-auto-heberge-pme-suisse-nlpd
 
 ## n8n self-hosted per PMI svizzere: la via dell'automazione sovrana
 
-Nel 2026, la**sovranità dei dati**non è più un dibattito accademico per le PMI svizzere: è diventata un criterio di conformità, un argomento commerciale e, in alcuni settori, un obbligo legale.**n8n self-hosted**è oggi lo strumento di automazione che risponde più rigorosamente a queste tre esigenze.
+Nel 2026, la **sovranità dei dati** non è più un dibattito accademico per le PMI svizzere: è diventata un criterio di conformità, un argomento commerciale e, in alcuni settori, un obbligo legale. **n8n self-hosted** è oggi lo strumento di automazione che risponde più rigorosamente a queste tre esigenze.
 
 Questo articolo si rivolge a titolari, responsabili IT e consulenti IA che lavorano con PMI svizzere — in particolare quelle di settori sensibili: sanità, diritto, finanza, HR, formazione.
 
-> Per il contesto generale:[guida pillar sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale: [guida pillar sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Perché n8n è la prima scelta nel 2026
 
-**n8n**è una piattaforma open-source di automazione workflow, fondata in Germania nel 2019. In tre anni è diventata il riferimento europeo alternativo alle soluzioni americane come Zapier.
+**n8n** è una piattaforma open-source di automazione workflow, fondata in Germania nel 2019. In tre anni è diventata il riferimento europeo alternativo alle soluzioni americane come Zapier.
 
 ### I tre differenziatori di n8n per la Svizzera
 
@@ -24,11 +24,11 @@ Questo articolo si rivolge a titolari, responsabili IT e consulenti IA che lavor
 
 - **Modello «fair-code»**: il codice sorgente è pubblico e verificabile. Nessuna black box, nessun vendor lock-in.
 
-- **Estensibilità illimitata**: potete scrivere nodi personalizzati in JavaScript per integrare qualsiasi sistema — inclusi strumenti specifici svizzeri come**Bexio**,**ProffixPX**,**PostFinance Direct**o ERP cantonali.
+- **Estensibilità illimitata**: potete scrivere nodi personalizzati in JavaScript per integrare qualsiasi sistema — inclusi strumenti specifici svizzeri come **Bexio**, **ProffixPX**, **PostFinance Direct** o ERP cantonali.
 
 ## 2. Conformità nLPD: perché n8n self-hosted soddisfa ogni requisito
 
-La nuova**legge federale sulla protezione dei dati (nLPD)**, in vigore dal 1° settembre 2023, impone diverse obbligazioni alle PMI che automatizzano il trattamento dei dati personali.
+La nuova **legge federale sulla protezione dei dati (nLPD)**, in vigore dal 1° settembre 2023, impone diverse obbligazioni alle PMI che automatizzano il trattamento dei dati personali.
 
 ### Trasparenza
 
@@ -40,7 +40,7 @@ A differenza degli strumenti SaaS che catturano tutto, n8n permette di definire 
 
 ### Sicurezza tecnica
 
-Ospitando presso**Infomaniak**(Ginevra) o**Exoscale**(Zurigo, Ginevra):
+Ospitando presso **Infomaniak** (Ginevra) o **Exoscale** (Zurigo, Ginevra):
 
 - Hosting fisico in Svizzera (data center certificati ISO 27001).
 
@@ -54,9 +54,9 @@ Ospitando presso**Infomaniak**(Ginevra) o**Exoscale**(Zurigo, Ginevra):
 
 ### Opzione A — Infomaniak (Ginevra): semplicità gestita
 
-Infomaniak offre un**Cloud Server**dimensionato per n8n:
+Infomaniak offre un **Cloud Server** dimensionato per n8n:
 
-- perimetro personalizzato, ideale per PMI perimetro personalizzato.
+- Da 4 vCPU / 8 GB RAM, ideale per PMI da 5 a 50 dipendenti.
 
 - Supporto in francese, tedesco e italiano.
 
@@ -78,7 +78,7 @@ Per le PMI con propria infrastruttura (NAS Synology, ESXi): n8n può girare su D
 
 ### Studio fiduciario a Losanna
 
-Sincronizzazione automatica delle fatture fornitore scansionate → OCR → inserimento in Bexio → notifica al contabile.**18 ore risparmiate al mese**per un contabile.
+Sincronizzazione automatica delle fatture fornitore scansionate → OCR → inserimento in Bexio → notifica al contabile. **18 ore risparmiate al mese** per un contabile.
 
 ### Studio medico a Zurigo
 
@@ -90,7 +90,7 @@ Workflow qualifica prospect: modulo di contatto → arricchimento dati anonimizz
 
 ## 5. ROI: quanto risparmia una PMI svizzera con n8n?
 
-Per una**PMI di 25 dipendenti**, ipotesi prudenti:
+Per una **PMI di 25 dipendenti**, ipotesi prudenti:
 
 - Costo totale n8n self-hosted: perimetro personalizzato hosting + perimetro personalizzato setup ammortizzato in 24 mesi = circa perimetro personalizzato.
 
@@ -106,7 +106,7 @@ Per una**PMI di 25 dipendenti**, ipotesi prudenti:
 
 ## 6. Conclusione
 
-n8n self-hosted è l'**investimento strategico**per ogni PMI svizzera che risponde SÌ ad almeno una di queste domande:
+n8n self-hosted è l'**investimento strategico** per ogni PMI svizzera che risponde SÌ ad almeno una di queste domande:
 
 - Trattate dati sensibili (sanità, diritto, finanza, HR)?
 
@@ -140,11 +140,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

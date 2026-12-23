@@ -8,27 +8,27 @@ Source: https://iapmesuisse.ch/de/blog/ia-e-commerce-shopify-suisse-guide-2026
 
 ## KI für den Schweizer E-Commerce (Shopify, WooCommerce): Praxisleitfaden 2026
 
-Der Schweizer E-Commerce generiert 2025 mehr als**individueller Projektumfang Milliarden**Umsatz (IFH Köln). Doch Schweizer Online-Shops stehen einem intensiven Wettbewerb durch deutsche und französische Grossanbieter gegenüber. KI ist 2026 der wichtigste Differenzierungshebel für einen mittelgrossen Schweizer Online-Shop.
+Der Schweizer E-Commerce generiert 2025 mehr als **individueller Projektumfang Milliarden** Umsatz (IFH Köln). Doch Schweizer Online-Shops stehen einem intensiven Wettbewerb durch deutsche und französische Grossanbieter gegenüber. KI ist 2026 der wichtigste Differenzierungshebel für einen mittelgrossen Schweizer Online-Shop.
 
-> Für den allgemeinen Kontext siehe den[Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext siehe den [Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Sieben KI-Anwendungen für einen Schweizer Online-Shop
 
 ### Produktempfehlungsmotor
 
-Die KI analysiert das Navigationsverhalten, vergangene Käufe und das Besucherprofil, um die relevantesten Produkte anzuzeigen. Steigerung des durchschnittlichen Warenkorbs:**+12 bis 22 %**je nach Branche.
+Die KI analysiert das Navigationsverhalten, vergangene Käufe und das Besucherprofil, um die relevantesten Produkte anzuzeigen. Steigerung des durchschnittlichen Warenkorbs: **+12 bis 22 %** je nach Branche.
 
 ### Mehrsprachiger Kundenservice-Chatbot
 
-Ein KI-Agent beantwortet häufige Fragen (Verfügbarkeit, Lieferzeiten, Rücksendungen, Zahlung) auf DE/FR/IT/EN.**-45 % Support-Tickets**, Verfügbarkeit 24/7. Siehe[WhatsApp Business Automatisierung mit KI](https://iapmesuisse.ch/fr/blog/automatisation-whatsapp-business-ia-pme-suisse).
+Ein KI-Agent beantwortet häufige Fragen (Verfügbarkeit, Lieferzeiten, Rücksendungen, Zahlung) auf DE/FR/IT/EN. **-45 % Support-Tickets**, Verfügbarkeit 24/7. Siehe [WhatsApp Business Automatisierung mit KI](https://iapmesuisse.ch/fr/blog/automatisation-whatsapp-business-ia-pme-suisse).
 
 ### Generierung von Produktbeschreibungen
 
-Claude oder Mistral generiert SEO-optimierte Beschreibungen für jedes Produkt in allen 4 Landessprachen. Bei einem Katalog von 500 Produkten beläuft sich der Gewinn auf**mehrere hundert Stunden**.
+Claude oder Mistral generiert SEO-optimierte Beschreibungen für jedes Produkt in allen 4 Landessprachen. Bei einem Katalog von 500 Produkten beläuft sich der Gewinn auf **mehrere hundert Stunden**.
 
 ### Verkaufsprognosen und Bestandsverwaltung
 
-Prädiktive Modelle, integriert in Shopify oder WooCommerce, zur Antizipation der Nachfrage pro SKU, Verwaltung von Nachbestellungen und Vermeidung von Engpässen bei Spitzen (Black Friday, Weihnachten). Siehe[KI für die Schweizer Logistik](https://iapmesuisse.ch/fr/blog/ia-logistique-supply-chain-suisse-2026).
+Prädiktive Modelle, integriert in Shopify oder WooCommerce, zur Antizipation der Nachfrage pro SKU, Verwaltung von Nachbestellungen und Vermeidung von Engpässen bei Spitzen (Black Friday, Weihnachten). Siehe [KI für die Schweizer Logistik](https://iapmesuisse.ch/fr/blog/ia-logistique-supply-chain-suisse-2026).
 
 ### Dynamische Preisgestaltung
 
@@ -36,7 +36,7 @@ Die KI passt die individueller Projektumfang in Echtzeit an Nachfrage, Bestände
 
 ### KI-gestützte Wiederherstellung von Warenkorbabbrüchen
 
-Hoch personalisierte E-Mail/SMS/WhatsApp-Sequenzen, ausgelöst durch die KI gemäss Kundenprofil, abgebrochenem Produkt und vergangener Zeit. Wiederherstellungsrate:**8 bis 18 %**der abgebrochenen Warenkörbe.
+Hoch personalisierte E-Mail/SMS/WhatsApp-Sequenzen, ausgelöst durch die KI gemäss Kundenprofil, abgebrochenem Produkt und vergangener Zeit. Wiederherstellungsrate: **8 bis 18 %** der abgebrochenen Warenkörbe.
 
 ### Betrugserkennung
 
@@ -76,15 +76,15 @@ Die KI analysiert jede Transaktion in Echtzeit, um betrügerisches Verhalten zu 
 
 ## 4. ROI für einen Schweizer Shop mit individueller Projektumfang/Jahr
 
-- KI-Empfehlungen (+15 % Warenkorb):**+individueller Projektumfang/Jahr**.
+- KI-Empfehlungen (+15 % Warenkorb): **+individueller Projektumfang/Jahr**.
 
-- Chatbot (-40 % Support):**-individueller Projektumfang/Jahr Support-individueller Projektumfang**.
+- Chatbot (-40 % Support): **-individueller Projektumfang/Jahr Support-individueller Projektumfang**.
 
-- Wiederherstellung Warenkorbabbrüche (12 % × 15 % des abgebrochenen Umsatzes):**+individueller Projektumfang/Jahr**.
+- Wiederherstellung Warenkorbabbrüche (12 % × 15 % des abgebrochenen Umsatzes): **+individueller Projektumfang/Jahr**.
 
-- Bestandsprognose (-25 % Überbestände):**+individueller Projektumfang/Jahr freigesetztes Kapital**.
+- Bestandsprognose (-25 % Überbestände): **+individueller Projektumfang/Jahr freigesetztes Kapital**.
 
-- **Geschätzter Gesamt-ROI: +individueller Projektumfang/Jahr**bei einem Umsatz von individueller Projektumfang
+- **Geschätzter Gesamt-ROI: +individueller Projektumfang/Jahr** bei einem Umsatz von individueller Projektumfang
 
 ## Weiterführende Links
 
@@ -110,11 +110,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

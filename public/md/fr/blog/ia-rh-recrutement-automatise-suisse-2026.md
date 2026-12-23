@@ -10,25 +10,25 @@ Source: https://iapmesuisse.ch/fr/blog/ia-rh-recrutement-automatise-suisse-2026
 
 La fonction RH est l'une des plus transformées par l'IA en 2026. Pour une PME suisse de 20 à 200 employés, où les RH sont souvent assurées par une seule personne ou une petite équipe, l'IA libère des heures considérables et améliore la qualité des décisions de recrutement et de développement.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Six applications IA en RH suisses
 
 ### Tri et analyse de CV
 
-L'IA lit chaque CV, extrait les compétences clés, compare au cahier des charges du poste et génère un score de pertinence. Pour un poste générant 200 candidatures, le temps de présélection passe de**40 heures à 3 heures**avec un taux de faux négatifs inférieur à 5 %.
+L'IA lit chaque CV, extrait les compétences clés, compare au cahier des charges du poste et génère un score de pertinence. Pour un poste générant 200 candidatures, le temps de présélection passe de **40 heures à 3 heures** avec un taux de faux négatifs inférieur à 5 %.
 
 ### Entretiens vidéo IA
 
-Des outils comme**HireVue**ou**Paradox (Olivia)**permettent des entretiens asynchrones: le candidat répond à des questions vidéo prédéfinies, l'IA analyse les réponses (contenu, cohérence, structure), le recruteur ne visionne que les meilleurs profils. Gain:**-60 % du temps d'entretiens**.
+Des outils comme **HireVue** ou **Paradox (Olivia)** permettent des entretiens asynchrones: le candidat répond à des questions vidéo prédéfinies, l'IA analyse les réponses (contenu, cohérence, structure), le recruteur ne visionne que les meilleurs profils. Gain: **-60 % du temps d'entretiens**.
 
 ### Onboarding automatisé
 
-L'IA orchestre le parcours d'intégration: envoi des documents à signer (signature électronique Swiss Qualified), accès aux formations obligatoires, check-ins automatiques à J7/J30/J90, FAQ interne accessible 24/7 en FR/DE/IT. Le nouvel employé se sent accompagné, le RH économise**5 à 10 heures**par arrivée.
+L'IA orchestre le parcours d'intégration: envoi des documents à signer (signature électronique Swiss Qualified), accès aux formations obligatoires, check-ins automatiques à J7/J30/J90, FAQ interne accessible 24/7 en FR/DE/IT. Le nouvel employé se sent accompagné, le RH économise **5 à 10 heures** par arrivée.
 
 ### Gestion des absences et du temps
 
-Reconnaissance automatique des demandes de congés par e-mail ou Teams, vérification des soldes, contrôle de la couverture d'équipe, notification au manager, mise à jour du planning. Voir[Automatisation des e-mails par IA](https://iapmesuisse.ch/fr/blog/automatisation-emails-ia-pme-suisse-guide-2026).
+Reconnaissance automatique des demandes de congés par e-mail ou Teams, vérification des soldes, contrôle de la couverture d'équipe, notification au manager, mise à jour du planning. Voir [Automatisation des e-mails par IA](https://iapmesuisse.ch/fr/blog/automatisation-emails-ia-pme-suisse-guide-2026).
 
 ### Formation personnalisée
 
@@ -42,15 +42,15 @@ L'IA analyse les signaux faibles (fréquence d'utilisation des outils, retards, 
 
 Les données RH sont parmi les plus sensibles que traite une PME. Obligations spécifiques:
 
-- **AIPD obligatoire**pour tout traitement automatisé qui influence une décision d'embauche, de promotion ou de licenciement.
+- **AIPD obligatoire** pour tout traitement automatisé qui influence une décision d'embauche, de promotion ou de licenciement.
 
-- **Transparence**: le candidat doit être informé qu'une IA participe à l'évaluation.
+- **Transparence** : le candidat doit être informé qu'une IA participe à l'évaluation.
 
-- **Droit d'opposition**: possibilité de demander une révision humaine de toute décision automatisée.
+- **Droit d'opposition** : possibilité de demander une révision humaine de toute décision automatisée.
 
-- **Pas de discrimination**: l'IA ne peut pas utiliser de critères protégés (nationalité, religion, état civil, handicap) pour scorer les candidats.
+- **Pas de discrimination** : l'IA ne peut pas utiliser de critères protégés (nationalité, religion, état civil, handicap) pour scorer les candidats.
 
-Pour aller plus loin:[DPO et nLPD face à l'IA: obligations pratiques](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+Pour aller plus loin: [DPO et nLPD face à l'IA: obligations pratiques](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 3. Outils RH IA adaptés au marché suisse
 
@@ -64,11 +64,11 @@ Pour aller plus loin:[DPO et nLPD face à l'IA: obligations pratiques](https://i
 
 ## 4. ROI pour une PME suisse de 50 employés
 
-- Tri CV (3 recrutements/an × -37h):**-111h/an**.
+- Tri CV (3 recrutements/an × -37h): **-111h/an**.
 
-- Onboarding IA (5 arrivées/an × -8h):**-40h/an**.
+- Onboarding IA (5 arrivées/an × -8h): **-40h/an**.
 
-- Gestion absences automatisée:**-3h/semaine**= -150h/an.
+- Gestion absences automatisée: **-3h/semaine** = -150h/an.
 
 - **Total: ~300h/an**, soit l'équivalent d'un 15 % ETP RH réorienté vers le développement humain.
 
@@ -96,11 +96,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -166,7 +166,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

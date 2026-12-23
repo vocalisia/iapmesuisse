@@ -12,7 +12,7 @@ Un registre des usages IA évite qu’une PME découvre trop tard qu’un collab
 
 Pour une PME suisse, le bon point de départ n’est pas une longue politique théorique. C’est une page par usage, tenue à jour, qui répond à des questions simples: qui utilise quel outil, pour quelle tâche, avec quelles données, sous quel contrôle, et que se passe-t-il si le résultat est faux? Cette discipline permet de tester une automatisation sans perdre la trace des décisions prises.
 
-La[page du PFPDT sur l’IA et la protection des données](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees)rappelle que le droit suisse de la protection des données s’applique aux traitements qui recourent à l’IA. La Suisse ne dispose pas encore d’une loi générale propre à l’IA: l’[Office fédéral de la justice](https://www.bj.admin.ch/fr/intelligence-artificielle)indique qu’un projet de réglementation est en préparation. Le registre répond à ce contexte: il aide une entreprise à documenter les usages actuels avec les règles applicables aujourd’hui, sans attendre une règle future.
+La [page du PFPDT sur l’IA et la protection des données](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees) rappelle que le droit suisse de la protection des données s’applique aux traitements qui recourent à l’IA. La Suisse ne dispose pas encore d’une loi générale propre à l’IA: l’[Office fédéral de la justice](https://www.bj.admin.ch/fr/intelligence-artificielle) indique qu’un projet de réglementation est en préparation. Le registre répond à ce contexte: il aide une entreprise à documenter les usages actuels avec les règles applicables aujourd’hui, sans attendre une règle future.
 
 ## Réponse courte: ce qu’un registre doit contenir
 
@@ -40,7 +40,7 @@ Ce tableau ne remplace pas le registre des activités de traitement lorsqu’il 
 
 Un catalogue d’outils ne permet pas de mesurer le risque ni l’utilité. Le même assistant peut être anodin lorsqu’il reformule un texte public et devenir sensible lorsqu’il résume un dossier RH ou classe des demandes liées à la santé. Ce qui compte n’est donc pas seulement le nom du fournisseur. C’est le traitement réellement effectué.
 
-Le[Portail PME de la Confédération](https://www.kmu.admin.ch/fr/cinq-conseils-pour-integrer-efficacement-lia-dans-son-entreprise)recommande d’identifier les cas d’application, de vérifier la base de données disponible et d’établir un cadre d’utilisation clair pour les collaborateurs. Le registre fait précisément ce travail. Il transforme une adoption diffuse en décisions observables.
+Le [Portail PME de la Confédération](https://www.kmu.admin.ch/fr/cinq-conseils-pour-integrer-efficacement-lia-dans-son-entreprise) recommande d’identifier les cas d’application, de vérifier la base de données disponible et d’établir un cadre d’utilisation clair pour les collaborateurs. Le registre fait précisément ce travail. Il transforme une adoption diffuse en décisions observables.
 
 Commencez par interroger les équipes sur les tâches répétitives qui prennent du temps: préparation de réponses, qualification de demandes, mise en forme de comptes rendus, recherche dans une documentation interne, extraction de champs depuis une facture, traduction d’un premier brouillon. La question n’est pas « utilisez-vous de l’IA? ». Elle est plutôt « quelles informations donnez-vous à un outil pour produire quel résultat, puis qui utilise ce résultat? ».
 
@@ -76,7 +76,7 @@ La protection des données commence par la minimisation. Pour chaque usage, note
 
 Une classification simple suffit au départ: données publiques, données internes, données personnelles ordinaires, données sensibles ou particulièrement délicates pour le métier. Cette dernière catégorie dépend du contexte. Un cabinet médical, une fiduciaire, une étude d’avocats ou un prestataire RH ne traitent pas les mêmes informations qu’un commerce qui répond à une question de livraison.
 
-Le PFPDT indique que les personnes doivent recevoir une information transparente sur la finalité, le fonctionnement et les sources de données utilisées dans un traitement basé sur l’IA. Pour les systèmes de langage qui dialoguent avec des utilisateurs, le PFPDT souligne aussi le droit de savoir si une personne échange avec une machine et si les données saisies peuvent être réutilisées. Ces éléments doivent apparaître dans le registre lorsqu’ils concernent l’usage, puis dans les textes destinés aux personnes concernées lorsque cela est nécessaire.[Le devoir d’informer détaillé par le PFPDT](https://www.edoeb.admin.ch/fr/devoir-dinformer)aide à vérifier l’identité du responsable, la finalité et les destinataires à communiquer.
+Le PFPDT indique que les personnes doivent recevoir une information transparente sur la finalité, le fonctionnement et les sources de données utilisées dans un traitement basé sur l’IA. Pour les systèmes de langage qui dialoguent avec des utilisateurs, le PFPDT souligne aussi le droit de savoir si une personne échange avec une machine et si les données saisies peuvent être réutilisées. Ces éléments doivent apparaître dans le registre lorsqu’ils concernent l’usage, puis dans les textes destinés aux personnes concernées lorsque cela est nécessaire. [Le devoir d’informer détaillé par le PFPDT](https://www.edoeb.admin.ch/fr/devoir-dinformer) aide à vérifier l’identité du responsable, la finalité et les destinataires à communiquer.
 
 ## Examiner le fournisseur et les sous-traitants
 
@@ -98,9 +98,9 @@ Exemple: « le système classe les demandes; le responsable contrôle chaque cla
 
 Tous les usages IA n’ont pas le même niveau de risque. Un brouillon de communication interne n’appelle pas les mêmes mesures qu’un traitement qui établit un profil, touche à la santé, analyse une voix, surveille un comportement ou contribue à une décision importante pour une personne.
 
-Le PFPDT indique que la LPD exige une analyse d’impact relative à la protection des données personnelles lorsque le traitement envisagé est susceptible d’entraîner un risque élevé pour la personnalité ou les droits fondamentaux. Son[guide consacré à la sécurité de l’information](https://www.edoeb.admin.ch/fr/securite-de-linformation)rassemble également des ressources sur les mesures techniques et organisationnelles, les violations de données et la journalisation. Le registre peut contenir un indicateur « analyse à examiner » afin de ne pas laisser ces sujets dans une boîte mail ou une conversation orale.
+Le PFPDT indique que la LPD exige une analyse d’impact relative à la protection des données personnelles lorsque le traitement envisagé est susceptible d’entraîner un risque élevé pour la personnalité ou les droits fondamentaux. Son [guide consacré à la sécurité de l’information](https://www.edoeb.admin.ch/fr/securite-de-linformation) rassemble également des ressources sur les mesures techniques et organisationnelles, les violations de données et la journalisation. Le registre peut contenir un indicateur « analyse à examiner » afin de ne pas laisser ces sujets dans une boîte mail ou une conversation orale.
 
-Dans le contexte RH, la prudence doit être renforcée. Le PFPDT rappelle que les employeurs traitent de nombreuses données personnelles et que les outils d’IA peuvent sélectionner des dossiers ou analyser des entretiens. Sa page sur le[traitement des données par l’employeur](https://www.edoeb.admin.ch/fr/traitement-des-donnees-par-lemployeur)insiste sur la proportionnalité, l’information des personnes et les obligations qui s’appliquent selon le cas. Pour un usage de recrutement, le registre doit documenter le rôle de l’outil, les données analysées, les critères, les contrôles et la voie de recours humaine.
+Dans le contexte RH, la prudence doit être renforcée. Le PFPDT rappelle que les employeurs traitent de nombreuses données personnelles et que les outils d’IA peuvent sélectionner des dossiers ou analyser des entretiens. Sa page sur le [traitement des données par l’employeur](https://www.edoeb.admin.ch/fr/traitement-des-donnees-par-lemployeur) insiste sur la proportionnalité, l’information des personnes et les obligations qui s’appliquent selon le cas. Pour un usage de recrutement, le registre doit documenter le rôle de l’outil, les données analysées, les critères, les contrôles et la voie de recours humaine.
 
 ## Tester un usage sans ouvrir toutes les portes
 
@@ -148,7 +148,7 @@ Le registre a aussi une fonction commerciale et opérationnelle: il permet de r�
 
 ## Liens utiles pour continuer
 
-Ce guide traite le registre opérationnel. Pour le cadre général, consultez notre[guide sur l’IA en PME suisse](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-suisse-pme-guide-operationnel)et la page dédiée à la[nLPD et aux obligations IA des PME](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme). Pour passer à l’action, vous pouvez préparer un[audit des données IA](https://iapmesuisse.ch/fr/blog/ia-analyse-donnees-pme-suisse-guide-2026), rédiger une charte d’utilisation de l’IA ou bâtir une[roadmap IA sur 90 jours](https://iapmesuisse.ch/fr/blog/audit-workflow-ia-pme-suisse).
+Ce guide traite le registre opérationnel. Pour le cadre général, consultez notre [guide sur l’IA en PME suisse](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-suisse-pme-guide-operationnel) et la page dédiée à la [nLPD et aux obligations IA des PME](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme). Pour passer à l’action, vous pouvez préparer un [audit des données IA](https://iapmesuisse.ch/fr/blog/ia-analyse-donnees-pme-suisse-guide-2026), rédiger une charte d’utilisation de l’IA ou bâtir une [roadmap IA sur 90 jours](https://iapmesuisse.ch/fr/blog/audit-workflow-ia-pme-suisse).
 
 ## Questions fréquentes
 
@@ -188,11 +188,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -258,7 +258,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

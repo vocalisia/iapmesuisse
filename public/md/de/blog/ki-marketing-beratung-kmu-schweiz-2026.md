@@ -28,7 +28,7 @@ Für ein Schweizer KMU bedeutet das: ein 5- bis 10-fach höheres Marketingvolume
 
 Der Schweizer Markt ist einzigartig: Ein KMU, das den gesamten nationalen Markt ansprechen will, muss auf Deutsch, Französisch, Italienisch und oft auf Englisch kommunizieren. Mit klassischen Methoden bedeutet das einen erheblichen Kostenmultiplikator — eine professionelle Übersetzung kostet individueller Projektumfang bis individueller Projektumfang pro Wort.
 
-KI reduziert diese individueller Projektumfang um**70 bis 85 %**bei gleichbleibender Qualität. Der typische Workflow:
+KI reduziert diese individueller Projektumfang um **70 bis 85 %** bei gleichbleibender Qualität. Der typische Workflow:
 
 - Content-Brief auf Deutsch (oder der Arbeitssprache des Unternehmens).
 
@@ -158,15 +158,15 @@ Die Deutschschweiz weist spezifische Marketingmerkmale auf:
 
 Fragen, die man bei der Evaluation stellen sollte:
 
-- **Welche Schweizer Referenzkunden haben Sie?**Beispiele mit konkreten Metriken (organischer Traffic, individueller Projektumfang pro Lead, ROAS) verlangen.
+- **Welche Schweizer Referenzkunden haben Sie?** Beispiele mit konkreten Metriken (organischer Traffic, individueller Projektumfang pro Lead, ROAS) verlangen.
 
-- **Wie integrieren Sie KI in Ihre Produktion?**Eine seriöse Agentur beschreibt ihre KI-Workflows präzise.
+- **Wie integrieren Sie KI in Ihre Produktion?** Eine seriöse Agentur beschreibt ihre KI-Workflows präzise.
 
-- **Was passiert bei Kündigung?**Eigentümerschaft an Content, Google-/Meta-Konten und Daten muss beim Kunden verbleiben.
+- **Was passiert bei Kündigung?** Eigentümerschaft an Content, Google-/Meta-Konten und Daten muss beim Kunden verbleiben.
 
-- **Wie messen Sie die Ergebnisse?**KPIs vor Projektbeginn definieren, zugängliche Dashboards.
+- **Wie messen Sie die Ergebnisse?** KPIs vor Projektbeginn definieren, zugängliche Dashboards.
 
-- **Kennen Sie die Schweizer Besonderheiten?**nDSG, Mehrsprachigkeit, B2B-Markt Deutschschweiz vs. Romandie.
+- **Kennen Sie die Schweizer Besonderheiten?** nDSG, Mehrsprachigkeit, B2B-Markt Deutschschweiz vs. Romandie.
 
 ## Weiterführende Links
 
@@ -190,11 +190,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

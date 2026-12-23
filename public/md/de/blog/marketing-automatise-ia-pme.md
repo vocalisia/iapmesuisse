@@ -1,6 +1,6 @@
 # Automatisiertes Marketing mit KI für Schweizer KMU
 
-> Wie Sie Ihr Marketing mit künstlicher Intelligenz automatisieren: E-Mail-Marketing, Social Media, SEO, Werbung. Ein umfassender Leitfaden für Schweizer KMU mit Tools und Budgets in individueller Projektumfang.
+> Wie Sie Ihr Marketing mit künstlicher Intelligenz automatisieren: E-Mail-Marketing, Social Media, SEO, Werbung. Ein umfassender Leitfaden für Schweizer KMU mit Tools und Budgets in CHF.
 
 Source: https://iapmesuisse.ch/de/blog/marketing-automatise-ia-pme
 
@@ -234,7 +234,7 @@ KI verwandelt Rohdaten in umsetzbare Erkenntnisse:
 
 - Google Ads: Zielgerichtete Kampagnen für KMU in der Romandie
 
-- [CRM HubSpot](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)mit Lead-Scoring
+- [CRM HubSpot](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia) mit Lead-Scoring
 
 **Gesamtinvestition pro Monat**: individueller Projektumfang (Tools + Werbung + 15 Std. interner Aufwand)
 
@@ -252,7 +252,7 @@ KI verwandelt Rohdaten in umsetzbare Erkenntnisse:
 
 Ein Beispiel für einen vollständig automatisierten Marketing-Workflow:
 
-- **Besucher**kommt über Google (KI-optimiertes SEO) auf die Website
+- **Besucher** kommt über Google (KI-optimiertes SEO) auf die Website
 
 - **Formular**: Download eines kostenlosen Leitfadens gegen Angabe der E-Mail-Adresse
 
@@ -288,11 +288,11 @@ Automatisiertes Marketing mit KI demokratisiert den Zugang zu fortschrittlichen 
 
 Der Schlüssel zum Erfolg liegt in einem schrittweisen und datengestützten Ansatz: Beginnen Sie mit ein oder zwei Kanälen, automatisieren Sie, was möglich ist, messen Sie die Ergebnisse und erweitern Sie basierend auf den Daten. KI ist Ihr Kraftmultiplikator, aber Strategie und Authentizität bleiben menschliche Aufgaben.
 
-**Bereit, Ihr Marketing zu automatisieren?**[Fordern Sie jetzt Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact)und erhalten Sie einen personalisierten Marketingplan für Ihr KMU.
+**Bereit, Ihr Marketing zu automatisieren?** [Fordern Sie jetzt Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact) und erhalten Sie einen personalisierten Marketingplan für Ihr KMU.
 
 ### Verwandte Artikel
 
-- [Automatisierung von Prozessen mit KI: Praktischer Leitfaden für Schweizer KMU](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Pillar-Artikel
+- [Automatisierung von Prozessen mit KI: Praktischer Leitfaden für Schweizer KMU](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Pillar-Artikel
 
 - [Intelligentes CRM: Steigern Sie Ihre Verkäufe mit KI](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
 
@@ -314,11 +314,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

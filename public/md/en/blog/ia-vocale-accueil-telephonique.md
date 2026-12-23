@@ -18,13 +18,13 @@ Voice artificial intelligence provides a concrete solution to these issues, with
 
 Studies conducted in the Swiss market reveal concerning figures:
 
-- **38% of incoming calls**to Swiss SMEs go unanswered
+- **38% of incoming calls** to Swiss SMEs go unanswered
 
-- A missed call from a prospect represents an average of**custom project scope to 500**in potential lost revenue
+- A missed call from a prospect represents an average of **custom project scope to 500** in potential lost revenue
 
-- **67% of callers**who reach voicemail do not leave a message
+- **67% of callers** who reach voicemail do not leave a message
 
-- **82% of customers**believe that the quality of telephone reception influences their perception of the company
+- **82% of customers** believe that the quality of telephone reception influences their perception of the company
 
 For an SME receiving 30 calls per day, these figures translate to 11 missed calls daily and a potential loss of custom project scope to 5,500 per day.
 
@@ -151,7 +151,7 @@ Before deploying a voice assistant, analyze your call flows:
 
 - Record or select the voice
 
-- Integrate with the calendar and[CRM](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
+- Integrate with the calendar and [CRM](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
 
 - Set up transfer rules (when to escalate to a human)
 
@@ -238,7 +238,7 @@ Before deploying a voice assistant, analyze your call flows:
 | Voice AI | 6,000 – 18,000 | 24/7, 365 days/year | Unlimited |
 | Voice AI + Part-Time Receptionist | 45,000 – 66,000 | 24/7 + human | Unlimited + quality |
 
-**The hybrid model**(voice AI + part-time receptionist) often represents the best compromise: AI handles volume and off-hours, while humans manage complex interactions and VIP clients.
+**The hybrid model** (voice AI + part-time receptionist) often represents the best compromise: AI handles volume and off-hours, while humans manage complex interactions and VIP clients.
 
 ## Compliance and Ethics
 
@@ -250,7 +250,7 @@ Before deploying a voice assistant, analyze your call flows:
 
 - **Call recording**: if conversations are recorded, consent is required
 
-- **Data protection**: information collected during the call is subject to the[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
+- **Data protection**: information collected during the call is subject to the [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
 
 ### Best Practices
 
@@ -268,11 +268,11 @@ Voice AI for telephone reception is one of the most immediately profitable appli
 
 The technology is now mature enough to provide a natural and fluent experience in Swiss French. SMEs adopting this solution not only gain efficiency but also project a modern and professional image to their clients and prospects.
 
-**Interested in testing a voice AI assistant for your SME?**[Request your free audit](https://iapmesuisse.ch/en/contact)and discover how many calls you’re losing each month.
+**Interested in testing a voice AI assistant for your SME?** [Request your free audit](https://iapmesuisse.ch/en/contact) and discover how many calls you’re losing each month.
 
 ### Related Articles
 
-- [Process Automation with AI: A Practical Guide for Swiss SMEs](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Pillar article
+- [Process Automation with AI: A Practical Guide for Swiss SMEs](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Pillar article
 
 - [Intelligent CRM: Boost Your Sales with AI](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
 
@@ -294,11 +294,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

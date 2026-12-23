@@ -20,15 +20,15 @@ La nouvelle loi sur la protection des données (nLPD) remplace la loi fédérale
 
 La nLPD repose sur plusieurs principes directement pertinents pour les systèmes d'IA:
 
-- **Transparence**: toute personne dont les données sont traitées doit en être informée
+- **Transparence** : toute personne dont les données sont traitées doit en être informée
 
-- **Finalité**: les données ne peuvent être utilisées que dans le but annoncé lors de leur collecte
+- **Finalité** : les données ne peuvent être utilisées que dans le but annoncé lors de leur collecte
 
-- **Proportionnalité**: seules les données strictement nécessaires doivent être traitées
+- **Proportionnalité** : seules les données strictement nécessaires doivent être traitées
 
-- **Exactitude**: les données doivent être correctes et mises à jour
+- **Exactitude** : les données doivent être correctes et mises à jour
 
-- **Sécurité**: des mesures techniques et organisationnelles adéquates doivent protéger les données
+- **Sécurité** : des mesures techniques et organisationnelles adéquates doivent protéger les données
 
 Ces principes s'appliquent intégralement aux systèmes d'IA, qu'il s'agisse d'un chatbot, d'un outil de scoring client ou d'un algorithme de recrutement.
 
@@ -48,7 +48,7 @@ Lorsqu'une PME déploie un système d'IA traitant des données personnelles, ell
 
 - Le cas échéant, le transfert de données à l'étranger
 
-**Exemple concret**: si votre PME utilise un CRM doté d'IA pour analyser le comportement de vos clients, vous devez les informer que leurs interactions sont analysées par un algorithme, dans quel but, et quelles données sont utilisées.
+**Exemple concret** : si votre PME utilise un CRM doté d'IA pour analyser le comportement de vos clients, vous devez les informer que leurs interactions sont analysées par un algorithme, dans quel but, et quelles données sont utilisées.
 
 ### 2. L'analyse d'impact relative à la protection des données (AIPD)
 
@@ -62,7 +62,7 @@ L'article 22 de la nLPD impose la réalisation d'une analyse d'impact lorsqu'un 
 
 - Prennent des décisions automatisées produisant des effets juridiques
 
-**Coût estimé**: une AIPD complète pour un projet IA coûte entre 3'000 et cadrage personnalisé selon la complexité, un investissement raisonnable au regard des sanctions possibles.
+**Coût estimé** : une AIPD complète pour un projet IA coûte entre 3'000 et cadrage personnalisé selon la complexité, un investissement raisonnable au regard des sanctions possibles.
 
 ### 3. La tenue du registre des activités de traitement
 
@@ -88,7 +88,7 @@ Concrètement, si votre système d'IA rejette automatiquement une candidature, r
 
 ## Les sanctions en cas de non-conformité
 
-La nLPD prévoit des sanctions pénales pouvant atteindre**cadrage personnalisé**pour les personnes physiques responsables. Contrairement au RGPD, ce ne sont pas les entreprises mais les individus (dirigeants, responsables IT) qui sont visés personnellement.
+La nLPD prévoit des sanctions pénales pouvant atteindre **cadrage personnalisé** pour les personnes physiques responsables. Contrairement au RGPD, ce ne sont pas les entreprises mais les individus (dirigeants, responsables IT) qui sont visés personnellement.
 
 Les infractions les plus fréquentes concernant l'IA incluent:
 
@@ -123,7 +123,7 @@ Chaque fournisseur de solution IA constitue un sous-traitant au sens de la nLPD.
 
 De nombreux outils d'IA (ChatGPT, Google Cloud AI, AWS) hébergent leurs données aux États-Unis. La nLPD impose des garanties spécifiques pour ces transferts: clauses contractuelles types, certification ou consentement explicite.
 
-**Conseil**: privilégiez les solutions hébergées en Suisse ou dans l'UE lorsque c'est possible. Des alternatives locales existent pour de nombreux cas d'usage.
+**Conseil** : privilégiez les solutions hébergées en Suisse ou dans l'UE lorsque c'est possible. Des alternatives locales existent pour de nombreux cas d'usage.
 
 ### Étape 6: Documenter vos processus décisionnels automatisés
 
@@ -137,11 +137,11 @@ La conformité nLPD n'est pas uniquement l'affaire du département juridique. Ch
 
 L'utilisation d'outils d'IA générative (ChatGPT, Claude, Midjourney) par les collaborateurs d'une PME pose des défis spécifiques:
 
-- **Risque de divulgation involontaire**: les données saisies dans un outil d'IA générative peuvent être utilisées pour entraîner le modèle. Il convient d'interdire formellement la saisie de données personnelles ou confidentielles.
+- **Risque de divulgation involontaire** : les données saisies dans un outil d'IA générative peuvent être utilisées pour entraîner le modèle. Il convient d'interdire formellement la saisie de données personnelles ou confidentielles.
 
-- **Hébergement hors Suisse**: la majorité de ces outils sont hébergés aux États-Unis, nécessitant des garanties supplémentaires.
+- **Hébergement hors Suisse** : la majorité de ces outils sont hébergés aux États-Unis, nécessitant des garanties supplémentaires.
 
-- **Absence de contrôle sur les résultats**: les contenus générés peuvent contenir des informations erronées ou biaisées, engageant potentiellement la responsabilité de l'entreprise.
+- **Absence de contrôle sur les résultats** : les contenus générés peuvent contenir des informations erronées ou biaisées, engageant potentiellement la responsabilité de l'entreprise.
 
 Une charte d'utilisation de l'IA générative, validée par la direction et communiquée à l'ensemble des collaborateurs, constitue un minimum indispensable.
 
@@ -170,11 +170,11 @@ La conformité nLPD dans le cadre de projets IA n'est pas une option pour les PM
 
 L'essentiel est de ne pas attendre un incident pour agir. Une démarche proactive, structurée et proportionnée à la taille de votre entreprise vous permettra de tirer pleinement parti de l'IA tout en respectant les droits de vos clients, collaborateurs et partenaires.
 
-**Vous souhaitez évaluer la conformité nLPD de vos projets IA?**[Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact)et bénéficiez d'un diagnostic personnalisé en 48 heures.
+**Vous souhaitez évaluer la conformité nLPD de vos projets IA?** [Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact) et bénéficiez d'un diagnostic personnalisé en 48 heures.
 
 ### Articles connexes
 
-- [Intelligence artificielle pour PME suisses: guide complet 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026)— Article pilier
+- [Intelligence artificielle pour PME suisses: guide complet 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026) — Article pilier
 
 - [Audit IA: évaluer la maturité numérique de votre PME](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)
 
@@ -196,11 +196,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -266,7 +266,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

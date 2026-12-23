@@ -72,15 +72,18 @@ Un boutique legale specializzato in diritto commerciale ha adottato un sistema I
 
 ## Domande frequenti (FAQ)
 
-**Come possono le PMI svizzere iniziare con l'IA senza competenze interne?**Il punto di partenza è identificare un processo ripetitivo che consuma molte ore di lavoro: redazione di email, risposta alle FAQ dei clienti, analisi di documenti. Esistono strumenti SaaS pronti all'uso (ChatGPT, Claude, DeepL) che non richiedono competenze tecniche avanzate. Il secondo passo è formare un referente interno — non necessariamente un informatico — che diventi l'ambassador dell'IA in azienda. Il terzo è affidarsi a un consulente per un audit iniziale che definisca priorità e piano d'azione.
+**Come possono le PMI svizzere iniziare con l'IA senza competenze interne?**
+Il punto di partenza è identificare un processo ripetitivo che consuma molte ore di lavoro: redazione di email, risposta alle FAQ dei clienti, analisi di documenti. Esistono strumenti SaaS pronti all'uso (ChatGPT, Claude, DeepL) che non richiedono competenze tecniche avanzate. Il secondo passo è formare un referente interno — non necessariamente un informatico — che diventi l'ambassador dell'IA in azienda. Il terzo è affidarsi a un consulente per un audit iniziale che definisca priorità e piano d'azione.
 
-**L'IA è compatibile con la nLPD svizzera?**Sì, a condizione di scegliere soluzioni con datacenter in Svizzera o nell'UE, documentare i trattamenti dei dati personali e informare correttamente i clienti. La nLPD non vieta l'uso dell'IA: richiede trasparenza, proporzionalità e misure di sicurezza adeguate. Le PMI devono tenere un registro dei trattamenti (ROPA) e, per trattamenti ad alto rischio, effettuare una valutazione d'impatto (VALP). Le soluzioni locali come Apertus o i servizi EU-hosted di DeepL e Microsoft Azure sono progettati per rispettare questi requisiti.
+**L'IA è compatibile con la nLPD svizzera?**
+Sì, a condizione di scegliere soluzioni con datacenter in Svizzera o nell'UE, documentare i trattamenti dei dati personali e informare correttamente i clienti. La nLPD non vieta l'uso dell'IA: richiede trasparenza, proporzionalità e misure di sicurezza adeguate. Le PMI devono tenere un registro dei trattamenti (ROPA) e, per trattamenti ad alto rischio, effettuare una valutazione d'impatto (VALP). Le soluzioni locali come Apertus o i servizi EU-hosted di DeepL e Microsoft Azure sono progettati per rispettare questi requisiti.
 
-**Qual è il tempo medio di ritorno sull'investimento per una PMI che adotta l'IA?**Per applicazioni semplici come chatbot, redazione automatica o strumenti di traduzione, il ROI è tipicamente raggiunto in 3-9 mesi. Per sistemi più complessi come la manutenzione predittiva o il controllo qualità visivo, i tempi si estendono a 12-24 mesi. La chiave è partire con casi d'uso ad alto volume e alta ripetitività, dove anche una riduzione parziale del tempo manuale genera risparmio immediato e misurabile.
+**Qual è il tempo medio di ritorno sull'investimento per una PMI che adotta l'IA?**
+Per applicazioni semplici come chatbot, redazione automatica o strumenti di traduzione, il ROI è tipicamente raggiunto in 3-9 mesi. Per sistemi più complessi come la manutenzione predittiva o il controllo qualità visivo, i tempi si estendono a 12-24 mesi. La chiave è partire con casi d'uso ad alto volume e alta ripetitività, dove anche una riduzione parziale del tempo manuale genera risparmio immediato e misurabile.
 
 [Vedi anche: Opportunità dell'IA di traduzione per le PMI svizzere](https://iapmesuisse.ch/it/blog/ia-traduction-opportunites-pme-suisses)
 
-Pronto a trasformare la tua PMI con l'IA?[Contatta i nostri esperti per un audit gratuito di 30 minuti](https://iapmesuisse.ch/it/contact).
+Pronto a trasformare la tua PMI con l'IA? [Contatta i nostri esperti per un audit gratuito di 30 minuti](https://iapmesuisse.ch/it/contact).
 
 ## Metodo e affidabilità
 
@@ -94,11 +97,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

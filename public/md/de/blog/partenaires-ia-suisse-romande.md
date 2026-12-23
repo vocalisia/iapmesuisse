@@ -24,7 +24,7 @@ D'meischte Schweizer KMU händ d'folgendi Kompetenze nid:
 
 - **UX/UI für KI**: Design vo Benutzeroberfläche für KI-Tools
 
-- **KI-Konformität**: Juristischi Expertise zur[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)und em AI Act
+- **KI-Konformität**: Juristischi Expertise zur [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme) und em AI Act
 
 - **Change Management**: Begleitig vo de Teams während dr Transformation
 
@@ -56,7 +56,7 @@ Frag immer:
 
 - Nöme vo Schweizer Kunde, wo du chasch kontaktiere
 
-- [Dokumentierti Fallstudie](https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia)mit messbare Resultat
+- [Dokumentierti Fallstudie](https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia) mit messbare Resultat
 
 - D'Grössi vo de begleiteten Unternehmige (e Anbieter, wo nur mit Grossunternehmige schafft, isch nid zwingend für e KMU mit 15 Lüüt geeignet)
 
@@ -64,7 +64,7 @@ Frag immer:
 
 E guete KI-Partner verfolgt e strukturierti Ansatz:
 
-- Diagnose und[vorhärige Audit](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)
+- Diagnose und [vorhärige Audit](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)
 
 - Identifizierig und Priorisierig vo Use Cases
 
@@ -147,7 +147,7 @@ Dä Partner sött:
 
 ### Hochschüle und Labore
 
-D'Schwiizer Hochschüle sind wertvolli Partner für innovative KI-Projekte, vor allem im Rahmen vo[Innosuisse-Förderige](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse):
+D'Schwiizer Hochschüle sind wertvolli Partner für innovative KI-Projekte, vor allem im Rahmen vo [Innosuisse-Förderige](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse):
 
 | Institution | Labor/Centrum | Spezialität |
 | --- | --- | --- |
@@ -276,11 +276,11 @@ D'Uswahl vo em KI-Partner isch e strategischi Entscheidig, wo dr Erfolg vo diner
 
 Nimm dir d'Zyt für e gründligi Uswahl, fordere verifizierbari Referenze und strukturier d'Zusammenarbeit mit e klare Vertrag. E guete KI-Partner liefert nid nur e technische Lösung: Er begleitet dich bi dr Transformation vo diner Unternehmig und macht dich Schritt für Schritt unabhängiger.
 
-**Möchtsch du e Empfehlung für de richtige KI-Partner für dini Projekt?**[Fordere dini gratis Audit aa](https://iapmesuisse.ch/de/contact)und erhalte personalisierti Partnerempfehlige für dini Branche und dini Budget.
+**Möchtsch du e Empfehlung für de richtige KI-Partner für dini Projekt?** [Fordere dini gratis Audit aa](https://iapmesuisse.ch/de/contact) und erhalte personalisierti Partnerempfehlige für dini Branche und dini Budget.
 
 ### Verwandti Artikel
 
-- [Digitale Transformation mit KI für KMU i de Welschschwiiz](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Leitartikel
+- [Digitale Transformation mit KI für KMU i de Welschschwiiz](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Leitartikel
 
 - [Fallstudie: KMU i de Welschschwiiz, wo vo KI profitiert händ](https://iapmesuisse.ch/fr/blog/etudes-cas-pme-romandes-ia)
 
@@ -302,11 +302,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

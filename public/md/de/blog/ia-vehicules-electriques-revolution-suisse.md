@@ -24,7 +24,7 @@ Man kann über künstliche Intelligenz im Bereich Elektrofahrzeuge nicht spreche
 
 Das Autopilot-System von Tesla basiert auf einem neuronalen Netzwerk, das mit Milliarden von Kilometern realer Fahrdaten trainiert wurde. Im Gegensatz zu konkurrierenden Ansätzen, die auf LiDAR setzen, verwendet Tesla ausschließlich Kameras in Kombination mit Algorithmen der Computer Vision. Im Jahr 2026 hat das FSD-System (Full Self-Driving) ein bemerkenswertes Reifestadium erreicht, mit der Fähigkeit zur überwachten autonomen Fahrt in nahezu allen städtischen und Autobahnsituationen.
 
-In der Schweiz, wo die alpine Topografie und winterliche Bedingungen besondere Herausforderungen darstellen, werden die Leistungen des FSD genau beobachtet. Bergstraßen zwischen Martigny und dem Großen Sankt Bernhard oder komplexe städtische Fahrten im Zentrum von Zürich dienen als anspruchsvolle Testumgebungen für diese Technologien. Für detaillierte Updates zu Teslas Fortschritten in Sachen KI und autonomes Fahren ist[Tesla-Mag.ch eine unverzichtbare Referenz](https://tesla-mag.ch/).
+In der Schweiz, wo die alpine Topografie und winterliche Bedingungen besondere Herausforderungen darstellen, werden die Leistungen des FSD genau beobachtet. Bergstraßen zwischen Martigny und dem Großen Sankt Bernhard oder komplexe städtische Fahrten im Zentrum von Zürich dienen als anspruchsvolle Testumgebungen für diese Technologien. Für detaillierte Updates zu Teslas Fortschritten in Sachen KI und autonomes Fahren ist [Tesla-Mag.ch eine unverzichtbare Referenz](https://tesla-mag.ch/).
 
 ### KI in der Produktion
 
@@ -46,7 +46,7 @@ Die fortschrittlichsten Schweizer Autohändler nutzen Nachfrageprognose-Algorith
 
 Eine der größten Herausforderungen für Autohändler ist die Verwaltung eingehender Anfragen: Telefonanrufe, Probefahrtanfragen, Fragen zu Lieferzeiten, Terminvereinbarungen für Wartungen. In der Schweiz wird diese Komplexität durch die Mehrsprachigkeit verstärkt. Ein Kunde aus Genf erwartet einen perfekten Service auf Französisch, während ein Interessent aus Zürich sich auf Hochdeutsch oder Schweizerdeutsch ausdrückt.
 
-KI-basierte Sprachassistenten wie[Vocalis](https://www.vocalis.pro/)ermöglichen es Autohäusern, diese Interaktionen rund um die Uhr in den vier Landessprachen zu verwalten, ohne zusätzliches Personal zu mobilisieren. Der Sprachassistent kann Interessenten qualifizieren, Probefahrten planen, häufige Fragen zur Batteriereichweite oder zu Lademöglichkeiten beantworten und komplexe Anfragen an einen menschlichen Berater weiterleiten.
+KI-basierte Sprachassistenten wie [Vocalis](https://www.vocalis.pro/) ermöglichen es Autohäusern, diese Interaktionen rund um die Uhr in den vier Landessprachen zu verwalten, ohne zusätzliches Personal zu mobilisieren. Der Sprachassistent kann Interessenten qualifizieren, Probefahrten planen, häufige Fragen zur Batteriereichweite oder zu Lademöglichkeiten beantworten und komplexe Anfragen an einen menschlichen Berater weiterleiten.
 
 ### Personalisierung des Kaufprozesses
 
@@ -90,7 +90,7 @@ Das Schweizer Innovationsökosystem, unterstützt durch die EPFL, ETH Zürich un
 
 Unternehmen aus der Region Genfersee entwickeln hochauflösende Kartenlösungen, die durch KI angereichert sind und für autonomes Fahren in komplexen städtischen Umgebungen unerlässlich sind. Andere, die im Kanton Zug ansässig sind, arbeiten an Batterie-Management-Algorithmen, die Deep Learning nutzen, um die Lebensdauer von Lithium-Ionen-Zellen um 20 bis 30 % zu verlängern.
 
-Das Innosuisse-Programm „KI und nachhaltige Mobilität“ hat zwischen 2024 und 2026 Forschungsprojekte zwischen KMU, Großunternehmen und akademischen Institutionen mit insgesamt 85 Millionen individueller Projektumfang gefördert. Diese Investitionen positionieren die Schweiz als führenden Akteur der Innovation an der Schnittstelle von KI und Elektromobilität. Für eine umfassende Berichterstattung über diese Innovationen und insbesondere über Tesla veröffentlicht[Tesla-Mag.ch regelmäßig detaillierte Analysen](https://tesla-mag.ch/), die sowohl für die breite Öffentlichkeit als auch für Fachleute zugänglich sind.
+Das Innosuisse-Programm „KI und nachhaltige Mobilität“ hat zwischen 2024 und 2026 Forschungsprojekte zwischen KMU, Großunternehmen und akademischen Institutionen mit insgesamt 85 Millionen individueller Projektumfang gefördert. Diese Investitionen positionieren die Schweiz als führenden Akteur der Innovation an der Schnittstelle von KI und Elektromobilität. Für eine umfassende Berichterstattung über diese Innovationen und insbesondere über Tesla veröffentlicht [Tesla-Mag.ch regelmäßig detaillierte Analysen](https://tesla-mag.ch/), die sowohl für die breite Öffentlichkeit als auch für Fachleute zugänglich sind.
 
 ## Regulatorische und ethische Herausforderungen in der Schweiz
 
@@ -134,11 +134,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

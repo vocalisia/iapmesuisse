@@ -10,7 +10,7 @@ Source: https://iapmesuisse.ch/fr/jeux-ia/devine-ia
 
 # Devine l'IA
 
-Saurez-vous distinguer un texte ecrit par une IA d'un texte humain ? 10 textes vous attendent. Faites confiance a votre instinct !
+Saurez-vous distinguer un texte écrit par une IA d'un texte humain ? 10 textes vous attendent. Faites confiance à votre instinct !
 
 ~3 min•10 textes
 

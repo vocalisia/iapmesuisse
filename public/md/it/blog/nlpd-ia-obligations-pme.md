@@ -88,7 +88,7 @@ Concretamente, se il vostro sistema di IA rifiuta automaticamente una candidatur
 
 ## Le sanzioni in caso di non conformità
 
-La nLPD prevede sanzioni penali che possono raggiungere**perimetro personalizzato**per le persone fisiche responsabili. A differenza del RGPD, non sono le aziende ma gli individui (dirigenti, responsabili IT) a essere personalmente sanzionati.
+La nLPD prevede sanzioni penali che possono raggiungere **perimetro personalizzato** per le persone fisiche responsabili. A differenza del RGPD, non sono le aziende ma gli individui (dirigenti, responsabili IT) a essere personalmente sanzionati.
 
 Le infrazioni più frequenti relative all'IA includono:
 
@@ -170,11 +170,11 @@ La conformità nLPD nell'ambito dei progetti IA non è un'opzione per le PMI svi
 
 L'essenziale è non aspettare un incidente per agire. Un approccio proattivo, strutturato e proporzionato alla dimensione della vostra azienda vi permetterà di sfruttare appieno l'IA rispettando i diritti dei vostri clienti, collaboratori e partner.
 
-**Desiderate valutare la conformità nLPD dei vostri progetti IA?**[Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact)e ricevete una diagnosi personalizzata entro 48 ore.
+**Desiderate valutare la conformità nLPD dei vostri progetti IA?** [Richiedete il vostro audit gratuito](https://iapmesuisse.ch/it/contact) e ricevete una diagnosi personalizzata entro 48 ore.
 
 ### Articoli correlati
 
-- [Intelligenza artificiale per PMI svizzere: guida completa 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026)— Articolo pilastro
+- [Intelligenza artificiale per PMI svizzere: guida completa 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026) — Articolo pilastro
 
 - [Audit IA: valutare la maturità digitale della vostra PMI](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)
 
@@ -196,11 +196,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

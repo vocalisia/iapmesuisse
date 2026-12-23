@@ -8,11 +8,11 @@ Source: https://iapmesuisse.ch/de/blog/audit-ia-gratuit-pme-suisse-checklist-nlp
 
 ## Kostenloses KI-Audit für Schweizer KMU · Checkliste nDSG + AI Act 2026
 
-Sie führen ein KMU in der Romandie, in der Deutschschweiz oder im Tessin und hören überall von KI, ohne zu wissen, wo Sie anfangen sollen? Ein kostenloses KI-Audit ist kein Marketingversprechen, sondern ein konkretes Ergebnis: 30 bis 60 Minuten zur Kartierung Ihrer Prozesse, Identifizierung von 5 Quick Wins, Schätzung des ROI und Überprüfung Ihrer Konformität mit**nDSG (revDSG)**und**AI Act**. Dieser Leitfaden zeigt genau, was darin enthalten ist, welche Schritte zu unternehmen sind und welche 12-Punkte-Checkliste Sie heute verwenden können.
+Sie führen ein KMU in der Romandie, in der Deutschschweiz oder im Tessin und hören überall von KI, ohne zu wissen, wo Sie anfangen sollen? Ein kostenloses KI-Audit ist kein Marketingversprechen, sondern ein konkretes Ergebnis: 30 bis 60 Minuten zur Kartierung Ihrer Prozesse, Identifizierung von 5 Quick Wins, Schätzung des ROI und Überprüfung Ihrer Konformität mit **nDSG (revDSG)** und **AI Act**. Dieser Leitfaden zeigt genau, was darin enthalten ist, welche Schritte zu unternehmen sind und welche 12-Punkte-Checkliste Sie heute verwenden können.
 
 ## Warum ein kostenloses KI-Audit (und nicht nur eine Demo)
 
-Eine Demo zeigt Ihnen ein Tool. Ein KI-Audit untersucht**Ihr**Unternehmen: Workflows, Volumen, Konformität, Team, Daten. Der Unterschied ist 2026 entscheidend: Mit dem**AI Act**, der extraterritorial für Schweizer KMU gilt, die EU-Kunden bedienen, und dem im September 2023 in Kraft getretenen**nDSG**, ist die Wahl eines KI-Tools ohne Audit so, als würde man einen Vertrag unterschreiben, ohne ihn zu lesen.
+Eine Demo zeigt Ihnen ein Tool. Ein KI-Audit untersucht **Ihr** Unternehmen: Workflows, Volumen, Konformität, Team, Daten. Der Unterschied ist 2026 entscheidend: Mit dem **AI Act**, der extraterritorial für Schweizer KMU gilt, die EU-Kunden bedienen, und dem im September 2023 in Kraft getretenen **nDSG**, ist die Wahl eines KI-Tools ohne Audit so, als würde man einen Vertrag unterschreiben, ohne ihn zu lesen.
 
 Konkret liefert ein seriöses kostenloses KI-Audit:
 
@@ -20,11 +20,11 @@ Konkret liefert ein seriöses kostenloses KI-Audit:
 
 - **5 Quick Wins**: Automatisierungen mit hohem ROI in unter 4 Wochen umsetzbar
 
-- **KI-Reifegrad-Score**auf 100 (Team, Daten, Prozesse, Governance)
+- **KI-Reifegrad-Score** auf 100 (Team, Daten, Prozesse, Governance)
 
-- **90-Tage-Roadmap**priorisiert nach ROI/Aufwand
+- **90-Tage-Roadmap** priorisiert nach ROI/Aufwand
 
-- **Konformitätsbewertung nDSG + AI Act**pro identifiziertem Use Case
+- **Konformitätsbewertung nDSG + AI Act** pro identifiziertem Use Case
 
 ## Die 12 Punkte der Checkliste nDSG + AI Act 2026
 
@@ -43,21 +43,21 @@ Konkret liefert ein seriöses kostenloses KI-Audit:
 | 11 | Datenpannen-Meldemechanismus binnen 72h | ✓ | — |
 | 12 | KI-Nutzungslogs mindestens 6 Monate aufbewahrt | — | ✓ |
 
-Ausführliche Erläuterungen finden Sie in unserem[nDSG-Leitfaden für KMU](https://iapmesuisse.ch/de/blog/nlpd-ia-obligations-pme).
+Ausführliche Erläuterungen finden Sie in unserem [nDSG-Leitfaden für KMU](https://iapmesuisse.ch/de/blog/nlpd-ia-obligations-pme).
 
 ## Die 5 häufigsten Quick Wins in Schweizer KMU
 
 ### 1. Erstellung von Berichten, Offerten und Dokumenten
 
-Typische Einsparung:**60 bis 70%**der Schreibzeit. Tools: ChatGPT Team, Microsoft Copilot, Claude Pro. individueller Projektumfang: 18 bis individueller Projektumfang/Nutzer/Monat.
+Typische Einsparung: **60 bis 70%** der Schreibzeit. Tools: ChatGPT Team, Microsoft Copilot, Claude Pro. individueller Projektumfang: 18 bis individueller Projektumfang/Nutzer/Monat.
 
 ### 2. Vorverarbeitung eingehender E-Mails
 
-Sortierung, Klassifizierung, Antwortvorschläge. Einsparung:**40 bis 50%**der E-Mail-Zeit. nDSG-konform mit Microsoft 365 in der Schweiz oder EU gehostet.
+Sortierung, Klassifizierung, Antwortvorschläge. Einsparung: **40 bis 50%** der E-Mail-Zeit. nDSG-konform mit Microsoft 365 in der Schweiz oder EU gehostet.
 
 ### 3. B2B-Akquise-Automatisierung
 
-Lead-Anreicherung, Scoring, personalisierte Sequenzen. Achtung: Der**AI Act**stuft profilbasierte automatisierte Akquise als begrenztes Risiko ein (Transparenzpflicht).
+Lead-Anreicherung, Scoring, personalisierte Sequenzen. Achtung: Der **AI Act** stuft profilbasierte automatisierte Akquise als begrenztes Risiko ein (Transparenzpflicht).
 
 ### 4. Mehrsprachiger Kundenservice 24/7
 
@@ -65,7 +65,7 @@ Spezialisierte FAQ-Chatbots + menschliche Übergabe. Einsparung: 30 bis 50% der 
 
 ### 5. Entscheidungsunterstützung in der Buchhaltung
 
-Automatische Buchungskategorisierung, Anomalieerkennung, Vorerfassung. Siehe konkrete Beispiele in[unseren Fallstudien](https://iapmesuisse.ch/de/blog/etudes-cas-pme-romandes-ia).
+Automatische Buchungskategorisierung, Anomalieerkennung, Vorerfassung. Siehe konkrete Beispiele in [unseren Fallstudien](https://iapmesuisse.ch/de/blog/etudes-cas-pme-romandes-ia).
 
 ## Ablauf eines kostenlosen KI-Audits IAPME Suisse
 
@@ -77,7 +77,7 @@ Automatische Buchungskategorisierung, Anomalieerkennung, Vorerfassung. Siehe kon
 | 4. Ergebnispräsentation | 30 Min | 5 priorisierte Quick Wins + ROI-Schätzung |
 | 5. 90-Tage-Roadmap | inklusive | Aktionsplan mit individueller Projektumfang-Budget |
 
-Buchen Sie Ihr[kostenloses Audit online](https://iapmesuisse.ch/de/contact).
+Buchen Sie Ihr [kostenloses Audit online](https://iapmesuisse.ch/de/contact).
 
 ## Häufige Fehler, die das Audit aufdeckt
 
@@ -89,7 +89,7 @@ Buchen Sie Ihr[kostenloses Audit online](https://iapmesuisse.ch/de/contact).
 
 - **Tool-Überinvestition**: 5 bis 8 KI-Abos kumuliert, obwohl 2 ausreichen würden
 
-- **Keine Schulung**: Adoptionsrate von 15-20% statt 70% Potenzial (siehe[KI-Schulung für Führungskräfte](https://iapmesuisse.ch/de/blog/formation-ia-dirigeants))
+- **Keine Schulung**: Adoptionsrate von 15-20% statt 70% Potenzial (siehe [KI-Schulung für Führungskräfte](https://iapmesuisse.ch/de/blog/formation-ia-dirigeants))
 
 ## FAQ
 
@@ -113,7 +113,7 @@ NDA auf Anfrage. Während des kostenlosen Audits werden keine echten Kundendaten
 
 Spezialisierung auf Schweizer KMU 5-50 Mitarbeitende, Mehrsprachigkeit FR/DE/IT/EN, lokale Verankerung Sion VS, operatives Vokabular statt Corporate-Jargon. Und es ist kostenlos.
 
-Möchten Sie das KI-Potenzial Ihres KMU in 30 Minuten beziffern?[Buchen Sie Ihr kostenloses KI-Audit](https://iapmesuisse.ch/de/contact). Oder testen Sie Ihren Reifegrad vorab mit unserem[KI-Reifegrad-Quiz](https://iapmesuisse.ch/de/quiz/maturite-ia).
+Möchten Sie das KI-Potenzial Ihres KMU in 30 Minuten beziffern? [Buchen Sie Ihr kostenloses KI-Audit](https://iapmesuisse.ch/de/contact). Oder testen Sie Ihren Reifegrad vorab mit unserem [KI-Reifegrad-Quiz](https://iapmesuisse.ch/de/quiz/maturite-ia).
 
 ## Methode und Verlässlichkeit
 
@@ -127,11 +127,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

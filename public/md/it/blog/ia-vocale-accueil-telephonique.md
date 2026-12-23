@@ -1,6 +1,6 @@
 # IA vocale per l'accoglienza telefonica delle PMI
 
-> Come l'IA vocale sta rivoluzionando l'accoglienza telefonica delle PMI svizzere: qualificazione delle chiamate, prenotazione di appuntamenti 24/7, integrazione CRM. Soluzioni, perimetro personalizzato ed esperienze pratiche.
+> Come l'IA vocale sta rivoluzionando l'accoglienza telefonica delle PMI svizzere: qualificazione delle chiamate, prenotazione di appuntamenti 24/7, integrazione CRM. Soluzioni, costi ed esperienze pratiche.
 
 Source: https://iapmesuisse.ch/it/blog/ia-vocale-accueil-telephonique
 
@@ -18,13 +18,13 @@ L'intelligenza artificiale vocale offre una risposta concreta a queste problemat
 
 Gli studi condotti sul mercato svizzero rivelano dati preoccupanti:
 
-- **38% delle chiamate**in entrata nelle PMI svizzere rimangono senza risposta
+- **38% delle chiamate** in entrata nelle PMI svizzere rimangono senza risposta
 
-- Una chiamata persa da un potenziale cliente rappresenta in media**250-perimetro personalizzato**di fatturato potenziale perso
+- Una chiamata persa da un potenziale cliente rappresenta in media **250-perimetro personalizzato** di fatturato potenziale perso
 
-- **67% dei chiamanti**che trovano una segreteria telefonica non lasciano un messaggio
+- **67% dei chiamanti** che trovano una segreteria telefonica non lasciano un messaggio
 
-- **82% dei clienti**ritiene che un'accoglienza telefonica di qualità influenzi la percezione dell'azienda
+- **82% dei clienti** ritiene che un'accoglienza telefonica di qualità influenzi la percezione dell'azienda
 
 Per una PMI che riceve 30 chiamate al giorno, questi numeri significano 11 chiamate perse quotidianamente e una perdita potenziale di 2'750-perimetro personalizzato al giorno.
 
@@ -151,7 +151,7 @@ Prima di implementare un assistente vocale, analizzate i vostri flussi telefonic
 
 - Registrazione o selezione della voce
 
-- Integrazione con il calendario e il[CRM](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
+- Integrazione con il calendario e il [CRM](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
 
 - Configurazione delle regole di trasferimento (quando passare a un umano)
 
@@ -238,7 +238,7 @@ Prima di implementare un assistente vocale, analizzate i vostri flussi telefonic
 | IA vocale | 6'000 – 18'000 | 24/7, 365g/anno | Illimitato |
 | IA vocale + receptionist (50%) | 45'000 – 66'000 | 24/7 + umano | Illimitato + qualità |
 
-**Il modello ibrido**(IA vocale + receptionist part-time) rappresenta spesso il miglior compromesso: l'IA gestisce il volume e le ore non coperte, l'umano gestisce le interazioni complesse e i clienti VIP.
+**Il modello ibrido** (IA vocale + receptionist part-time) rappresenta spesso il miglior compromesso: l'IA gestisce il volume e le ore non coperte, l'umano gestisce le interazioni complesse e i clienti VIP.
 
 ## Conformità ed etica
 
@@ -250,7 +250,7 @@ Prima di implementare un assistente vocale, analizzate i vostri flussi telefonic
 
 - **Registrazione delle chiamate**: se le conversazioni vengono registrate, è necessario il consenso
 
-- **Protezione dei dati**: le informazioni raccolte durante la chiamata sono soggette alla[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
+- **Protezione dei dati**: le informazioni raccolte durante la chiamata sono soggette alla [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
 
 ### Buone pratiche
 
@@ -268,11 +268,11 @@ L'IA vocale per l'accoglienza telefonica rappresenta una delle applicazioni dell
 
 La tecnologia è ormai sufficientemente matura per offrire un'esperienza naturale e fluida in italiano. Le PMI che adottano questa soluzione non solo guadagnano in efficienza, ma proiettano anche un'immagine moderna e professionale verso i loro clienti e prospect.
 
-**Vuoi testare un assistente vocale IA per la tua PMI?**[Richiedi il tuo audit gratuito](https://iapmesuisse.ch/it/contact)e scopri quante chiamate perdi ogni mese.
+**Vuoi testare un assistente vocale IA per la tua PMI?** [Richiedi il tuo audit gratuito](https://iapmesuisse.ch/it/contact) e scopri quante chiamate perdi ogni mese.
 
 ### Articoli correlati
 
-- [Automazione dei processi con IA: guida pratica per le PMI svizzere](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Articolo pilastro
+- [Automazione dei processi con IA: guida pratica per le PMI svizzere](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Articolo pilastro
 
 - [CRM intelligente: potenzia le tue vendite con l'IA](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
 
@@ -294,11 +294,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

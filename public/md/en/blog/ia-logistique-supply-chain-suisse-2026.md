@@ -10,25 +10,25 @@ Source: https://iapmesuisse.ch/en/blog/ia-logistique-supply-chain-suisse-2026
 
 The supply chain of a Swiss SME is complex: European suppliers, customs regulations, short lead times demanded by Swiss customers, high logistics costs. In 2026, artificial intelligence provides concrete answers to each of these challenges, with a measurable ROI from the first semester.
 
-> For general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. The Five Key AI Applications for Swiss Logistics
 
 ### AI Demand Forecasting
 
-Forecasting models trained on your historical data (seasonality, promotions, weather, cantonal events) predict demand with 2 to 3 times greater accuracy than traditional methods. Result:**-20 to 35% overstocking**and**-40% stockouts**.
+Forecasting models trained on your historical data (seasonality, promotions, weather, cantonal events) predict demand with 2 to 3 times greater accuracy than traditional methods. Result: **-20 to 35% overstocking** and **-40% stockouts**.
 
 ### Automatic Replenishment
 
-AI analyses stock levels in real time, anticipates needs by incorporating supplier lead times and demand forecasts, and automatically triggers orders or alerts at the reorder point. For a Romandy-based distributor, the gain in tied-up working capital is often**custom project scope to custom project scope**over 12 months.
+AI analyses stock levels in real time, anticipates needs by incorporating supplier lead times and demand forecasts, and automatically triggers orders or alerts at the reorder point. For a Romandy-based distributor, the gain in tied-up working capital is often **custom project scope to custom project scope** over 12 months.
 
 ### Delivery Route Optimisation
 
-Optimisation algorithms (VRP — Vehicle Routing Problem) calculate the shortest routes, taking Swiss constraints into account: urban loading zones, cantonal schedules, segment-by-segment traffic, customer delivery windows. Average gain:**-15 to 25% in fuel and driver costs**.
+Optimisation algorithms (VRP — Vehicle Routing Problem) calculate the shortest routes, taking Swiss constraints into account: urban loading zones, cantonal schedules, segment-by-segment traffic, customer delivery windows. Average gain: **-15 to 25% in fuel and driver costs**.
 
 ### AI Traceability and Serialisation
 
-For the food, pharmaceutical or watchmaking industries, AI analyses batch data, identifies cold chain anomalies and process deviations, and automatically generates traceability documents. Compliance with**Swissmedic**,**IFS/BRC**standards or**Swiss Food Ordinance**.
+For the food, pharmaceutical or watchmaking industries, AI analyses batch data, identifies cold chain anomalies and process deviations, and automatically generates traceability documents. Compliance with **Swissmedic**, **IFS/BRC** standards or **Swiss Food Ordinance**.
 
 ### Returns and After-Sales Management
 
@@ -70,7 +70,7 @@ Switzerland is not in the EU. Every import/export requires specific customs docu
 
 - Validate over 3 months before expanding.
 
-See also[Autonomous AI agents for Swiss SMEs](https://iapmesuisse.ch/fr/blog/agents-ia-autonomes-pme-suisse-2026)and[Self-hosted n8n for Swiss SMEs](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+See also [Autonomous AI agents for Swiss SMEs](https://iapmesuisse.ch/fr/blog/agents-ia-autonomes-pme-suisse-2026) and [Self-hosted n8n for Swiss SMEs](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ## Further Resources
 
@@ -96,11 +96,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

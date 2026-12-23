@@ -8,21 +8,21 @@ Source: https://iapmesuisse.ch/fr/blog/ia-innovation-startup-suisse-guide-2026
 
 ## IA et innovation dans les startups suisses: accélérer avec l'intelligence artificielle
 
-La Suisse se classe régulièrement au**1er rang mondial de l'innovation**(GII, 2025). L'écosystème EPFL-ETH-Innosuisse a produit plus de 500 startups deep tech en 10 ans. En 2026, les startups suisses les plus performantes utilisent l'IA non seulement comme produit, mais comme**processus opérationnel**pour accélérer à chaque étape de leur développement.
+La Suisse se classe régulièrement au **1er rang mondial de l'innovation** (GII, 2025). L'écosystème EPFL-ETH-Innosuisse a produit plus de 500 startups deep tech en 10 ans. En 2026, les startups suisses les plus performantes utilisent l'IA non seulement comme produit, mais comme **processus opérationnel** pour accélérer à chaque étape de leur développement.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. IA comme levier d'accélération, pas seulement comme produit
 
-Beaucoup de startups suisses*font*de l'IA. Peu utilisent l'IA pour*faire leur startup plus vite*. La distinction est capitale.
+Beaucoup de startups suisses *font* de l'IA. Peu utilisent l'IA pour *faire leur startup plus vite*. La distinction est capitale.
 
 ### Développement produit accéléré
 
-GitHub Copilot, Claude Code, Cursor: les équipes de développement produisent**2 à 4 fois plus de code**en qualité équivalente. Une startup de 3 ingénieurs se comporte comme une équipe de 8.
+GitHub Copilot, Claude Code, Cursor: les équipes de développement produisent **2 à 4 fois plus de code** en qualité équivalente. Une startup de 3 ingénieurs se comporte comme une équipe de 8.
 
 ### GTM (Go-to-Market) IA
 
-L'IA génère les supports marketing, les scripts de vente, les analyses de marché, les pitchs différenciés par persona acheteur. Une startup early-stage peut tester**5 positionnements différents en une semaine**au lieu de 3 mois.
+L'IA génère les supports marketing, les scripts de vente, les analyses de marché, les pitchs différenciés par persona acheteur. Une startup early-stage peut tester **5 positionnements différents en une semaine** au lieu de 3 mois.
 
 ### Fundraising assisté par IA
 
@@ -44,9 +44,9 @@ Initiative fédérale qui coordonne la recherche IA entre les HEP, les EPF et l'
 
 ## 3. Conformité IA Act pour les startups qui exportent en UE
 
-Les startups suisses qui vendent des solutions IA en Europe doivent se conformer à l'AI Act depuis août 2024. Les systèmes IA à haut risque (médical, juridique, RH, crédit) doivent être certifiés CE. Ce processus prend**6 à 18 mois**— à anticiper dès la conception du produit.
+Les startups suisses qui vendent des solutions IA en Europe doivent se conformer à l'AI Act depuis août 2024. Les systèmes IA à haut risque (médical, juridique, RH, crédit) doivent être certifiés CE. Ce processus prend **6 à 18 mois** — à anticiper dès la conception du produit.
 
-Voir[AI Act EU et conformité PME suisse 2026](https://iapmesuisse.ch/fr/blog/ai-act-eu-pme-suisse-conformite-2026).
+Voir [AI Act EU et conformité PME suisse 2026](https://iapmesuisse.ch/fr/blog/ai-act-eu-pme-suisse-conformite-2026).
 
 ## 4. Stack IA recommandée pour une startup suisse
 
@@ -61,13 +61,13 @@ Voir[AI Act EU et conformité PME suisse 2026](https://iapmesuisse.ch/fr/blog/ai
 
 ## 5. Erreurs fréquentes des startups suisses avec l'IA
 
-- **Sur-automatiser trop tôt**: avant product-market fit, l'humain et la flexibilité > l'automatisation.
+- **Sur-automatiser trop tôt** : avant product-market fit, l'humain et la flexibilité > l'automatisation.
 
-- **Ignorer la nLPD dès le début**: reconstruire la compliance plus tard coûte 5× plus cher.
+- **Ignorer la nLPD dès le début** : reconstruire la compliance plus tard coûte 5× plus cher.
 
-- **Choisir l'IA cloud US sans DPA**: bloque les clients corporate suisses.
+- **Choisir l'IA cloud US sans DPA** : bloque les clients corporate suisses.
 
-- **Ne pas documenter les décisions IA**: problème lors des due diligences VC.
+- **Ne pas documenter les décisions IA** : problème lors des due diligences VC.
 
 ## Pour aller plus loin
 
@@ -93,11 +93,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -163,7 +163,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

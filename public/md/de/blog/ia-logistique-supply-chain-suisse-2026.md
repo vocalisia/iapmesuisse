@@ -10,25 +10,25 @@ Source: https://iapmesuisse.ch/de/blog/ia-logistique-supply-chain-suisse-2026
 
 Die Lieferkette eines Schweizer KMU ist komplex: europäische Lieferanten, Zollvorschriften, kurze Lieferzeiten für Schweizer Kunden, hohe Logistikkosten. Künstliche Intelligenz bietet 2026 konkrete Antworten auf jede dieser Herausforderungen — mit einem messbaren ROI ab dem ersten Semester.
 
-> Allgemeinen Kontext finden Sie im[Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Allgemeinen Kontext finden Sie im [Pillar-Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Die fünf wichtigsten KI-Anwendungen für die Schweizer Logistik
 
 ### KI-gestützte Nachfrageprognose
 
-Auf Ihren historischen Daten (Saisonalität, Aktionen, Wetter, kantonale Ereignisse) trainierte Prognosemodelle sagen die Nachfrage mit einer 2- bis 3-mal höheren Genauigkeit als herkömmliche Methoden voraus. Ergebnis:**-20 bis 35 % Überbestand**und**-40 % Lagerausfälle**.
+Auf Ihren historischen Daten (Saisonalität, Aktionen, Wetter, kantonale Ereignisse) trainierte Prognosemodelle sagen die Nachfrage mit einer 2- bis 3-mal höheren Genauigkeit als herkömmliche Methoden voraus. Ergebnis: **-20 bis 35 % Überbestand** und **-40 % Lagerausfälle**.
 
 ### Automatische Bestandsauffüllung
 
-Die KI analysiert Lagerbestände in Echtzeit, antizipiert den Bedarf unter Einbeziehung von Lieferantenvorlaufzeiten und Nachfrageprognosen und löst automatisch Bestellungen oder Warnmeldungen am Bestellpunkt aus. Für einen Westschweizer Distributeur beträgt der Liquiditätsgewinn oft**individueller Projektumfang bis individueller Projektumfang**über 12 Monate.
+Die KI analysiert Lagerbestände in Echtzeit, antizipiert den Bedarf unter Einbeziehung von Lieferantenvorlaufzeiten und Nachfrageprognosen und löst automatisch Bestellungen oder Warnmeldungen am Bestellpunkt aus. Für einen Westschweizer Distributeur beträgt der Liquiditätsgewinn oft **individueller Projektumfang bis individueller Projektumfang** über 12 Monate.
 
 ### Optimierung von Lieferrouten
 
-Optimierungsalgorithmen (VRP — Vehicle Routing Problem) berechnen die kürzesten Touren unter Berücksichtigung schweizerischer Besonderheiten: städtische Ladezonen, kantonale Zeiten, streckenspezifischer Verkehr, Kundenlieferfenster. Durchschnittlicher Gewinn:**-15 bis 25 % Kraftstoff- und Fahrerkosten**.
+Optimierungsalgorithmen (VRP — Vehicle Routing Problem) berechnen die kürzesten Touren unter Berücksichtigung schweizerischer Besonderheiten: städtische Ladezonen, kantonale Zeiten, streckenspezifischer Verkehr, Kundenlieferfenster. Durchschnittlicher Gewinn: **-15 bis 25 % Kraftstoff- und Fahrerkosten**.
 
 ### KI-Rückverfolgbarkeit und Serialisierung
 
-Für die Lebensmittel-, Pharma- oder Uhrenbranche analysiert die KI Chargendaten, erkennt Kühlkettenfehler und Prozessabweichungen und generiert automatisch Rückverfolgungsdokumente. Konformität mit**Swissmedic**,**IFS/BRC**-Normen oder**LMV**.
+Für die Lebensmittel-, Pharma- oder Uhrenbranche analysiert die KI Chargendaten, erkennt Kühlkettenfehler und Prozessabweichungen und generiert automatisch Rückverfolgungsdokumente. Konformität mit **Swissmedic**, **IFS/BRC**-Normen oder **LMV**.
 
 ### Retourenmanagement und Kundendienst
 
@@ -70,7 +70,7 @@ Die Schweiz ist nicht in der EU. Jeder Import/Export erfordert spezifische Zolld
 
 - Validierung über 3 Monate vor der Ausweitung.
 
-Siehe auch[Autonome KI-Agenten für Schweizer KMU](https://iapmesuisse.ch/fr/blog/agents-ia-autonomes-pme-suisse-2026)und[n8n selbst gehostet für Schweizer KMU](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+Siehe auch [Autonome KI-Agenten für Schweizer KMU](https://iapmesuisse.ch/fr/blog/agents-ia-autonomes-pme-suisse-2026) und [n8n selbst gehostet für Schweizer KMU](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ## Weiterführende Ressourcen
 
@@ -96,11 +96,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

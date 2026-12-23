@@ -1,6 +1,6 @@
 # Formation IA pour dirigeants: par où commencer
 
-> Guide complet des formations IA pour dirigeants de PME suisses: programmes disponibles, coûts en cadrage personnalisé, formats, durées et conseils pour choisir la formation adaptée à vos besoins.
+> Guide complet des formations IA pour dirigeants de PME suisses: programmes disponibles, coûts en CHF, formats, durées et conseils pour choisir la formation adaptée à vos besoins.
 
 Source: https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants
 
@@ -20,7 +20,7 @@ En 2026, 45 % des PME suisses prévoient d'augmenter leurs investissements en IA
 
 ### Un enjeu de gouvernance
 
-La[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)impose aux dirigeants une responsabilité personnelle dans la gestion des données. Avec l'IA, cette responsabilité s'étend aux décisions algorithmiques, aux biais potentiels et aux implications éthiques. Un dirigeant non formé s'expose à des risques juridiques et réputationnels.
+La [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme) impose aux dirigeants une responsabilité personnelle dans la gestion des données. Avec l'IA, cette responsabilité s'étend aux décisions algorithmiques, aux biais potentiels et aux implications éthiques. Un dirigeant non formé s'expose à des risques juridiques et réputationnels.
 
 ### Un enjeu de leadership
 
@@ -30,9 +30,9 @@ Les collaborateurs observent leur direction. Un dirigeant qui comprend l'IA, qui
 
 ### Niveau 1: Culture générale IA (4-8 heures)
 
-**Objectif**: comprendre ce qu'est l'IA, ce qu'elle peut faire, ce qu'elle ne peut pas faire.
+**Objectif** : comprendre ce qu'est l'IA, ce qu'elle peut faire, ce qu'elle ne peut pas faire.
 
-**Contenus typiques**:
+**Contenus typiques** :
 
 - Définitions et concepts clés (machine learning, deep learning, IA générative, LLM)
 
@@ -42,13 +42,13 @@ Les collaborateurs observent leur direction. Un dirigeant qui comprend l'IA, qui
 
 - Démystification des idées reçues
 
-**Pour qui**: tout dirigeant n'ayant jamais suivi de formation structurée sur l'IA.
+**Pour qui** : tout dirigeant n'ayant jamais suivi de formation structurée sur l'IA.
 
 ### Niveau 2: Utilisation pratique (16-24 heures)
 
-**Objectif**: savoir utiliser les outils IA au quotidien pour gagner en productivité personnelle.
+**Objectif** : savoir utiliser les outils IA au quotidien pour gagner en productivité personnelle.
 
-**Contenus typiques**:
+**Contenus typiques** :
 
 - Maîtrise des assistants IA (ChatGPT, Claude, Copilot)
 
@@ -58,13 +58,13 @@ Les collaborateurs observent leur direction. Un dirigeant qui comprend l'IA, qui
 
 - Évaluation critique des résultats de l'IA
 
-**Pour qui**: dirigeants souhaitant intégrer l'IA dans leur propre pratique professionnelle.
+**Pour qui** : dirigeants souhaitant intégrer l'IA dans leur propre pratique professionnelle.
 
 ### Niveau 3: Stratégie IA (24-40 heures)
 
-**Objectif**: être capable de définir et piloter une stratégie IA pour son entreprise.
+**Objectif** : être capable de définir et piloter une stratégie IA pour son entreprise.
 
-**Contenus typiques**:
+**Contenus typiques** :
 
 - [Audit et évaluation de la maturité IA](https://iapmesuisse.ch/fr/blog/audit-ia-maturite-pme)
 
@@ -78,13 +78,13 @@ Les collaborateurs observent leur direction. Un dirigeant qui comprend l'IA, qui
 
 - Gouvernance des données et conformité
 
-**Pour qui**: dirigeants prêts à lancer des projets IA structurants dans leur entreprise.
+**Pour qui** : dirigeants prêts à lancer des projets IA structurants dans leur entreprise.
 
 ### Niveau 4: Leadership IA (40-80 heures)
 
-**Objectif**: devenir un leader de la transformation IA dans son secteur.
+**Objectif** : devenir un leader de la transformation IA dans son secteur.
 
-**Contenus typiques**:
+**Contenus typiques** :
 
 - Vision stratégique de l'IA à 3-5 ans
 
@@ -96,7 +96,7 @@ Les collaborateurs observent leur direction. Un dirigeant qui comprend l'IA, qui
 
 - Communication interne et externe sur l'IA
 
-**Pour qui**: dirigeants d'entreprises de 50+ collaborateurs visant une transformation profonde.
+**Pour qui** : dirigeants d'entreprises de 50+ collaborateurs visant une transformation profonde.
 
 ## Panorama des formations disponibles en Suisse
 
@@ -155,13 +155,13 @@ Si vous répondez "non" à la majorité: commencez au niveau 1. Si vous réponde
 
 ### Étape 3: Considérer les contraintes pratiques
 
-- **Disponibilité**: un CAS de 12 semaines implique environ 8 à 10 heures par semaine. Assurez-vous de pouvoir dégager ce temps.
+- **Disponibilité** : un CAS de 12 semaines implique environ 8 à 10 heures par semaine. Assurez-vous de pouvoir dégager ce temps.
 
-- **Budget**: au-delà du coût direct, intégrez le coût d'opportunité (temps passé en formation plutôt qu'en gestion). Certaines formations sont éligibles aux[subventions cantonales](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse).
+- **Budget** : au-delà du coût direct, intégrez le coût d'opportunité (temps passé en formation plutôt qu'en gestion). Certaines formations sont éligibles aux [subventions cantonales](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse).
 
-- **Format**: le présentiel favorise le networking et l'apprentissage pratique; le distanciel offre davantage de flexibilité.
+- **Format** : le présentiel favorise le networking et l'apprentissage pratique; le distanciel offre davantage de flexibilité.
 
-- **Langue**: les meilleures formations académiques sont souvent en anglais. Si c'est un obstacle, privilégiez les offres des HES romandes.
+- **Langue** : les meilleures formations académiques sont souvent en anglais. Si c'est un obstacle, privilégiez les offres des HES romandes.
 
 ## Les compétences clés à développer
 
@@ -169,27 +169,27 @@ Quelle que soit la formation choisie, un dirigeant doit viser l'acquisition des 
 
 ### Compétences stratégiques
 
-- **Vision IA**: capacité à identifier comment l'IA peut renforcer l'avantage concurrentiel de l'entreprise
+- **Vision IA** : capacité à identifier comment l'IA peut renforcer l'avantage concurrentiel de l'entreprise
 
-- **Priorisation**: savoir distinguer les projets IA à fort impact des gadgets technologiques
+- **Priorisation** : savoir distinguer les projets IA à fort impact des gadgets technologiques
 
-- **Pilotage**: définir des KPIs pertinents et mesurer le retour sur investissement
+- **Pilotage** : définir des KPIs pertinents et mesurer le retour sur investissement
 
 ### Compétences pratiques
 
-- **Prompt engineering**: formuler des requêtes efficaces pour les assistants IA
+- **Prompt engineering** : formuler des requêtes efficaces pour les assistants IA
 
-- **Évaluation critique**: détecter les hallucinations, biais et limites des outils IA
+- **Évaluation critique** : détecter les hallucinations, biais et limites des outils IA
 
-- **Automatisation**: identifier et mettre en oeuvre des automatisations simples sans code
+- **Automatisation** : identifier et mettre en oeuvre des automatisations simples sans code
 
 ### Compétences managériales
 
-- **Gestion du changement**: accompagner les équipes dans l'adoption de l'IA
+- **Gestion du changement** : accompagner les équipes dans l'adoption de l'IA
 
-- **Communication**: expliquer la stratégie IA à toutes les parties prenantes
+- **Communication** : expliquer la stratégie IA à toutes les parties prenantes
 
-- **Éthique**: prendre des décisions responsables face aux dilemmes posés par l'IA
+- **Éthique** : prendre des décisions responsables face aux dilemmes posés par l'IA
 
 ## Le programme idéal en 5 jours pour un dirigeant de PME
 
@@ -245,33 +245,33 @@ Si nous devions concevoir le programme de formation parfait pour un dirigeant de
 
 - Plan d'action individuel: les 90 premiers jours
 
-**Coût estimé d'un tel programme**: 3'500 – cadrage personnalisé, un investissement rapidement amorti par la qualité des décisions qui en découlent.
+**Coût estimé d'un tel programme** : 3'500 – cadrage personnalisé, un investissement rapidement amorti par la qualité des décisions qui en découlent.
 
 ## Former ses équipes: l'étape suivante
 
 La formation du dirigeant n'est que le point de départ. Pour que l'IA produise des résultats tangibles, l'ensemble des collaborateurs doit être embarqué:
 
-- **Sensibilisation générale**(2 heures): pour tous les collaborateurs
+- **Sensibilisation générale** (2 heures): pour tous les collaborateurs
 
-- **Formation métier**(1-2 jours): adaptée à chaque département (ventes, marketing, RH, finance)
+- **Formation métier** (1-2 jours): adaptée à chaque département (ventes, marketing, RH, finance)
 
-- **Formation avancée**(3-5 jours): pour les référents IA et les power users
+- **Formation avancée** (3-5 jours): pour les référents IA et les power users
 
-- **Communauté de pratique**: sessions mensuelles de partage d'expériences
+- **Communauté de pratique** : sessions mensuelles de partage d'expériences
 
-**Budget formation équipe**: compter 500 à cadrage personnalisé par collaborateur pour un programme complet de sensibilisation et de formation métier.
+**Budget formation équipe** : compter 500 à cadrage personnalisé par collaborateur pour un programme complet de sensibilisation et de formation métier.
 
 ## Les erreurs de formation à éviter
 
-- **Se former seul sans plan d'action**: une formation sans projet concret de mise en oeuvre est rapidement oubliée
+- **Se former seul sans plan d'action** : une formation sans projet concret de mise en oeuvre est rapidement oubliée
 
-- **Choisir une formation trop technique**: un dirigeant n'a pas besoin de savoir coder un réseau de neurones
+- **Choisir une formation trop technique** : un dirigeant n'a pas besoin de savoir coder un réseau de neurones
 
-- **Négliger la dimension humaine**: la technologie n'est rien sans la gestion du changement
+- **Négliger la dimension humaine** : la technologie n'est rien sans la gestion du changement
 
-- **Attendre d'être "prêt"**: le meilleur moment pour commencer est maintenant, le niveau d'entrée n'a jamais été aussi bas
+- **Attendre d'être "prêt"** : le meilleur moment pour commencer est maintenant, le niveau d'entrée n'a jamais été aussi bas
 
-- **Se limiter à une formation ponctuelle**: l'IA évolue rapidement, une veille continue est indispensable
+- **Se limiter à une formation ponctuelle** : l'IA évolue rapidement, une veille continue est indispensable
 
 ## Conclusion
 
@@ -279,11 +279,11 @@ La formation IA pour dirigeants n'est pas un luxe, mais un investissement strat�
 
 L'important n'est pas de viser la perfection dès le départ, mais de commencer, d'expérimenter et d'apprendre en continu. Les dirigeants qui s'engagent aujourd'hui dans cette démarche d'apprentissage sont ceux qui guideront leurs entreprises avec confiance dans la décennie à venir.
 
-**Vous souhaitez un programme de formation sur mesure pour votre équipe dirigeante?**[Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact)et recevez une proposition de programme adaptée à votre niveau et vos objectifs.
+**Vous souhaitez un programme de formation sur mesure pour votre équipe dirigeante?** [Demandez votre audit gratuit](https://iapmesuisse.ch/fr/contact) et recevez une proposition de programme adaptée à votre niveau et vos objectifs.
 
 ### Articles connexes
 
-- [Intelligence artificielle pour PME suisses: guide complet 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026)— Article pilier
+- [Intelligence artificielle pour PME suisses: guide complet 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026) — Article pilier
 
 - [Les outils IA testés et approuvés pour PME suisses](https://iapmesuisse.ch/fr/blog/outils-ia-pme-suisses)
 
@@ -305,11 +305,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -375,7 +375,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

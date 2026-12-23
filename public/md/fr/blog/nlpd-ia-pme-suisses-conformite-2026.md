@@ -10,7 +10,7 @@ Source: https://iapmesuisse.ch/fr/blog/nlpd-ia-pme-suisses-conformite-2026
 
 La nouvelle loi fédérale sur la protection des données (nLPD) est en vigueur depuis le 1er septembre 2023. Elle ne concerne pas uniquement les grandes entreprises ou les GAFAM. Dès lors que votre PME suisse utilise un chatbot, analyse des données clients avec l'IA ou automatise ses processus RH, vous êtes directement concerné.
 
-Les enjeux sont concrets: la nLPD prévoit des amendes pouvant atteindre**cadrage personnalisé**pour les responsables personnes physiques en cas d'infraction intentionnelle (art. 60 à 63 nLPD). Contrairement au RGPD européen, c'est le dirigeant ou le responsable — pas l'entreprise en tant qu'entité morale — qui peut être poursuivi personnellement.
+Les enjeux sont concrets: la nLPD prévoit des amendes pouvant atteindre **cadrage personnalisé** pour les responsables personnes physiques en cas d'infraction intentionnelle (art. 60 à 63 nLPD). Contrairement au RGPD européen, c'est le dirigeant ou le responsable — pas l'entreprise en tant qu'entité morale — qui peut être poursuivi personnellement.
 
 Ce guide vous donne une vision claire des obligations qui s'appliquent à votre PME, des cas d'usage IA les plus risqués, et des étapes concrètes pour être en règle aujourd'hui.
 
@@ -20,7 +20,7 @@ La nLPD (RS 235.1) remplace la loi fédérale sur la protection des données de 
 
 ### Entrée en vigueur
 
-- **1er septembre 2023**: application effective pour toutes les entités traitant des données de personnes physiques en Suisse
+- **1er septembre 2023** : application effective pour toutes les entités traitant des données de personnes physiques en Suisse
 
 - Délai de transition écoulé — aucune tolérance supplémentaire n'est prévue par le Préposé fédéral à la protection des données et à la transparence (PFPDT)
 
@@ -30,18 +30,18 @@ La nLPD (RS 235.1) remplace la loi fédérale sur la protection des données de 
 | --- | --- | --- |
 | Responsabilité pénale | Personnes physiques (dirigeants, responsables) | Amendes sur l'entité juridique |
 | DPO obligatoire | Non — conseiller à la protection des données recommandé mais non imposé aux PME | Oui, dans certains cas (traitement à grande échelle) |
-| Champ d'application | Données de personnes physiquesdomiciliées en Suisse | Données de personnes physiques dans l'espace UE/EEE |
+| Champ d'application | Données de personnes physiques domiciliées en Suisse | Données de personnes physiques dans l'espace UE/EEE |
 | Droit à la portabilité | Oui (art. 28 nLPD) | Oui (art. 20 RGPD) |
 | Registre des traitements | Obligatoire pour entreprises >250 employés — recommandé pour toutes | Obligatoire dès que le traitement est régulier |
 | Décisions automatisées | Droit d'obtenir une révision humaine (art. 21 nLPD) | Droit similaire (art. 22 RGPD) |
 
-> **Point clé pour les PME suisses**: si vous traitez uniquement des données de clients suisses et hébergez vos outils en Suisse, le RGPD ne s'applique pas directement — sauf si vous ciblez activement des résidents UE. La nLPD reste votre cadre de référence.
+> **Point clé pour les PME suisses** : si vous traitez uniquement des données de clients suisses et hébergez vos outils en Suisse, le RGPD ne s'applique pas directement — sauf si vous ciblez activement des résidents UE. La nLPD reste votre cadre de référence.
 
 ## Les 4 obligations nLPD qui s'appliquent directement à l'IA dans votre PME
 
 ### 1. Transparence: informer quand une IA prend des décisions
 
-L'art. 21 nLPD impose d'informer les personnes concernées lorsqu'une décision**individuelle automatisée**produit des effets juridiques ou les affecte de manière significative.
+L'art. 21 nLPD impose d'informer les personnes concernées lorsqu'une décision **individuelle automatisée** produit des effets juridiques ou les affecte de manière significative.
 
 **Ce que cela signifie concrètement:**
 
@@ -51,7 +51,7 @@ L'art. 21 nLPD impose d'informer les personnes concernées lorsqu'une décision*
 
 - Un chatbot qui collecte des données lors d'une conversation → bandeau d'information clair
 
-**Action à prendre:**intégrer une mention du type*« Cette décision est assistée par un système automatisé. Vous pouvez demander une révision par un collaborateur humain. »*
+**Action à prendre:** intégrer une mention du type *« Cette décision est assistée par un système automatisé. Vous pouvez demander une révision par un collaborateur humain. »*
 
 ### 2. Minimisation des données: ne collecter que le nécessaire
 
@@ -65,7 +65,7 @@ Le principe de proportionnalité (art. 6 al. 2 nLPD) interdit de traiter des don
 
 - Entraîner un modèle interne sur des données clients sans les anonymiser
 
-**Règle pratique:**avant tout nouveau projet IA, posez la question*« De quelles données avons-nous réellement besoin? »*— pas*« Quelles données pourrions-nous utiliser? »*
+**Règle pratique:** avant tout nouveau projet IA, posez la question *« De quelles données avons-nous réellement besoin? »* — pas *« Quelles données pourrions-nous utiliser? »*
 
 ### 3. Registre des traitements: documenter tous les processus IA automatisés
 
@@ -73,7 +73,7 @@ L'art. 12 nLPD impose aux organisations de plus de 250 employés de tenir un reg
 
 **Ce que le registre doit contenir pour chaque traitement IA:**
 
-- Nom et description du traitement (ex.:*scoring prospect via HubSpot IA*)
+- Nom et description du traitement (ex.: *scoring prospect via HubSpot IA*)
 
 - Finalité du traitement
 
@@ -87,27 +87,27 @@ L'art. 12 nLPD impose aux organisations de plus de 250 employés de tenir un reg
 
 - Transferts internationaux éventuels
 
-**Outil simple:**un tableur Google Sheets ou Notion suffit pour les PME. Des templates gratuits sont disponibles sur le site du PFPDT (edoeb.admin.ch).
+**Outil simple:** un tableur Google Sheets ou Notion suffit pour les PME. Des templates gratuits sont disponibles sur le site du PFPDT (edoeb.admin.ch).
 
 ### 4. Sécurité: mesures techniques pour protéger les données traitées par l'IA
 
 L'art. 8 nLPD impose des mesures de sécurité adaptées au risque. Pour les systèmes IA, cela inclut:
 
-- **Contrôle d'accès**: seuls les collaborateurs autorisés accèdent aux données d'entraînement ou aux outputs IA
+- **Contrôle d'accès** : seuls les collaborateurs autorisés accèdent aux données d'entraînement ou aux outputs IA
 
-- **Chiffrement**: données en transit (TLS 1.2+) et au repos
+- **Chiffrement** : données en transit (TLS 1.2+) et au repos
 
-- **Journalisation**: logs des accès et des décisions IA
+- **Journalisation** : logs des accès et des décisions IA
 
-- **Notification de violation**: délai de 72h pour notifier le PFPDT en cas de fuite affectant des données sensibles (art. 24 nLPD)
+- **Notification de violation** : délai de 72h pour notifier le PFPDT en cas de fuite affectant des données sensibles (art. 24 nLPD)
 
-- **Évaluation d'impact (AIPD)**: recommandée pour tout traitement IA à haut risque (profiling, données sensibles)
+- **Évaluation d'impact (AIPD)** : recommandée pour tout traitement IA à haut risque (profiling, données sensibles)
 
 ## Cas d'usage IA les plus risqués pour la conformité nLPD
 
 ### Chatbot qui collecte des données clients
 
-**Risque:**le chatbot enregistre des conversations contenant des données personnelles (nom, adresse, problème de santé, situation financière) sans consentement explicite ni politique de confidentialité mise à jour.
+**Risque:** le chatbot enregistre des conversations contenant des données personnelles (nom, adresse, problème de santé, situation financière) sans consentement explicite ni politique de confidentialité mise à jour.
 
 **Obligation déclenchée:**
 
@@ -119,7 +119,7 @@ L'art. 8 nLPD impose des mesures de sécurité adaptées au risque. Pour les sys
 
 ### IA RH qui analyse les CV
 
-**Risque:**filtrage automatique de candidats sur des critères potentiellement discriminatoires, sans possibilité de recours humain.
+**Risque:** filtrage automatique de candidats sur des critères potentiellement discriminatoires, sans possibilité de recours humain.
 
 **Obligations déclenchées:**
 
@@ -131,7 +131,7 @@ L'art. 8 nLPD impose des mesures de sécurité adaptées au risque. Pour les sys
 
 ### CRM avec scoring IA
 
-**Risque:**le scoring client constitue du**profilage**au sens de l'art. 5 let. f nLPD. Si le score influence des décisions commerciales significatives, des règles spécifiques s'appliquent.
+**Risque:** le scoring client constitue du **profilage** au sens de l'art. 5 let. f nLPD. Si le score influence des décisions commerciales significatives, des règles spécifiques s'appliquent.
 
 **Obligations déclenchées:**
 
@@ -143,7 +143,7 @@ L'art. 8 nLPD impose des mesures de sécurité adaptées au risque. Pour les sys
 
 ### Agent vocal qui enregistre les appels
 
-**Risque:**l'enregistrement audio constitue un traitement de données personnelles. En Suisse, le consentement de**toutes les parties**à la conversation est requis (cf. art. 179 CP sur l'enregistrement de conversations).
+**Risque:** l'enregistrement audio constitue un traitement de données personnelles. En Suisse, le consentement de **toutes les parties** à la conversation est requis (cf. art. 179 CP sur l'enregistrement de conversations).
 
 **Obligations déclenchées:**
 
@@ -157,7 +157,7 @@ L'art. 8 nLPD impose des mesures de sécurité adaptées au risque. Pour les sys
 
 ### Étape 1 — Inventaire complet de vos outils IA
 
-Listez**tout**ce que votre PME utilise:
+Listez **tout** ce que votre PME utilise:
 
 - Chatbots (Intercom, Tidio, ChatGPT intégré)
 
@@ -185,7 +185,7 @@ Pour chaque outil identifié:
 
 - Qui y a accès en dehors de votre entreprise?
 
-Les**données sensibles**(santé, opinions politiques, origine ethnique, données biométriques) sont soumises à des règles renforcées sous la nLPD (art. 5 let. c).
+Les **données sensibles** (santé, opinions politiques, origine ethnique, données biométriques) sont soumises à des règles renforcées sous la nLPD (art. 5 let. c).
 
 ### Étape 3 — Rédaction des mentions d'information
 
@@ -234,29 +234,29 @@ Le choix du prestataire cloud influence directement votre conformité nLPD. Les 
 
 ### Hébergement en Suisse — le plus simple
 
-- **Infomaniak**(Genève): hébergement web, cloud, outils collaboratifs — données 100% en Suisse
+- **Infomaniak** (Genève): hébergement web, cloud, outils collaboratifs — données 100% en Suisse
 
-- **Exoscale**(Genève / Vienne): cloud IaaS certifié ISO 27001, conformité nLPD native
+- **Exoscale** (Genève / Vienne): cloud IaaS certifié ISO 27001, conformité nLPD native
 
-- **Avantage**: pas de clause de transfert international à rédiger, conformité nLPD simplifiée
+- **Avantage** : pas de clause de transfert international à rédiger, conformité nLPD simplifiée
 
 ### Hébergement UE — compatible avec garanties
 
-- **OVHcloud**(France): clauses contractuelles types EU disponibles
+- **OVHcloud** (France): clauses contractuelles types EU disponibles
 
-- **Hetzner**(Allemagne): conforme RGPD, acceptable sous nLPD avec CCT
+- **Hetzner** (Allemagne): conforme RGPD, acceptable sous nLPD avec CCT
 
-- **Scaleway**(France): souverain UE, RGPD natif
+- **Scaleway** (France): souverain UE, RGPD natif
 
 ### À éviter sans précautions contractuelles renforcées
 
-- **AWS us-east-1, Azure US, Google Cloud US**: soumis au Cloud Act américain
+- **AWS us-east-1, Azure US, Google Cloud US** : soumis au Cloud Act américain
 
 - Utilisation possible, mais nécessite des clauses contractuelles types valides + AIPD documentée
 
 - Risque accru si les données traitées sont sensibles
 
-> **Conseil pratique:**si votre prestataire IA est américain (OpenAI, Microsoft Copilot, Google Gemini), vérifiez si une région EU est disponible et activez-la. Documentez ce choix dans votre registre.
+> **Conseil pratique:** si votre prestataire IA est américain (OpenAI, Microsoft Copilot, Google Gemini), vérifiez si une région EU est disponible et activez-la. Documentez ce choix dans votre registre.
 
 ## FAQ nLPD et IA pour les PME suisses
 
@@ -266,7 +266,7 @@ Oui. La nLPD s'applique à toute entité — quelle que soit sa taille — qui t
 
 ### Quelle est la différence entre nLPD et RGPD pour une PME suisse?
 
-La différence principale: sous la nLPD, la responsabilité pénale vise les**personnes physiques**(dirigeant, responsable IT) et non l'entreprise. Une amende peut atteindre cadrage personnalisé pour une infraction intentionnelle. Sous le RGPD, les amendes s'appliquent à l'entité juridique et peuvent atteindre 4% du CA mondial. Si votre PME cible activement des clients de l'UE/EEE, le RGPD s'applique en parallèle.
+La différence principale: sous la nLPD, la responsabilité pénale vise les **personnes physiques** (dirigeant, responsable IT) et non l'entreprise. Une amende peut atteindre cadrage personnalisé pour une infraction intentionnelle. Sous le RGPD, les amendes s'appliquent à l'entité juridique et peuvent atteindre 4% du CA mondial. Si votre PME cible activement des clients de l'UE/EEE, le RGPD s'applique en parallèle.
 
 ### Mon chatbot IA doit-il respecter la nLPD?
 
@@ -282,17 +282,17 @@ La conformité nLPD n'est pas une option — c'est une obligation légale en vig
 
 Nos experts accompagnent les PME suisses pour:
 
-- **Auditer**vos outils IA existants au regard de la nLPD
+- **Auditer** vos outils IA existants au regard de la nLPD
 
-- **Identifier**les traitements à risque et prioriser les actions
+- **Identifier** les traitements à risque et prioriser les actions
 
-- **Rédiger**les mentions d'information et mettre à jour votre politique de confidentialité
+- **Rédiger** les mentions d'information et mettre à jour votre politique de confidentialité
 
-- **Structurer**votre registre des activités de traitement
+- **Structurer** votre registre des activités de traitement
 
-- **Former**vos équipes aux bonnes pratiques de protection des données
+- **Former** vos équipes aux bonnes pratiques de protection des données
 
-**Réservez un audit gratuit de 30 minutes**— sans engagement — pour faire le point sur la situation de votre PME.
+**Réservez un audit gratuit de 30 minutes** — sans engagement — pour faire le point sur la situation de votre PME.
 
 [Demander votre audit gratuit](https://iapmesuisse.ch/fr/contact)
 
@@ -310,11 +310,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -380,7 +380,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

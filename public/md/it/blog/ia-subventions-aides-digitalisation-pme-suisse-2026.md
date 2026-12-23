@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/it/blog/ia-subventions-aides-digitalisation-pme-s
 
 ## Sussidi e aiuti alla digitalizzazione IA per le PMI svizzere: guida 2026
 
-In Svizzera, le PMI che investono nell'intelligenza artificiale e nella digitalizzazione possono accedere a**diversi milioni di franchi in sussidi e aiuti**— a condizione di conoscere i programmi giusti e di compilare correttamente i dossier. Questa guida censisce le opportunità disponibili nel 2026.
+In Svizzera, le PMI che investono nell'intelligenza artificiale e nella digitalizzazione possono accedere a **diversi milioni di franchi in sussidi e aiuti** — a condizione di conoscere i programmi giusti e di compilare correttamente i dossier. Questa guida censisce le opportunità disponibili nel 2026.
 
-> Per il contesto generale, consultare la[guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale, consultare la [guida pilastro sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. I programmi federali
 
@@ -28,7 +28,7 @@ Innosuisse cofinanzia progetti di ricerca e sviluppo tra PMI e istituzioni accad
 
 ### Credito d'imposta R&S (art. 25a LIFD)
 
-Dal 2020, le PMI che svolgono attività di R&S in Svizzera possono dedurre il**150 % delle proprie spese di personale R&S**dal reddito imponibile. Per un progetto IA interno con perimetro personalizzato di perimetro personalizzato salariali, il risparmio fiscale può raggiungere**perimetro personalizzato a perimetro personalizzato**a seconda del Cantone.
+Dal 2020, le PMI che svolgono attività di R&S in Svizzera possono dedurre il **150 % delle proprie spese di personale R&S** dal reddito imponibile. Per un progetto IA interno con perimetro personalizzato di perimetro personalizzato salariali, il risparmio fiscale può raggiungere **perimetro personalizzato a perimetro personalizzato** a seconda del Cantone.
 
 ### Fondo per la trasformazione digitale (Cantoni)
 
@@ -66,7 +66,7 @@ Programma aperto alle PMI svizzere: cofinanziamento di progetti R&S con partner 
 
 - **Swiss Retail Federation**: programma di formazione e aiuto alla digitalizzazione.
 
-- **SwissMEM**(industria MEM): diagnostica digitale + accompagnamento sussidiato.
+- **SwissMEM** (industria MEM): diagnostica digitale + accompagnamento sussidiato.
 
 - **digitalswitzerland**: programma «Digital Skills» per PMI, gratuito.
 
@@ -86,7 +86,7 @@ Programma aperto alle PMI svizzere: cofinanziamento di progetti R&S con partner 
 
 ## 5. Cumulare i sussidi: è possibile
 
-La normativa svizzera consente di cumulare alcuni aiuti (Innosuisse + credito R&S + aiuto cantonale) nei limiti dei perimetro personalizzato effettivi ammissibili. Un progetto IA ben strutturato può ottenere**dal 30 al 50 % di finanziamento pubblico**del costo totale.
+La normativa svizzera consente di cumulare alcuni aiuti (Innosuisse + credito R&S + aiuto cantonale) nei limiti dei perimetro personalizzato effettivi ammissibili. Un progetto IA ben strutturato può ottenere **dal 30 al 50 % di finanziamento pubblico** del costo totale.
 
 IAPME Suisse accompagna le PMI nell'identificazione e nella costruzione di dossier di sussidio IA. Audit gratuito per individuare le vostre opportunità.
 
@@ -114,11 +114,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

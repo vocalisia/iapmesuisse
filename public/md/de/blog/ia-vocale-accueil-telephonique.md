@@ -1,6 +1,6 @@
 # Sprach-IA für die Telefonannahme von KMU
 
-> Wie Sprach-IA die Telefonannahme von Schweizer KMU revolutioniert: Anrufqualifizierung, 24/7-Terminvereinbarung, CRM-Integration. Lösungen, individueller Projektumfang und Erfahrungsberichte.
+> Wie Sprach-IA die Telefonannahme von Schweizer KMU revolutioniert: Anrufqualifizierung, 24/7-Terminvereinbarung, CRM-Integration. Lösungen, Kosten und Erfahrungsberichte.
 
 Source: https://iapmesuisse.ch/de/blog/ia-vocale-accueil-telephonique
 
@@ -18,13 +18,13 @@ Die Sprach-Intelligenz bietet eine konkrete Lösung für diese Probleme, mit Sys
 
 Studien auf dem Schweizer Markt zeigen alarmierende Zahlen:
 
-- **38 % der eingehenden Anrufe**bei Schweizer KMU bleiben unbeantwortet.
+- **38 % der eingehenden Anrufe** bei Schweizer KMU bleiben unbeantwortet.
 
-- Ein verpasster Anruf eines potenziellen Kunden bedeutet durchschnittlich**250 bis individueller Projektumfang**an verlorenem Umsatz.
+- Ein verpasster Anruf eines potenziellen Kunden bedeutet durchschnittlich **250 bis individueller Projektumfang** an verlorenem Umsatz.
 
 - **67 % der Anrufer**, die auf einen Anrufbeantworter stoßen, hinterlassen keine Nachricht.
 
-- **82 % der Kunden**sind der Meinung, dass eine hochwertige Telefonannahme ihre Wahrnehmung des Unternehmens beeinflusst.
+- **82 % der Kunden** sind der Meinung, dass eine hochwertige Telefonannahme ihre Wahrnehmung des Unternehmens beeinflusst.
 
 Für ein KMU mit 30 Anrufen pro Tag bedeuten diese Zahlen 11 verpasste Anrufe täglich und einen potenziellen Umsatzverlust von 2'750 bis individueller Projektumfang pro Tag.
 
@@ -151,7 +151,7 @@ Bevor Sie einen Sprachassistenten einführen, analysieren Sie Ihre Telefonström
 
 - Aufnahme oder Auswahl der Stimme.
 
-- Integration mit dem Kalender und dem[CRM](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia).
+- Integration mit dem Kalender und dem [CRM](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia).
 
 - Festlegung der Weiterleitungsregeln (wann zu einem Menschen weiterleiten).
 
@@ -238,7 +238,7 @@ Bevor Sie einen Sprachassistenten einführen, analysieren Sie Ihre Telefonström
 | Sprach-IA | 6'000 – 18'000 | 24/7, 365 Tage/Jahr | Unbegrenzt |
 | Sprach-IA + Empfangsperson (50 %) | 45'000 – 66'000 | 24/7 + Mensch | Unbegrenzt + Qualität |
 
-**Das hybride Modell**(Sprach-IA + Empfangsperson in Teilzeit) stellt oft den besten Kompromiss dar: Die IA übernimmt das Volumen und die Randzeiten, der Mensch kümmert sich um komplexe Interaktionen und VIP-Kunden.
+**Das hybride Modell** (Sprach-IA + Empfangsperson in Teilzeit) stellt oft den besten Kompromiss dar: Die IA übernimmt das Volumen und die Randzeiten, der Mensch kümmert sich um komplexe Interaktionen und VIP-Kunden.
 
 ## Rechtliche und ethische Aspekte
 
@@ -250,7 +250,7 @@ Bevor Sie einen Sprachassistenten einführen, analysieren Sie Ihre Telefonström
 
 - **Anrufaufzeichnung**: Wenn Gespräche aufgezeichnet werden, ist die Zustimmung erforderlich.
 
-- **Datenschutz**: Die während des Anrufs gesammelten Informationen unterliegen der[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme).
+- **Datenschutz**: Die während des Anrufs gesammelten Informationen unterliegen der [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme).
 
 ### Gute Praktiken
 
@@ -268,11 +268,11 @@ Sprach-IA für die Telefonannahme ist eine der unmittelbar rentabelsten Anwendun
 
 Die Technologie ist mittlerweile so ausgereift, dass sie eine natürliche und flüssige Erfahrung in Schweizerdeutsch oder Französisch bietet. KMU, die diese Lösung einsetzen, gewinnen nicht nur an Effizienz, sondern vermitteln auch ein modernes und professionelles Image gegenüber ihren Kunden und Interessenten.
 
-**Möchten Sie einen Sprach-IA-Assistenten für Ihr KMU testen?**[Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact)und erfahren Sie, wie viele Anrufe Sie monatlich verlieren.
+**Möchten Sie einen Sprach-IA-Assistenten für Ihr KMU testen?** [Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact) und erfahren Sie, wie viele Anrufe Sie monatlich verlieren.
 
 ### Verwandte Artikel
 
-- [Automatisierung von Prozessen durch IA: Praxisleitfaden für Schweizer KMU](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Leitartikel
+- [Automatisierung von Prozessen durch IA: Praxisleitfaden für Schweizer KMU](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Leitartikel
 
 - [Intelligentes CRM: Steigern Sie Ihre Verkäufe mit IA](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
 
@@ -294,11 +294,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

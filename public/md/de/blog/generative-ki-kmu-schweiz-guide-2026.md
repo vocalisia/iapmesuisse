@@ -12,11 +12,11 @@ Generative KI ist die Revolution, die alle Schweizer KMU erfasst — unabhängig
 
 Dieser Leitfaden richtet sich an Führungskräfte und Verantwortliche, die von der Neugierde zur konkreten Umsetzung übergehen wollen.
 
-> Für den grösseren Kontext siehe unseren[Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse)und unsere[Seite zu KI-Tools](https://iapmesuisse.ch/fr/outils-ia).
+> Für den grösseren Kontext siehe unseren [Leitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse) und unsere [Seite zu KI-Tools](https://iapmesuisse.ch/fr/outils-ia).
 
 ## Generative KI vs. klassische KI: Der grundlegende Unterschied
 
-**Klassische KI**(prädiktive KI): Modelle, die für eine bestimmte und geschlossene Aufgabe trainiert wurden. Beispiele: ein Bankbetrugserkennsystem, das Transaktionen klassifiziert, ein Umsatzprognose-Algorithmus, eine E-Commerce-Empfehlungs-Engine. Diese Systeme sind in ihrem Bereich exzellent, können aber nichts anderes.
+**Klassische KI** (prädiktive KI): Modelle, die für eine bestimmte und geschlossene Aufgabe trainiert wurden. Beispiele: ein Bankbetrugserkennsystem, das Transaktionen klassifiziert, ein Umsatzprognose-Algorithmus, eine E-Commerce-Empfehlungs-Engine. Diese Systeme sind in ihrem Bereich exzellent, können aber nichts anderes.
 
 **Generative KI**: Modelle, die in der Lage sind, neuen Inhalt zu erzeugen — Text, Bilder, Code, Audio, Video — als Reaktion auf Anweisungen in natürlicher Sprache. Claude, GPT-4, Mistral, Gemini fallen in diese Kategorie. Ein einziges Modell kann eine E-Mail verfassen, einen Vertrag analysieren, Code generieren, ein Dokument übersetzen und ein komplexes Verfahren erklären.
 
@@ -46,7 +46,7 @@ Für ein Schweizer KMU:
 
 **Stärken**: Open-Source-Modell verfügbar, in der Schweiz auf souveräner Infrastruktur hostbar, ausgezeichnetes Preis-Leistungs-Verhältnis, sehr gut auf Französisch und Deutsch.
 
-**Für Schweizer KMU**: Mistral ist die strategische Wahl für KMU mit Datensouveränitätsanforderungen. Via**Infomaniak**(Schweizer Cloud-Anbieter mit Sitz in Genf) oder**Exoscale**(schweizerisch-österreichische Cloud-Infrastruktur) können Sie Mistral auf Schweizer Servern mit nativen DSG-Konformitätsgarantien hosten.
+**Für Schweizer KMU**: Mistral ist die strategische Wahl für KMU mit Datensouveränitätsanforderungen. Via **Infomaniak** (Schweizer Cloud-Anbieter mit Sitz in Genf) oder **Exoscale** (schweizerisch-österreichische Cloud-Infrastruktur) können Sie Mistral auf Schweizer Servern mit nativen DSG-Konformitätsgarantien hosten.
 
 ### Gemini (Google DeepMind)
 
@@ -58,7 +58,7 @@ Für ein Schweizer KMU:
 
 ### Buchhaltung und Finanzen
 
-**Verarbeitung von Lieferantenrechnungen**: ein generatives KI-Modell (Claude oder GPT-4 Vision) extrahiert automatisch Rechnungsdaten aus PDFs — Betrag, MWST, MWST-Nummer, IBAN, Fälligkeitsdatum — und integriert diese in Ihre Buchhaltungssoftware (Abacus, Sage, bexio). Einsparung:**85 % der manuellen Erfassungszeit**.
+**Verarbeitung von Lieferantenrechnungen**: ein generatives KI-Modell (Claude oder GPT-4 Vision) extrahiert automatisch Rechnungsdaten aus PDFs — Betrag, MWST, MWST-Nummer, IBAN, Fälligkeitsdatum — und integriert diese in Ihre Buchhaltungssoftware (Abacus, Sage, bexio). Einsparung: **85 % der manuellen Erfassungszeit**.
 
 **Narrative Finanzanalyse**: KI generiert automatisch den Kommentar zum Monatsbericht (CA-Entwicklung, Margenanalyse, Warnhinweise bei Schlüsselindikatoren) aus den Daten Ihres ERP. Ein 3-seitiger Bericht in 10 Minuten statt 3 Stunden.
 
@@ -68,13 +68,13 @@ Für ein Schweizer KMU:
 
 **Mehrsprachige Content-Erstellung**: Ein Brief auf Deutsch → Inhalt auf DE/FR/IT/EN in 20 Minuten. Für ein Schweizer KMU, das alle vier Sprachregionen abdecken muss, ist dies die unmittelbarste Transformation.
 
-**Generierung von SEO-Blog-Artikeln**: KI generiert für Ziel-Keywords optimierte Artikel mit Meta-Tags, Schema-Markup und interner Linkstruktur. Typisches Ergebnis:**+60 % organischer Traffic in 6 Monaten**für ein KMU, das 2 Artikel/Woche per KI veröffentlicht.
+**Generierung von SEO-Blog-Artikeln**: KI generiert für Ziel-Keywords optimierte Artikel mit Meta-Tags, Schema-Markup und interner Linkstruktur. Typisches Ergebnis: **+60 % organischer Traffic in 6 Monaten** für ein KMU, das 2 Artikel/Woche per KI veröffentlicht.
 
 **Antworten auf Kundenbewertungen**: KI generiert personalisierte Antworten auf Google My Business- oder Trustpilot-Bewertungen in der Sprache des Kommentars.
 
 ### Personalwesen
 
-**Lebenslauf-Sichtung und Scoring**: KI analysiert Bewerbungen nach Ihren Kriterien (Kompetenzen, Erfahrung, Kulturelle Passung) und erstellt ein kommentiertes Ranking. Einsparung:**70 % der Vorselektionszeit**.
+**Lebenslauf-Sichtung und Scoring**: KI analysiert Bewerbungen nach Ihren Kriterien (Kompetenzen, Erfahrung, Kulturelle Passung) und erstellt ein kommentiertes Ranking. Einsparung: **70 % der Vorselektionszeit**.
 
 **Generierung von Stellenanzeigen**: KI erstellt an den Schweizer Arbeitsmarkt angepasste Angebote (OFS-Format, erforderliche Mehrsprachigkeit, Erwähnung des Gesamtarbeitsvertrags).
 
@@ -82,7 +82,7 @@ Für ein Schweizer KMU:
 
 ### Kundendienst
 
-**First-Line-Chatbot**: ein KI-Chatbot (Claude oder GPT-4 via Voiceflow, Botpress) beantwortet 60-80 % der häufigen Fragen auf DE/FR/IT/EN, 24/7. Reduktion der Support-Tickets um**50-70 %**.
+**First-Line-Chatbot**: ein KI-Chatbot (Claude oder GPT-4 via Voiceflow, Botpress) beantwortet 60-80 % der häufigen Fragen auf DE/FR/IT/EN, 24/7. Reduktion der Support-Tickets um **50-70 %**.
 
 **Gesprächssynthesen**: KI transkribiert und fasst Kundengespräche zusammen (via Whisper + Claude), extrahiert Verpflichtungen und fügt sie automatisch in das CRM ein.
 
@@ -114,11 +114,11 @@ Für ein Schweizer KMU:
 
 ### Souveräne Schweizer Hosting-Lösungen
 
-**Infomaniak AI**(Genf): bietet in der Schweiz gehostete Mistral-Modelle, DSGVO- und DSG-nativ, Server in Genf und Winterthur. Empfohlene Lösung für KMU mit sensiblen Daten.
+**Infomaniak AI** (Genf): bietet in der Schweiz gehostete Mistral-Modelle, DSGVO- und DSG-nativ, Server in Genf und Winterthur. Empfohlene Lösung für KMU mit sensiblen Daten.
 
-**Exoscale**(Lausanne/Wien): schweizerisch-österreichische Cloud-Infrastruktur, ISO 27001, Hosting von Open-Source-Modellen (Mistral, LLaMA).
+**Exoscale** (Lausanne/Wien): schweizerisch-österreichische Cloud-Infrastruktur, ISO 27001, Hosting von Open-Source-Modellen (Mistral, LLaMA).
 
-**SWITCH**(Schweizer Hochschulnetz): akademische Cloud-Infrastruktur, zugänglich für KMU über Partner, Server ausschliesslich in der Schweiz.
+**SWITCH** (Schweizer Hochschulnetz): akademische Cloud-Infrastruktur, zugänglich für KMU über Partner, Server ausschliesslich in der Schweiz.
 
 ## Unterschied zwischen generativer KI "Verbraucher" und "Business"
 
@@ -155,7 +155,8 @@ Für ein Schweizer KMU:
 
 - [Künstliche Intelligenz für Schweizer KMU Praxisleitfaden 2026](https://iapmesuisse.ch/de/blog/intelligence-artificielle-pme-suisse-romande)
 
-- [für KMU Schweiz Der praktische Leitfaden 2026](https://iapmesuisse.ch/de/blog/ki-fuer-kmu-schweiz-leitfaden-2026){/* cocon-links:end */}
+- [für KMU Schweiz Der praktische Leitfaden 2026](https://iapmesuisse.ch/de/blog/ki-fuer-kmu-schweiz-leitfaden-2026)
+{/* cocon-links:end */}
 
 ## Methode und Verlässlichkeit
 
@@ -169,11 +170,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

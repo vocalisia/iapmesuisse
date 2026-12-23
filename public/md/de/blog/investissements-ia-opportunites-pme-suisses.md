@@ -28,11 +28,11 @@ Konkret bedeutet das für Schweizer KMU den Zugang zu Werkzeugen in drei Schlüs
 
 ### Beispiel 1: Logistikunternehmen, Bern (35 Mitarbeitende)
 
-Ein mittelgrosses Transportunternehmen im Grossraum Bern hatte mit steigenden Treibstoffkosten und ineffizienten Routenplanungen zu kämpfen. Nach der Einführung einer KI-gestützten Routenoptimierung reduzierte sich der Kraftstoffverbrauch um 18 % — was bei einem Jahresbudget von individueller Projektumfang für Treibstoff einer Einsparung von rund**individueller Projektumfang pro Jahr**entspricht. Die KI analysiert dabei täglich Lieferadressen, Verkehrsdaten und Fahrzeugkapazitäten und erstellt in Sekunden optimierte Touren, für die früher ein Disponent 45 Minuten benötigte.
+Ein mittelgrosses Transportunternehmen im Grossraum Bern hatte mit steigenden Treibstoffkosten und ineffizienten Routenplanungen zu kämpfen. Nach der Einführung einer KI-gestützten Routenoptimierung reduzierte sich der Kraftstoffverbrauch um 18 % — was bei einem Jahresbudget von individueller Projektumfang für Treibstoff einer Einsparung von rund **individueller Projektumfang pro Jahr** entspricht. Die KI analysiert dabei täglich Lieferadressen, Verkehrsdaten und Fahrzeugkapazitäten und erstellt in Sekunden optimierte Touren, für die früher ein Disponent 45 Minuten benötigte.
 
 ### Beispiel 2: Steuerberatungskanzlei, Zürich (12 Mitarbeitende)
 
-Eine kleinere Steuerkanzlei in Zürich nutzt seit Anfang 2026 KI zur automatischen Kategorisierung und Vorsortierung von Belegen. Mandanten laden ihre Dokumente in ein gesichertes Portal hoch, die KI klassifiziert sie, extrahiert relevante Zahlen und bereitet die Daten für die manuelle Prüfung durch einen Treuhänder vor. Die Zeit pro Mandant für die Buchhaltungsvorbereitung sank von durchschnittlich 4 Stunden auf 1,5 Stunden. Bei 180 aktiven Mandanten entspricht das**450 Stunden eingesparte Arbeit pro Jahr**— oder drei vollständige Arbeitsmonate.
+Eine kleinere Steuerkanzlei in Zürich nutzt seit Anfang 2026 KI zur automatischen Kategorisierung und Vorsortierung von Belegen. Mandanten laden ihre Dokumente in ein gesichertes Portal hoch, die KI klassifiziert sie, extrahiert relevante Zahlen und bereitet die Daten für die manuelle Prüfung durch einen Treuhänder vor. Die Zeit pro Mandant für die Buchhaltungsvorbereitung sank von durchschnittlich 4 Stunden auf 1,5 Stunden. Bei 180 aktiven Mandanten entspricht das **450 Stunden eingesparte Arbeit pro Jahr** — oder drei vollständige Arbeitsmonate.
 
 ### Beispiel 3: Handwerksbetrieb, St. Gallen (8 Mitarbeitende)
 
@@ -46,19 +46,19 @@ Kostengünstig bedeutet nicht kostenlos, und einfach bedeutet nicht ohne Lernauf
 
 **Datenqualität**: KI-Systeme sind nur so gut wie die Daten, auf denen sie basieren. KMU, deren Daten über verschiedene Excel-Tabellen, E-Mail-Postfächer und Aktenordner verteilt sind, müssen zunächst in Datenkonsolidierung investieren.
 
-**nDSG-Konformität**: Das Schweizer Datenschutzgesetz stellt klare Anforderungen an die Verarbeitung personenbezogener Daten. Bevor KI-Tools mit Kundendaten arbeiten, muss die Rechtmässigkeit der Verarbeitung sichergestellt sein. Weitere Informationen zu[sicherer Geräteverwaltung und Compliance](https://iapmesuisse.ch/de/blog/gestion-securisee-appareils-mobiles-pme-suisse)finden Sie in unserem entsprechenden Artikel.
+**nDSG-Konformität**: Das Schweizer Datenschutzgesetz stellt klare Anforderungen an die Verarbeitung personenbezogener Daten. Bevor KI-Tools mit Kundendaten arbeiten, muss die Rechtmässigkeit der Verarbeitung sichergestellt sein. Weitere Informationen zu [sicherer Geräteverwaltung und Compliance](https://iapmesuisse.ch/de/blog/gestion-securisee-appareils-mobiles-pme-suisse) finden Sie in unserem entsprechenden Artikel.
 
 ## Das Schweizer Innovationsökosystem strategisch nutzen
 
 Die Schweiz bietet KMU ein ausgesprochen förderliches Umfeld für die KI-Adoption:
 
-**Innosuisse**(Schweizerische Agentur für Innovationsförderung) finanziert angewandte Forschungsprojekte, in denen KMU mit Hochschulen zusammenarbeiten. Projekte mit KI-Bezug erhalten zunehmend Fördergelder, da die Digitalisierung zu den strategischen Prioritäten des Bundes gehört.
+**Innosuisse** (Schweizerische Agentur für Innovationsförderung) finanziert angewandte Forschungsprojekte, in denen KMU mit Hochschulen zusammenarbeiten. Projekte mit KI-Bezug erhalten zunehmend Fördergelder, da die Digitalisierung zu den strategischen Prioritäten des Bundes gehört.
 
-**ETH Zürich und EPFL**haben spezialisierte KMU-Programme entwickelt, die Unternehmen mit akademischem Know-how und Pilotprojekten verbinden. Die Transferkosten sind oft überraschend niedrig.
+**ETH Zürich und EPFL** haben spezialisierte KMU-Programme entwickelt, die Unternehmen mit akademischem Know-how und Pilotprojekten verbinden. Die Transferkosten sind oft überraschend niedrig.
 
-**Kantonale Wirtschaftsförderungen**bieten in vielen Kantonen kostenlose Erstberatungen zur Digitalisierung und KI-Einführung an — ein oft unterschätztes Angebot.
+**Kantonale Wirtschaftsförderungen** bieten in vielen Kantonen kostenlose Erstberatungen zur Digitalisierung und KI-Einführung an — ein oft unterschätztes Angebot.
 
-Die strategische KI-Adoption beginnt nicht mit einem grossen Technologieprojekt, sondern mit einer klaren Frage:**Wo verliere ich heute am meisten Zeit oder Geld, und kann KI dieses konkrete Problem lösen?**Unser Artikel zu[kostenlosen KI-Tools für Schweizer KMU](https://iapmesuisse.ch/de/blog/outils-ia-gratuits)bietet einen praktischen Einstiegspunkt für diese Analyse.
+Die strategische KI-Adoption beginnt nicht mit einem grossen Technologieprojekt, sondern mit einer klaren Frage: **Wo verliere ich heute am meisten Zeit oder Geld, und kann KI dieses konkrete Problem lösen?** Unser Artikel zu [kostenlosen KI-Tools für Schweizer KMU](https://iapmesuisse.ch/de/blog/outils-ia-gratuits) bietet einen praktischen Einstiegspunkt für diese Analyse.
 
 ## Von der Beobachtung zur Aktion: Ein pragmatisches Vorgehen
 
@@ -88,7 +88,7 @@ Besonders hohe Potenziale zeigen sich in der Treuhand- und Steuerbranche (Belegv
 
 Die wichtigsten Kriterien: Daten müssen auf Servern innerhalb der EU oder der Schweiz gespeichert werden, der Anbieter muss einen Auftragsverarbeitungsvertrag (AVV) anbieten, und die Verarbeitungszwecke müssen klar definiert sein. Viele etablierte Anbieter (Microsoft, Google, SAP) stellen entsprechende Compliance-Dokumentation zur Verfügung. Im Zweifelsfall empfiehlt sich eine Konsultation mit einem auf Datenschutz spezialisierten Anwalt oder einer zertifizierten Beratung.
 
-**Möchten Sie verstehen, welche KI-Investitionen für Ihr KMU die höchste Rendite bringen?**Buchen Sie ein[kostenloses 30-Minuten-Beratungsgespräch](https://iapmesuisse.ch/de/contact)— wir erstellen mit Ihnen gemeinsam eine priorisierte KI-Roadmap, die zu Ihrem Budget und Ihren Zielen passt.
+**Möchten Sie verstehen, welche KI-Investitionen für Ihr KMU die höchste Rendite bringen?** Buchen Sie ein [kostenloses 30-Minuten-Beratungsgespräch](https://iapmesuisse.ch/de/contact) — wir erstellen mit Ihnen gemeinsam eine priorisierte KI-Roadmap, die zu Ihrem Budget und Ihren Zielen passt.
 
 ## Methode und Verlässlichkeit
 
@@ -102,11 +102,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

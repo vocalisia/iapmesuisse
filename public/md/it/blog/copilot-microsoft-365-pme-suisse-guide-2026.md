@@ -6,11 +6,11 @@ Source: https://iapmesuisse.ch/it/blog/copilot-microsoft-365-pme-suisse-guide-20
 
 ---
 
-**Microsoft Copilot**è diventato nel 2026 il primo ingresso all'intelligenza artificiale per decine di migliaia di PMI svizzere già equipaggiate con Microsoft 365. La sua promessa è chiara: integrare l'IA in Word, Excel, Outlook, Teams e SharePoint senza cambiare strumenti né formare pesantemente i team.
+**Microsoft Copilot** è diventato nel 2026 il primo ingresso all'intelligenza artificiale per decine di migliaia di PMI svizzere già equipaggiate con Microsoft 365. La sua promessa è chiara: integrare l'IA in Word, Excel, Outlook, Teams e SharePoint senza cambiare strumenti né formare pesantemente i team.
 
 Per le PMI del canton Ticino, dei Grigioni italofoni e della Svizzera italiana in generale, Copilot offre un vantaggio ulteriore: supporto multilingue nativo (italiano, tedesco, francese, inglese) che risponde alle esigenze di realtà che operano su più mercati linguistici simultaneamente.
 
-> Per il contesto generale:[guida pillar sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale: [guida pillar sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Le tre versioni di Copilot
 
@@ -30,13 +30,13 @@ La versione professionale. Integrazione completa in Word, Excel, Outlook, Teams,
 
 - Controlli di accesso granulari per team e dipartimenti.
 
-**Questa è la versione**rilevante per una PMI svizzera.
+**Questa è la versione** rilevante per una PMI svizzera.
 
 ## 2. Conformità nLPD: cosa verificare nel tenant
 
 La legge federale sulla protezione dei dati (nLPD), in vigore dal 1° settembre 2023, impone requisiti precisi che le PMI svizzere devono verificare prima di attivare Copilot su dati aziendali:
 
-- **Regione del tenant**: deve essere impostata su**Europa**(DE, NL, CH). Verificare in: M365 Admin Center → Settings → Org Settings → Data location.
+- **Regione del tenant**: deve essere impostata su **Europa** (DE, NL, CH). Verificare in: M365 Admin Center → Settings → Org Settings → Data location.
 
 - **EU Data Boundary**: Microsoft ha completato il suo EU Data Boundary nel 2024 — tutti i dati clienti e telemetria restano nell'UE.
 
@@ -48,9 +48,9 @@ La legge federale sulla protezione dei dati (nLPD), in vigore dal 1° settembre 
 
 ## 3. Casi d'uso concreti nelle PMI svizzere
 
-- **Riepilogo riunioni Teams**: Copilot trascrive, identifica le decisioni, genera il verbale e assegna i punti d'azione ai partecipanti.**30–45 minuti risparmiati per riunione**anche per team dispersi su più cantoni.
+- **Riepilogo riunioni Teams**: Copilot trascrive, identifica le decisioni, genera il verbale e assegna i punti d'azione ai partecipanti. **30–45 minuti risparmiati per riunione** anche per team dispersi su più cantoni.
 
-- **Bozze email in Outlook**: bozza di risposta alle email clienti in italiano, tedesco o francese secondo il destinatario.**+25–40% di produttività**per i ruoli con molta corrispondenza.
+- **Bozze email in Outlook**: bozza di risposta alle email clienti in italiano, tedesco o francese secondo il destinatario. **+25–40% di produttività** per i ruoli con molta corrispondenza.
 
 - **Analisi Excel senza formule**: «Dammi il margine lordo per cliente quest'anno vs. l'anno scorso» — Copilot legge il foglio e produce l'analisi in linguaggio naturale.
 
@@ -68,7 +68,7 @@ La legge federale sulla protezione dei dati (nLPD), in vigore dal 1° settembre 
 
 - Tempo di onboarding: 2–4 settimane con breve formazione iniziale (2 ore per utente sufficienti secondo i dati Microsoft).
 
-- Incremento qualità output: i testi prodotti con assistenza Copilot richiedono il**40% in meno di revisioni**rispetto alle bozze manuali.
+- Incremento qualità output: i testi prodotti con assistenza Copilot richiedono il **40% in meno di revisioni** rispetto alle bozze manuali.
 
 ## 5. Errori frequenti da evitare
 
@@ -84,15 +84,15 @@ La legge federale sulla protezione dei dati (nLPD), in vigore dal 1° settembre 
 
 ### Studio fiduciario di 12 persone a Lugano
 
-Un fiduciario ticinese ha attivato Copilot per Microsoft 365 sul team di 12 consulenti. Risultato dopo 3 mesi: le relazioni fiscali richiedono**2 ore in meno**a pratica, le email ai clienti in tre lingue sono redatte in un quarto del tempo precedente. Risparmio stimato:**perimetro personalizzatono**di ore fatturabili recuperate.
+Un fiduciario ticinese ha attivato Copilot per Microsoft 365 sul team di 12 consulenti. Risultato dopo 3 mesi: le relazioni fiscali richiedono **2 ore in meno** a pratica, le email ai clienti in tre lingue sono redatte in un quarto del tempo precedente. Risparmio stimato: **perimetro personalizzatono** di ore fatturabili recuperate.
 
 ### PMI manifatturiera di 40 dipendenti nel canton San Gallo
 
-L'azienda ha integrato Copilot nei workflow Teams per i verbali delle riunioni di produzione. In 6 mesi, i punti d'azione sono stati eseguiti con una puntualità del**35% superiore**rispetto al periodo precedente, grazie ai riepiloghi automatici inviati dopo ogni riunione. ROI stimato:**perimetro personalizzatono**di mancati ritardi e rilavorazioni.
+L'azienda ha integrato Copilot nei workflow Teams per i verbali delle riunioni di produzione. In 6 mesi, i punti d'azione sono stati eseguiti con una puntualità del **35% superiore** rispetto al periodo precedente, grazie ai riepiloghi automatici inviati dopo ogni riunione. ROI stimato: **perimetro personalizzatono** di mancati ritardi e rilavorazioni.
 
 ### Agenzia di comunicazione bilingue a Bienne
 
-Un'agenzia con 8 collaboratori ha usato Copilot per generare prime bozze di contenuti in italiano e tedesco per i propri clienti. Il tempo di produzione per campagna si è ridotto del**40%**, permettendo all'agenzia di gestire il**25% di clienti in più**senza assumere nuovo personale.
+Un'agenzia con 8 collaboratori ha usato Copilot per generare prime bozze di contenuti in italiano e tedesco per i propri clienti. Il tempo di produzione per campagna si è ridotto del **40%**, permettendo all'agenzia di gestire il **25% di clienti in più** senza assumere nuovo personale.
 
 ## FAQ
 
@@ -110,7 +110,7 @@ Copilot Free (via bing.com o il menu Start di Windows) opera fuori dal perimetro
 
 [Vedi anche: DPO e nLPD di fronte all'IA — obblighi pratici per le PMI svizzere](https://iapmesuisse.ch/it/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse)
 
-Pronto a trasformare la tua PMI con l'IA?[Contatta i nostri esperti per un audit gratuito di 30 minuti](https://iapmesuisse.ch/it/contact).
+Pronto a trasformare la tua PMI con l'IA? [Contatta i nostri esperti per un audit gratuito di 30 minuti](https://iapmesuisse.ch/it/contact).
 
 ## Per approfondire
 
@@ -134,11 +134,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

@@ -20,9 +20,9 @@ Les normes suisses encadrent strictement les métiers du bâtiment second œuvre
 
 Le chantier ne s'arrête pas parce qu'un client appelle. Pourtant, un appel raté, c'est souvent un client perdu — surtout pour les urgences sanitaires ou les pannes électriques où le particulier appelle les trois premiers noms sur Google.
 
-Un assistant vocal IA comme ceux intégrés dans la plateforme[Vocalis](https://iapmesuisse.ch/fr/chatbot-ia-entreprise-suisse)répond aux appels entrants 24h/24, pose les questions de qualification (type de panne, localisation, degré d'urgence, disponibilité), propose des créneaux disponibles dans le planning et confirme le rendez-vous par SMS. Le tout en français, allemand ou italien selon la langue détectée.
+Un assistant vocal IA comme ceux intégrés dans la plateforme [Vocalis](https://iapmesuisse.ch/fr/chatbot-ia-entreprise-suisse) répond aux appels entrants 24h/24, pose les questions de qualification (type de panne, localisation, degré d'urgence, disponibilité), propose des créneaux disponibles dans le planning et confirme le rendez-vous par SMS. Le tout en français, allemand ou italien selon la langue détectée.
 
-Pour un artisan solo, cela signifie concrètement:**zéro appel manqué**, même pendant un chantier bruyant ou un samedi matin. Les clients d'urgence — fuite d'eau, panne électrique — sont les plus rentables et les plus sensibles au temps de réponse. Être joignable en permanence par IA change le taux de conversion.
+Pour un artisan solo, cela signifie concrètement: **zéro appel manqué**, même pendant un chantier bruyant ou un samedi matin. Les clients d'urgence — fuite d'eau, panne électrique — sont les plus rentables et les plus sensibles au temps de réponse. Être joignable en permanence par IA change le taux de conversion.
 
 ## 2. Automatisation des devis et de la facturation
 
@@ -30,13 +30,13 @@ Rédiger un devis à 20h après une journée de chantier est l'une des tâches l
 
 L'automatisation IA du devis fonctionne en plusieurs étapes:
 
-- **Capture vocale**: l'artisan dicte les éléments du devis sur le chantier (matériaux, heures estimées, type de travaux) via une application mobile.
+- **Capture vocale** : l'artisan dicte les éléments du devis sur le chantier (matériaux, heures estimées, type de travaux) via une application mobile.
 
-- **Génération automatique**: l'IA structure ces éléments dans un template de devis conforme aux usages suisses, incluant les mentions légales, la TVA applicable et les délais d'intervention.
+- **Génération automatique** : l'IA structure ces éléments dans un template de devis conforme aux usages suisses, incluant les mentions légales, la TVA applicable et les délais d'intervention.
 
-- **Envoi et suivi**: le devis est envoyé automatiquement par e-mail ou WhatsApp. L'IA relance automatiquement après 48h si aucune réponse.
+- **Envoi et suivi** : le devis est envoyé automatiquement par e-mail ou WhatsApp. L'IA relance automatiquement après 48h si aucune réponse.
 
-La facturation suit le même principe: dès que le chantier est marqué "terminé" dans l'application, la facture est générée et envoyée. Les rappels de paiement sont automatisés selon un calendrier défini (J+30, J+45, J+60), réduisant le délai moyen de paiement. Pour une PME de bâtiment, la[robotisation comptable par IA](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse)représente un gain de 3 à 5h par semaine.
+La facturation suit le même principe: dès que le chantier est marqué "terminé" dans l'application, la facture est générée et envoyée. Les rappels de paiement sont automatisés selon un calendrier défini (J+30, J+45, J+60), réduisant le délai moyen de paiement. Pour une PME de bâtiment, la [robotisation comptable par IA](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse) représente un gain de 3 à 5h par semaine.
 
 ## 3. Chatbot WhatsApp pour les urgences
 
@@ -60,9 +60,9 @@ Pour les urgences sanitaires — qui représentent souvent les interventions les
 
 Pour une petite équipe de 2 à 5 personnes, optimiser le planning chantier est un casse-tête quotidien: déplacements, superposition des interventions, urgences qui s'intercalent, approvisionnement en matériel. L'IA de planification analyse l'ensemble des variables et propose un planning optimisé qui réduit les temps de déplacement et maximise le nombre d'interventions par journée.
 
-L'intégration avec Google Maps ou Waze permet de calculer les itinéraires optimaux selon le trafic réel. Pour un artisan qui fait 5 à 8 interventions par jour dans une agglomération suisse, l'optimisation des déplacements peut représenter**45 à 90 minutes gagnées quotidiennement**.
+L'intégration avec Google Maps ou Waze permet de calculer les itinéraires optimaux selon le trafic réel. Pour un artisan qui fait 5 à 8 interventions par jour dans une agglomération suisse, l'optimisation des déplacements peut représenter **45 à 90 minutes gagnées quotidiennement**.
 
-Le planning IA s'adapte aussi en temps réel: une urgence s'insère, le système recalcule l'ordre des interventions et notifie les clients concernés par SMS du nouveau créneau estimé. Voir aussi notre guide sur l'[automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse)pour des exemples concrets d'intégration.
+Le planning IA s'adapte aussi en temps réel: une urgence s'insère, le système recalcule l'ordre des interventions et notifie les clients concernés par SMS du nouveau créneau estimé. Voir aussi notre guide sur l'[automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse) pour des exemples concrets d'intégration.
 
 ## 5. Suivi clients automatisé et fidélisation
 
@@ -70,13 +70,13 @@ Un électricien ou un sanitaire suisse vit principalement de la recommandation e
 
 L'IA automatise ce suivi:
 
-- **Enquête de satisfaction**: 48h après chaque intervention, un SMS ou e-mail automatique demande une note et un avis Google My Business.
+- **Enquête de satisfaction** : 48h après chaque intervention, un SMS ou e-mail automatique demande une note et un avis Google My Business.
 
-- **Rappels maintenance**: pour les chaudières, tableaux électriques ou installations soumises à contrôle périodique, l'IA programme un rappel 11 mois après l'intervention.
+- **Rappels maintenance** : pour les chaudières, tableaux électriques ou installations soumises à contrôle périodique, l'IA programme un rappel 11 mois après l'intervention.
 
-- **Reactivation clients inactifs**: l'IA identifie les clients qui n'ont pas fait appel à l'artisan depuis 18 mois et déclenche une prise de contact personnalisée.
+- **Reactivation clients inactifs** : l'IA identifie les clients qui n'ont pas fait appel à l'artisan depuis 18 mois et déclenche une prise de contact personnalisée.
 
-Pour un électricien qui gère 200 clients actifs, ce suivi automatisé peut générer**8 à 15 interventions supplémentaires par an**sans aucune prospection active.
+Pour un électricien qui gère 200 clients actifs, ce suivi automatisé peut générer **8 à 15 interventions supplémentaires par an** sans aucune prospection active.
 
 ## 6. Conformité nLPD pour les artisans suisses
 
@@ -98,13 +98,13 @@ Pour les électriciens notamment, la documentation SUVA (sécurité au travail) 
 
 L'erreur classique est de vouloir tout automatiser d'un coup. La bonne approche pour un artisan suisse:
 
-- **Semaine 1**: Mettre en place le chatbot WhatsApp et l'assistant vocal pour ne plus manquer d'appels.
+- **Semaine 1** : Mettre en place le chatbot WhatsApp et l'assistant vocal pour ne plus manquer d'appels.
 
-- **Mois 1**: Automatiser la génération de devis.
+- **Mois 1** : Automatiser la génération de devis.
 
-- **Mois 2-3**: Intégrer la facturation et les rappels de paiement.
+- **Mois 2-3** : Intégrer la facturation et les rappels de paiement.
 
-- **Mois 4-6**: Déployer le suivi client et les rappels maintenance.
+- **Mois 4-6** : Déployer le suivi client et les rappels maintenance.
 
 Chaque étape est rentabilisée avant de passer à la suivante. Pour un artisan solo, le ROI de la première étape (assistant vocal + chatbot) est atteint en moins de deux mois grâce aux rendez-vous manqués récupérés.
 
@@ -130,7 +130,7 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
@@ -200,7 +200,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

@@ -6,7 +6,7 @@ Source: https://iapmesuisse.ch/it/ki-beratung-kmu-schweiz
 
 ---
 
-Guide pilier 2026
+Guida pilastro 2026
 
 # Consulenza IA per PMI svizzereGuida completa 2026
 
@@ -46,7 +46,7 @@ La consulenza IA seria si misura in KPI: tempo risparmiato, errori ridotti, lead
 
 Sul mercato svizzero coesistono due modelli: il consulente IA indipendente e l'agenzia IA. Non rispondono alle stesse esigenze.
 
-| Critère | Consultant IA | Agence IA |
+| Criterio | Consulente IA | Agenzia IA |
 | --- | --- | --- |
 | Dimensione tipica della PMI cliente | PMI 5–50 dipendenti | PMI 20–200+ dipendenti |
 | Profondità di intervento | Strategia + gestione deployment | Strategia + sviluppo personalizzato |
@@ -59,15 +59,15 @@ Per una PMI di 10–40 dipendenti che desidera automatizzare 3–5 processi e fo
 
 ## Consulenza IA a Zurigo, Basilea e nella Svizzera tedesca
 
-### Zurich / Zürich
+### Zurigo
 
 Zurigo concentra la maggior parte del mercato svizzero della consulenza IA per PMI. L'alta densità di startup fintech, healthtech e medtech crea una concorrenza intensa. I settori più attivi a Zurigo: servizi finanziari, immobiliare, consulenza legale, odontoiatria.
 
-### Basel / Bâle
+### Basilea
 
 Basilea ha un profilo diverso: dominanza dell'industria farmaceutica (Novartis, Roche) che crea un effetto traino sulle PMI subfornitrici. La consulenza IA a Basilea si concentra spesso sulla conformità normativa (GxP, ISO, FDA) e sull'automazione della documentazione.
 
-### Deutschschweiz — St. Gallen, Luzern, Bern
+### Svizzera tedesca — San Gallo, Lucerna, Berna
 
 Nella Svizzera tedesca al di fuori di Zurigo e Basilea (San Gallo, Lucerna, Berna, Winterthur), le PMI artigianali e industriali costituiscono la maggior parte del mercato. Le soluzioni IA più richieste: automazione dei preventivi, gestione delle trasferte, comunicazione multilingue con la clientela.
 

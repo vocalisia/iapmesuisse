@@ -110,7 +110,7 @@ L’automatisation des relances clients est utile quand elle évite les oublis e
 
 Commencez avec une règle limitée. Par exemple: une relance est proposée après une échéance, mais elle reste en brouillon si la facture a une exception ouverte, si le client est stratégique ou si un commercial a déjà planifié une action. Enregistrez ensuite l’action, la date et le motif. Ce dispositif crée une preuve de pipeline commercial utile sans transformer le recouvrement en séquence aveugle.
 
-Les mêmes précautions valent pour les rappels de devis. Une relance de devis doit être liée à la dernière version envoyée et offrir au responsable la possibilité d’arrêter le workflow. Pour approfondir la partie commerciale, consultez notre guide sur[l’automatisation des ventes et de la prospection en Suisse](https://iapmesuisse.ch/fr/blog/automatisation-ventes-prospection-suisse). Pour les workflows inter-applications, notre[guide de cartographie des processus IA](https://iapmesuisse.ch/fr/blog/workflow-ia-suisse-cartographie-processus-pme)aide à identifier les étapes qui doivent rester humaines.
+Les mêmes précautions valent pour les rappels de devis. Une relance de devis doit être liée à la dernière version envoyée et offrir au responsable la possibilité d’arrêter le workflow. Pour approfondir la partie commerciale, consultez notre guide sur [l’automatisation des ventes et de la prospection en Suisse](https://iapmesuisse.ch/fr/blog/automatisation-ventes-prospection-suisse). Pour les workflows inter-applications, notre [guide de cartographie des processus IA](https://iapmesuisse.ch/fr/blog/workflow-ia-pme-suisse) aide à identifier les étapes qui doivent rester humaines.
 
 ## Construire une grille de décision plutôt qu’un comparatif de marques
 
@@ -160,7 +160,7 @@ Voici les contrôles concrets à demander:
 
 - procédure de révocation lorsqu’un collaborateur ou un prestataire quitte le projet.
 
-Le Centre national pour la cybersécurité propose des ressources de prévention destinées aux organisations. Pour le cadrage interne de l’IA, des données et des validations, consultez également notre[checklist de gouvernance IA pour PME](https://iapmesuisse.ch/fr/blog/checklist-gouvernance-ia-pme-suisse). Une automatisation de facturation ne doit pas donner à un agent ou à une intégration le droit de modifier des coordonnées bancaires sans contrôle humain.
+Le Centre national pour la cybersécurité propose des ressources de prévention destinées aux organisations. Pour le cadrage interne de l’IA, des données et des validations, consultez également notre [checklist de gouvernance IA pour PME](https://iapmesuisse.ch/fr/blog/checklist-gouvernance-ia-pme-suisse). Une automatisation de facturation ne doit pas donner à un agent ou à une intégration le droit de modifier des coordonnées bancaires sans contrôle humain.
 
 ## Méthode de choix en quatre semaines
 
@@ -230,7 +230,7 @@ L’IA peut assister la classification, proposer une relance ou signaler une ano
 
 - [Administration fédérale des contributions — contrôle TVA et piste de contrôle](https://www.estv.admin.ch/fr/controle-tva)
 
-Pour cadrer un projet de CRM, de facturation ou d’automatisation commerciale, décrivez votre flux actuel, les exceptions réelles et le résultat que l’équipe doit pouvoir vérifier.[Contactez IAPME Suisse](https://iapmesuisse.ch/fr/contact)pour préparer un pilote limité et mesurable.
+Pour cadrer un projet de CRM, de facturation ou d’automatisation commerciale, décrivez votre flux actuel, les exceptions réelles et le résultat que l’équipe doit pouvoir vérifier. [Contactez IAPME Suisse](https://iapmesuisse.ch/fr/contact) pour préparer un pilote limité et mesurable.
 
 ## Méthode et fiabilité
 
@@ -244,11 +244,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -314,7 +314,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

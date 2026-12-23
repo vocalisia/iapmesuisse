@@ -124,7 +124,7 @@ Schweizer Verankerung
 
 ## Was unsere Kunden sagen
 
-> « In 3 Monaten Schulung hat unsere Kanzlei die Berichtsschreibzeit um 60% reduziert. KI ist zum täglichen Werkzeug geworden.»
+> « In 3 Monaten Schulung hat unsere Kanzlei die Berichtsschreibzeit um 60% reduziert. KI ist zum täglichen Werkzeug geworden. »
 
 Marc-André Fontaine
 
@@ -132,7 +132,7 @@ Geschäftsführender Teilhaber
 
 Cabinet Fontaine & Associés, Genf
 
-> « Die Claude-Code-Schulung hat unsere Entwicklungsweise transformiert. Unser Team lieferte im zweiten Monat 40% schneller.»
+> « Die Claude-Code-Schulung hat unsere Entwicklungsweise transformiert. Unser Team lieferte im zweiten Monat 40% schneller. »
 
 Léa Zimmermann
 
@@ -140,7 +140,7 @@ CTO & Mitgründerin
 
 TechHub SaaS, Lausanne
 
-> « Hervorragende, praxisnahe Begleitung. Wir haben 3 Schlüsselprozesse automatisiert und 2 Vollzeitstellen gewonnen.»
+> « Hervorragende, praxisnahe Begleitung. Wir haben 3 Schlüsselprozesse automatisiert und 2 Vollzeitstellen gewonnen. »
 
 Thomas Meier
 

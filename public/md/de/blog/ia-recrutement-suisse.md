@@ -110,7 +110,7 @@ KI vereinfacht die Logistik der Rekrutierung erheblich:
 
 | Tool | KI-Funktionen | Preis (individueller Projektumfang/Monat) | Schweiz-tauglich |
 | --- | --- | --- | --- |
-| Factorial | CV-Screening, HR-Analytics, Kandidatenportal | individueller Projektumfang.75/Mitarbeiter | Ja |
+| Factorial | CV-Screening, HR-Analytics, Kandidatenportal | individueller Projektumfang | Ja |
 | Personio | KI-Matching, automatisierte Workflows | individueller Projektumfang | Ja |
 | SmartRecruiters | KI-Scoring, intelligentes Sourcing | Auf Anfrage (~500+) | Teilweise |
 | Jobcloud (jobs.ch) | KI-Matching für den Schweizer Markt | Auf Anfrage | Hervorragend |
@@ -136,7 +136,7 @@ KI vereinfacht die Logistik der Rekrutierung erheblich:
 
 ### Die nLPD und KI im Recruiting
 
-Der Einsatz von KI im Recruiting ist ein besonders sensibler Bereich im Hinblick auf die[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme). Es gelten mehrere Verpflichtungen:
+Der Einsatz von KI im Recruiting ist ein besonders sensibler Bereich im Hinblick auf die [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme). Es gelten mehrere Verpflichtungen:
 
 **Information der Kandidaten**: Sie müssen die Kandidaten darüber informieren, dass ihre Bewerbung von einem KI-Tool analysiert wird. Diese Information muss in der Stellenanzeige enthalten sein oder beim Einreichen der Bewerbung mitgeteilt werden.
 
@@ -148,15 +148,15 @@ Der Einsatz von KI im Recruiting ist ein besonders sensibler Bereich im Hinblick
 
 ### Praktische Empfehlungen
 
-- **Dokumentieren**Sie Ihren KI-Rekrutierungsprozess von Anfang bis Ende
+- **Dokumentieren** Sie Ihren KI-Rekrutierungsprozess von Anfang bis Ende
 
-- **Informieren**Sie die Kandidaten systematisch über den Einsatz von KI
+- **Informieren** Sie die Kandidaten systematisch über den Einsatz von KI
 
-- **Sichern**Sie menschliche Eingriffe in jeder Entscheidungsphase
+- **Sichern** Sie menschliche Eingriffe in jeder Entscheidungsphase
 
-- **Auditieren**Sie regelmäßig die Ergebnisse der KI, um Vorurteile zu erkennen
+- **Auditieren** Sie regelmäßig die Ergebnisse der KI, um Vorurteile zu erkennen
 
-- **Bewahren**Sie Kandidatendaten gemäß den gesetzlichen Fristen auf (Löschung nach maximal 6 Monaten, wenn nicht ausgewählt, außer bei ausdrücklicher Zustimmung)
+- **Bewahren** Sie Kandidatendaten gemäß den gesetzlichen Fristen auf (Löschung nach maximal 6 Monaten, wenn nicht ausgewählt, außer bei ausdrücklicher Zustimmung)
 
 ## Umsetzung: 4-Phasen-Plan
 
@@ -264,11 +264,11 @@ KI im Recruiting ist keine vorübergehende Modeerscheinung: Es handelt sich um e
 
 Wichtig ist, einen ethischen, transparenten und nLPD-konformen Ansatz zu verfolgen und KI als Entscheidungshilfe und nicht als Ersatz für menschliches Urteilsvermögen zu positionieren.
 
-**Möchten Sie Ihren Rekrutierungsprozess modernisieren?**[Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact)und erhalten Sie Empfehlungen, die auf Ihr Rekrutierungsvolumen und Ihr Budget zugeschnitten sind.
+**Möchten Sie Ihren Rekrutierungsprozess modernisieren?** [Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact) und erhalten Sie Empfehlungen, die auf Ihr Rekrutierungsvolumen und Ihr Budget zugeschnitten sind.
 
 ### Verwandte Artikel
 
-- [Automatisierung von Prozessen durch KI: Praxisleitfaden für Schweizer KMU](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses)— Pillar-Artikel
+- [Automatisierung von Prozessen durch KI: Praxisleitfaden für Schweizer KMU](https://iapmesuisse.ch/fr/blog/automatisation-processus-ia-guide-pratique-pme-suisses) — Pillar-Artikel
 
 - [nLPD und KI: Verpflichtungen für Schweizer KMU](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
 
@@ -290,11 +290,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

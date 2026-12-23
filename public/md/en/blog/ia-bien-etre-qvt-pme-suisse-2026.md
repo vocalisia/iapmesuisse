@@ -8,11 +8,11 @@ Source: https://iapmesuisse.ch/en/blog/ia-bien-etre-qvt-pme-suisse-2026
 
 ## AI and Workplace Well-Being in Swiss SMEs: QWL Guide 2026
 
-The cost of**burnout and absenteeism**in Switzerland amounts to more than**custom project scope billion per year**(SECO, 2025). SMEs are particularly affected because each absence weighs proportionally heavier. AI can help detect weak signals, balance workloads and create a more human — not less human — working environment.
+The cost of **burnout and absenteeism** in Switzerland amounts to more than **custom project scope billion per year** (SECO, 2025). SMEs are particularly affected because each absence weighs proportionally heavier. AI can help detect weak signals, balance workloads and create a more human — not less human — working environment.
 
 In a 50-person SME, a single extended burnout case can cost between custom project scope and custom project scope once sick pay, temporary replacement, lost productivity and recruitment costs are accounted for. Prevention is dramatically cheaper than cure. AI does not replace the manager or the HR professional — it gives them earlier, better information so they can act before situations become crises.
 
-> For general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Three AI Applications for Well-Being in SMEs
 
@@ -26,7 +26,7 @@ The signals AI monitors are ones that human managers often miss precisely becaus
 
 ### Continuous Feedback and Recognition
 
-Tools such as**Leapsome**,**Lattice**or**Peakon**use AI to send regular micro-surveys, analyse engagement trends, identify struggling teams and suggest management actions. Documented result:**+25 to 40% engagement**in companies using these tools.
+Tools such as **Leapsome**, **Lattice** or **Peakon** use AI to send regular micro-surveys, analyse engagement trends, identify struggling teams and suggest management actions. Documented result: **+25 to 40% engagement** in companies using these tools.
 
 Swiss employees are typically reserved in traditional annual reviews. The anonymity and brevity of AI-driven micro-surveys (2–3 questions, 90 seconds) produces significantly higher response rates than annual questionnaires. The AI aggregates results at team level — never at individual level for small groups — and presents managers with actionable trend data rather than raw scores. A declining engagement trend in a specific team triggers an automatic prompt to the manager suggesting a check-in conversation.
 
@@ -34,11 +34,11 @@ Swiss employees are typically reserved in traditional annual reviews. The anonym
 
 AI analyses each employee's workload in real time (assigned tasks, deadlines, calendar) and alerts the manager if an imbalance is emerging. Proactive redistribution prevents one person from carrying disproportionate load while colleagues have capacity available.
 
-See[AI and project management in Switzerland](https://iapmesuisse.ch/fr/blog/ia-gestion-projets-pme-suisse-2026).
+See [AI and project management in Switzerland](https://iapmesuisse.ch/fr/blog/ia-gestion-projets-pme-suisse-2026).
 
 ## 2. The Ethical Balance: Surveillance vs. Support
 
-The guiding principle in every Swiss SME:**AI supports, it does not surveil**. Clear boundary:
+The guiding principle in every Swiss SME: **AI supports, it does not surveil**. Clear boundary:
 
 - **Permitted**: aggregated and anonymised analysis, consented surveys, confidential preventive alerts.
 
@@ -48,7 +48,7 @@ This distinction matters legally and culturally. Swiss employees have strong pro
 
 The Swiss FADP is strict on these matters. A DPIA is mandatory. Prior information to employees is non-negotiable.
 
-See[DPO and Swiss FADP facing AI](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+See [DPO and Swiss FADP facing AI](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 3. QWL AI Tools for Swiss SMEs
 
@@ -61,17 +61,17 @@ See[DPO and Swiss FADP facing AI](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obl
 
 ## 4. Three Swiss SME Success Stories
 
-**Vaud professional services firm (35 staff):**Deployed Leapsome for continuous feedback and workload tracking. Within 6 months, absenteeism fell custom project scope.2 to 3.8 days per employee per year — a reduction of custom project scope in direct sick-pay costs. More significantly, two at-risk team leaders were identified through engagement analytics and supported with coaching, preventing two probable burnout exits that would have cost the firm custom project scope in recruitment and onboarding.
+**Vaud professional services firm (35 staff):** Deployed Leapsome for continuous feedback and workload tracking. Within 6 months, absenteeism fell custom project scope. More significantly, two at-risk team leaders were identified through engagement analytics and supported with coaching, preventing two probable burnout exits that would have cost the firm custom project scope in recruitment and onboarding.
 
-**Bern manufacturing SME (62 staff):**Implemented AI workload balancing integrated with their project management system. Overtime hours fell 28% in the first quarter without reducing output. Employee satisfaction in the bi-annual Swiss Employer Award survey rose custom project scope.8 to 7.9. The reduction in overtime saved custom project scope in annual wage costs at Swiss overtime rates.
+**Bern manufacturing SME (62 staff):** Implemented AI workload balancing integrated with their project management system. Overtime hours fell 28% in the first quarter without reducing output. Employee satisfaction in the bi-annual Swiss Employer Award survey rose from 6.8 to 7.9. The reduction in overtime saved custom project scope in annual wage costs at Swiss overtime rates.
 
-**Geneva consulting firm (22 staff):**Introduced Microsoft Viva Insights across their M365 environment. The AI identified that one department had a pattern of late-evening email communication that was spreading to the wider team through response pressure. A simple policy change — no expected replies after 19:00, enforced by an automatic Viva notification — reduced after-hours email by 55% and improved self-reported well-being scores significantly in the next pulse survey.
+**Geneva consulting firm (22 staff):** Introduced Microsoft Viva Insights across their M365 environment. The AI identified that one department had a pattern of late-evening email communication that was spreading to the wider team through response pressure. A simple policy change — no expected replies after 19:00, enforced by an automatic Viva notification — reduced after-hours email by 55% and improved self-reported well-being scores significantly in the next pulse survey.
 
 ## 5. ROI for a 30-Person SME
 
-- Absenteeism reduction (-20% × 4 days/year/person × custom project scope):**custom project scope**.
+- Absenteeism reduction (-20% × 4 days/year/person × custom project scope): **custom project scope**.
 
-- Turnover reduction (-15% × replacement cost custom project scope × 2 replacements/year):**+custom project scope**.
+- Turnover reduction (-15% × replacement cost custom project scope × 2 replacements/year): **+custom project scope**.
 
 - Productivity gain (+10% engagement): difficult to quantify but documented at +6% revenue.
 
@@ -93,7 +93,7 @@ Transparency is the only effective approach. Announce the tool before deployment
 
 [See also: AI for HR and Recruitment in Swiss SMEs](https://iapmesuisse.ch/en/blog/ia-rh-recrutement-automatise-suisse-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further Reading
 
@@ -119,11 +119,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

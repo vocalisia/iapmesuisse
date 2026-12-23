@@ -8,35 +8,35 @@ Source: https://iapmesuisse.ch/en/blog/ia-e-commerce-shopify-suisse-guide-2026
 
 ## AI for Swiss E-Commerce (Shopify, WooCommerce): Practical Guide 2026
 
-Swiss e-commerce generates more than**custom project scope billion**in revenue in 2025 (IFH Köln). But Swiss online shops face intense competition from German and French giants. In 2026, AI is the primary differentiator for a mid-sized Swiss online shop.
+Swiss e-commerce generates more than **custom project scope billion** in revenue in 2025 (IFH Köln). But Swiss online shops face intense competition from German and French giants. In 2026, AI is the primary differentiator for a mid-sized Swiss online shop.
 
 The Swiss e-commerce market has specific characteristics that make AI both more necessary and more complex than in larger markets. Swiss buyers expect communication in their regional language — German, French or Italian — and trust local payment methods like TWINT above international alternatives. They have high expectations for delivery speed, driven by years of Digitec Galaxus and Brack setting 24-hour standards. A boutique Swiss online shop competing in this environment without AI is fighting with one hand behind its back.
 
-> For general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Seven AI Applications for a Swiss Online Shop
 
 ### Product Recommendation Engine
 
-AI analyses browsing behaviour, past purchases, and visitor profiles to display the most relevant products. Average basket increase:**+12 to 22%**depending on the sector.
+AI analyses browsing behaviour, past purchases, and visitor profiles to display the most relevant products. Average basket increase: **+12 to 22%** depending on the sector.
 
 The most effective recommendation engines go beyond "customers who bought X also bought Y." Modern AI segments visitors in real time — first-time visitor from German-speaking Switzerland browsing hiking gear on a Saturday morning gets different recommendations than a repeat buyer from Romandie who has purchased outdoor equipment three times in 18 months. Contextual relevance drives conversion; generic recommendations drive scroll-past.
 
 ### Multilingual Customer Service Chatbot
 
-An AI agent answers common questions (availability, delivery times, returns, payment) in FR/DE/IT/EN.**-45% support tickets**, availability 24/7. See[WhatsApp Business Automation with AI](https://iapmesuisse.ch/fr/blog/automatisation-whatsapp-business-ia-pme-suisse).
+An AI agent answers common questions (availability, delivery times, returns, payment) in FR/DE/IT/EN. **-45% support tickets**, availability 24/7. See [WhatsApp Business Automation with AI](https://iapmesuisse.ch/fr/blog/automatisation-whatsapp-business-ia-pme-suisse).
 
 For Swiss shops, the multilingual capability is not optional — it is the custom project scope of entry for serving the full domestic market. An AI chatbot that handles German queries in Hochdeutsch, French queries with appropriate Swiss formality, and Italian queries without errors removes a major operational bottleneck for shops that previously needed multilingual staff for every customer service shift.
 
 ### Product Description Generation
 
-Claude or Mistral generates SEO-optimised descriptions for each product in all 4 national languages. For a catalogue of 500 products, the gain amounts to**several hundred hours**.
+Claude or Mistral generates SEO-optimised descriptions for each product in all 4 national languages. For a catalogue of 500 products, the gain amounts to **several hundred hours**.
 
 Swiss e-commerce SEO requires descriptions optimised for Swiss German search terms (which differ meaningfully from standard German), French Swiss regional vocabulary, and the specific product categories where Swiss buyers search locally rather than on Amazon.de. AI generates these variations systematically, applying consistent brand voice and SEO structure across the entire catalogue.
 
 ### Sales Forecasting and Inventory Management
 
-Predictive models integrated into Shopify or WooCommerce to anticipate demand by SKU, manage replenishments, and avoid stockouts during peaks (Black Friday, Christmas). See[AI for Swiss Logistics](https://iapmesuisse.ch/fr/blog/ia-logistique-supply-chain-suisse-2026).
+Predictive models integrated into Shopify or WooCommerce to anticipate demand by SKU, manage replenishments, and avoid stockouts during peaks (Black Friday, Christmas). See [AI for Swiss Logistics](https://iapmesuisse.ch/fr/blog/ia-logistique-supply-chain-suisse-2026).
 
 Swiss logistics constraints — customs for goods from EU suppliers, limited same-day courier coverage outside major cities, higher warehousing costs — make accurate inventory forecasting more valuable than in markets with faster, cheaper logistics. An overstock of a seasonal product in a Swiss warehouse carries a higher holding cost than the same overstock in a German fulfilment centre. AI forecasting that reduces safety stock requirements by 15–20% frees meaningful working capital.
 
@@ -46,7 +46,7 @@ AI adjusts custom project scope in real time based on demand, stock levels, comp
 
 ### AI-Powered Cart Abandonment Recovery
 
-Highly personalised email/SMS/WhatsApp sequences triggered by AI based on customer profile, abandoned product, and time elapsed. Recovery rate:**8 to 18%**of abandoned carts.
+Highly personalised email/SMS/WhatsApp sequences triggered by AI based on customer profile, abandoned product, and time elapsed. Recovery rate: **8 to 18%** of abandoned carts.
 
 ### Fraud Detection
 
@@ -86,23 +86,23 @@ AI analyses each transaction in real time to detect fraudulent behaviour (stolen
 
 ## 4. Three Swiss E-Commerce Success Stories
 
-**Geneva outdoor equipment shop (Shopify, custom project scope revenue):**Implemented Klaviyo AI segmentation and personalised recommendations. Average order value increased custom project scope.5% uplift. Cart abandonment recovery campaigns recovered 14% of abandoned carts, generating custom project scope in additional annual revenue. Total AI tooling investment: custom project scope.
+**Geneva outdoor equipment shop (Shopify, custom project scope revenue):** Implemented Klaviyo AI segmentation and personalised recommendations. Average order value increased custom project scope. Cart abandonment recovery campaigns recovered 14% of abandoned carts, generating custom project scope in additional annual revenue. Total AI tooling investment: custom project scope.
 
-**Zurich artisan food retailer (WooCommerce, 380 SKUs):**Used Claude to generate product descriptions in DE/FR/IT for the full catalogue. The project took 3 weeks of prompt refinement and review versus the estimated 8 months of manual copywriting. Organic search traffic rose 34% over the following 6 months as the richer, keyword-optimised descriptions improved rankings for long-tail Swiss search terms.
+**Zurich artisan food retailer (WooCommerce, 380 SKUs):** Used Claude to generate product descriptions in DE/FR/IT for the full catalogue. The project took 3 weeks of prompt refinement and review versus the estimated 8 months of manual copywriting. Organic search traffic rose 34% over the following 6 months as the richer, keyword-optimised descriptions improved rankings for long-tail Swiss search terms.
 
-**Bern specialty home goods shop (Shopify, custom project scope):**Deployed Gorgias AI for customer service. Support ticket volume fell 48% as the AI resolved common queries autonomously. The one full-time customer service employee was redeployed to product sourcing and content creation. Shopify store rating rose custom project scope.1 to 4.7 stars as response times dropped custom project scope.
+**Bern specialty home goods shop (Shopify, custom project scope):** Deployed Gorgias AI for customer service. Support ticket volume fell 48% as the AI resolved common queries autonomously. The one full-time customer service employee was redeployed to product sourcing and content creation. Shopify store rating rose from 4.1 to 4.7 stars as response times dropped from 6 hours to under 3 minutes for common questions.
 
 ## 5. ROI for a Swiss Shop with custom project scope
 
-- AI recommendations (+15% basket):**+custom project scope**.
+- AI recommendations (+15% basket): **+custom project scope**.
 
-- Chatbot (-40% support):**-custom project scope in support costs**.
+- Chatbot (-40% support): **-custom project scope in support costs**.
 
-- Cart abandonment recovery (12% × 15% of abandoned revenue):**+custom project scope**.
+- Cart abandonment recovery (12% × 15% of abandoned revenue): **+custom project scope**.
 
-- Stock forecasting (-25% overstock):**+custom project scope of freed capital**.
+- Stock forecasting (-25% overstock): **+custom project scope of freed capital**.
 
-- **Estimated total ROI: +custom project scope**on a revenue of custom project scope
+- **Estimated total ROI: +custom project scope** on a revenue of custom project scope
 
 ## FAQ: AI for Swiss E-Commerce
 
@@ -120,7 +120,7 @@ For product descriptions: always review before publishing, but the review time i
 
 [See also: AI for Swiss CRM – HubSpot, Salesforce and Pipedrive](https://iapmesuisse.ch/en/blog/ia-crm-hubspot-salesforce-pme-suisse-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further Reading
 
@@ -146,11 +146,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

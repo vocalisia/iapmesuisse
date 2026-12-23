@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/it/blog/ai-act-eu-pme-suisse-conformite-2026
 
 ## AI Act UE & PMI svizzere: guida alla conformità 2026
 
-Molti dirigenti di PMI svizzere credono ancora che l'**AI Act**sia un regolamento europeo che non li riguardi. Falso. Come il RGPD prima di esso, l'AI Act si applica in modo extraterritoriale a qualsiasi azienda i cui sistemi IA siano utilizzati nell'Unione Europea, o i cui risultati siano utilizzati nell'UE. In chiaro: se ha anche un solo cliente UE, è interessato. Ecco le scadenze, gli obblighi concreti per categoria di rischio, l'articolazione con la**nLPD**svizzera e la checklist in 7 tappe per essere in regola prima del 2027.
+Molti dirigenti di PMI svizzere credono ancora che l'**AI Act** sia un regolamento europeo che non li riguardi. Falso. Come il RGPD prima di esso, l'AI Act si applica in modo extraterritoriale a qualsiasi azienda i cui sistemi IA siano utilizzati nell'Unione Europea, o i cui risultati siano utilizzati nell'UE. In chiaro: se ha anche un solo cliente UE, è interessato. Ecco le scadenze, gli obblighi concreti per categoria di rischio, l'articolazione con la **nLPD** svizzera e la checklist in 7 tappe per essere in regola prima del 2027.
 
 ## Perché l'AI Act riguarda le PMI svizzere
 
@@ -20,18 +20,18 @@ Tre canali di extraterritorialità lo rendono ineludibile:
 
 - **Output utilizzato nell'UE**: un chatbot multilingue di una PMI romanda che risponde a prospect francesi è interessato.
 
-La**nLPD**copre i dati personali, l'**AI Act**copre il sistema IA stesso (concezione, immissione sul mercato, sorveglianza). I due si cumulano. Più dettagli sulla parte protezione dati nella nostra[guida nLPD per PMI](https://iapmesuisse.ch/it/blog/nlpd-ia-obligations-pme).
+La **nLPD** copre i dati personali, l'**AI Act** copre il sistema IA stesso (concezione, immissione sul mercato, sorveglianza). I due si cumulano. Più dettagli sulla parte protezione dati nella nostra [guida nLPD per PMI](https://iapmesuisse.ch/it/blog/nlpd-ia-obligations-pme).
 
 ## I 4 livelli di rischio dell'AI Act
 
 | Livello | Definizione | Stato |
 | --- | --- | --- |
-| Inaccettabile | Social scoring, manipolazione cognitiva, identificazione biometrica in tempo reale per scopi repressivi | Vietatoda febbraio 2025 |
+| Inaccettabile | Social scoring, manipolazione cognitiva, identificazione biometrica in tempo reale per scopi repressivi | Vietato da febbraio 2025 |
 | Alto rischio | Reclutamento, scoring credito, esami medici, infrastrutture critiche, giustizia, immigrazione | Obblighi rigorosi: conformità, audit, marcatura CE, supervisione umana |
 | Rischio limitato | Chatbot, deepfake, IA generativa per il grande pubblico | Obblighi di trasparenza: segnalare l'interazione con un'IA |
 | Rischio minimo | Filtri antispam, IA per videogiochi, raccomandazioni e-commerce semplici | Nessun obbligo specifico |
 
-Per una PMI svizzera,**il 90% dei casi d'uso ricade in rischio limitato o minimo**. Ma il 10% può scivolare in alto rischio: triage automatico CV, scoring lead, videosorveglianza punto vendita, strumenti HR di valutazione.
+Per una PMI svizzera, **il 90% dei casi d'uso ricade in rischio limitato o minimo**. Ma il 10% può scivolare in alto rischio: triage automatico CV, scoring lead, videosorveglianza punto vendita, strumenti HR di valutazione.
 
 ## Le scadenze chiave 2025-2027
 
@@ -47,7 +47,7 @@ Per una PMI svizzera,**il 90% dei casi d'uso ricade in rischio limitato o minimo
 
 ### Tappa 1: Inventario esaustivo dei sistemi IA
 
-Elenchi**tutti**gli strumenti IA utilizzati (dichiarati E shadow IT) con: uso aziendale, fornitore, dati trattati, pubblico (UE sì/no). Le PMI ne scoprono in genere 3-5 dimenticati. Inizi con un[audit IA gratuito](https://iapmesuisse.ch/it/contact).
+Elenchi **tutti** gli strumenti IA utilizzati (dichiarati E shadow IT) con: uso aziendale, fornitore, dati trattati, pubblico (UE sì/no). Le PMI ne scoprono in genere 3-5 dimenticati. Inizi con un [audit IA gratuito](https://iapmesuisse.ch/it/contact).
 
 ### Tappa 2: Classificazione per livello di rischio
 
@@ -67,7 +67,7 @@ Ogni sistema ad alto rischio deve prevedere una supervisione umana effettiva: gl
 
 ### Tappa 6: Formazione dei team (art. 4 AI Act)
 
-**Obbligo in vigore dal 2 febbraio 2025**: ogni dipendente che usa un sistema IA in ambito professionale deve essere formato a un livello adeguato. Per una PMI: formazione iniziale 2-4h + aggiornamento annuale. Veda il nostro[catalogo formazione IA per PMI](https://iapmesuisse.ch/it/formation-ia-pme).
+**Obbligo in vigore dal 2 febbraio 2025**: ogni dipendente che usa un sistema IA in ambito professionale deve essere formato a un livello adeguato. Per una PMI: formazione iniziale 2-4h + aggiornamento annuale. Veda il nostro [catalogo formazione IA per PMI](https://iapmesuisse.ch/it/formation-ia-pme).
 
 ### Tappa 7: Log, audit, sorveglianza post-mercato
 
@@ -81,11 +81,11 @@ Conservi i log di utilizzo IA per almeno 6 mesi. Stabilisca una procedura di not
 | Non conformità alto rischio | perimetro personalizzato o 3% fatturato mondiale |
 | Informazioni ingannevoli alle autorità | perimetro personalizzato o 1% fatturato mondiale |
 
-Le sanzioni sono**calibrate sulla dimensione**. Per una PMI perimetro personalizzato, la multa massima per rischio inaccettabile si attesta intorno a perimetro personalizzato — lontano dai perimetro personalizzato di facciata, ma sufficiente a mettere a rischio la sopravvivenza.
+Le sanzioni sono **calibrate sulla dimensione**. Per una PMI perimetro personalizzato, la multa massima per rischio inaccettabile si attesta intorno a perimetro personalizzato — lontano dai perimetro personalizzato di facciata, ma sufficiente a mettere a rischio la sopravvivenza.
 
 ## Articolazione con la nLPD: non rifare tutto
 
-Buona notizia: se è già conforme alla nLPD,**ha già percorso il 60% del cammino AI Act**. Il registro dei trattamenti (art. 12 nLPD), i contratti con i responsabili, la DPIA (art. 22 nLPD), la formazione alla protezione dei dati: tutto si riutilizza.
+Buona notizia: se è già conforme alla nLPD, **ha già percorso il 60% del cammino AI Act**. Il registro dei trattamenti (art. 12 nLPD), i contratti con i responsabili, la DPIA (art. 22 nLPD), la formazione alla protezione dei dati: tutto si riutilizza.
 
 Specifico e nuovo per l'AI Act:
 
@@ -111,7 +111,7 @@ No, l'AI Act non impone un responsabile dedicato per le PMI. Un referente IA int
 
 ### I miei strumenti GPT, Claude, Copilot sono ad alto rischio?
 
-I modelli GPAI in sé non sono ad alto rischio. È l'**uso**che ne fa a determinare la classificazione. ChatGPT per redigere email = rischio limitato. Lo stesso ChatGPT per valutare candidati = alto rischio.
+I modelli GPAI in sé non sono ad alto rischio. È l'**uso** che ne fa a determinare la classificazione. ChatGPT per redigere email = rischio limitato. Lo stesso ChatGPT per valutare candidati = alto rischio.
 
 ### Cosa succede se non agisco?
 
@@ -119,9 +119,9 @@ Finché un cliente UE non si lamenta, il rischio concreto resta basso. Ma il mer
 
 ### Posso combinare conformità nLPD + AI Act?
 
-Sì, è anzi raccomandato. Gli obblighi si sovrappongono al 40-60%. Il nostro[audit IA gratuito](https://iapmesuisse.ch/it/contact)copre entrambe le dimensioni.
+Sì, è anzi raccomandato. Gli obblighi si sovrappongono al 40-60%. Il nostro [audit IA gratuito](https://iapmesuisse.ch/it/contact) copre entrambe le dimensioni.
 
-Vuole sapere dove si trova la sua PMI rispetto all'AI Act?[Prenoti un audit IA gratuito](https://iapmesuisse.ch/it/contact). Per approfondire, consulti la nostra[guida budget IA PMI](https://iapmesuisse.ch/it/contact)e il nostro catalogo[consulting IA](https://iapmesuisse.ch/it/consulting).
+Vuole sapere dove si trova la sua PMI rispetto all'AI Act? [Prenoti un audit IA gratuito](https://iapmesuisse.ch/it/contact). Per approfondire, consulti la nostra [guida budget IA PMI](https://iapmesuisse.ch/it/contact) e il nostro catalogo [consulting IA](https://iapmesuisse.ch/it/consulting).
 
 ## Metodo e affidabilità
 
@@ -135,7 +135,7 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 

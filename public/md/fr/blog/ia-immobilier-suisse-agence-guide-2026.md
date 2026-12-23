@@ -10,29 +10,29 @@ Source: https://iapmesuisse.ch/fr/blog/ia-immobilier-suisse-agence-guide-2026
 
 Le marché immobilier suisse est l'un des plus tenus d'Europe: faibles taux de vacance (0,9 % en 2025), cadrage personnalisé au m² parmi les plus élevés du monde, réglementation stricte (Lex Koller, zones agricoles, quotas de résidences secondaires). Dans ce contexte, les agences et promoteurs qui adoptent l'IA en 2026 prennent une avance décisive sur la qualification des acheteurs, la valorisation des biens et la productivité des agents.
 
-> Pour le contexte général, voir le[guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Pour le contexte général, voir le [guide pilier sur l'automatisation IA pour PME suisses](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Cinq applications IA concrètes pour l'immobilier suisse
 
 ### Estimation automatique de la valeur vénale
 
-Des modèles AVM (Automated Valuation Model) comme ceux de**CIFI, PriceHubble**ou les outils internes IA permettent d'estimer la valeur d'un bien en moins de 30 secondes à partir des données cadastrales, des transactions récentes dans la commune et des caractéristiques du logement. Précision: ±8 à 12 % sur le marché suisse, acceptable pour une pré-évaluation.
+Des modèles AVM (Automated Valuation Model) comme ceux de **CIFI, PriceHubble** ou les outils internes IA permettent d'estimer la valeur d'un bien en moins de 30 secondes à partir des données cadastrales, des transactions récentes dans la commune et des caractéristiques du logement. Précision: ±8 à 12 % sur le marché suisse, acceptable pour une pré-évaluation.
 
 ### Matching acheteur-bien par IA
 
-L'IA analyse les critères de recherche actifs et passifs (biens consultés, temps passé, critères sauvegardés) pour prédire quelle propriété a le plus de chances d'aboutir pour chaque acheteur. Les agences utilisant ce matching constatent**+25 % de rendez-vous aboutissants**et**-30 % de visites inutiles**.
+L'IA analyse les critères de recherche actifs et passifs (biens consultés, temps passé, critères sauvegardés) pour prédire quelle propriété a le plus de chances d'aboutir pour chaque acheteur. Les agences utilisant ce matching constatent **+25 % de rendez-vous aboutissants** et **-30 % de visites inutiles**.
 
 ### Rédaction d'annonces et traduction
 
-Claude ou GPT-4 génère des annonces professionnelles en français, allemand, italien et anglais à partir d'une fiche descriptive simple. Pour une agence genevoise qui vend à des acheteurs de 4 régions linguistiques, ce gain représente**2 à 4 heures économisées par bien**.
+Claude ou GPT-4 génère des annonces professionnelles en français, allemand, italien et anglais à partir d'une fiche descriptive simple. Pour une agence genevoise qui vend à des acheteurs de 4 régions linguistiques, ce gain représente **2 à 4 heures économisées par bien**.
 
 ### Chatbot de qualification 24/7
 
-L'IA reçoit les demandes de contact, pose les questions de qualification (budget, financement, délai, localisation), filtre les curieux des acheteurs sérieux et programme les rendez-vous directement dans le calendrier de l'agent. Disponibilité**24h/24, 7j/7**.
+L'IA reçoit les demandes de contact, pose les questions de qualification (budget, financement, délai, localisation), filtre les curieux des acheteurs sérieux et programme les rendez-vous directement dans le calendrier de l'agent. Disponibilité **24h/24, 7j/7**.
 
 ### Analyse documentaire IA
 
-Extraction automatique des informations clés dans les dossiers (actes notariaux, servitudes, plans de quartier, formulaires de financement), vérification de cohérence, alertes en cas d'anomalie. Pour un promoteur immobilier traitant 50 dossiers en parallèle, gain estimé à**8 à 15 heures par semaine**.
+Extraction automatique des informations clés dans les dossiers (actes notariaux, servitudes, plans de quartier, formulaires de financement), vérification de cohérence, alertes en cas d'anomalie. Pour un promoteur immobilier traitant 50 dossiers en parallèle, gain estimé à **8 à 15 heures par semaine**.
 
 ## 2. Contraintes spécifiques au marché suisse
 
@@ -46,7 +46,7 @@ Une agence valaisanne ou grisonne doit souvent traiter avec des acheteurs de tou
 
 ### nLPD
 
-Les données d'acheteurs et de vendeurs (revenus, crédits hypothécaires, situation familiale) sont des données personnelles sensibles. Hébergement en Suisse ou en UE, AIPD pour les traitements à risque élevé, consentement explicite — voir[DPO et nLPD face à l'IA](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
+Les données d'acheteurs et de vendeurs (revenus, crédits hypothécaires, situation familiale) sont des données personnelles sensibles. Hébergement en Suisse ou en UE, AIPD pour les traitements à risque élevé, consentement explicite — voir [DPO et nLPD face à l'IA](https://iapmesuisse.ch/fr/blog/dpo-nlpd-ia-obligations-pratiques-pme-suisse).
 
 ## 3. Outils IA recommandés pour les agences suisses
 
@@ -60,13 +60,13 @@ Les données d'acheteurs et de vendeurs (revenus, crédits hypothécaires, situa
 
 ## 4. ROI pour une agence immobilière de 5 agents en Romandie
 
-- Rédaction annonces IA: -3h/bien × 100 biens/an =**-300h/an**(≈cadrage personnalisé).
+- Rédaction annonces IA: -3h/bien × 100 biens/an = **-300h/an** (≈cadrage personnalisé).
 
-- Qualification chatbot: +20 % RDV aboutissants × taux de commission =**+cadrage personnalisé à cadrage personnalisé**.
+- Qualification chatbot: +20 % RDV aboutissants × taux de commission = **+cadrage personnalisé à cadrage personnalisé**.
 
-- Matching acheteur: -2 visites/vente × 100 ventes/an × 1h =**-200h/an**.
+- Matching acheteur: -2 visites/vente × 100 ventes/an × 1h = **-200h/an**.
 
-- **ROI global estimé: positif dès le premier trimestre**pour une agence de taille moyenne.
+- **ROI global estimé: positif dès le premier trimestre** pour une agence de taille moyenne.
 
 ## 5. Par où commencer?
 
@@ -76,7 +76,7 @@ Les données d'acheteurs et de vendeurs (revenus, crédits hypothécaires, situa
 
 - Mettre en place le matching acheteur-bien → 60 jours.
 
-Voir aussi[Make vs n8n vs Zapier: comparatif PME suisse](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026)et[Agents IA autonomes pour PME suisses](https://iapmesuisse.ch/fr/blog/agents-ia-autonomes-pme-suisse-2026).
+Voir aussi [Make vs n8n vs Zapier: comparatif PME suisse](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026) et [Agents IA autonomes pour PME suisses](https://iapmesuisse.ch/fr/blog/agents-ia-autonomes-pme-suisse-2026).
 
 ## Pour aller plus loin
 
@@ -102,11 +102,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -172,7 +172,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

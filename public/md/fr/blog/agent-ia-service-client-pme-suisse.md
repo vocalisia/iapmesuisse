@@ -34,7 +34,7 @@ Commencez avec un corpus court: les réponses validées aux dix ou vingt demande
 
 L’agent doit pouvoir afficher la source utilisée. Si une réponse ne peut pas être rattachée à un document ou à une règle validée, elle doit être marquée comme brouillon incomplet ou transférée. Cette exigence protège à la fois le client et l’équipe. Elle permet aussi de détecter les pages qui doivent être mises à jour lorsque les mêmes questions reviennent.
 
-Le lien avec le[registre des usages IA en PME suisse](https://iapmesuisse.ch/fr/blog/registre-usages-ia-pme-suisse-nlpd)est direct. Le registre indique quel outil intervient, quelles données sont lues, qui valide et comment le journal est conservé. La base de connaissances explique, elle, ce que l’agent est autorisé à citer. Les deux documents doivent évoluer ensemble.
+Le lien avec le [registre des usages IA en PME suisse](https://iapmesuisse.ch/fr/blog/registre-usages-ia-pme-suisse-nlpd) est direct. Le registre indique quel outil intervient, quelles données sont lues, qui valide et comment le journal est conservé. La base de connaissances explique, elle, ce que l’agent est autorisé à citer. Les deux documents doivent évoluer ensemble.
 
 ## Gérer le support multilingue sans déformer le message
 
@@ -60,7 +60,7 @@ Une règle d’escalade peut être testée. Prenez des demandes historiques anon
 
 Un ticket de support peut contenir une adresse, un numéro de téléphone, un historique de commande, une pièce jointe, un identifiant de compte ou des informations plus sensibles. Avant de connecter un outil, la PME doit savoir quelles données sont nécessaires pour produire le brouillon et lesquelles doivent être exclues.
 
-Le[PFPDT rappelle que la protection des données s’applique aux usages de l’IA](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees). Il insiste notamment sur la transparence concernant la finalité, le fonctionnement et les sources de données utilisées dans les traitements basés sur l’IA. La page du PFPDT sur le[devoir d’informer](https://www.edoeb.admin.ch/fr/devoir-dinformer)aide à examiner l’identité du responsable du traitement, la finalité et les destinataires lorsqu’une information aux personnes est requise.
+Le [PFPDT rappelle que la protection des données s’applique aux usages de l’IA](https://www.edoeb.admin.ch/fr/ia-et-protection-des-donnees). Il insiste notamment sur la transparence concernant la finalité, le fonctionnement et les sources de données utilisées dans les traitements basés sur l’IA. La page du PFPDT sur le [devoir d’informer](https://www.edoeb.admin.ch/fr/devoir-dinformer) aide à examiner l’identité du responsable du traitement, la finalité et les destinataires lorsqu’une information aux personnes est requise.
 
 Dans la pratique, le pilote peut réduire les données: retirer les pièces jointes, masquer certains champs, limiter l’accès à une boîte partagée, n’autoriser qu’un petit nombre d’utilisateurs et conserver les journaux dans l’outil de support plutôt que dans des fichiers dispersés. La configuration exacte dépend du fournisseur et du processus de l’entreprise. Elle doit être documentée, datée et revue lorsqu’un réglage ou un contrat change.
 
@@ -72,7 +72,7 @@ Un agent de support peut recevoir une demande par formulaire ou e-mail, créer u
 
 Le workflow doit indiquer clairement ce qui est lu et ce qui peut être modifié. Au début, l’agent peut être limité à la lecture et à la préparation de brouillons. Une modification de statut, une création de tâche ou un envoi peut être ajouté plus tard, après vérification. Cette progression réduit le risque de dupliquer une demande, de fermer un ticket trop tôt ou d’écrire dans le mauvais dossier.
 
-Pour les flux entre e-mail, CRM et base documentaire, l’équipe peut examiner un orchestrateur adapté à ses contraintes. La page sur le[workflow IA pour PME suisse](https://iapmesuisse.ch/fr/blog/workflow-ia-pme-suisse)aide à cartographier les entrées, les décisions et les sorties avant de connecter des outils. L’important n’est pas le nombre d’intégrations. C’est la capacité à expliquer le parcours d’une demande de bout en bout.
+Pour les flux entre e-mail, CRM et base documentaire, l’équipe peut examiner un orchestrateur adapté à ses contraintes. La page sur le [workflow IA pour PME suisse](https://iapmesuisse.ch/fr/blog/workflow-ia-pme-suisse) aide à cartographier les entrées, les décisions et les sorties avant de connecter des outils. L’important n’est pas le nombre d’intégrations. C’est la capacité à expliquer le parcours d’une demande de bout en bout.
 
 ## Préparer des réponses qui restent humaines et exactes
 
@@ -106,11 +106,11 @@ Un agent de support réunit plusieurs rôles. Le responsable service client conn
 
 Attribuez un propriétaire à chaque élément: la règle de réponse, le document source, le connecteur, le compte fournisseur, le journal d’activité et la procédure d’incident. Cette liste peut paraître simple, mais elle évite qu’une réponse reste active alors que l’offre ou la procédure a changé. Elle évite aussi qu’un ancien compte conserve un accès à des conversations client.
 
-Le[NCSC suisse](https://www.ncsc.admin.ch/ncsc/fr/home.html)publie des ressources utiles pour la prévention et la sécurité. Dans un projet de support, la traduction opérationnelle est de savoir qui peut consulter les échanges, qui peut ajouter une source, qui peut changer une règle et qui contacte l’équipe compétente en cas de problème.
+Le [NCSC suisse](https://www.ncsc.admin.ch/ncsc/fr/home.html) publie des ressources utiles pour la prévention et la sécurité. Dans un projet de support, la traduction opérationnelle est de savoir qui peut consulter les échanges, qui peut ajouter une source, qui peut changer une règle et qui contacte l’équipe compétente en cas de problème.
 
 ## Pour aller plus loin
 
-Ce guide concerne le support client: classification, base de connaissances, réponse, escalade et suivi. Pour une vision générale, consultez le[guide des agents IA pour PME suisse](https://iapmesuisse.ch/fr/blog/agent-ia-pme-suisse-guide-2026). Pour l’automatisation d’un centre de support plus large, lisez le guide sur l’[automatisation IA du support client](https://iapmesuisse.ch/fr/blog/automatisation-ia-support-client-pme-suisse). Pour préparer les usages, données et responsabilités avant un projet, utilisez le[registre des usages IA](https://iapmesuisse.ch/fr/blog/registre-usages-ia-pme-suisse-nlpd).
+Ce guide concerne le support client: classification, base de connaissances, réponse, escalade et suivi. Pour une vision générale, consultez le [guide des agents IA pour PME suisse](https://iapmesuisse.ch/fr/blog/agent-ia-pme-suisse-guide-2026). Pour l’automatisation d’un centre de support plus large, lisez le guide sur l’[automatisation IA du support client](https://iapmesuisse.ch/fr/blog/automatisation-ia-support-client-pme-suisse). Pour préparer les usages, données et responsabilités avant un projet, utilisez le [registre des usages IA](https://iapmesuisse.ch/fr/blog/registre-usages-ia-pme-suisse-nlpd).
 
 ## Checklist de contrôle avant d’étendre le pilote
 
@@ -166,11 +166,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -236,7 +236,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

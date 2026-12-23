@@ -12,7 +12,7 @@ La migrazione cloud è spesso presentata come un progetto puramente tecnico. Per
 
 Questa guida vi accompagna dall'inizio alla fine: infrastruttura cloud sovrana, conformità nLPD, marketing automation post-migrazione e un caso concreto di una PMI romanda che ha completato questa trasformazione con successo.
 
-> Per gli aspetti di automazione IA più ampi, consultate la nostra[guida all'automazione IA per PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse)e i nostri confronti di strumenti:[n8n auto-ospitato per PMI svizzere](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd)e[Make vs n8n vs Zapier per PMI svizzere](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
+> Per gli aspetti di automazione IA più ampi, consultate la nostra [guida all'automazione IA per PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse) e i nostri confronti di strumenti: [n8n auto-ospitato per PMI svizzere](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd) e [Make vs n8n vs Zapier per PMI svizzere](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
 
 ## Perché Migrare nel Cloud nel 2026?
 
@@ -146,7 +146,8 @@ Per le PMI che vogliono automazione del marketing senza inviare dati a servizi S
 
 ## Caso Concreto: PMI Romanda — Da Zero Cloud al 40% di Lead Automatizzati
 
-**Situazione iniziale (marzo 2025)**Una PMI di consulenza HR con sede nel Canton Vaud, 18 dipendenti, generava l'80% dei propri lead tramite raccomandazioni e fiere. Nessun CRM, Excel per il tracciamento clienti, server locale Windows 2016 a fine vita.
+**Situazione iniziale (marzo 2025)**
+Una PMI di consulenza HR con sede nel Canton Vaud, 18 dipendenti, generava l'80% dei propri lead tramite raccomandazioni e fiere. Nessun CRM, Excel per il tracciamento clienti, server locale Windows 2016 a fine vita.
 
 **La migrazione (marzo-giugno 2025)**
 
@@ -160,11 +161,11 @@ Per le PMI che vogliono automazione del marketing senza inviare dati a servizi S
 
 **I risultati (dicembre 2025)**
 
-- **+40% di lead qualificati**generati dal digitale (vs. 0% 9 mesi prima)
+- **+40% di lead qualificati** generati dal digitale (vs. 0% 9 mesi prima)
 
-- **-65% di tempo di inserimento dati**nelle vendite (HubSpot sincronizza tutto automaticamente)
+- **-65% di tempo di inserimento dati** nelle vendite (HubSpot sincronizza tutto automaticamente)
 
-- **+28% di tasso di conversione**lead → clienti (sequenze di nurturing personalizzate)
+- **+28% di tasso di conversione** lead → clienti (sequenze di nurturing personalizzate)
 
 - **ROI della migrazione**: positivo dal 7° mese post-deployment
 
@@ -214,11 +215,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

@@ -10,15 +10,15 @@ Source: https://iapmesuisse.ch/en/blog/switzerland-ai-market-trends-2026
 
 The Swiss artificial intelligence market is entering a phase of accelerated maturity. After the experimentation years (2022–2024), 2025–2026 marks the transition to industrialisation: AI solutions are leaving pilot projects and embedding into critical business processes. For Swiss SMEs, this transformation is no longer optional — it is a matter of competitive survival.
 
-> For a practical implementation guide, see our[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For a practical implementation guide, see our [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## The Swiss AI Market in Numbers
 
 ### Size and Growth
 
-According to cross-referenced analyses from Digitalswitzerland, Economiesuisse, and the Swiss AI Report 2026, the Swiss AI market is expected to reach**custom project scope billion in 2026**, growing 34% compared to 2024. This growth significantly outpaces the European average of 27%.
+According to cross-referenced analyses from Digitalswitzerland, Economiesuisse, and the Swiss AI Report 2026, the Swiss AI market is expected to grow by **34%** between 2024 and 2026. This growth significantly outpaces the European average of 27%.
 
-Switzerland is distinguished by a concentration of AI value creation in three sectors: financial services (38% of the AI market), life sciences/pharma (22%), and precision manufacturing (15%). SMEs now account for 41% of national AI spending — up custom project scope, an unprecedented scale-up.
+Switzerland is distinguished by a concentration of AI value creation in three sectors: financial services (38% of the AI market), life sciences/pharma (22%), and precision manufacturing (15%). SMEs now account for 41% of national AI spending — up from 28% in 2023, an unprecedented scale-up.
 
 ### Switzerland's Position in the European AI Landscape
 
@@ -32,7 +32,7 @@ Switzerland consistently ranks in the European top 5 on the digital innovation i
 
 - **Geopolitical neutrality**: Switzerland hosts hyperscaler data centres (Microsoft Azure Switzerland North in Geneva, Google Cloud Zurich, AWS in Zurich) seeking neutral jurisdiction
 
-Germany is investing massively (KI-Gigastrategie, custom project scope billion by 2026), but German SMEs are still playing catch-up with Nordic countries and Switzerland in concrete AI adoption rates.
+Germany is investing massively (KI-Gigastrategie), but German SMEs are still playing catch-up with Nordic countries and Switzerland in concrete AI adoption rates.
 
 ## Top 5 IT/AI Trends for Swiss SMEs in 2026
 
@@ -50,7 +50,7 @@ The shift from ChatGPT (consumer tool) to secure, enterprise-configured LLM API 
 
 ### 2. Autonomous AI Agents: The Next Frontier
 
-If generative AI was the 2023–2024 trend,**AI agents**are the 2025–2026 story. An AI agent doesn't just answer questions — it executes complex multi-step tasks, queries APIs, reads databases, sends emails, and makes decisions within defined parameters.
+If generative AI was the 2023–2024 trend, **AI agents** are the 2025–2026 story. An AI agent doesn't just answer questions — it executes complex multi-step tasks, queries APIs, reads databases, sends emails, and makes decisions within defined parameters.
 
 For a Swiss SME, the highest-impact AI agents are:
 
@@ -60,19 +60,19 @@ For a Swiss SME, the highest-impact AI agents are:
 
 - **Accounting agent**: Collects billing data, reconciles with CRM, prepares journal entries
 
-AI agent adoption in Swiss SMEs is estimated at**12% in 2025**, up custom project scope. By end of 2026, this figure is expected to exceed 30%.
+AI agent adoption in Swiss SMEs is estimated at **12% in 2025**, up from 3% in 2023. By end of 2026, this figure is expected to exceed 30%.
 
 ### 3. Swiss Sovereign Cloud: A Requirement, Not a Luxury
 
 The nFADP and sector-specific regulatory pressure (FINMA, Swissmedic, FIDLEG) are pushing Swiss SMEs toward cloud solutions with Swiss data residency guarantees. The three hyperscalers have responded:
 
-- **Microsoft Azure Switzerland North**(Geneva) + Switzerland West (Zurich): Full offering including Azure OpenAI Service
+- **Microsoft Azure Switzerland North** (Geneva) + Switzerland West (Zurich): Full offering including Azure OpenAI Service
 
 - **Google Cloud Zurich**: Region available since 2023, including Gemini APIs
 
-- **AWS eu-central-2**(Zurich): Launched late 2022, now hosting Bedrock services
+- **AWS eu-central-2** (Zurich): Launched late 2022, now hosting Bedrock services
 
-For SMEs in financial, medical, or legal sectors, using**Azure OpenAI Service hosted in Switzerland**is no longer a differentiator — it is a baseline requirement. AI solutions hosted in the US or without Swiss data residency guarantees are increasingly difficult to justify to internal auditors and regulators.
+For SMEs in financial, medical, or legal sectors, using **Azure OpenAI Service hosted in Switzerland** is no longer a differentiator — it is a baseline requirement. AI solutions hosted in the US or without Swiss data residency guarantees are increasingly difficult to justify to internal auditors and regulators.
 
 ### 4. nFADP Compliance Extends to AI Systems
 
@@ -88,11 +88,11 @@ Switzerland's new Federal Act on Data Protection (nFADP), in force since Septemb
 
 - **Privacy by design**: New AI systems must integrate data protection from the design stage.
 
-Swiss SMEs that ignore nFADP compliance in their AI deployments face fines of up to**custom project scope**for the most serious violations.
+Swiss SMEs that ignore nFADP compliance in their AI deployments face heavy fines for the most serious violations.
 
 ### 5. Vertical Specialised AI Outperforms Generic Solutions
 
-The most significant trend for SMEs in 2026: generic AI solutions (direct ChatGPT or Gemini access) are being outperformed by**vertical AI solutions**— tools trained or finely configured for a specific industry.
+The most significant trend for SMEs in 2026: generic AI solutions (direct ChatGPT or Gemini access) are being outperformed by **vertical AI solutions** — tools trained or finely configured for a specific industry.
 
 Examples in Switzerland:
 
@@ -104,7 +104,7 @@ Examples in Switzerland:
 
 - **HR**: Recruitment tools with nFADP compliance and documented bias neutrality
 
-SMEs adopting vertical AI solutions observe gains**2 to 3 times higher**than those using generic, non-configured solutions.
+SMEs adopting vertical AI solutions observe gains **2 to 3 times higher** than those using generic, non-configured solutions.
 
 ## Switzerland vs. EU: Structural Differences
 
@@ -135,19 +135,19 @@ The critical structural difference: Switzerland is not subject to the EU AI Act,
 
 - **Automate one low-risk process**: Incoming email processing, quote generation, FAQ responses
 
-- **AI agent pilot**on one internal workflow
+- **AI agent pilot** on one internal workflow
 
-- **ROI measurement**from first deployments
+- **ROI measurement** from first deployments
 
 ### Phase 3: Industrialisation (6–12 months)
 
-- **Expand to additional processes**per roadmap
+- **Expand to additional processes** per roadmap
 
-- **System integration**(ERP, CRM, accounting)
+- **System integration** (ERP, CRM, accounting)
 
-- **Advanced training**for key teams
+- **Advanced training** for key teams
 
-- **AI governance review**(usage policies, nFADP documentation)
+- **AI governance review** (usage policies, nFADP documentation)
 
 ### Phase 4: Competitive Advantage (12+ months)
 
@@ -169,15 +169,15 @@ At this stage, AI is no longer a project — it is an organisational capability.
 
 Based on surveys and case studies across multiple Swiss cantons, here is how SMEs have distributed their first AI investments in 2026:
 
-- **Customer service automation**(38% of first deployments)
+- **Customer service automation** (38% of first deployments)
 
-- **Document processing / OCR + AI classification**(31%)
+- **Document processing / OCR + AI classification** (31%)
 
-- **Sales and lead management**(22%)
+- **Sales and lead management** (22%)
 
-- **Accounting and invoicing automation**(19%)
+- **Accounting and invoicing automation** (19%)
 
-- **Predictive inventory management**(14%)
+- **Predictive inventory management** (14%)
 
 The data shows a clear priority pattern: SMEs start where the pain is most visible (customer service), then move to back-office productivity (documents, accounting), before tackling more strategic applications (demand forecasting, competitive intelligence).
 
@@ -211,11 +211,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

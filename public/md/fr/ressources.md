@@ -201,7 +201,7 @@ Après le diagnostic ou un outil, retrouvez le guide qui correspond à votre con
 
 Agent IA vente et prospection B2B en Suisse
 
-Agent IA pour vente B2B suisse: qualification, enrichissement CRM, preparation de relance, signaux d'achat et limites relationnelles.
+Agent IA pour vente B2B suisse: qualification, enrichissement CRM, préparation de relance, signaux d'achat et limites relationnelles.
 
 Lire le guide →
 

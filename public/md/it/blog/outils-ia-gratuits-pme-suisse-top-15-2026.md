@@ -8,9 +8,9 @@ Source: https://iapmesuisse.ch/it/blog/outils-ia-gratuits-pme-suisse-top-15-2026
 
 ## Strumenti IA gratuiti per PMI svizzere: top 15 (2026)
 
-Iniziare con l'IA in una PMI non dovrebbe mai partire da un grande investimento. Nel 2026,**più di 15 strumenti gratuiti o accesso misto**permettono a una PMI ticinese, romanda, vodese o zurighese di prototipare rapidamente automazioni IA, valutare il loro ROI e acquisire competenze senza impegno finanziario.
+Iniziare con l'IA in una PMI non dovrebbe mai partire da un grande investimento. Nel 2026, **più di 15 strumenti gratuiti o accesso misto** permettono a una PMI ticinese, romanda, vodese o zurighese di prototipare rapidamente automazioni IA, valutare il loro ROI e acquisire competenze senza impegno finanziario.
 
-> Per il contesto generale:[guida pillar sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per il contesto generale: [guida pillar sull'automazione IA per le PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Modelli IA conversazionali
 
@@ -30,7 +30,7 @@ Iniziare con l'IA in una PMI non dovrebbe mai partire da un grande investimento.
 
 - **Casi d'uso**: seria alternativa europea, multilingue nativo FR/DE/IT.
 
-- **Conformità nLPD**: data center UE (Francia, Germania).**Raccomandato per le PMI svizzere attente alla sovranità.**
+- **Conformità nLPD**: data center UE (Francia, Germania). **Raccomandato per le PMI svizzere attente alla sovranità.**
 
 ### Microsoft Copilot Free
 
@@ -62,7 +62,7 @@ Iniziare con l'IA in una PMI non dovrebbe mai partire da un grande investimento.
 
 - **Conformità nLPD**: massima se ospitato presso Infomaniak o Exoscale.
 
-- **Raccomandato**per ogni PMI con prospettiva di investimento a lungo termine. Guida completa:[n8n self-hosted per PMI svizzere](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
+- **Raccomandato** per ogni PMI con prospettiva di investimento a lungo termine. Guida completa: [n8n self-hosted per PMI svizzere](https://iapmesuisse.ch/fr/blog/n8n-auto-heberge-pme-suisse-nlpd).
 
 ### Make (ex Integromat)
 
@@ -106,13 +106,13 @@ Iniziare con l'IA in una PMI non dovrebbe mai partire da un grande investimento.
 
 4 domande guida:
 
-- **I dati trattati sono sensibili?**Sì → evitare strumenti USA, preferire Mistral o n8n self-hosted.
+- **I dati trattati sono sensibili?** Sì → evitare strumenti USA, preferire Mistral o n8n self-hosted.
 
-- **Quanti utenti interni?**Più di 5 → prevedere piano a pagamento.
+- **Quanti utenti interni?** Più di 5 → prevedere piano a pagamento.
 
-- **Temporaneo (test) o permanente?**Permanente → preferire strumenti con licenza trasparente.
+- **Temporaneo (test) o permanente?** Permanente → preferire strumenti con licenza trasparente.
 
-- **Quali integrazioni con il vostro stack?**Bexio, Microsoft 365 → verificare il connettore Make o n8n.
+- **Quali integrazioni con il vostro stack?** Bexio, Microsoft 365 → verificare il connettore Make o n8n.
 
 ## 7. Top 3 combinazioni gratuite per PMI svizzere
 
@@ -120,13 +120,13 @@ Iniziare con l'IA in una PMI non dovrebbe mai partire da un grande investimento.
 
 - Mistral Le Chat + Make Free + Microsoft Designer.
 
-- **Costo: perimetro personalizzato**Permette di testare l'IA nell'80% dei casi d'uso PMI comuni.
+- **Costo: perimetro personalizzato** Permette di testare l'IA nell'80% dei casi d'uso PMI comuni.
 
 ### Combo «sovranità massima»
 
 - n8n self-hosted (Infomaniak) + Mistral via API + Whisper locale.
 
-- **Costo: ~perimetro personalizzato–50/mese**per il server.
+- **Costo: ~perimetro personalizzato–50/mese** per il server.
 
 ### Combo «produttività commerciale»
 
@@ -158,11 +158,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

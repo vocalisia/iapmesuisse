@@ -8,21 +8,21 @@ Source: https://iapmesuisse.ch/de/blog/ia-innovation-startup-suisse-guide-2026
 
 ## KI und Innovation in Schweizer Startups: mit Künstlicher Intelligenz beschleunigen
 
-Die Schweiz belegt regelmässig den**1. Platz im weltweiten Innovationsranking**(GII, 2025). Das Ökosystem EPFL-ETH-Innosuisse hat in 10 Jahren mehr als 500 Deep-Tech-Startups hervorgebracht. Im Jahr 2026 nutzen die leistungsstärksten Schweizer Startups KI nicht nur als Produkt, sondern als**operativen Prozess**, um jede Phase ihrer Entwicklung zu beschleunigen.
+Die Schweiz belegt regelmässig den **1. Platz im weltweiten Innovationsranking** (GII, 2025). Das Ökosystem EPFL-ETH-Innosuisse hat in 10 Jahren mehr als 500 Deep-Tech-Startups hervorgebracht. Im Jahr 2026 nutzen die leistungsstärksten Schweizer Startups KI nicht nur als Produkt, sondern als **operativen Prozess**, um jede Phase ihrer Entwicklung zu beschleunigen.
 
-> Allgemeinen Kontext bietet der[Pilotleitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Allgemeinen Kontext bietet der [Pilotleitfaden zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. KI als Beschleunigungshebel, nicht nur als Produkt
 
-Viele Schweizer Startups*bauen*KI. Nur wenige nutzen KI, um*ihr Startup schneller voranzutreiben*. Der Unterschied ist entscheidend.
+Viele Schweizer Startups *bauen* KI. Nur wenige nutzen KI, um *ihr Startup schneller voranzutreiben*. Der Unterschied ist entscheidend.
 
 ### Beschleunigte Produktentwicklung
 
-GitHub Copilot, Claude Code, Cursor: Entwicklungsteams produzieren**2 bis 4 Mal mehr Code**bei gleichbleibender Qualität. Ein Startup mit 3 Ingenieuren verhält sich wie ein Team von 8.
+GitHub Copilot, Claude Code, Cursor: Entwicklungsteams produzieren **2 bis 4 Mal mehr Code** bei gleichbleibender Qualität. Ein Startup mit 3 Ingenieuren verhält sich wie ein Team von 8.
 
 ### KI-gesteuertes GTM (Go-to-Market)
 
-KI generiert Marketingunterlagen, Verkaufsskripte, Marktanalysen und auf Käufer-Personas zugeschnittene Pitches. Ein Early-Stage-Startup kann**5 verschiedene Positionierungen in einer Woche**testen statt in 3 Monaten.
+KI generiert Marketingunterlagen, Verkaufsskripte, Marktanalysen und auf Käufer-Personas zugeschnittene Pitches. Ein Early-Stage-Startup kann **5 verschiedene Positionierungen in einer Woche** testen statt in 3 Monaten.
 
 ### KI-gestütztes Fundraising
 
@@ -44,9 +44,9 @@ Bundesinitiative zur Koordinierung der KI-Forschung zwischen pädagogischen Hoch
 
 ## 3. AI Act-Konformität für Startups, die in die EU exportieren
 
-Schweizer Startups, die KI-Lösungen in Europa verkaufen, müssen seit August 2024 dem AI Act entsprechen. Hochrisiko-KI-Systeme (medizinisch, rechtlich, HR, Kredit) müssen CE-zertifiziert sein. Dieser Prozess dauert**6 bis 18 Monate**— er muss bereits bei der Produktkonzeption eingeplant werden.
+Schweizer Startups, die KI-Lösungen in Europa verkaufen, müssen seit August 2024 dem AI Act entsprechen. Hochrisiko-KI-Systeme (medizinisch, rechtlich, HR, Kredit) müssen CE-zertifiziert sein. Dieser Prozess dauert **6 bis 18 Monate** — er muss bereits bei der Produktkonzeption eingeplant werden.
 
-Siehe[EU AI Act und Konformität für Schweizer KMU 2026](https://iapmesuisse.ch/fr/blog/ai-act-eu-pme-suisse-conformite-2026).
+Siehe [EU AI Act und Konformität für Schweizer KMU 2026](https://iapmesuisse.ch/fr/blog/ai-act-eu-pme-suisse-conformite-2026).
 
 ## 4. Empfohlener KI-Stack für ein Schweizer Startup
 
@@ -93,11 +93,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

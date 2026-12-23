@@ -8,7 +8,7 @@ Source: https://iapmesuisse.ch/fr/blog/iapme-suisse-agence-intelligence-artifici
 
 ## IAPME Suisse: l'agence d'intelligence artificielle pour PME suisses
 
-> **TL;DR**— IAPME est l'agence IA de référence pour les PME suisses en Suisse romande. Audit de maturité, déploiement sur mesure, formation des équipes, conformité FADP: un accompagnement complet de A à Z, pensé pour les réalités des petites et moyennes entreprises helvétiques.
+> **TL;DR** — IAPME est l'agence IA de référence pour les PME suisses en Suisse romande. Audit de maturité, déploiement sur mesure, formation des équipes, conformité FADP: un accompagnement complet de A à Z, pensé pour les réalités des petites et moyennes entreprises helvétiques.
 
 Les PME suisses représentent 99,7 % des entreprises helvétiques et emploient près des deux tiers des actifs. Elles forment l'ossature de l'économie suisse — et pourtant, elles ont longtemps été exclues des bénéfices de l'intelligence artificielle, faute de ressources techniques internes et d'offres adaptées à leurs contraintes.
 
@@ -72,7 +72,7 @@ L'IA dans les services professionnels réduit le temps consacré aux tâches ré
 
 - Génération assistée de contrats et de documents standard
 
-**Résultat type:**35 à 50 % de temps économisé sur les tâches administratives, réaffecté au conseil et à l'acquisition de nouveaux clients.
+**Résultat type:** 35 à 50 % de temps économisé sur les tâches administratives, réaffecté au conseil et à l'acquisition de nouveaux clients.
 
 ### Tourisme et hôtellerie
 
@@ -86,7 +86,7 @@ Le Valais compte parmi les premières destinations touristiques de Suisse. Nos s
 
 - Analyse des avis clients et monitoring de la réputation en ligne
 
-**Résultat type:**Réduction de 40 à 60 % de la charge téléphonique, amélioration du RevPAR de 8 à 15 %.
+**Résultat type:** Réduction de 40 à 60 % de la charge téléphonique, amélioration du RevPAR de 8 à 15 %.
 
 ### Commerce et distribution
 
@@ -100,7 +100,7 @@ Les PME commerciales valaisannes et romandes bénéficient particulièrement des
 
 - Analyse des ventes et détection automatique des tendances
 
-**Résultat type:**Réduction des ruptures et surstocks de 20 à 35 %, amélioration du taux de conversion de 15 à 25 %.
+**Résultat type:** Réduction des ruptures et surstocks de 20 à 35 %, amélioration du taux de conversion de 15 à 25 %.
 
 ### Construction et artisanat
 
@@ -114,19 +114,19 @@ Les PME du bâtiment et de l'artisanat trouvent dans l'IA des outils pour améli
 
 - Optimisation des plannings et des ressources
 
-**Résultat type:**Réduction de 15 à 25 % des dépassements budgétaires, gain de 2 à 4 heures par semaine sur les tâches administratives.
+**Résultat type:** Réduction de 15 à 25 % des dépassements budgétaires, gain de 2 à 4 heures par semaine sur les tâches administratives.
 
 ## IAPME et la conformité FADP: notre engagement
 
 La FADP impose aux entreprises suisses des obligations strictes sur le traitement des données personnelles. Dans un contexte IA, ces obligations se concrétisent par plusieurs exigences.
 
-**Hébergement des données.**Toutes les solutions que nous déployons hébergent les données de nos clients en Suisse ou dans l'Union Européenne (pour les clients ayant des flux transfrontaliers). Nous documentons systématiquement les flux de données et les garanties contractuelles avec les sous-traitants.
+**Hébergement des données.** Toutes les solutions que nous déployons hébergent les données de nos clients en Suisse ou dans l'Union Européenne (pour les clients ayant des flux transfrontaliers). Nous documentons systématiquement les flux de données et les garanties contractuelles avec les sous-traitants.
 
-**Minimisation et sécurité.**Nos architectures IA appliquent le principe de minimisation des données: seules les données strictement nécessaires à chaque application sont traitées. Les mesures de sécurité (chiffrement, contrôle d'accès, journalisation) sont déployées par défaut.
+**Minimisation et sécurité.** Nos architectures IA appliquent le principe de minimisation des données: seules les données strictement nécessaires à chaque application sont traitées. Les mesures de sécurité (chiffrement, contrôle d'accès, journalisation) sont déployées par défaut.
 
-**Documentation et transparence.**Nous livrons à chaque client une documentation claire sur les traitements IA mis en place, compatible avec les obligations de tenue d'un registre des traitements prévu par la FADP.
+**Documentation et transparence.** Nous livrons à chaque client une documentation claire sur les traitements IA mis en place, compatible avec les obligations de tenue d'un registre des traitements prévu par la FADP.
 
-**Formation des équipes.**La FADP exige que les personnes traitant des données comprennent leurs obligations. Nos formations intègrent systématiquement une sensibilisation à la protection des données dans le contexte IA.
+**Formation des équipes.** La FADP exige que les personnes traitant des données comprennent leurs obligations. Nos formations intègrent systématiquement une sensibilisation à la protection des données dans le contexte IA.
 
 ## Tableau: résultats obtenus par nos clients PME suisses
 
@@ -141,31 +141,36 @@ La FADP impose aux entreprises suisses des obligations strictes sur le traitemen
 
 ## Les questions fréquentes sur IAPME
 
-**IAPME travaille-t-elle avec des PME hors Valais?**Oui. Si notre ancrage est romand, nous accompagnons des PME dans l'ensemble de la Suisse romande et francophone — Vaud, Fribourg, Genève, Neuchâtel, Jura. Nos méthodologies sont adaptées à l'ensemble du tissu PME helvétique.
+**IAPME travaille-t-elle avec des PME hors Valais?**
+Oui. Si notre ancrage est romand, nous accompagnons des PME dans l'ensemble de la Suisse romande et francophone — Vaud, Fribourg, Genève, Neuchâtel, Jura. Nos méthodologies sont adaptées à l'ensemble du tissu PME helvétique.
 
-**Faut-il déjà avoir digitalisé ses processus pour travailler avec IAPME?**Non. Nous accompagnons les PME à différents stades de maturité digitale. Pour les structures qui démarrent de zéro, nous intégrons la transformation digitale de base et l'IA dans un seul projet cohérent — souvent plus efficient que de faire les deux séparément.
+**Faut-il déjà avoir digitalisé ses processus pour travailler avec IAPME?**
+Non. Nous accompagnons les PME à différents stades de maturité digitale. Pour les structures qui démarrent de zéro, nous intégrons la transformation digitale de base et l'IA dans un seul projet cohérent — souvent plus efficient que de faire les deux séparément.
 
-**IAPME utilise-t-elle des solutions open source ou propriétaires?**Les deux, selon ce qui est le plus adapté à votre contexte. Nous n'avons pas de partenariat exclusif avec un éditeur particulier, ce qui nous permet de recommander objectivement les meilleures solutions pour chaque cas d'usage.
+**IAPME utilise-t-elle des solutions open source ou propriétaires?**
+Les deux, selon ce qui est le plus adapté à votre contexte. Nous n'avons pas de partenariat exclusif avec un éditeur particulier, ce qui nous permet de recommander objectivement les meilleures solutions pour chaque cas d'usage.
 
-**Comment IAPME mesure-t-elle les résultats de ses projets?**Systématiquement avec un tableau de bord ROI défini avant le démarrage du projet. Les indicateurs sont choisis avec le client, mesurés mensuellement, et partagés de façon transparente. Si les résultats ne sont pas au rendez-vous, nous l'identifions rapidement et ajustons.
+**Comment IAPME mesure-t-elle les résultats de ses projets?**
+Systématiquement avec un tableau de bord ROI défini avant le démarrage du projet. Les indicateurs sont choisis avec le client, mesurés mensuellement, et partagés de façon transparente. Si les résultats ne sont pas au rendez-vous, nous l'identifions rapidement et ajustons.
 
-**IAPME peut-elle aider à obtenir des subventions cantonales ou fédérales?**Oui. Nous avons l'expérience des dossiers PEV (Promotion Économique du Valais) et des programmes Innosuisse. Nous accompagnons nos clients dans la constitution de dossiers de financement lorsque cela est pertinent.
+**IAPME peut-elle aider à obtenir des subventions cantonales ou fédérales?**
+Oui. Nous avons l'expérience des dossiers PEV (Promotion Économique du Valais) et des programmes Innosuisse. Nous accompagnons nos clients dans la constitution de dossiers de financement lorsque cela est pertinent.
 
 ## Pourquoi les PME suisses choisissent IAPME
 
 Nos clients nous choisissent pour trois raisons principales:
 
-**La proximité.**Nous connaissons le Valais, la Suisse romande, le tissu des PME locales. Nous ne décrivons pas votre canton depuis Zurich ou Paris — nous y travaillons.
+**La proximité.** Nous connaissons le Valais, la Suisse romande, le tissu des PME locales. Nous ne décrivons pas votre canton depuis Zurich ou Paris — nous y travaillons.
 
-**L'honnêteté.**Nous déclinons les projets qui ne sont pas adaptés à votre stade de développement, même si cela signifie ne pas prendre un mandat. Nos clients le savent et nous font confiance pour cette raison.
+**L'honnêteté.** Nous déclinons les projets qui ne sont pas adaptés à votre stade de développement, même si cela signifie ne pas prendre un mandat. Nos clients le savent et nous font confiance pour cette raison.
 
-**Les résultats mesurables.**Chaque projet commence par un engagement sur des résultats chiffrés. Pas de promesses vagues sur "l'agilité" ou "la transformation" — des indicateurs précis, mesurés et partagés.
+**Les résultats mesurables.** Chaque projet commence par un engagement sur des résultats chiffrés. Pas de promesses vagues sur "l'agilité" ou "la transformation" — des indicateurs précis, mesurés et partagés.
 
 ## Démarrez par un audit gratuit
 
 La meilleure façon de comprendre ce qu'IAPME peut faire pour votre PME, c'est un échange direct de 30 minutes. Pas de présentation PowerPoint générique — une conversation sur votre activité, vos processus et ce que l'IA peut concrètement vous apporter.
 
-[Contactez-nous pour votre audit gratuit](https://iapmesuisse.ch/fr/contact)— disponible pour les PME du Valais, Sion, Martigny, Sierre et l'ensemble de la Suisse romande.
+[Contactez-nous pour votre audit gratuit](https://iapmesuisse.ch/fr/contact) — disponible pour les PME du Valais, Sion, Martigny, Sierre et l'ensemble de la Suisse romande.
 
 ## Méthode et fiabilité
 
@@ -179,11 +184,11 @@ Ce guide est relié aux pages piliers IAPME Suisse et aux sources institutionnel
 
 ## Sources de référence
 
-- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Source fédérale suisse sur les opportunités IA pour les PME.
+- [Portail PME de la Confédération - intelligence artificielle](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Source fédérale suisse sur les opportunités IA pour les PME.
 
 Source fédérale
 
-- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
+- [Portail PME de la Confédération - digitalisation des PME](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Repère fédéral sur la transformation numérique et la compétitivité des PME suisses.
 
 Source fédérale
 
@@ -249,7 +254,7 @@ Contact
 
 ## Parlez-nous de votre projet IA
 
-Expliquez votre objectif, votre contexte PME et les workflows a automatiser. Nous vous repondons avec une prochaine etape concrete.
+Expliquez votre objectif, votre contexte PME et les workflows à automatiser. Nous vous répondons avec une prochaine étape concrète.
 
 - 1Votre contexte
 

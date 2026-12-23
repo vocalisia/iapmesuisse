@@ -1,6 +1,6 @@
 # AI Audit: Assessing Your SME's Digital Maturity
 
-> How can Swiss SMEs evaluate their AI maturity? Comprehensive audit methodology, evaluation framework, costs in custom project scope, and a concrete action plan for progress.
+> How can Swiss SMEs evaluate their AI maturity? Comprehensive audit methodology, evaluation framework, costs in CHF, and a concrete action plan for progress.
 
 Source: https://iapmesuisse.ch/en/blog/audit-ia-maturite-pme
 
@@ -20,15 +20,15 @@ According to Digitalswitzerland data, only 28% of Swiss SMEs had formalized a di
 
 An AI audit helps to:
 
-- **Objectively**assess the company's actual situation beyond perceptions
+- **Objectively** assess the company's actual situation beyond perceptions
 
-- **Prioritize**investments based on expected ROI
+- **Prioritize** investments based on expected ROI
 
-- **Identify**missing prerequisites (data, skills, infrastructure)
+- **Identify** missing prerequisites (data, skills, infrastructure)
 
-- **Anticipate**legal risks, especially concerning the[nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
+- **Anticipate** legal risks, especially concerning the [nLPD](https://iapmesuisse.ch/fr/blog/nlpd-ia-obligations-pme)
 
-- **Engage**management and teams around a shared vision
+- **Engage** management and teams around a shared vision
 
 ### Risks of Deploying AI Without an Audit
 
@@ -82,7 +82,7 @@ Human factors are often the most critical in the success of AI projects:
 
 - Are there internal data analysis skills?
 
-- Has management undergone[AI training](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants)?
+- Has management undergone [AI training](https://iapmesuisse.ch/fr/blog/formation-ia-dirigeants)?
 
 ### 4. Processes and Automation
 
@@ -110,7 +110,7 @@ A crucial dimension in Switzerland, it assesses the company's ability to use AI 
 
 ## AI Maturity Evaluation Framework
 
-Each dimension is scored on a scale custom project scope
+Each dimension is scored on a scale from 1 to 5:
 
 | Level | Title | Description |
 | --- | --- | --- |
@@ -120,7 +120,7 @@ Each dimension is scored on a scale custom project scope
 | 4 | Optimized | AI integrated into key processes, ROI measurement, internal skills |
 | 5 | Innovative | AI at the core of strategy, data-driven culture, continuous innovation |
 
-**Most Swiss SMEs fall between levels 1 and 2.**Achieving level 3 is a realistic 12–18 month goal for most businesses.
+**Most Swiss SMEs fall between levels 1 and 2.** Achieving level 3 is a realistic 12–18 month goal for most businesses.
 
 ## 4-Phase Audit Methodology
 
@@ -176,7 +176,7 @@ The final phase formalizes the action plan:
 
 - Identification of structural investments (12–24 months)
 
-- [Detailed budgeting](https://iapmesuisse.ch/fr/contact)by phase
+- [Detailed budgeting](https://iapmesuisse.ch/fr/contact) by phase
 
 **Deliverable**: 24-month AI roadmap with milestones, budgets, and success indicators.
 
@@ -191,7 +191,7 @@ Costs vary depending on company size and audit depth:
 | Comprehensive Audit | 50–250 employees | 10–15 days | 12,000–25,000 |
 | Specialized Sector Audit | Any size | 7–10 days | 8,000–18,000 |
 
-**Note**: Certain[cantonal and federal subsidies](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse)can cover up to 50% of the cost of a digital maturity audit. Check with your cantonal chamber of commerce.
+**Note**: Certain [cantonal and federal subsidies](https://iapmesuisse.ch/fr/blog/subventions-digitalisation-suisse) can cover up to 50% of the cost of a digital maturity audit. Check with your cantonal chamber of commerce.
 
 ## Common Mistakes to Avoid
 
@@ -245,13 +245,13 @@ To get a preliminary view of your AI maturity, answer these questions honestly:
 
 SMEs that have conducted a structured AI audit report on average:
 
-- **30% reduction**in time spent on administrative tasks within 12 months
+- **30% reduction** in time spent on administrative tasks within 12 months
 
-- **25% improvement**in commercial conversion rates thanks to an optimized CRM
+- **25% improvement** in commercial conversion rates thanks to an optimized CRM
 
-- **40% decrease**in data entry and processing errors
+- **40% decrease** in data entry and processing errors
 
-- **Average ROI of 3.2x**on AI projects launched post-audit
+- **Average ROI of 3.2x** on AI projects launched post-audit
 
 These results, observed in Swiss SMEs with 10–100 employees, demonstrate that the audit investment is quickly recouped.
 
@@ -261,11 +261,11 @@ An AI audit is the essential first step in any effort to integrate artificial in
 
 In a Swiss market where competition is intensifying and customer expectations are evolving rapidly, having a clear diagnosis of your digital maturity is no longer a luxury but a strategic necessity.
 
-**Ready to assess your SME's AI maturity?**[Request your free audit](https://iapmesuisse.ch/en/contact)and receive a personalized diagnosis with concrete recommendations within 48 hours.
+**Ready to assess your SME's AI maturity?** [Request your free audit](https://iapmesuisse.ch/en/contact) and receive a personalized diagnosis with concrete recommendations within 48 hours.
 
 ### Related Articles
 
-- [Artificial Intelligence for Swiss SMEs: Complete Guide 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026)— Pillar article
+- [Artificial Intelligence for Swiss SMEs: Complete Guide 2026](https://iapmesuisse.ch/fr/blog/intelligence-artificielle-pme-suisses-guide-complet-2026) — Pillar article
 
 - [AI Budget for Swiss SMEs: custom project scope](https://iapmesuisse.ch/fr/contact)
 
@@ -287,11 +287,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

@@ -18,7 +18,7 @@ What distinguishes Switzerland from other European AI hubs is the depth of its i
 
 ## SME Adoption: Progress with Gaps
 
-While large Swiss corporations have broadly integrated AI into their operations, the picture is more nuanced for SMEs. According to a study by the Lucerne University of Applied Sciences, approximately 35% of Swiss SMEs were using at least one AI tool in 2024, up custom project scope. The trajectory is positive, but the majority of businesses remain in a wait-and-see phase.
+While large Swiss corporations have broadly integrated AI into their operations, the picture is more nuanced for SMEs. According to a study by the Lucerne University of Applied Sciences, approximately 35% of Swiss SMEs were using at least one AI tool in 2024, up from 18% in 2022. The trajectory is positive, but the majority of businesses remain in a wait-and-see phase.
 
 The primary barriers identified are:
 
@@ -92,7 +92,7 @@ The revised Federal Act on Data Protection (nFADP), which came into force in Sep
 
 [See also: AI for Swiss ERP Systems (SAP, Abacus, ProConcept)](https://iapmesuisse.ch/en/blog/ia-sap-erp-pme-suisse-guide-2026)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Method and reliability
 
@@ -106,11 +106,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

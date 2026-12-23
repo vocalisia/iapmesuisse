@@ -1,6 +1,6 @@
 # Fallstudien: KMU aus der Romandie, die durch KI transformiert wurden
 
-> 6 detaillierte Fallstudien von KMU aus der Romandie, die erfolgreich künstliche Intelligenz integriert haben: Branchen, eingesetzte Lösungen, Investitionen in individueller Projektumfang und messbare Ergebnisse.
+> 6 detaillierte Fallstudien von KMU aus der Romandie, die erfolgreich künstliche Intelligenz integriert haben: Branchen, eingesetzte Lösungen, Investitionen in CHF und messbare Ergebnisse.
 
 Source: https://iapmesuisse.ch/de/blog/etudes-cas-pme-romandes-ia
 
@@ -17,8 +17,11 @@ Dieser Artikel präsentiert sechs detaillierte Fallstudien von KMU aus der Roman
 ### Kontext
 
 **Unternehmen**: unabhängiges Treuhandbüro, Lausanne (VD)
+
 **Mitarbeiterzahl**: 12 Mitarbeitende
+
 **Umsatz**: 1.8 Mio. individueller Projektumfang
+
 **Problemstellung**: wiederkehrende Arbeitsüberlastung bei Abschlüssen, steigende Fehlerquote, Schwierigkeiten bei der Rekrutierung qualifizierter Buchhalter
 
 ### Situation vor der KI
@@ -35,7 +38,7 @@ Dieser Artikel präsentiert sechs detaillierte Fallstudien von KMU aus der Roman
 
 ### Eingesetzte Lösung
 
-- [Bexio Pro](https://iapmesuisse.ch/fr/blog/automatiser-comptabilite-ia)mit erweiterten OCR-Modulen
+- [Bexio Pro](https://iapmesuisse.ch/fr/blog/automatiser-comptabilite-ia) mit erweiterten OCR-Modulen
 
 - Yokoy für die Verwaltung von Spesenabrechnungen
 
@@ -76,8 +79,11 @@ Der anfängliche Widerstand des Teams war die größte Herausforderung. Die Einb
 ### Kontext
 
 **Unternehmen**: Immobilienagentur, Genf (GE)
+
 **Mitarbeiterzahl**: 8 Mitarbeitende, davon 5 Makler
+
 **Umsatz**: 1.2 Mio. individueller Projektumfang
+
 **Problemstellung**: 40 % der Telefonanrufe unbeantwortet, Verlust von Mandaten an reaktionsschnellere Konkurrenten
 
 ### Situation vor der KI
@@ -94,9 +100,9 @@ Der anfängliche Widerstand des Teams war die größte Herausforderung. Die Einb
 
 ### Eingesetzte Lösung
 
-- [Sprach-KI Vocalis AI](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique)für 24/7-Telefonempfang
+- [Sprach-KI Vocalis AI](https://iapmesuisse.ch/fr/blog/ia-vocale-accueil-telephonique) für 24/7-Telefonempfang
 
-- HubSpot CRM mit[KI-Scoring](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
+- HubSpot CRM mit [KI-Scoring](https://iapmesuisse.ch/fr/blog/crm-intelligent-ia)
 
 - Automatisierung der Terminvereinbarung für Besichtigungen
 
@@ -138,8 +144,11 @@ Der größte Einflussfaktor war nicht die Technologie selbst, sondern die Elimin
 ### Kontext
 
 **Unternehmen**: Hersteller von mechanischen Komponenten, Yverdon-les-Bains (VD)
+
 **Mitarbeiterzahl**: 65 Mitarbeitende
+
 **Umsatz**: 8.5 Mio. individueller Projektumfang
+
 **Problemstellung**: ungeplante Maschinenstillstände verursachen kostspielige Produktionsausfälle
 
 ### Situation vor der KI
@@ -198,8 +207,11 @@ Das Projekt erforderte 6 Monate Datensammlung, bevor die prädiktiven Modelle zu
 ### Kontext
 
 **Unternehmen**: Zahnarztpraxis (2 Zahnärzte), Neuchâtel (NE)
+
 **Mitarbeiterzahl**: 6 Personen (2 Zahnärzte, 3 Assistentinnen, 1 Sekretärin)
+
 **Umsatz**: 1.4 Mio. individueller Projektumfang
+
 **Problemstellung**: überlastete Sekretärin, hohe No-Show-Rate, zeitaufwendige Verwaltungsaufgaben
 
 ### Situation vor der KI
@@ -260,8 +272,11 @@ Die Patienten akzeptierten den Sprachassistenten sehr gut, entgegen der anfängl
 ### Kontext
 
 **Unternehmen**: Online-Shop für Schweizer Handwerksprodukte, Freiburg (FR)
+
 **Mitarbeiterzahl**: 4 Mitarbeitende
+
 **Umsatz**: individueller Projektumfang
+
 **Problemstellung**: stagnierender Umsatz, steigende Kundenakquisitionskosten, unprofessionelles Marketing
 
 ### Situation vor der KI
@@ -321,8 +336,11 @@ SEO mit KI-Unterstützung war der rentabelste Hebel auf mittlere Sicht. Die opti
 ### Kontext
 
 **Unternehmen**: Architekturbüro, Sion (VS)
+
 **Mitarbeiterzahl**: 18 Mitarbeitende
+
 **Umsatz**: 3.2 Mio. individueller Projektumfang
+
 **Problemstellung**: häufige Terminüberschreitungen, zeitaufwendige Verwaltung, aufwendige Ausschreibungen
 
 ### Situation vor der KI
@@ -389,6 +407,7 @@ Microsoft Copilot wurde schnell angenommen, da es sich in die bereits genutzten 
 | Klein anfangen, bevor man erweitert | 5/6 |
 
 **Durchschnittlicher ROI der 6 Fälle**: 640 %
+
 **Durchschnittliche Amortisationszeit**: 5.5 Monate
 
 ## Fazit
@@ -397,11 +416,11 @@ Diese sechs Fallstudien zeigen, dass KI nicht nur für Technologie-Start-ups ode
 
 Der gemeinsame Nenner dieser Erfolge ist weder die Technologie noch das Budget, sondern der Ansatz: mit einem realen Problem beginnen, eine passende Lösung wählen, die Teams begleiten und die Ergebnisse messen. Ihr KMU kann denselben Weg gehen.
 
-**Bereit, Ihre eigene Fallstudie zu schreiben?**[Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact)und identifizieren Sie konkrete KI-Chancen für Ihr Unternehmen.
+**Bereit, Ihre eigene Fallstudie zu schreiben?** [Fordern Sie Ihr kostenloses Audit an](https://iapmesuisse.ch/de/contact) und identifizieren Sie konkrete KI-Chancen für Ihr Unternehmen.
 
 ### Verwandte Artikel
 
-- [Digitale Transformation mit KI für KMU aus der Romandie](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026)— Hauptartikel
+- [Digitale Transformation mit KI für KMU aus der Romandie](https://iapmesuisse.ch/fr/blog/transformation-digitale-ia-pme-romandes-etudes-cas-strategies-2026) — Hauptartikel
 
 - [KI-Budget für Schweizer KMU: von 500 bis individueller Projektumfang](https://iapmesuisse.ch/fr/contact)
 
@@ -423,11 +442,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

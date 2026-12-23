@@ -10,17 +10,17 @@ Source: https://iapmesuisse.ch/de/blog/ia-marketing-digital-pme-suisse-2026
 
 Das digitale Marketing eines Schweizer KMU kämpft 2026 auf vier Fronten gleichzeitig: Suchmaschinen (Google, Bing, Perplexity), soziale Netzwerke (LinkedIn, Instagram, TikTok), E-Mail und KI-Engines (ChatGPT, Claude, Gemini). Künstliche Intelligenz ist heute das einzige Mittel, um mit einem Marketing-Team von 1 bis 3 Personen eine konsistente Präsenz auf all diesen Kanälen aufrechtzuerhalten.
 
-> Für den allgemeinen Kontext, siehe den[Pillar-Guide zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Für den allgemeinen Kontext, siehe den [Pillar-Guide zur KI-Automatisierung für Schweizer KMU](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Mehrsprachige Inhaltserstellung mit KI
 
-Die Schweiz erfordert vier Sprachen, um den gesamten nationalen Markt zu erreichen. KI erstellt Inhalte in FR/DE/IT/EN aus einem einzigen Briefing und reduziert die Produktionskosten um**70 bis 85 %**gegenüber einer klassischen menschlichen Übersetzung. Typischer Workflow: Briefing auf Französisch → Claude oder Mistral generiert 4 Versionen → schnelle menschliche Durchsicht (20 Min./Version) → Veröffentlichung. Für einen 1500-Wörter-Blogartikel:**45 Minuten menschliche Arbeit**statt 6 Stunden.
+Die Schweiz erfordert vier Sprachen, um den gesamten nationalen Markt zu erreichen. KI erstellt Inhalte in FR/DE/IT/EN aus einem einzigen Briefing und reduziert die Produktionskosten um **70 bis 85 %** gegenüber einer klassischen menschlichen Übersetzung. Typischer Workflow: Briefing auf Französisch → Claude oder Mistral generiert 4 Versionen → schnelle menschliche Durchsicht (20 Min./Version) → Veröffentlichung. Für einen 1500-Wörter-Blogartikel: **45 Minuten menschliche Arbeit** statt 6 Stunden.
 
 ## 2. Automatisiertes SEO
 
 ### KI-gestützte Keyword-Recherche
 
-Tools wie**Ahrefs**,**SEMrush**oder**Surfer SEO**integrieren KI, um semantische Chancen, häufig gestellte Fragen und Content-Lücken zu identifizieren. Für ein Schweizer KMU lautet der Ansatz immer: Keyword + Kanton/Region + Branche.
+Tools wie **Ahrefs**, **SEMrush** oder **Surfer SEO** integrieren KI, um semantische Chancen, häufig gestellte Fragen und Content-Lücken zu identifizieren. Für ein Schweizer KMU lautet der Ansatz immer: Keyword + Kanton/Region + Branche.
 
 ### Generierung SEO-optimierter Artikel
 
@@ -28,7 +28,7 @@ KI generiert SEO-optimierte Erstentwürfe; der menschliche Redakteur bringt Fach
 
 ### Automatisiertes Schema-Markup
 
-KI generiert und integriert JSON-LD-Schemas (Article, FAQPage, HowTo, LocalBusiness, Organization), die die CTR in Google-Suchergebnissen um**15 bis 30 %**steigern.
+KI generiert und integriert JSON-LD-Schemas (Article, FAQPage, HowTo, LocalBusiness, Organization), die die CTR in Google-Suchergebnissen um **15 bis 30 %** steigern.
 
 ## 3. Google Ads und Meta Ads mit KI
 
@@ -38,13 +38,13 @@ Google Ads setzt auf KI-Modelle zur Echtzeit-Gebotsoptimierung. Für ein Schweiz
 
 ### KI-Generierung von Werbemitteln
 
-Tools wie**AdCreative.ai**,**Canva KI**oder**Adobe Firefly**generieren Visuals und Werbetexte für Meta- und Google-Formate. 10 Varianten statt 2 zu testen kostet nun dasselbe.
+Tools wie **AdCreative.ai**, **Canva KI** oder **Adobe Firefly** generieren Visuals und Werbetexte für Meta- und Google-Formate. 10 Varianten statt 2 zu testen kostet nun dasselbe.
 
 ## 4. KI im E-Mail-Marketing
 
 ### Dynamische Personalisierung
 
-KI segmentiert die Liste automatisch nach Verhalten (Öffnungen, Klicks, Käufe) und personalisiert Betreff, Inhalt und CTA für jedes Segment. Typische Steigerung der Öffnungsrate:**+30 bis 50 %**.
+KI segmentiert die Liste automatisch nach Verhalten (Öffnungen, Klicks, Käufe) und personalisiert Betreff, Inhalt und CTA für jedes Segment. Typische Steigerung der Öffnungsrate: **+30 bis 50 %**.
 
 ### Prädiktiver Versand
 
@@ -58,7 +58,7 @@ Make oder n8n orchestriert durch Aktionen ausgelöste E-Mail-Sequenzen (Download
 
 ### Planung und Inhaltserstellung
 
-Tools wie**Buffer KI**,**Hootsuite Insights**oder**Jasper**generieren Posts, die auf den Markenton, optimale Zeiten und die Formate jeder Plattform abgestimmt sind. Für ein KMU:**30 Posts/Monat in 3 Stunden**statt 15 Stunden.
+Tools wie **Buffer KI**, **Hootsuite Insights** oder **Jasper** generieren Posts, die auf den Markenton, optimale Zeiten und die Formate jeder Plattform abgestimmt sind. Für ein KMU: **30 Posts/Monat in 3 Stunden** statt 15 Stunden.
 
 ### KI-gestütztes Social Listening
 
@@ -74,11 +74,11 @@ KI überwacht Erwähnungen Ihrer Marke und Ihrer Mitbewerber in FR/DE/IT/EN, war
 
 ## 7. Marketing-ROI mit KI für ein Schweizer KMU mit 20 Mitarbeitenden
 
-- Inhaltserstellung: -10 Std./Woche × 50 Wochen =**-500 Std./Jahr**.
+- Inhaltserstellung: -10 Std./Woche × 50 Wochen = **-500 Std./Jahr**.
 
-- Verbesserter ROAS Google/Meta: +20 % bei einem Budget von individueller Projektumfang/Jahr =**+individueller Projektumfang an Wert**.
+- Verbesserter ROAS Google/Meta: +20 % bei einem Budget von individueller Projektumfang/Jahr = **+individueller Projektumfang an Wert**.
 
-- E-Mail-Automation: +35 % Konversion warmer Leads =**+individueller Projektumfang bis individueller Projektumfang**je nach Branche.
+- E-Mail-Automation: +35 % Konversion warmer Leads = **+individueller Projektumfang bis individueller Projektumfang** je nach Branche.
 
 ## Weiterführende Inhalte
 
@@ -104,11 +104,11 @@ Dieser Leitfaden ist mit den IAPME-Suisse-Pillar-Seiten und den wichtigsten Quel
 
 ## Referenzquellen
 
-- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Schweizer Bundesquelle zu KI-Chancen für KMU.
+- [KMU-Portal des Bundes - künstliche Intelligenz](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Schweizer Bundesquelle zu KI-Chancen für KMU.
 
 Bundesquelle
 
-- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
+- [KMU-Portal des Bundes - Digitalisierung der KMU](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Bundesreferenz zu Digitalisierung und Wettbewerbsfähigkeit von Schweizer KMU.
 
 Bundesquelle
 

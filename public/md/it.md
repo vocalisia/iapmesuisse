@@ -124,7 +124,7 @@ Radicamento svizzero
 
 ## Cosa dicono i nostri clienti
 
-> « In 3 mesi di formazione, il nostro studio ha ridotto del 60% il tempo di redazione dei rapporti. L'IA è diventata uno strumento quotidiano.»
+> « In 3 mesi di formazione, il nostro studio ha ridotto del 60% il tempo di redazione dei rapporti. L'IA è diventata uno strumento quotidiano. »
 
 Marc-André Fontaine
 
@@ -132,7 +132,7 @@ Socio Amministratore
 
 Cabinet Fontaine & Associés, Ginevra
 
-> « La formazione Claude Code ha trasformato il nostro modo di sviluppare. Il nostro team era il 40% più veloce già dal secondo mese.»
+> « La formazione Claude Code ha trasformato il nostro modo di sviluppare. Il nostro team era il 40% più veloce già dal secondo mese. »
 
 Léa Zimmermann
 
@@ -140,7 +140,7 @@ CTO & Co-fondatrice
 
 TechHub SaaS, Losanna
 
-> « Eccellente accompagnamento, molto concreto. Abbiamo automatizzato 3 processi chiave e guadagnato 2 ETP.»
+> « Eccellente accompagnamento, molto concreto. Abbiamo automatizzato 3 processi chiave e guadagnato 2 ETP. »
 
 Thomas Meier
 

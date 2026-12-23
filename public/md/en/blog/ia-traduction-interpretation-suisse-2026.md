@@ -10,13 +10,13 @@ Source: https://iapmesuisse.ch/en/blog/ia-traduction-interpretation-suisse-2026
 
 Multilingualism is both the DNA and the challenge of every Swiss SME. A company in Valais must communicate with its clients, partners and staff in French, German, English — and sometimes Italian. In 2026, AI makes this challenge manageable without an army of translators.
 
-> For the general context, see the[pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> For the general context, see the [pillar guide on AI automation for Swiss SMEs](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## 1. Overview of AI Translation Tools for Swiss SMEs
 
 ### DeepL Pro
 
-The standard for Swiss SMEs: native translation quality for FR/DE/IT/EN, integration with Word/PowerPoint/PDF, REST API, glossary mode to preserve business-specific terminology. EU datacenter (Cologne).**Recommended as a first approach**.
+The standard for Swiss SMEs: native translation quality for FR/DE/IT/EN, integration with Word/PowerPoint/PDF, REST API, glossary mode to preserve business-specific terminology. EU datacenter (Cologne). **Recommended as a first approach**.
 
 ### Claude and GPT-4 for Contextual Translation
 
@@ -56,7 +56,7 @@ A typical workflow:
 
 This pipeline can handle hundreds of documents per month with minimal human intervention, reducing turnaround time from days to hours. For SMEs with seasonal catalogue updates — think ski equipment in Graubünden or watches ahead of Baselworld — the speed advantage alone justifies the setup effort.
 
-See[Make vs n8n vs Zapier: comparison for Swiss SMEs](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
+See [Make vs n8n vs Zapier: comparison for Swiss SMEs](https://iapmesuisse.ch/fr/blog/make-vs-n8n-vs-zapier-pme-suisse-comparatif-2026).
 
 ## 4. Regulated Translations: Precautions to Take
 
@@ -68,21 +68,21 @@ Best practice: use AI to produce a working draft, then send it to a sworn transl
 
 - Volume translated: 100,000 words/month.
 
-- Human translation: custom project scope/word = custom project scope.
+- Human translation: the full volume billed per word, every month.
 
-- DeepL Pro translation + human revision (20%): custom project scope + 4h × custom project scope/h =**custom project scope**.
+- DeepL Pro translation + human revision (20%): a subscription plus about 4 hours of review per month.
 
-- **Saving: custom project scope, i.e. custom project scope**.
+- **Saving: around 95% compared with full human translation.**
 
 ## Three Swiss SMEs That Made It Work
 
 ### Romand Engineering Firm, Sierre (Valais)
 
-A 22-person engineering consultancy needed to translate tender documents into German and Italian on tight deadlines. After deploying DeepL Pro + Claude refinement via n8n, the firm cut translation turnaround custom project scope. Their project manager estimated a saving of custom project scope in the first year, primarily by avoiding urgent freelance surcharges and missed bid deadlines.
+A 22-person engineering consultancy needed to translate tender documents into German and Italian on tight deadlines. After deploying DeepL Pro + Claude refinement via n8n, the firm cut translation turnaround from 3 days to 4 hours. Their project manager reported a significant saving in the first year, primarily by avoiding urgent freelance surcharges and missed bid deadlines.
 
 ### Watch Component Supplier, La Chaux-de-Fonds (Neuchâtel)
 
-A family-run supplier to major watch brands needed bilingual FR/DE product sheets updated each season. Manual translation cost was custom project scope per season for roughly 400 product cards. With a DeepL + custom glossary workflow, the same volume now costs under custom project scope per season — a 90% reduction — while preserving the precise technical vocabulary buyers expect.
+A family-run supplier to major watch brands needed bilingual FR/DE product sheets updated each season, roughly 400 product cards. With a DeepL + custom glossary workflow, the same volume now costs about a tenth of manual translation — a 90% reduction — while preserving the precise technical vocabulary buyers expect.
 
 ### IT Services Provider, Lugano (Ticino)
 
@@ -90,15 +90,18 @@ An SME operating across Italian-, German- and French-speaking regions struggled 
 
 ## FAQ: AI Translation for Swiss SMEs
 
-**Q1: Is AI translation legally valid for contracts in Switzerland?**Not on its own. Swiss courts expect contract language to be unambiguous, and mistranslations have been grounds for dispute. AI translation is excellent for first drafts, but binding documents — employment contracts, NDAs, supplier agreements — must be reviewed and signed off by a qualified human translator or legal professional. Think of AI as a highly capable first-pass tool, not the final stamp.
+**Q1: Is AI translation legally valid for contracts in Switzerland?**
+Not on its own. Swiss courts expect contract language to be unambiguous, and mistranslations have been grounds for dispute. AI translation is excellent for first drafts, but binding documents — employment contracts, NDAs, supplier agreements — must be reviewed and signed off by a qualified human translator or legal professional. Think of AI as a highly capable first-pass tool, not the final stamp.
 
-**Q2: How do we handle Swiss German in AI translation pipelines?**Swiss German (Schweizerdeutsch) is a collection of spoken dialects with no standardised written form. For written business communication, Swiss companies generally write in Hochdeutsch (standard German). AI tools handle standard German very well. If you need to process spoken Swiss German — recorded calls, voice messages — Whisper's latest models offer the best current accuracy, though a post-processing review step is still recommended for nuanced content.
+**Q2: How do we handle Swiss German in AI translation pipelines?**
+Swiss German (Schweizerdeutsch) is a collection of spoken dialects with no standardised written form. For written business communication, Swiss companies generally write in Hochdeutsch (standard German). AI tools handle standard German very well. If you need to process spoken Swiss German — recorded calls, voice messages — Whisper's latest models offer the best current accuracy, though a post-processing review step is still recommended for nuanced content.
 
-**Q3: Can we keep sensitive client data safe when using cloud translation APIs?**Yes, with the right setup. DeepL Pro's enterprise tier and Claude's API both offer data processing agreements (DPA) compatible with the Swiss nFADP. For maximum sovereignty, consider self-hosting an open-source translation model (e.g., OPUS-MT or a fine-tuned Mistral) via Ollama on Swiss infrastructure such as Infomaniak. This gives you full control over data residency — important when translating customer contracts or medical records.
+**Q3: Can we keep sensitive client data safe when using cloud translation APIs?**
+Yes, with the right setup. DeepL Pro's enterprise tier and Claude's API both offer data processing agreements (DPA) compatible with the Swiss nFADP. For maximum sovereignty, consider self-hosting an open-source translation model (e.g., OPUS-MT or a fine-tuned Mistral) via Ollama on Swiss infrastructure such as Infomaniak. This gives you full control over data residency — important when translating customer contracts or medical records.
 
 [See also: AI and Opportunities for Swiss SME Translation](https://iapmesuisse.ch/en/blog/ia-traduction-opportunites-pme-suisses)
 
-Ready to transform your SME with AI?[Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
+Ready to transform your SME with AI? [Contact our experts for a free 30-minute audit](https://iapmesuisse.ch/en/contact).
 
 ## Further Reading
 
@@ -124,11 +127,11 @@ This guide is connected to IAPME Suisse pillar pages and the most useful referen
 
 ## Reference sources
 
-- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Swiss federal source on AI opportunities for SMEs.
+- [Swiss SME Portal - artificial intelligence](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Swiss federal source on AI opportunities for SMEs.
 
 Federal source
 
-- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Federal reference on digital transformation and Swiss SME competitiveness.
+- [Swiss SME Portal - SME digitalization](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Federal reference on digital transformation and Swiss SME competitiveness.
 
 Federal source
 

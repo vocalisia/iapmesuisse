@@ -10,13 +10,13 @@ Source: https://iapmesuisse.ch/it/blog/tendenze-it-ia-pmi-svizzera-2026
 
 Il mercato svizzero dell'intelligenza artificiale entra in una fase di maturità accelerata. Dopo gli anni di sperimentazione (2022-2024), il biennio 2025-2026 segna il passaggio all'industrializzazione: le soluzioni IA abbandonano i progetti pilota per integrarsi nei processi aziendali critici. Per le PMI svizzere, questa trasformazione non è più opzionale — è una questione di sopravvivenza competitiva.
 
-> Per una guida pratica all'implementazione, consulta la nostra[guida pillar sull'automazione IA per PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
+> Per una guida pratica all'implementazione, consulta la nostra [guida pillar sull'automazione IA per PMI svizzere](https://iapmesuisse.ch/fr/automatisation-ia-pme-suisse).
 
 ## Il mercato svizzero dell'IA in numeri
 
 ### Dimensioni e crescita
 
-Secondo le analisi incrociate di Digitalswitzerland, Economiesuisse e il Swiss AI Report 2026, il mercato svizzero dell'IA dovrebbe raggiungere**perimetro personalizzato miliardi nel 2026**, con una crescita del 34% rispetto al 2024. Questa crescita supera significativamente la media europea (27%).
+Secondo le analisi incrociate di Digitalswitzerland, Economiesuisse e il Swiss AI Report 2026, il mercato svizzero dell'IA dovrebbe raggiungere **perimetro personalizzato miliardi nel 2026**, con una crescita del 34% rispetto al 2024. Questa crescita supera significativamente la media europea (27%).
 
 La Svizzera si distingue per una concentrazione del valore aggiunto IA in tre settori: servizi finanziari (38% del mercato IA), scienze della vita/pharma (22%) e manifattura di precisione (15%). Le PMI rappresentano ora il 41% delle spese nazionali in IA — rispetto al 28% del 2023 — una crescita senza precedenti.
 
@@ -50,7 +50,7 @@ Il passaggio da ChatGPT (strumento consumer) a deployment di API LLM sicuri e co
 
 ### 2. Gli agenti IA autonomi: la prossima frontiera
 
-Se l'IA generativa è stata la tendenza 2023-2024, gli**agenti IA**sono la tendenza 2025-2026. Un agente IA non si limita a rispondere a una domanda — esegue compiti complessi in più fasi, interroga API, legge database, invia e-mail, prende decisioni.
+Se l'IA generativa è stata la tendenza 2023-2024, gli **agenti IA** sono la tendenza 2025-2026. Un agente IA non si limita a rispondere a una domanda — esegue compiti complessi in più fasi, interroga API, legge database, invia e-mail, prende decisioni.
 
 Per una PMI svizzera, gli agenti IA più impattanti sono:
 
@@ -60,19 +60,19 @@ Per una PMI svizzera, gli agenti IA più impattanti sono:
 
 - **Agente contabile**: raccoglie i dati di fatturazione, li riconcilia con il CRM, prepara le registrazioni
 
-L'adozione di agenti IA nelle PMI svizzere è stimata al**12% nel 2025**, rispetto al 3% del 2023. Entro fine 2026, questa cifra dovrebbe superare il 30%.
+L'adozione di agenti IA nelle PMI svizzere è stimata al **12% nel 2025**, rispetto al 3% del 2023. Entro fine 2026, questa cifra dovrebbe superare il 30%.
 
 ### 3. Il cloud sovrano svizzero: un requisito, non un lusso
 
 La nuova LPD e le pressioni normative settoriali (FINMA, Swissmedic, LEFIN) spingono le PMI svizzere verso soluzioni cloud con garanzie di residenza dei dati in Svizzera. I tre hyperscaler hanno risposto:
 
-- **Microsoft Azure Switzerland North**(Ginevra) + Switzerland West (Zurigo): offerta completa incluso Azure OpenAI Service
+- **Microsoft Azure Switzerland North** (Ginevra) + Switzerland West (Zurigo): offerta completa incluso Azure OpenAI Service
 
 - **Google Cloud Zurigo**: region disponibile dal 2023, incluse le API Gemini
 
-- **AWS eu-central-2**(Zurigo): lanciato fine 2022, ospita ora i servizi Bedrock
+- **AWS eu-central-2** (Zurigo): lanciato fine 2022, ospita ora i servizi Bedrock
 
-Per le PMI nei settori finanziario, medico o legale,**utilizzare Azure OpenAI Service ospitato in Svizzera**non è più un differenziatore — è un requisito di base.
+Per le PMI nei settori finanziario, medico o legale, **utilizzare Azure OpenAI Service ospitato in Svizzera** non è più un differenziatore — è un requisito di base.
 
 ### 4. La conformità LPD si estende ai sistemi IA
 
@@ -88,11 +88,11 @@ La nuova LPD, in vigore dal settembre 2023, diventa nel 2026 una sfida di confor
 
 - **Privacy by design**: i nuovi sistemi IA devono integrare la protezione dei dati fin dalla progettazione.
 
-Le PMI svizzere che ignorano la LPD nei loro deployment IA rischiano sanzioni fino a**perimetro personalizzato**per le violazioni più gravi.
+Le PMI svizzere che ignorano la LPD nei loro deployment IA rischiano sanzioni fino a **perimetro personalizzato** per le violazioni più gravi.
 
 ### 5. L'IA verticale specializzata supera le soluzioni generiche
 
-La tendenza più significativa per le PMI nel 2026: le soluzioni IA generiche (accesso diretto a ChatGPT o Gemini) vengono superate da**soluzioni IA verticali**— strumenti addestrati o finemente configurati per un settore specifico.
+La tendenza più significativa per le PMI nel 2026: le soluzioni IA generiche (accesso diretto a ChatGPT o Gemini) vengono superate da **soluzioni IA verticali** — strumenti addestrati o finemente configurati per un settore specifico.
 
 Esempi in Svizzera:
 
@@ -104,7 +104,7 @@ Esempi in Svizzera:
 
 - **HR**: strumenti di recruiting conformi alla nuova LPD con neutralità dei bias documentata
 
-Le PMI che adottano soluzioni IA verticali osservano guadagni**perimetro personalizzato**rispetto a quelle che utilizzano soluzioni generiche non configurate.
+Le PMI che adottano soluzioni IA verticali osservano guadagni **da 2 a 3 volte superiori** rispetto a quelle che utilizzano soluzioni generiche non configurate.
 
 ## Svizzera vs UE: differenze strutturali
 
@@ -133,21 +133,21 @@ La differenza strutturale critica: la Svizzera non è soggetta all'EU AI Act, ch
 
 ### Fase 2: Primi deployment (3-6 mesi)
 
-- **Automatizzare un primo processo**a basso rischio: elaborazione e-mail in ingresso, generazione preventivi, risposte FAQ
+- **Automatizzare un primo processo** a basso rischio: elaborazione e-mail in ingresso, generazione preventivi, risposte FAQ
 
-- **Pilota agente IA**su un flusso interno
+- **Pilota agente IA** su un flusso interno
 
-- **Misurazione del ROI**sui primi deployment
+- **Misurazione del ROI** sui primi deployment
 
 ### Fase 3: Industrializzazione (6-12 mesi)
 
-- **Estensione ad altri processi**secondo la roadmap
+- **Estensione ad altri processi** secondo la roadmap
 
-- **Integrazione dei sistemi**(ERP, CRM, contabilità)
+- **Integrazione dei sistemi** (ERP, CRM, contabilità)
 
-- **Formazione avanzata**dei team chiave
+- **Formazione avanzata** dei team chiave
 
-- **Revisione della governance IA**(politiche d'uso, documentazione LPD)
+- **Revisione della governance IA** (politiche d'uso, documentazione LPD)
 
 ### Fase 4: Vantaggio competitivo (12+ mesi)
 
@@ -157,15 +157,15 @@ A questo punto, l'IA non è più un progetto — è una capacità organizzativa.
 
 In base a survey e casi di studio in diversi cantoni svizzeri, ecco come le PMI hanno distribuito i loro primi investimenti IA nel 2026:
 
-- **Automazione del servizio clienti**(38% dei primi deployment)
+- **Automazione del servizio clienti** (38% dei primi deployment)
 
-- **Elaborazione documentale / OCR + classificazione IA**(31%)
+- **Elaborazione documentale / OCR + classificazione IA** (31%)
 
-- **Vendite e gestione dei lead**(22%)
+- **Vendite e gestione dei lead** (22%)
 
-- **Automazione contabilità e fatturazione**(19%)
+- **Automazione contabilità e fatturazione** (19%)
 
-- **Gestione predittiva delle scorte**(14%)
+- **Gestione predittiva delle scorte** (14%)
 
 I dati mostrano uno schema chiaro: le PMI iniziano dove il dolore è più visibile (servizio clienti), poi passano alla produttività di back-office (documenti, contabilità), prima di affrontare applicazioni più strategiche (previsione della domanda, intelligence competitiva).
 
@@ -199,11 +199,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 

@@ -38,7 +38,7 @@ I grandi modelli linguistici (LLM) attuali sono nativamente multilingue. Possono
 
 L'assistente vocale multilingue è probabilmente l'applicazione più immediatamente utile per le PMI svizzere. Immaginate uno studio legale a Bienne, città ufficialmente bilingue francese-tedesco. Ogni chiamata può arrivare in una delle due lingue, o persino in inglese per i clienti internazionali. Un assistente vocale IA rileva automaticamente la lingua del cliente nei primi secondi di conversazione e prosegue lo scambio in quella lingua, senza alcun intervento umano.
 
-Le soluzioni come[Vocalis, progettata specificamente per il mercato multilingue svizzero](https://www.vocalis.pro/), permettono alle PMI di implementare un'accoglienza telefonica capace di gestire conversazioni in francese, tedesco, italiano e inglese. L'assistente prende appuntamenti, risponde alle domande frequenti, qualifica i potenziali clienti e trasferisce le richieste complesse all'interlocutore giusto, tutto nella lingua del cliente.
+Le soluzioni come [Vocalis, progettata specificamente per il mercato multilingue svizzero](https://www.vocalis.pro/), permettono alle PMI di implementare un'accoglienza telefonica capace di gestire conversazioni in francese, tedesco, italiano e inglese. L'assistente prende appuntamenti, risponde alle domande frequenti, qualifica i potenziali clienti e trasferisce le richieste complesse all'interlocutore giusto, tutto nella lingua del cliente.
 
 I risultati sono tangibili. Uno studio di mercato condotto su 200 PMI svizzere che hanno implementato un assistente vocale multilingue rivela che:
 
@@ -46,23 +46,23 @@ I risultati sono tangibili. Uno studio di mercato condotto su 200 PMI svizzere c
 
 - **Il tasso di soddisfazione dei clienti è aumentato in media di 15 punti**, principalmente grazie alla possibilità di esprimersi nella propria lingua madre.
 
-- **Il volume di chiamate gestite è aumentato del 40%**senza ulteriori assunzioni.
+- **Il volume di chiamate gestite è aumentato del 40%** senza ulteriori assunzioni.
 
 ### Creazione di contenuti multilingue
 
-La creazione di contenuti, che si tratti di pagine web, articoli di blog, descrizioni di prodotti, brochure commerciali o pubblicazioni sui social media, è uno dei compiti più dispendiosi in termini di tempo e perimetro personalizzato per le imprese svizzere che operano in più lingue. Tradizionalmente, ogni contenuto doveva essere redatto o tradotto da un professionista in ogni lingua, con perimetro personalizzato di traduzione che variavano perimetro personalizzato,15 a perimetro personalizzato per parola.
+La creazione di contenuti, che si tratti di pagine web, articoli di blog, descrizioni di prodotti, brochure commerciali o pubblicazioni sui social media, è uno dei compiti più dispendiosi in termini di tempo e perimetro personalizzato per le imprese svizzere che operano in più lingue. Tradizionalmente, ogni contenuto doveva essere redatto o tradotto da un professionista in ogni lingua, con perimetro personalizzato di traduzione che variavano perimetro personalizzato.
 
 L'IA multilingue riduce significativamente questi perimetro personalizzato e tempi. Il processo tipico nel 2026 è il seguente:
 
-- **Redazione del contenuto originale**nella lingua principale dell'impresa.
+- **Redazione del contenuto originale** nella lingua principale dell'impresa.
 
-- **Traduzione automatica tramite IA**nelle altre lingue, con attenzione al contesto, al tono e alle specificità culturali.
+- **Traduzione automatica tramite IA** nelle altre lingue, con attenzione al contesto, al tono e alle specificità culturali.
 
-- **Revisione umana leggera**per verificare termini tecnici, nomi propri e sfumature culturali.
+- **Revisione umana leggera** per verificare termini tecnici, nomi propri e sfumature culturali.
 
-- **Pubblicazione simultanea**in tutte le lingue.
+- **Pubblicazione simultanea** in tutte le lingue.
 
-Questo processo riduce il costo della localizzazione dal 60 all'80% e il tempo di pubblicazione da diverse settimane a poche ore. Le imprese svizzere che pubblicano regolarmente contenuti, come[Tesla-Mag.ch, che copre le novità Tesla e IA per un pubblico francofono](https://tesla-mag.ch/), illustrano l'importanza di contenuti di qualità adattati al proprio pubblico linguistico.
+Questo processo riduce il costo della localizzazione dal 60 all'80% e il tempo di pubblicazione da diverse settimane a poche ore. Le imprese svizzere che pubblicano regolarmente contenuti, come [Tesla-Mag.ch, che copre le novità Tesla e IA per un pubblico francofono](https://tesla-mag.ch/), illustrano l'importanza di contenuti di qualità adattati al proprio pubblico linguistico.
 
 ### Chatbot e servizio clienti multilingue
 
@@ -190,11 +190,11 @@ Questa guida è collegata alle pagine pilastro IAPME Suisse e alle fonti più ut
 
 ## Fonti di riferimento
 
-- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/artificial-intelligence.html)Fonte federale svizzera sulle opportunità IA per le PMI.
+- [Portale PMI della Confederazione - intelligenza artificiale](https://www.kmu.admin.ch/en/opportunities-of-artificial-intelligence)Fonte federale svizzera sulle opportunità IA per le PMI.
 
 Fonte federale
 
-- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/kmu/en/home/facts-and-trends/digitization.html)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
+- [Portale PMI della Confederazione - digitalizzazione delle PMI](https://www.kmu.admin.ch/en/support-to-the-digitization-of-smes)Riferimento federale su trasformazione digitale e competitività delle PMI svizzere.
 
 Fonte federale
 
